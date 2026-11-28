@@ -13177,3 +13177,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 08:26:50 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 08:26:51 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-28 08:26:51 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 08:56:51 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 08:57:46 ET] odds_recorder.py: OK in 25s — SUMMARY: recorded 176 events (73 with odds), db total 331982 snapshots / 1988 events, feeds ok 6 fail 0
+[2026-11-28 08:58:14 ET] dh_arbitrage.py: OK in 27s — ARBITRAGE: NFL NY Giants IND Colts Nov-29 1:00 PM / Nov-29 1:00 PM / table / Receiving Yards L. Treadwell Over 21.5 / Receiving Yards L. Treadwell Under 21.5 / 
+[2026-11-28 08:58:31 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 08:58:34 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL NY Jets MIA Dolphins Nov-29 1:00 PM — Rec + Rush Yards O. Gordon — Over 89.5 DraftKings +116 ($92) / Under 93.5 BetParx -121 ($108) — both win 90
+[2026-11-28 08:58:34 ET] syncing to GitHub (wide-builds banked new builds)
