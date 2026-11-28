@@ -13240,3 +13240,22 @@
 [2026-11-28 13:24:49 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 73s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-11-28 13:24:51 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAF Penn St. Maryland Today 3:30 PM — Total — Over 46 ProphetX -115 ($105) / Under 46.5 Bally Bet +107 ($95) — win+push at 46 — push +$101.65, miss
 [2026-11-28 13:24:51 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-28 13:54:51 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 13:56:14 ET] dh_game_middles.py: OK in 83s — GAME MIDDLE: NFL ATL Falcons MIN Vikings Nov-29 1:00 PM / Nov-29 1:00 PM / table / Receiving Yards J. Jennings Under 30.5 / Alt Recv Yards J. Jennings 30+ / tab
+[2026-11-28 13:57:14 ET] dh_nhl_totals_middles.py: OK in 60s — NHL TOTAL MIDDLE: NHL NY Islanders PHI Flyers Today 7:30 PM / Today 7:30 PM / table / Total Over 5.5 / Total Under 6 / table bar_chart | Bet365 | ProphetX — win
+[2026-11-28 14:00:31 ET] dh_key_number_middles.py: FAILED (exit 2) in 197s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-11-28 14:03:44 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 193s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-11-28 14:03:48 ET] steam_side.py: OK in 4s — STEAM-SIDE FLAG: FBS Penn State @ Maryland | 2026-11-28 | Kalshi | Penn State spread 7.5 (median 7.5 -> 8.5)
+[2026-11-28 14:05:01 ET] dh_prop_middles.py: FAILED (exit 2) in 73s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-11-28 14:06:41 ET] dh_sog_middles.py: FAILED (exit 2) in 100s — sog-middles: Market Type switch did not flip — relying on the in-code market check.
+[2026-11-28 14:06:42 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Baltimore 19.5/24.5 sits at -2.6c vs +EV
+[2026-11-28 14:06:43 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-28 14:06:44 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 268 total tallied.
+[2026-11-28 14:06:45 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 406 total tallied.
+[2026-11-28 14:06:47 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 1 unverified, 1309 total tallied.
+[2026-11-28 14:06:48 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 836 total tallied.
+[2026-11-28 14:06:49 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
+[2026-11-28 14:06:50 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-11-28 14:06:53 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=0 queued_total=83
+[2026-11-28 14:06:53 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=83, limit=1)
+[2026-11-28 14:06:53 ET] syncing to GitHub (regular 10-minute sync)
