@@ -23,3 +23,5 @@ NEW IN-PLAY CBB: PLAY: Over 137.5 — Fordham at Harvard (TRAILING FAVE) | prega
 NEW IN-PLAY CBB: PLAY: Over 146.5 — Manhattan at Morgan St (TRAILING FAVE) | pregame favorite Morgan St trails at half (Manhattan leads); pace is slow (proj 130.0 vs live 146.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:44:01 ET
 ## 2026-11-28 14:45:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 136.5 -110 — Troy at Chattanooga (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 136.5 (gap -20.5, bar 5) | H1 58 | as of 14:45:01 ET
+## 2026-11-28 14:45:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 149.5 — The Citadel at High Point (TRAILING FAVE) | pregame favorite High Point trails at half (The Citadel leads); pace agrees (proj 156.0 vs live 149.5) — comeback-fave Over | H1 78 | as of 14:45:01 ET
