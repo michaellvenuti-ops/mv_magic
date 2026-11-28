@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 — Siena at Seton Hall (2ND BITE) | 1H total 
 NEW IN-PLAY CBB: PLAY: Over 166.5 — Elon at NC State (2ND BITE) | 1H total 84 cleared implied 1H line 74.75 by +9.2; pace proj 168.0 vs live total 166.5 -- take the Over again at the half | H1 84 | as of 12:53:01 ET
 ## 2026-11-28 12:55:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 147.5 — St Thomas at Princeton (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 147.5 (gap -9.5, bar 5) | H1 69 | as of 12:55:01 ET
+## 2026-11-28 13:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 142.5 -115 — Robert Morris at Northern Iowa (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 142.5 (gap -12.5, bar 5) | H1 65 | as of 13:47:02 ET
