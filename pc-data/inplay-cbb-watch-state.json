@@ -716,7 +716,8 @@
    "spread": 1.5,
    "fav_team": "Le Moyne",
    "dog_team": "Niagara",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "final": true
   },
   "401919736": {
    "matchup": "Chicago St at Bradley",
@@ -729,7 +730,8 @@
    "pregame_total": 130.5,
    "alerted_at": "2026-11-28T14:58:06",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 114.5 -110 \u2014 Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET"
+   "alert_detail": "PLAY: Under 114.5 -110 \u2014 Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET",
+   "final": true
   },
   "401917920": {
    "matchup": "SW Christian U at C Arkansas",
@@ -762,7 +764,8 @@
    "pregame_total": 138.5,
    "alerted_at": "2026-11-28T14:58:25",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 135.5 -120 \u2014 Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET"
+   "alert_detail": "PLAY: Over 135.5 -120 \u2014 Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET",
+   "final": true
   },
   "401929048": {
    "matchup": "W Illinois at Coastal",
@@ -876,22 +879,28 @@
   "401924811": {
    "matchup": "Merrimack at Hofstra",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Hofstra",
    "dog_team": "Merrimack",
-   "pregame_total": 123.5
+   "pregame_total": 123.5,
+   "alerted_at": "2026-11-28T16:19:02",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 128.5 \u2014 Merrimack at Hofstra (TRAILING FAVE) | pregame favorite Hofstra trails at half (Merrimack leads); pace agrees (proj 130.0 vs live 128.5) \u2014 comeback-fave Over | H1 65 | as of 16:19:01 ET"
   },
   "401911032": {
    "matchup": "Buffalo at Towson",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 5.5,
    "fav_team": "Buffalo",
    "dog_team": "Towson",
-   "pregame_total": 138.5
+   "pregame_total": 138.5,
+   "alerted_at": "2026-11-28T16:16:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 129.5 -120 \u2014 Buffalo at Towson (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 129.5 (gap -23.5, bar 5) | H1 53 | as of 16:16:02 ET"
   },
   "401926218": {
    "matchup": "Tennessee Tech at E Kentucky",
