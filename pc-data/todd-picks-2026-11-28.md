@@ -13,3 +13,5 @@ NEW TODD PLAY: Moneyline -113 :: raw: "@everyone c mich -113 ml (at the half" ::
 NEW TODD PLAY: Moneyline -103 :: raw: "@everyone parlay cfb Ohio st 3q ml , Iowa st ml full game , -103" :: msg 1576310161134588067 :: posted 2026-11-28T18:53:48.841Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 14:04:38 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread +3.5 -115 :: raw: "@everyone wky +3.5 -115 cfb" :: msg 1576312831567986871 :: posted 2026-11-28T19:04:25.522Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 14:39:23 ET — 1 NEW Todd play
+NEW TODD PLAY: Spread -7.5 -180 :: raw: "@everyone Marshall -7.5 -112..risk .50 for .45..also -6.5 -180 ..risk .75 for .42 cfb (edited) Saturday, November 28, 2026 at 2:39 PM" :: msg 1576321507196411926 :: posted 2026-11-28T19:38:53.953Z :: Novig: https://app.novig.us/AppEntry
