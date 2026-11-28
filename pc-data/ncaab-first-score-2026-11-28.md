@@ -8,3 +8,6 @@
 ## 2026-11-28T04:47:14-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1308 games through 2026-11-27
 - 2026-11-27: La Salle Explorers @ Bucknell Bison — first: La Salle Explorers (FT, 2:42 in); lead changes 16; final 89-86
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T14:06:47-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1309 games through 2026-11-28
+- 2026-11-28: Elon Phoenix @ NC State Wolfpack — first: Elon Phoenix (3PT, 1:56 in); lead changes 3; final 72-96
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
