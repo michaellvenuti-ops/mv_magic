@@ -898,13 +898,17 @@
   },
   "Follow the Money|2026-11-18|Follow the Money | November 18, 2026 | Hour 2": {
    "date": "2026-11-18",
+   "done_at": "2026-11-28T16:20:17.207234-05:00",
    "note": "requeued: worker not alive at discover",
    "queued_at": "2026-11-19T21:15:29.906990-05:00",
    "show": "Follow the Money",
-   "status": "transcribing",
+   "status": "done",
    "stem": "follow-the-money-2026-11-18-hour-2",
    "title": "Follow the Money | November 18, 2026 | Hour 2",
-   "url": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/61408cbb-416e-4c6e-9a01-9c9cb44629f9/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=61408cbb-416e-4c6e-9a01-9c9cb44629f9&feed=iXBZFZCf"
+   "transcript": "transcripts/follow-the-money-2026-11-18-hour-2.txt",
+   "url": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/61408cbb-416e-4c6e-9a01-9c9cb44629f9/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=61408cbb-416e-4c6e-9a01-9c9cb44629f9&feed=iXBZFZCf",
+   "wall_s": 7992,
+   "words": 9434
   },
   "Follow the Money|2026-11-18|Follow the Money | November 18, 2026 | Hour 3": {
    "date": "2026-11-18",
@@ -1861,7 +1865,7 @@
   }
  },
  "worker": {
-  "current": "Follow the Money|2026-11-18|Follow the Money | November 18, 2026 | Hour 2",
-  "heartbeat": "2026-11-28T14:07:05.282292-05:00"
+  "finished": true,
+  "heartbeat": "2026-11-28T16:20:17.271894-05:00"
  }
 }
