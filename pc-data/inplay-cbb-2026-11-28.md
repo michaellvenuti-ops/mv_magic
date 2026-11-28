@@ -77,3 +77,5 @@ NEW IN-PLAY CBB: PLAY: Over 178.5 -115 — Weber St at Fullerton (2ND BITE) | 1H
 NEW IN-PLAY CBB: PLAY: Over 136.5 -120 — UC Irvine at Seattle U (TRAILING FAVE) | pregame favorite Seattle U trails at half (UC Irvine leads); pace is slow (proj 132.0 vs live 136.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 17:47:02 ET
 ## 2026-11-28 18:48:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 161.5 — VMI at Richmond (2ND BITE) | 1H total 85 cleared implied 1H line 74.75 by +10.2; pace proj 170.0 vs live total 161.5 -- take the Over again at the half | H1 85 | as of 18:48:01 ET
+## 2026-11-28 18:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 141.5 -105 — South Alabama at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (South Alabama leads); pace is slow (proj 136.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 18:52:02 ET
