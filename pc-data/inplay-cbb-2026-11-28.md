@@ -47,3 +47,5 @@ NEW IN-PLAY CBB: PLAY: Under 114.5 -110 — Chicago St at Bradley (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Over 135.5 -120 — Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET
 ## 2026-11-28 15:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -110 — Toledo at Valparaiso (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 145.5 (gap -21.5, bar 5) | H1 62 | as of 15:49:02 ET
+## 2026-11-28 15:53:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 110.5 -115 — Denver at New Mexico St (PACE) | pace proj 80.0 (H1 40 x 2) vs live total 110.5 (gap -30.5, bar 5) | H1 40 | as of 15:53:02 ET
