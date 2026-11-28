@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Under 110.5 -115 — Denver at New Mexico St (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Over 161.5 — Liberty at UNC Wilmington (TRAILING FAVE) | pregame favorite UNC Wilmington trails at half (Liberty leads); pace is slow (proj 160.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 80 | as of 15:58:04 ET
 ## 2026-11-28 16:16:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -120 — Buffalo at Towson (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 129.5 (gap -23.5, bar 5) | H1 53 | as of 16:16:02 ET
+## 2026-11-28 16:19:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 128.5 — Merrimack at Hofstra (TRAILING FAVE) | pregame favorite Hofstra trails at half (Merrimack leads); pace agrees (proj 130.0 vs live 128.5) — comeback-fave Over | H1 65 | as of 16:19:01 ET
