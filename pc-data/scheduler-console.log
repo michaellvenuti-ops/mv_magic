@@ -13242,3 +13242,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 11:28:08 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
 [2026-11-28 11:29:11 ET] promo_watch.py: OK in 63s — promo-watch: 11 listed, 0 new, 0 converter attempt(s).
 [2026-11-28 11:29:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 11:59:11 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 12:00:10 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 189 events (154 with odds), db total 332347 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 12:01:24 ET] dh_arbitrage.py: FAILED (exit 2) in 75s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-11-28 12:02:36 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 72s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-11-28 12:02:38 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAF Kansas Oklahoma St. Today 6:15 PM — Total — Over 67 ProphetX +122 ($89) / Under 67.5 theScore -130 ($111) — win+push at 67 — push +$85.38, miss
+[2026-11-28 12:02:38 ET] syncing to GitHub (wide-builds banked new builds)
