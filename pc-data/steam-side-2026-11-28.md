@@ -32,3 +32,10 @@ NEW FLAG: FBS Penn State @ Maryland | 2026-11-28 — FanDuel still dealing sprea
 NEW FLAG: FBS Oregon State @ Fresno State | 2026-11-28 — FanDuel still dealing spread -2.5 on Oregon State (pre-move median -2.5, now -1.5)
 NEW FLAG: FBS Oregon State @ Fresno State | 2026-11-28 — Fanatics still dealing spread -2.5 on Oregon State (pre-move median -2.5, now -1.5)
 NEW FLAG: FBS Central Michigan @ Ball State | 2026-11-28 — Caesars still dealing total 27.5 on Over (pre-move median 42.0, now 48.5)
+## 2026-11-28T16:00:04-05:00 — 69 games, 7 steam events, 6 NEW flags, 41 started games skipped
+NEW FLAG: FBS Kennesaw State @ Western Kentucky | 2026-11-28 — FanDuel still dealing total 53.5 on Over (pre-move median 54.0, now 56.5)
+NEW FLAG: FBS Marshall @ Louisiana-Monroe | 2026-11-28 — Kalshi still dealing spread 4.5 on Marshall (pre-move median 7.0, now 8.5)
+NEW FLAG: FBS New Mexico State @ Middle Tennessee | 2026-11-28 — Kalshi still dealing total 53.5 on Over (pre-move median 63.5, now 71.5)
+NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Caesars still dealing spread -37.5 on Louisiana Tech (pre-move median -34.5, now -1.5)
+NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Caesars still dealing total 44.5 on Over (pre-move median 44.5, now 52.5)
+NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Kalshi still dealing total 44.5 on Over (pre-move median 44.5, now 52.5)
