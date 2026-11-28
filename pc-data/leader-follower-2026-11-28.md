@@ -65,3 +65,18 @@ LEAD: FanDuel on Florida Atlantic @ East Carolina | 2026-11-28 (spread)
 ## 2026-11-28T16:23:21-05:00 — pack move, never credited: Marshall @ Louisiana-Monroe | 2026-11-28 total (BetMGM, DraftKings, FanDuel, Kalshi)
 ## 2026-11-28T16:23:21-05:00 — 84 games, 1 leads credited, 47 started games skipped
 LEAD: Kalshi on Kennesaw State @ Western Kentucky | 2026-11-28 (total)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Raiders @ Browns | 2026-11-28 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, Kalshi, bet365)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 spread (BetMGM, DraftKings, FanDuel)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 total (DraftKings, FanDuel)
+## 2026-11-28T18:31:12-05:00 — kickoff passed, dropped 1 pending candidate(s) uncredited: Oklahoma @ Missouri | 2026-11-28
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Auburn @ Alabama | 2026-11-28 spread (FanDuel, Fanatics, Kalshi, bet365)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Kennesaw State @ Western Kentucky | 2026-11-28 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Kennesaw State @ Western Kentucky | 2026-11-28 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Florida Atlantic @ East Carolina | 2026-11-28 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Florida Atlantic @ East Carolina | 2026-11-28 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Sam Houston @ Florida International | 2026-11-28 spread (DraftKings, FanDuel)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Sam Houston @ Florida International | 2026-11-28 spread (BetMGM, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: Sam Houston @ Florida International | 2026-11-28 total (BetMGM, DraftKings, FanDuel)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: New Mexico State @ Middle Tennessee | 2026-11-28 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — pack move, never credited: New Mexico State @ Middle Tennessee | 2026-11-28 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-11-28T18:31:12-05:00 — 85 games, 0 leads credited, 51 started games skipped
