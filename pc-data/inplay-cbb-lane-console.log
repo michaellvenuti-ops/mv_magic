@@ -15532,3 +15532,247 @@ TRIGGER: PLAY: Under 132.5 -110 — Prairie View at Iowa (PACE) | pace proj 124.0 
 SUMMARY: 76 games checked, 1 at halftime, 1 new flag(s)
 [2026-11-28 14:48:05 ET] lane run: inplay_cbb_watch exit 0 in 5s -- 1 new alert(s) (Prairie View at Iowa)
 [2026-11-28 14:48:06 ET] fast push OK (attempt 1, commit 300b1d8d3d8f) for 1 new alert(s)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-182: PLAY: Under 109.5 -115 — C Connecticut at Navy (PACE) | pace proj 86.0 (H1 43 x 2) vs live total 109.5 (gap -23.5, bar 5) | H1 43 | as of 14:49:01 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (542529b951eb)
+github: pushed pc-data/inplay-cbb-log.json (f0357647b064)
+NEW FLAG INP-183: PLAY: Under 115.5 -125 — Marist at George Mason (PACE) | pace proj 96.0 (H1 48 x 2) vs live total 115.5 (gap -19.5, bar 5) | H1 48 | as of 14:49:01 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (8b8100a65113)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 71e158ba42abf58fb8bb7bb8cc733146f0d4aea2 but expected 8b8100a6511302080f98927edbda9ffd68e2a76a","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (ac869cbb1eba)
+TRIGGER: PLAY: Under 109.5 -115 — C Connecticut at Navy (PACE) | pace proj 86.0 (H1 43 x 2) vs live total 109.5 (gap -23.5, bar 5) | H1 43 | as of 14:49:01 ET
+TRIGGER: PLAY: Under 115.5 -125 — Marist at George Mason (PACE) | pace proj 96.0 (H1 48 x 2) vs live total 115.5 (gap -19.5, bar 5) | H1 48 | as of 14:49:01 ET
+SUMMARY: 76 games checked, 2 at halftime, 2 new flag(s)
+[2026-11-28 14:49:25 ET] lane run: inplay_cbb_watch exit 0 in 24s -- 2 new alert(s) (C Connecticut at Navy; Marist at George Mason)
+[2026-11-28 14:49:26 ET] fast push OK (attempt 1, commit 8d4a343be852) for 2 new alert(s)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 14:50:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-184: PLAY: Over 148.5 — Sacramento St at Presbyterian (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Sacramento St leads); pace is slow (proj 136.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 14:51:01 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (ff4327c95b13)
+github: pushed pc-data/inplay-cbb-log.json (a09582193d63)
+TRIGGER: PLAY: Over 148.5 — Sacramento St at Presbyterian (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Sacramento St leads); pace is slow (proj 136.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 14:51:01 ET
+SUMMARY: 76 games checked, 1 at halftime, 1 new flag(s)
+[2026-11-28 14:51:05 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 1 new alert(s) (Sacramento St at Presbyterian)
+[2026-11-28 14:51:06 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 2d2c8075bf3f74f4dad5680a4f33ef2b8b95c4d3 but expected a09582193d6388fee367be461b35a117f1f63962","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-28 14:51:11 ET] fast push OK (attempt 2, commit 245549aaa5f4) for 1 new alert(s)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-185: PLAY: Over 159.5 — North Florida at Columbia (TRAILING FAVE) | pregame favorite Columbia trails at half (North Florida leads); pace is slow (proj 152.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 14:52:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at d7c861bd956f3b4732822c1a2f35b81224e3267f but expected 92d598de7b0834daa073e5fcfb009ce1c6856fc3","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (f8e7317a527b)
+github: log push failed (HTTP 409: {'error': '{"message":"is at bc77b2116005845bdf07b90ad7dfe3ad6f921fbb but expected f8e7317a527b2bfaf51751c83b022eb2c493f6c8","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (efb01de897e3)
+TRIGGER: PLAY: Over 159.5 — North Florida at Columbia (TRAILING FAVE) | pregame favorite Columbia trails at half (North Florida leads); pace is slow (proj 152.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 14:52:02 ET
+SUMMARY: 76 games checked, 1 at halftime, 1 new flag(s)
+[2026-11-28 14:52:38 ET] lane run: inplay_cbb_watch exit 0 in 37s -- 1 new alert(s) (North Florida at Columbia)
+[2026-11-28 14:52:39 ET] fast push OK (attempt 1, commit 517193939e43) for 1 new alert(s)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-186: PLAY: Under 125.5 — Delaware St at NC A&T (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 125.5 (gap -21.5, bar 5) | H1 52 | as of 14:53:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 4d5954fc0bdf21cf8b932a927163e5f964c841e6 but expected 564f7f890ff69d318fae84ab638e2c4203433c0e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (4e3edfcfab3b)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 5b307ce6cd0c86f3ac3decb23f2e96ff696417d5 but expected 4e3edfcfab3b30d3e5b1909be2d9a26883d4b097","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (8a404899fbf2)
+TRIGGER: PLAY: Under 125.5 — Delaware St at NC A&T (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 125.5 (gap -21.5, bar 5) | H1 52 | as of 14:53:02 ET
+SUMMARY: 76 games checked, 1 at halftime, 1 new flag(s)
+[2026-11-28 14:53:38 ET] lane run: inplay_cbb_watch exit 0 in 37s -- 1 new alert(s) (Delaware St at NC A&T)
+[2026-11-28 14:53:39 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at f44a507282d22e18f28da0c2e8dec1a135a1d1f5 but expected eebb126f745c19c3329aff5c7e29751ca81322c4","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-28 14:53:44 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 47f26e3c376c697b016b01ed58c79f132ff79f56 but expected e59afdd71b0a28e855a538c434fbb6b31c14626b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-28 14:53:44 ET] fast push gave up -- the regular 10-min sync is the backstop
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 14:54:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 14:55:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 14:56:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP SW Christian U at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 14:57:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-187: PLAY: Over 167.5 — GA Southern at UNC Asheville (TRAILING FAVE) | pregame favorite GA Southern trails at half (UNC Asheville leads); pace is slow (proj 166.0 vs live 167.5) — the comeback-fave rule bets Over anyway | H1 83 | as of 14:58:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (99d046e8b44f)
+github: pushed pc-data/inplay-cbb-log.json (9ffe073d9fd8)
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NEW FLAG INP-188: PLAY: Under 114.5 -110 — Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (eab2304a7e10)
+github: log push failed (HTTP 409: {'error': '{"message":"is at b6b692f5c7b530c2121c13e694c8af8b05f7f667 but expected eab2304a7e10d882e7e7c4f8d6bfd91e424f89a1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (48d2c4603b24)
+NEW FLAG INP-189: PLAY: Over 135.5 -120 — Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-11-28.md (28405d383b1b)
+github: pushed pc-data/inplay-cbb-log.json (4e352dfe1880)
+TRIGGER: PLAY: Over 167.5 — GA Southern at UNC Asheville (TRAILING FAVE) | pregame favorite GA Southern trails at half (UNC Asheville leads); pace is slow (proj 166.0 vs live 167.5) — the comeback-fave rule bets Over anyway | H1 83 | as of 14:58:02 ET
+TRIGGER: PLAY: Under 114.5 -110 — Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET
+TRIGGER: PLAY: Over 135.5 -120 — Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET
+SUMMARY: 76 games checked, 4 at halftime, 3 new flag(s)
+[2026-11-28 14:58:27 ET] lane run: inplay_cbb_watch exit 0 in 26s -- 3 new alert(s) (GA Southern at UNC Asheville; Chicago St at Bradley; Ball State at S Indiana)
+[2026-11-28 14:58:29 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 7a623d625d66bdb4a0bb6c900f08614c46a20799 but expected 4e352dfe188035e58531ae95017f4cd05d86174c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-28 14:58:33 ET] fast push OK (attempt 2, commit 7943cca5068a) for 3 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 14:59:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP New College at Stetson | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:00:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:01:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:02:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:03:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:04:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:05:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:06:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:07:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:08:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Clinton at Winthrop | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:09:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:10:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:11:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:12:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Le Moyne at Niagara | H1 76 proj 152.0 vs live 154.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 76 games checked, 1 at halftime, 0 new flag(s)
+[2026-11-28 15:13:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:14:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:15:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:16:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:17:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:18:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:19:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:20:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:21:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:22:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:23:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:24:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:25:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:26:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:27:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:28:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:29:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:30:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 76 games checked, 0 at halftime, 0 new flag(s)
+[2026-11-28 15:31:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
