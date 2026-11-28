@@ -17,3 +17,5 @@ NEW TODD PLAY: Spread +3.5 -115 :: raw: "@everyone wky +3.5 -115 cfb" :: msg 157
 NEW TODD PLAY: Spread -7.5 -180 :: raw: "@everyone Marshall -7.5 -112..risk .50 for .45..also -6.5 -180 ..risk .75 for .42 cfb (edited) Saturday, November 28, 2026 at 2:39 PM" :: msg 1576321507196411926 :: posted 2026-11-28T19:38:53.953Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 14:50:26 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 136.5 -102 :: raw: "@everyone un136.5 -102 Hampton cbb" :: msg 1576324381599342694 :: posted 2026-11-28T19:50:19.264Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 15:07:17 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 80.5 -115 :: raw: "@everyone ov80.5 team total Columbia cbb -115 (at the half" :: msg 1576328530105606306 :: posted 2026-11-28T20:06:48.345Z :: Novig: https://app.novig.us/AppEntry
