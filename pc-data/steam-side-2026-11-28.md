@@ -11,3 +11,5 @@ NEW FLAG: FBS UTEP @ Northern Illinois | 2026-11-28 — Kalshi still dealing spr
 NEW FLAG: FBS Illinois @ Northwestern | 2026-11-28 — Kalshi still dealing spread -4.5 on Northwestern (pre-move median -4.5, now -5.5)
 NEW FLAG: FBS Southern Miss @ Old Dominion | 2026-11-28 — Kalshi still dealing spread -5.5 on Southern Miss (pre-move median -5.5, now -4.5)
 NEW FLAG: FBS Kansas State @ Iowa State | 2026-11-28 — DraftKings still dealing spread -4.5 on Iowa State (pre-move median -4.5, now -5.5)
+## 2026-11-28T12:42:55-05:00 — 69 games, 3 steam events, 1 NEW flags, 20 started games skipped
+NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — DraftKings still dealing spread -1.5 on Georgia Southern (pre-move median -1.5, now -2.5)
