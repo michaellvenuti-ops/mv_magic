@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Under 161.5 -115 — Alcorn St at Georgia Tech (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 150.5 — NC Central at Gardner-Webb (2ND BITE) | 1H total 77 cleared implied 1H line 68.25 by +8.8; pace proj 154.0 vs live total 150.5 -- take the Over again at the half | H1 77 | as of 14:08:02 ET
 ## 2026-11-28 14:18:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 160.5 — Lehigh at Pepperdine (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 160.5 -- take the Over again at the half | H1 82 | as of 14:18:02 ET
+## 2026-11-28 14:42:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 137.5 — Fordham at Harvard (TRAILING FAVE) | pregame favorite Fordham trails at half (Harvard leads); pace is slow (proj 132.0 vs live 137.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 14:42:02 ET
