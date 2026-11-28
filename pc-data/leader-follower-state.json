@@ -1870,15 +1870,15 @@
    "books": {
     "BetMGM": {
      "spread": -9.5,
-     "total": 53.5
+     "total": 52.5
     },
     "Caesars": {
      "spread": -9.5,
-     "total": 53.5
+     "total": 52.5
     },
     "DraftKings": {
      "spread": null,
-     "total": 53.5
+     "total": 52.5
     },
     "FanDuel": {
      "spread": -9.5,
@@ -1886,18 +1886,27 @@
     },
     "Fanatics": {
      "spread": -9.5,
-     "total": 53.5
+     "total": 52.0
     },
     "Kalshi": {
      "spread": -9.5,
-     "total": 53.5
+     "total": 52.5
     },
     "bet365": {
      "spread": -9.5,
-     "total": 53.5
+     "total": 52.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "Fanatics",
+     "direction": -1,
+     "market": "total",
+     "new": 52.0,
+     "old": 53.5,
+     "ts": "2026-11-28T18:31:12-05:00"
+    }
+   ]
   },
   "Arizona State @ UCF | 2026-11-09": {
    "books": {
@@ -3276,35 +3285,44 @@
   "Auburn @ Alabama | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -14.0,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     },
     "Caesars": {
-     "spread": -14.0,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     },
     "DraftKings": {
-     "spread": -14.0,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     },
     "FanDuel": {
-     "spread": -14.5,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     },
     "Fanatics": {
-     "spread": -14.5,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     },
     "Kalshi": {
-     "spread": -14.5,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 53.5
     },
     "bet365": {
-     "spread": -14.5,
-     "total": 51.5
+     "spread": -13.5,
+     "total": 52.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "Kalshi",
+     "direction": 1,
+     "market": "total",
+     "new": 53.5,
+     "old": 51.5,
+     "ts": "2026-11-28T18:31:12-05:00"
+    }
+   ]
   },
   "Auburn @ Mississippi State | 2026-11-09": {
    "books": {
@@ -4496,15 +4514,15 @@
     },
     "FanDuel": {
      "spread": -3.5,
-     "total": 55.5
+     "total": 56.5
     },
     "Fanatics": {
-     "spread": -3.0,
-     "total": 56.5
+     "spread": -3.5,
+     "total": 57.0
     },
     "Kalshi": {
      "spread": -3.5,
-     "total": 56.5
+     "total": 57.5
     },
     "bet365": {
      "spread": -3.5,
@@ -12170,7 +12188,7 @@
    "books": {
     "BetMGM": {
      "spread": 6.5,
-     "total": 41.5
+     "total": 42.0
     },
     "Caesars": {
      "spread": 6.5,
@@ -14784,15 +14802,15 @@
   "Falcons @ Vikings | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -7.0,
+     "spread": -6.5,
      "total": 41.5
     },
     "Caesars": {
-     "spread": -7.0,
+     "spread": -6.5,
      "total": 41.5
     },
     "DraftKings": {
-     "spread": -7.0,
+     "spread": -6.5,
      "total": 41.5
     },
     "FanDuel": {
@@ -14800,7 +14818,7 @@
      "total": 41.5
     },
     "Fanatics": {
-     "spread": -7.0,
+     "spread": -6.5,
      "total": 41.5
     },
     "Hard Rock": {
@@ -15398,20 +15416,32 @@
   "Florida Atlantic @ East Carolina | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": 19.5,
-     "total": 66.5
+     "spread": -3.0,
+     "total": 58.5
+    },
+    "Caesars": {
+     "spread": 25.5,
+     "total": 58.5
     },
     "DraftKings": {
-     "spread": 26.5,
-     "total": 61.5
+     "spread": -3.0,
+     "total": 58.5
     },
     "FanDuel": {
-     "spread": 25.5,
-     "total": 61.5
+     "spread": -2.5,
+     "total": 58.5
+    },
+    "Fanatics": {
+     "spread": -2.5,
+     "total": 58.5
     },
     "Kalshi": {
-     "spread": 26.5,
-     "total": 65.5
+     "spread": -2.5,
+     "total": 58.5
+    },
+    "bet365": {
+     "spread": -2.5,
+     "total": 58.5
     }
    },
    "pending": []
@@ -18737,7 +18767,7 @@
      "total": 41.5
     },
     "Hard Rock": {
-     "spread": 6.0,
+     "spread": 5.5,
      "total": 42.0
     },
     "Kalshi": {
@@ -21094,16 +21124,20 @@
   "Jacksonville State @ Delaware | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": 1.5,
-     "total": 52.5
+     "spread": 7.5,
+     "total": 50.5
     },
     "DraftKings": {
-     "spread": 2.5,
-     "total": 47.5
+     "spread": 7.5,
+     "total": 54.5
     },
     "FanDuel": {
-     "spread": 3.5,
-     "total": 47.5
+     "spread": 9.5,
+     "total": 49.5
+    },
+    "Kalshi": {
+     "spread": 7.5,
+     "total": 56.5
     }
    },
    "pending": []
@@ -23945,20 +23979,32 @@
   "Kennesaw State @ Western Kentucky | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -8.5,
-     "total": 60.5
+     "spread": 3.5,
+     "total": 54.5
+    },
+    "Caesars": {
+     "spread": -2.5,
+     "total": 59.5
     },
     "DraftKings": {
-     "spread": -3.5,
-     "total": 61.5
+     "spread": 3.5,
+     "total": 54.5
     },
     "FanDuel": {
-     "spread": -4.5,
-     "total": 58.5
+     "spread": 3.5,
+     "total": 54.5
+    },
+    "Fanatics": {
+     "spread": 3.5,
+     "total": 54.5
     },
     "Kalshi": {
-     "spread": -5.5,
-     "total": 58.5
+     "spread": 3.5,
+     "total": 54.5
+    },
+    "bet365": {
+     "spread": 3.5,
+     "total": 54.5
     }
    },
    "pending": []
@@ -33090,15 +33136,15 @@
   "Nevada @ UNLV | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -4.5,
+     "spread": -4.0,
      "total": 44.5
     },
     "Caesars": {
-     "spread": -4.5,
+     "spread": -4.0,
      "total": 44.5
     },
     "DraftKings": {
-     "spread": -4.5,
+     "spread": -4.0,
      "total": 44.5
     },
     "FanDuel": {
@@ -33106,7 +33152,7 @@
      "total": 44.5
     },
     "Fanatics": {
-     "spread": -4.5,
+     "spread": -4.0,
      "total": 44.5
     },
     "Kalshi": {
@@ -33572,20 +33618,32 @@
   "New Mexico State @ Middle Tennessee | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -24.5,
-     "total": 69.5
+     "spread": -3.5,
+     "total": 51.5
+    },
+    "Caesars": {
+     "spread": -28.5,
+     "total": 70.5
     },
     "DraftKings": {
-     "spread": -27.5,
-     "total": 73.5
+     "spread": -3.0,
+     "total": 51.5
     },
     "FanDuel": {
-     "spread": -27.5,
-     "total": 77.5
+     "spread": -3.5,
+     "total": 51.5
+    },
+    "Fanatics": {
+     "spread": -3.0,
+     "total": 51.0
     },
     "Kalshi": {
-     "spread": -20.5,
-     "total": 53.5
+     "spread": -4.5,
+     "total": 51.5
+    },
+    "bet365": {
+     "spread": -3.5,
+     "total": 51.5
     }
    },
    "pending": []
@@ -37003,16 +37061,7 @@
      "total": 42.5
     }
    },
-   "pending": [
-    {
-     "book": "DraftKings",
-     "direction": 1,
-     "market": "spread",
-     "new": 1.5,
-     "old": -1.5,
-     "ts": "2026-11-28T15:17:41-05:00"
-    }
-   ]
+   "pending": []
   },
   "Oklahoma State @ Arizona State | 2026-11-16": {
    "books": {
@@ -38698,7 +38747,7 @@
   "Oregon State @ Fresno State | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -1.5,
+     "spread": -1.0,
      "total": 59.5
     },
     "Caesars": {
@@ -38710,11 +38759,11 @@
      "total": 59.5
     },
     "FanDuel": {
-     "spread": -2.5,
+     "spread": -1.5,
      "total": 58.5
     },
     "Fanatics": {
-     "spread": -1.5,
+     "spread": -1.0,
      "total": 59.0
     },
     "Kalshi": {
@@ -40303,7 +40352,7 @@
   "Pittsburgh @ California | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": 9.5,
+     "spread": 10.0,
      "total": 47.5
     },
     "Caesars": {
@@ -40320,7 +40369,7 @@
     },
     "Fanatics": {
      "spread": 9.5,
-     "total": 47.5
+     "total": 47.0
     },
     "Kalshi": {
      "spread": 9.5,
@@ -40700,31 +40749,31 @@
    "books": {
     "BetMGM": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     },
     "Caesars": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     },
     "DraftKings": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     },
     "FanDuel": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     },
     "Fanatics": {
-     "spread": -23.5,
-     "total": 52.5
+     "spread": -24.0,
+     "total": 53.5
     },
     "Kalshi": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     },
     "bet365": {
      "spread": -23.5,
-     "total": 52.5
+     "total": 53.5
     }
    },
    "pending": []
@@ -41465,35 +41514,35 @@
   "Raiders @ Browns | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -4.5,
-     "total": 38.5
+     "spread": -6.0,
+     "total": 39.0
     },
     "Caesars": {
-     "spread": -4.5,
+     "spread": -6.0,
      "total": 39.0
     },
     "DraftKings": {
-     "spread": -4.5,
+     "spread": -6.0,
      "total": 38.5
     },
     "FanDuel": {
-     "spread": -4.5,
+     "spread": -5.5,
      "total": 39.5
     },
     "Fanatics": {
-     "spread": -4.5,
+     "spread": -6.0,
      "total": 39.0
     },
     "Hard Rock": {
-     "spread": -4.5,
+     "spread": -5.5,
      "total": 39.0
     },
     "Kalshi": {
-     "spread": -4.5,
+     "spread": -5.5,
      "total": 38.5
     },
     "bet365": {
-     "spread": -4.5,
+     "spread": -5.5,
      "total": 38.5
     }
    },
@@ -44229,20 +44278,32 @@
   "Sam Houston @ Florida International | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -14.5,
-     "total": 29.5
+     "spread": -12.0,
+     "total": 41.5
+    },
+    "Caesars": {
+     "spread": -12.5,
+     "total": 44.5
     },
     "DraftKings": {
-     "spread": -7.5,
-     "total": 37.5
+     "spread": -12.5,
+     "total": 41.5
     },
     "FanDuel": {
-     "spread": -9.5,
-     "total": 38.5
+     "spread": -11.5,
+     "total": 41.5
+    },
+    "Fanatics": {
+     "spread": -12.5,
+     "total": 41.5
     },
     "Kalshi": {
-     "spread": -16.5,
-     "total": 44.5
+     "spread": -14.5,
+     "total": 41.5
+    },
+    "bet365": {
+     "spread": -12.5,
+     "total": 41.5
     }
    },
    "pending": []
@@ -45397,7 +45458,7 @@
     },
     "bet365": {
      "spread": 1.5,
-     "total": 42.5
+     "total": 41.5
     }
    },
    "pending": []
@@ -49475,7 +49536,7 @@
     },
     "DraftKings": {
      "spread": 13.5,
-     "total": 43.5
+     "total": 42.5
     },
     "FanDuel": {
      "spread": 13.5,
@@ -51247,7 +51308,7 @@
     },
     "Kalshi": {
      "spread": 7.5,
-     "total": 53.5
+     "total": 52.5
     },
     "bet365": {
      "spread": 7.5,
@@ -59779,7 +59840,7 @@
   "Washington @ Oregon | 2026-11-28": {
    "books": {
     "BetMGM": {
-     "spread": -14.0,
+     "spread": -13.5,
      "total": 51.5
     },
     "Caesars": {
