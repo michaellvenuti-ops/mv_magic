@@ -589,22 +589,28 @@
   "401921158": {
    "matchup": "Delaware St at NC A&T",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "NC A&T",
    "dog_team": "Delaware St",
-   "pregame_total": 142.5
+   "pregame_total": 142.5,
+   "alerted_at": "2026-11-28T14:53:02",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 125.5 \u2014 Delaware St at NC A&T (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 125.5 (gap -21.5, bar 5) | H1 52 | as of 14:53:02 ET"
   },
   "401921031": {
    "matchup": "GA Southern at UNC Asheville",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "GA Southern",
    "dog_team": "UNC Asheville",
-   "pregame_total": 157.5
+   "pregame_total": 157.5,
+   "alerted_at": "2026-11-28T14:58:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 167.5 \u2014 GA Southern at UNC Asheville (TRAILING FAVE) | pregame favorite GA Southern trails at half (UNC Asheville leads); pace is slow (proj 166.0 vs live 167.5) \u2014 the comeback-fave rule bets Over anyway | H1 83 | as of 14:58:02 ET"
   },
   "401920977": {
    "matchup": "Troy at Chattanooga",
@@ -697,12 +703,15 @@
   "401919736": {
    "matchup": "Chicago St at Bradley",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Bradley",
    "dog_team": "Chicago St",
-   "pregame_total": 130.5
+   "pregame_total": 130.5,
+   "alerted_at": "2026-11-28T14:58:06",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 114.5 -110 \u2014 Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET"
   },
   "401917920": {
    "matchup": "SW Christian U at C Arkansas",
@@ -725,12 +734,15 @@
   "401911031": {
    "matchup": "Ball State at S Indiana",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Ball State",
    "dog_team": "S Indiana",
-   "pregame_total": 138.5
+   "pregame_total": 138.5,
+   "alerted_at": "2026-11-28T14:58:25",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 135.5 -120 \u2014 Ball State at S Indiana (TRAILING FAVE) | pregame favorite Ball State trails at half (S Indiana leads); pace is slow (proj 126.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 63 | as of 14:58:02 ET"
   },
   "401929048": {
    "matchup": "W Illinois at Coastal",
@@ -1070,7 +1082,7 @@
    "spread": 4.5,
    "fav_team": "Saint Joseph's",
    "dog_team": "Monmouth",
-   "pregame_total": 148.5
+   "pregame_total": 147.5
   },
   "401917550": {
    "matchup": "Utah Tech at Santa Clara",
