@@ -1669,7 +1669,8 @@
    "fav": "away",
    "spread": 10.0,
    "fav_team": "Texas",
-   "dog_team": "Texas A&M"
+   "dog_team": "Texas A&M",
+   "final": true
   },
   "401858544": {
    "sport": "CFB",
@@ -1679,7 +1680,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Wisconsin",
-   "dog_team": "Minnesota"
+   "dog_team": "Minnesota",
+   "final": true
   },
   "401856880": {
    "sport": "CFB",
@@ -1689,7 +1691,8 @@
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Utah",
-   "dog_team": "West Virginia"
+   "dog_team": "West Virginia",
+   "final": true
   },
   "401858314": {
    "sport": "CFB",
@@ -1697,9 +1700,11 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 25.5,
+   "spread": 24.5,
    "fav_team": "Notre Dame",
-   "dog_team": "Syracuse"
+   "dog_team": "Syracuse",
+   "live_ml": -1060,
+   "ml_bucket": "strong"
   },
   "401858311": {
    "sport": "CFB",
@@ -1717,7 +1722,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 10.5,
+   "spread": 10.0,
    "fav_team": "Ohio State",
    "dog_team": "Michigan"
   },
@@ -1737,7 +1742,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 6.0,
    "fav_team": "North Carolina",
    "dog_team": "NC State"
   },
@@ -1755,11 +1760,21 @@
    "sport": "CFB",
    "matchup": "Navy at Charlotte",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
-   "spread": 16.5,
+   "spread": 17.5,
    "fav_team": "Navy",
-   "dog_team": "Charlotte"
+   "dog_team": "Charlotte",
+   "live_ml": -170,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-11-28T13:10:03",
+   "board_read_at": "2026-11-28T13:10:02",
+   "alert_expires_at": "2026-11-28T13:15:03",
+   "alert_detail": "1:13 - 2nd Quarter",
+   "alert_fav_score": 7,
+   "alert_dog_score": 10,
+   "alert_ml": -170,
+   "ml_read_at": "2026-11-28T13:10:03"
   },
   "401866474": {
    "sport": "CFB",
@@ -1787,7 +1802,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 3.0,
+   "spread": 5.5,
    "fav_team": "Northwestern",
    "dog_team": "Illinois"
   },
@@ -1807,7 +1822,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 1.5,
+   "spread": 3.0,
    "fav_team": "East Carolina",
    "dog_team": "FAU"
   },
@@ -1827,7 +1842,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 6.5,
+   "spread": 7.0,
    "fav_team": "Marshall",
    "dog_team": "UL Monroe"
   },
@@ -1837,7 +1852,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 3.5,
    "fav_team": "Old Dominion",
    "dog_team": "Southern Miss"
   },
@@ -1857,7 +1872,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 4.0,
+   "spread": 6.0,
    "fav_team": "Iowa State",
    "dog_team": "Kansas St"
   },
@@ -1927,7 +1942,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 6.5,
+   "spread": 7.0,
    "fav_team": "South Carolina",
    "dog_team": "Clemson"
   },
@@ -1937,7 +1952,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 3.0,
+   "spread": 2.5,
    "fav_team": "Virginia Tech",
    "dog_team": "Virginia"
   },
@@ -1957,7 +1972,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 35.5,
+   "spread": 36.5,
    "fav_team": "Georgia",
    "dog_team": "Georgia Tech"
   },
@@ -1977,7 +1992,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 16.5,
+   "spread": 17.5,
    "fav_team": "BYU",
    "dog_team": "Cincinnati"
   },
@@ -1997,7 +2012,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 7.5,
+   "spread": 7.0,
    "fav_team": "SMU",
    "dog_team": "Stanford"
   },
@@ -2007,7 +2022,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 7.5,
+   "spread": 8.5,
    "fav_team": "Penn State",
    "dog_team": "Maryland"
   },
@@ -2017,7 +2032,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 6.5,
+   "spread": 7.0,
    "fav_team": "South Florida",
    "dog_team": "Tulane"
   },
@@ -2027,7 +2042,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 4.5,
+   "spread": 5.5,
    "fav_team": "N Illinois",
    "dog_team": "UTEP"
   },
@@ -2037,7 +2052,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 3.0,
+   "spread": 3.5,
    "fav_team": "Bowling Green",
    "dog_team": "UMass"
   },
@@ -2047,7 +2062,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 2.5,
+   "spread": 3.0,
    "fav_team": "Delaware",
    "dog_team": "Jax State"
   },
@@ -2066,10 +2081,10 @@
    "matchup": "Oklahoma at Missouri",
    "date": "2026-11-28",
    "alerted": false,
-   "fav": "home",
+   "fav": "away",
    "spread": 1.5,
-   "fav_team": "Missouri",
-   "dog_team": "Oklahoma"
+   "fav_team": "Oklahoma",
+   "dog_team": "Missouri"
   },
   "401858542": {
    "sport": "CFB",
@@ -2097,7 +2112,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 6.0,
+   "spread": 5.5,
    "fav_team": "Oklahoma St",
    "dog_team": "Kansas"
   },
@@ -2137,7 +2152,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 14.5,
+   "spread": 14.0,
    "fav_team": "Alabama",
    "dog_team": "Auburn"
   },
@@ -2167,7 +2182,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 9.5,
    "fav_team": "Arizona",
    "dog_team": "Arizona St"
   },
@@ -2177,7 +2192,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "UNLV",
    "dog_team": "Nevada"
   },
@@ -2207,7 +2222,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 3.0,
+   "spread": 2.5,
    "fav_team": "Fresno St",
    "dog_team": "Oregon St"
   },
@@ -2234,7 +2249,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "away",
-   "spread": 4.5,
+   "spread": 3.5,
    "fav_team": "Harvard",
    "dog_team": "Monmouth"
   },
@@ -2244,7 +2259,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 6.5,
+   "spread": 5.5,
    "fav_team": "Lehigh",
    "dog_team": "UAlbany"
   },
@@ -2254,7 +2269,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 10.0,
+   "spread": 12.5,
    "fav_team": "North Dakota",
    "dog_team": "Idaho St"
   },
@@ -2264,7 +2279,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 1.5,
+   "spread": 3.0,
    "fav_team": "Southern",
    "dog_team": "Grambling"
   },
@@ -2284,7 +2299,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 2.5,
+   "spread": 3.0,
    "fav_team": "Weber St",
    "dog_team": "W Illinois"
   },
@@ -2294,7 +2309,7 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 2.5,
+   "spread": 3.0,
    "fav_team": "Austin Peay",
    "dog_team": "Illinois St"
   },
@@ -2314,7 +2329,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 7.5,
    "fav_team": "Montana",
    "dog_team": "Incarnate Word"
   },
@@ -5345,7 +5360,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Knicks",
-   "dog_team": "Heat"
+   "dog_team": "Heat",
+   "final": true
   },
   "401909327": {
    "sport": "NBA",
@@ -5355,7 +5371,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Pistons",
-   "dog_team": "Bucks"
+   "dog_team": "Bucks",
+   "final": true
   },
   "401909328": {
    "sport": "NBA",
@@ -5365,7 +5382,8 @@
    "fav": "away",
    "spread": 3.5,
    "fav_team": "76ers",
-   "dog_team": "Pacers"
+   "dog_team": "Pacers",
+   "final": true
   },
   "401909329": {
    "sport": "NBA",
@@ -5375,7 +5393,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Raptors",
-   "dog_team": "Nets"
+   "dog_team": "Nets",
+   "final": true
   },
   "401909330": {
    "sport": "NBA",
@@ -5385,7 +5404,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Celtics",
-   "dog_team": "Hawks"
+   "dog_team": "Hawks",
+   "final": true
   },
   "401909331": {
    "sport": "NBA",
@@ -5395,7 +5415,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Timberwolves",
-   "dog_team": "Grizzlies"
+   "dog_team": "Grizzlies",
+   "final": true
   },
   "401909332": {
    "sport": "NBA",
@@ -5405,7 +5426,8 @@
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Suns",
-   "dog_team": "Mavericks"
+   "dog_team": "Mavericks",
+   "final": true
   },
   "401909333": {
    "sport": "NBA",
@@ -5415,7 +5437,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Spurs",
-   "dog_team": "Lakers"
+   "dog_team": "Lakers",
+   "final": true
   },
   "401909334": {
    "sport": "NBA",
@@ -5425,7 +5448,8 @@
    "fav": "away",
    "spread": 9.5,
    "fav_team": "Nuggets",
-   "dog_team": "Jazz"
+   "dog_team": "Jazz",
+   "final": true
   },
   "401909335": {
    "sport": "NBA",
@@ -5433,9 +5457,10 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 2.5,
+   "spread": 1.5,
    "fav_team": "Clippers",
-   "dog_team": "Pelicans"
+   "dog_team": "Pelicans",
+   "final": true
   },
   "401909336": {
    "sport": "NBA",
@@ -5445,7 +5470,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Trail Blazers",
-   "dog_team": "Warriors"
+   "dog_team": "Warriors",
+   "final": true
   },
   "401920429": {
    "sport": "NCAAB",
@@ -5888,7 +5914,8 @@
    "fav": "home",
    "spread": 37.5,
    "fav_team": "Houston",
-   "dog_team": "Oakland"
+   "dog_team": "Oakland",
+   "final": true
   },
   "401929289": {
    "sport": "NCAAB",
@@ -5898,13 +5925,15 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Mississippi St",
-   "dog_team": "Penn State"
+   "dog_team": "Penn State",
+   "final": true
   },
   "401929381": {
    "sport": "NCAAB",
    "matchup": "Lane College at Little Rock",
    "date": "2026-11-28",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401928624": {
    "sport": "NCAAB",
@@ -5914,7 +5943,8 @@
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Oral Roberts",
-   "dog_team": "Missouri St"
+   "dog_team": "Missouri St",
+   "final": true
   },
   "401925829": {
    "sport": "NCAAB",
@@ -5924,7 +5954,8 @@
    "fav": "home",
    "spread": 5.5,
    "fav_team": "North Texas",
-   "dog_team": "N Dakota St"
+   "dog_team": "N Dakota St",
+   "final": true
   },
   "401922264": {
    "sport": "NCAAB",
@@ -5934,7 +5965,10 @@
    "fav": "home",
    "spread": 11.5,
    "fav_team": "Washington St",
-   "dog_team": "Idaho"
+   "dog_team": "Idaho",
+   "live_ml": -375,
+   "ml_bucket": "strong",
+   "final": true
   },
   "401920737": {
    "sport": "NCAAB",
@@ -5954,7 +5988,8 @@
    "alert_fav_score": 39,
    "alert_dog_score": 44,
    "alert_ml": -195,
-   "ml_read_at": "2026-11-27T21:23:43"
+   "ml_read_at": "2026-11-27T21:23:43",
+   "final": true
   },
   "401911524": {
    "sport": "NCAAB",
@@ -5964,7 +5999,8 @@
    "fav": "away",
    "spread": 6.5,
    "fav_team": "Pacific",
-   "dog_team": "UC Davis"
+   "dog_team": "UC Davis",
+   "final": true
   },
   "401920543": {
    "sport": "NCAAB",
@@ -5974,7 +6010,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Miami",
-   "dog_team": "Alabama"
+   "dog_team": "Alabama",
+   "final": true
   },
   "401920534": {
    "sport": "NCAAB",
@@ -5984,7 +6021,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Louisville",
-   "dog_team": "Tennessee"
+   "dog_team": "Tennessee",
+   "final": true
   },
   "401919033": {
    "sport": "NCAAB",
@@ -5994,7 +6032,8 @@
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Kentucky",
-   "dog_team": "Wichita St"
+   "dog_team": "Wichita St",
+   "final": true
   },
   "401926783": {
    "sport": "NCAAB",
@@ -6003,8 +6042,9 @@
    "alerted": false,
    "fav": "away",
    "spread": 4.5,
-   "fav_team": "Jax State",
-   "dog_team": "Omaha"
+   "fav_team": "Omaha",
+   "dog_team": "Jax State",
+   "final": true
   },
   "401920544": {
    "sport": "NCAAB",
@@ -6014,7 +6054,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Gonzaga",
-   "dog_team": "Creighton"
+   "dog_team": "Creighton",
+   "final": true
   },
   "401920535": {
    "sport": "NCAAB",
@@ -6022,9 +6063,772 @@
    "date": "2026-11-28",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 9.5,
    "fav_team": "Texas Tech",
-   "dog_team": "San Diego St"
+   "dog_team": "San Diego St",
+   "final": true
+  },
+  "401910046": {
+   "sport": "NBA",
+   "matchup": "Magic at Wizards",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 3.5,
+   "fav_team": "Magic",
+   "dog_team": "Wizards"
+  },
+  "401910047": {
+   "sport": "NBA",
+   "matchup": "Nets at Hornets",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Hornets",
+   "dog_team": "Nets"
+  },
+  "401910048": {
+   "sport": "NBA",
+   "matchup": "Pacers at Bulls",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Bulls",
+   "dog_team": "Pacers"
+  },
+  "401910049": {
+   "sport": "NBA",
+   "matchup": "Thunder at Bucks",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "away",
+   "spread": 12.5,
+   "fav_team": "Thunder",
+   "dog_team": "Bucks"
+  },
+  "401910050": {
+   "sport": "NBA",
+   "matchup": "76ers at Rockets",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 12.5,
+   "fav_team": "Rockets",
+   "dog_team": "76ers"
+  },
+  "401920890": {
+   "sport": "NCAAB",
+   "matchup": "Siena at Seton Hall",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 14.5,
+   "fav_team": "Seton Hall",
+   "dog_team": "Siena",
+   "live_ml": -410,
+   "ml_bucket": "strong"
+  },
+  "401920849": {
+   "sport": "NCAAB",
+   "matchup": "Princeton at St Thomas",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 2.5,
+   "fav_team": "St Thomas",
+   "dog_team": "Princeton"
+  },
+  "401918961": {
+   "sport": "NCAAB",
+   "matchup": "Elon at NC State",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 19.5,
+   "fav_team": "NC State",
+   "dog_team": "Elon",
+   "live_ml": -1750,
+   "ml_bucket": "strong"
+  },
+  "401927389": {
+   "sport": "NCAAB",
+   "matchup": "Robert Morris at Northern Iowa",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Northern Iowa",
+   "dog_team": "Robert Morris"
+  },
+  "401927379": {
+   "sport": "NCAAB",
+   "matchup": "IU Columbus at Indiana St",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401926212": {
+   "sport": "NCAAB",
+   "matchup": "Wofford at Purdue FW",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "Purdue FW",
+   "dog_team": "Wofford"
+  },
+  "401921414": {
+   "sport": "NCAAB",
+   "matchup": "Hampton at Radford",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Radford",
+   "dog_team": "Hampton"
+  },
+  "401920775": {
+   "sport": "NCAAB",
+   "matchup": "Vermont at Colgate",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 3.5,
+   "fav_team": "Colgate",
+   "dog_team": "Vermont"
+  },
+  "401920310": {
+   "sport": "NCAAB",
+   "matchup": "Alcorn St at Georgia Tech",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 27.5,
+   "fav_team": "Georgia Tech",
+   "dog_team": "Alcorn St"
+  },
+  "401911395": {
+   "sport": "NCAAB",
+   "matchup": "NC Central at Gardner-Webb",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Gardner-Webb",
+   "dog_team": "NC Central"
+  },
+  "401926757": {
+   "sport": "NCAAB",
+   "matchup": "Lehigh at Pepperdine",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 10.5,
+   "fav_team": "Pepperdine",
+   "dog_team": "Lehigh"
+  },
+  "401925710": {
+   "sport": "NCAAB",
+   "matchup": "Clinton at Winthrop",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401924779": {
+   "sport": "NCAAB",
+   "matchup": "Manhattan at Morgan St",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Morgan St",
+   "dog_team": "Manhattan"
+  },
+  "401922241": {
+   "sport": "NCAAB",
+   "matchup": "New College at Stetson",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401922224": {
+   "sport": "NCAAB",
+   "matchup": "North Florida at Columbia",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 13.5,
+   "fav_team": "Columbia",
+   "dog_team": "North Florida"
+  },
+  "401921245": {
+   "sport": "NCAAB",
+   "matchup": "C Connecticut at Navy",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "Navy",
+   "dog_team": "C Connecticut"
+  },
+  "401921158": {
+   "sport": "NCAAB",
+   "matchup": "Delaware St at NC A&T",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 10.5,
+   "fav_team": "NC A&T",
+   "dog_team": "Delaware St"
+  },
+  "401921031": {
+   "sport": "NCAAB",
+   "matchup": "GA Southern at UNC Asheville",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 1.5,
+   "fav_team": "GA Southern",
+   "dog_team": "UNC Asheville"
+  },
+  "401920977": {
+   "sport": "NCAAB",
+   "matchup": "Troy at Chattanooga",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 5.5,
+   "fav_team": "Chattanooga",
+   "dog_team": "Troy"
+  },
+  "401920859": {
+   "sport": "NCAAB",
+   "matchup": "East Texas A&M at Marshall",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Marshall",
+   "dog_team": "East Texas A&M"
+  },
+  "401920728": {
+   "sport": "NCAAB",
+   "matchup": "Prairie View at Iowa",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 32.5,
+   "fav_team": "Iowa",
+   "dog_team": "Prairie View"
+  },
+  "401920415": {
+   "sport": "NCAAB",
+   "matchup": "The Citadel at High Point",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 25.5,
+   "fav_team": "High Point",
+   "dog_team": "The Citadel"
+  },
+  "401920350": {
+   "sport": "NCAAB",
+   "matchup": "Sacramento St at Presbyterian",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Presbyterian",
+   "dog_team": "Sacramento St"
+  },
+  "401920077": {
+   "sport": "NCAAB",
+   "matchup": "Marist at George Mason",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 22.5,
+   "fav_team": "George Mason",
+   "dog_team": "Marist"
+  },
+  "401919787": {
+   "sport": "NCAAB",
+   "matchup": "Le Moyne at Niagara",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 1.5,
+   "fav_team": "Le Moyne",
+   "dog_team": "Niagara"
+  },
+  "401919736": {
+   "sport": "NCAAB",
+   "matchup": "Chicago St at Bradley",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 13.5,
+   "fav_team": "Bradley",
+   "dog_team": "Chicago St"
+  },
+  "401917920": {
+   "sport": "NCAAB",
+   "matchup": "SW Christian U at C Arkansas",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401911202": {
+   "sport": "NCAAB",
+   "matchup": "Fordham at Harvard",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 1.5,
+   "fav_team": "Fordham",
+   "dog_team": "Harvard"
+  },
+  "401911031": {
+   "sport": "NCAAB",
+   "matchup": "Ball State at S Indiana",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 2.5,
+   "fav_team": "Ball State",
+   "dog_team": "S Indiana"
+  },
+  "401929048": {
+   "sport": "NCAAB",
+   "matchup": "W Illinois at Coastal",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 10.5,
+   "fav_team": "Coastal",
+   "dog_team": "W Illinois"
+  },
+  "401928848": {
+   "sport": "NCAAB",
+   "matchup": "Toledo at Valparaiso",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 4.5,
+   "fav_team": "Valparaiso",
+   "dog_team": "Toledo"
+  },
+  "401926796": {
+   "sport": "NCAAB",
+   "matchup": "Liberty at UNC Wilmington",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 3.5,
+   "fav_team": "UNC Wilmington",
+   "dog_team": "Liberty"
+  },
+  "401926734": {
+   "sport": "NCAAB",
+   "matchup": "KCU at UT Martin",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401926229": {
+   "sport": "NCAAB",
+   "matchup": "Denver at New Mexico St",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 3.5,
+   "fav_team": "New Mexico St",
+   "dog_team": "Denver"
+  },
+  "401924913": {
+   "sport": "NCAAB",
+   "matchup": "UT Rio Grande at UNLV",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 10.5,
+   "fav_team": "UNLV",
+   "dog_team": "UT Rio Grande"
+  },
+  "401921009": {
+   "sport": "NCAAB",
+   "matchup": "SE Missouri at Kansas City",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "Kansas City",
+   "dog_team": "SE Missouri"
+  },
+  "401920917": {
+   "sport": "NCAAB",
+   "matchup": "N Illinois at E Illinois",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 10.5,
+   "fav_team": "N Illinois",
+   "dog_team": "E Illinois"
+  },
+  "401911312": {
+   "sport": "NCAAB",
+   "matchup": "Brown at Air Force",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Air Force",
+   "dog_team": "Brown"
+  },
+  "401929172": {
+   "sport": "NCAAB",
+   "matchup": "North Texas at Boise St",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 5.5,
+   "fav_team": "Boise St",
+   "dog_team": "North Texas"
+  },
+  "401928797": {
+   "sport": "NCAAB",
+   "matchup": "Paul Quinn at Sam Houston",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401924811": {
+   "sport": "NCAAB",
+   "matchup": "Merrimack at Hofstra",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "Hofstra",
+   "dog_team": "Merrimack"
+  },
+  "401911032": {
+   "sport": "NCAAB",
+   "matchup": "Towson at Buffalo",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 3.5,
+   "fav_team": "Towson",
+   "dog_team": "Buffalo"
+  },
+  "401926218": {
+   "sport": "NCAAB",
+   "matchup": "Tennessee Tech at E Kentucky",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 5.5,
+   "fav_team": "Tennessee Tech",
+   "dog_team": "E Kentucky"
+  },
+  "401925033": {
+   "sport": "NCAAB",
+   "matchup": "McNeese at Louisiana",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 7.5,
+   "fav_team": "McNeese",
+   "dog_team": "Louisiana"
+  },
+  "401922024": {
+   "sport": "NCAAB",
+   "matchup": "Azusa Pacific at Idaho St",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401920924": {
+   "sport": "NCAAB",
+   "matchup": "Drexel at Mount St Marys",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 5.5,
+   "fav_team": "Drexel",
+   "dog_team": "Mount St Marys"
+  },
+  "401920906": {
+   "sport": "NCAAB",
+   "matchup": "Delaware at Stony Brook",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Stony Brook",
+   "dog_team": "Delaware"
+  },
+  "401920436": {
+   "sport": "NCAAB",
+   "matchup": "San Jos\u00e9 St at Utah Valley",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 5.5,
+   "fav_team": "Utah Valley",
+   "dog_team": "San Jos\u00e9 St"
+  },
+  "401917954": {
+   "sport": "NCAAB",
+   "matchup": "Austin Peay at Furman",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 7.5,
+   "fav_team": "Furman",
+   "dog_team": "Austin Peay"
+  },
+  "401917549": {
+   "sport": "NCAAB",
+   "matchup": "N Colorado at San Diego",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 13.5,
+   "fav_team": "San Diego",
+   "dog_team": "N Colorado"
+  },
+  "401912214": {
+   "sport": "NCAAB",
+   "matchup": "UMass Lowell at American",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 3.5,
+   "fav_team": "American",
+   "dog_team": "UMass Lowell"
+  },
+  "401923305": {
+   "sport": "NCAAB",
+   "matchup": "Maine at Lafayette",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Lafayette",
+   "dog_team": "Maine"
+  },
+  "401926778": {
+   "sport": "NCAAB",
+   "matchup": "Lincoln (CA) at UC Riverside",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401920160": {
+   "sport": "NCAAB",
+   "matchup": "Weber St at Fullerton",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 10.5,
+   "fav_team": "Fullerton",
+   "dog_team": "Weber St"
+  },
+  "401920139": {
+   "sport": "NCAAB",
+   "matchup": "N Arizona at Bakersfield",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Bakersfield",
+   "dog_team": "N Arizona"
+  },
+  "401917548": {
+   "sport": "NCAAB",
+   "matchup": "UC Irvine at Seattle U",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 5.5,
+   "fav_team": "Seattle U",
+   "dog_team": "UC Irvine"
+  },
+  "401911459": {
+   "sport": "NCAAB",
+   "matchup": "Humboldt at Nevada",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401929413": {
+   "sport": "NCAAB",
+   "matchup": "South Alabama at S Dakota St",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "S Dakota St",
+   "dog_team": "South Alabama"
+  },
+  "401927367": {
+   "sport": "NCAAB",
+   "matchup": "Drake at N Dakota St",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "away",
+   "spread": 4.5,
+   "fav_team": "Drake",
+   "dog_team": "N Dakota St"
+  },
+  "401921186": {
+   "sport": "NCAAB",
+   "matchup": "Bucknell at Penn",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 14.5,
+   "fav_team": "Penn",
+   "dog_team": "Bucknell"
+  },
+  "401920879": {
+   "sport": "NCAAB",
+   "matchup": "Trinity Co Jax at Jacksonville",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401911242": {
+   "sport": "NCAAB",
+   "matchup": "VMI at Richmond",
+   "date": "2026-11-28",
+   "alerted": false,
+   "fav": "home",
+   "spread": 14.5,
+   "fav_team": "Richmond",
+   "dog_team": "VMI"
+  },
+  "401928620": {
+   "sport": "NCAAB",
+   "matchup": "Toccoa Falls at MTSU",
+   "date": "2026-11-28",
+   "alerted": false
+  },
+  "401924724": {
+   "sport": "NCAAB",
+   "matchup": "St Lawrence at Cornell",
+   "date": "2026-11-29",
+   "alerted": false
+  },
+  "401921065": {
+   "sport": "NCAAB",
+   "matchup": "Bethune at San Francisco",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 9.5,
+   "fav_team": "San Francisco",
+   "dog_team": "Bethune"
+  },
+  "401920954": {
+   "sport": "NCAAB",
+   "matchup": "Portland St at S Illinois",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "S Illinois",
+   "dog_team": "Portland St"
+  },
+  "401920197": {
+   "sport": "NCAAB",
+   "matchup": "Saint Joseph's at Monmouth",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "away",
+   "spread": 4.5,
+   "fav_team": "Saint Joseph's",
+   "dog_team": "Monmouth"
+  },
+  "401917550": {
+   "sport": "NCAAB",
+   "matchup": "Utah Tech at Santa Clara",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 16.5,
+   "fav_team": "Santa Clara",
+   "dog_team": "Utah Tech"
+  },
+  "401912232": {
+   "sport": "NCAAB",
+   "matchup": "Rider at Army",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 7.5,
+   "fav_team": "Army",
+   "dog_team": "Rider"
+  },
+  "401911381": {
+   "sport": "NCAAB",
+   "matchup": "Morehead St at Charleston So",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 2.5,
+   "fav_team": "Charleston So",
+   "dog_team": "Morehead St"
+  },
+  "401925783": {
+   "sport": "NCAAB",
+   "matchup": "SC State at Duquesne",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 17.5,
+   "fav_team": "Duquesne",
+   "dog_team": "SC State"
+  },
+  "401919851": {
+   "sport": "NCAAB",
+   "matchup": "Stonehill at Notre Dame",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 29.5,
+   "fav_team": "Notre Dame",
+   "dog_team": "Stonehill"
+  },
+  "401917968": {
+   "sport": "NCAAB",
+   "matchup": "Dallas at Abilene Chrstn",
+   "date": "2026-11-29",
+   "alerted": false
+  },
+  "401916308": {
+   "sport": "NCAAB",
+   "matchup": "California at Minnesota",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Minnesota",
+   "dog_team": "California"
+  },
+  "401917551": {
+   "sport": "NCAAB",
+   "matchup": "LMU at UC San Diego",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "home",
+   "spread": 1.5,
+   "fav_team": "UC San Diego",
+   "dog_team": "LMU"
+  },
+  "401920536": {
+   "sport": "NCAAB",
+   "matchup": "Louisville at Creighton",
+   "date": "2026-11-29",
+   "alerted": false,
+   "fav": "away",
+   "spread": 6.5,
+   "fav_team": "Louisville",
+   "dog_team": "Creighton"
   }
  }
 }
