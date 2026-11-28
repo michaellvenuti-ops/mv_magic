@@ -26,3 +26,5 @@ NEW TODD PLAY: Moneyline -175 :: raw: "@everyone Colorado -175 3q ml ..risk 1 fo
 ## 2026-11-28 16:36:51 ET — 1 NEW Todd play
 ## 2026-11-28 16:57:41 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 9.5 -104 :: raw: "@everyone un9.5 -104 3q Virginia tech cfb" :: msg 1576356369651736587 :: posted 2026-11-28T21:57:25.810Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 17:38:07 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 6.5 -135 :: raw: "@everyone un6.5 -135 3q b green cfb..risk .68 for .50" :: msg 1576366594362318930 :: posted 2026-11-28T22:38:03.571Z :: Novig: https://app.novig.us/AppEntry
