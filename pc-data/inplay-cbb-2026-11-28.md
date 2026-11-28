@@ -73,3 +73,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -115 — Drexel at Mount St Marys (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 141.5 — Maine at Lafayette (TRAILING FAVE) | pregame favorite Lafayette trails at half (Maine leads); pace agrees (proj 142.0 vs live 141.5) — comeback-fave Over | H1 71 | as of 17:34:02 ET
 ## 2026-11-28 17:42:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 178.5 -115 — Weber St at Fullerton (2ND BITE) | 1H total 90 cleared implied 1H line 83.25 by +6.8; pace proj 180.0 vs live total 178.5 -- take the Over again at the half | H1 90 | as of 17:42:02 ET
+## 2026-11-28 17:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 136.5 -120 — UC Irvine at Seattle U (TRAILING FAVE) | pregame favorite Seattle U trails at half (UC Irvine leads); pace is slow (proj 132.0 vs live 136.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 17:47:02 ET
