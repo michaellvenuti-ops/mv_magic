@@ -540,7 +540,8 @@
    "pregame_total": 146.5,
    "alerted_at": "2026-11-28T14:18:03",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 160.5 \u2014 Lehigh at Pepperdine (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 160.5 -- take the Over again at the half | H1 82 | as of 14:18:02 ET"
+   "alert_detail": "PLAY: Over 160.5 \u2014 Lehigh at Pepperdine (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 160.5 -- take the Over again at the half | H1 82 | as of 14:18:02 ET",
+   "final": true
   },
   "401925710": {
    "matchup": "Clinton at Winthrop",
@@ -558,12 +559,14 @@
    "pregame_total": 149.5,
    "alerted_at": "2026-11-28T14:44:02",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 146.5 \u2014 Manhattan at Morgan St (TRAILING FAVE) | pregame favorite Morgan St trails at half (Manhattan leads); pace is slow (proj 130.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 65 | as of 14:44:01 ET"
+   "alert_detail": "PLAY: Over 146.5 \u2014 Manhattan at Morgan St (TRAILING FAVE) | pregame favorite Morgan St trails at half (Manhattan leads); pace is slow (proj 130.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 65 | as of 14:44:01 ET",
+   "final": true
   },
   "401922241": {
    "matchup": "New College at Stetson",
    "date": "2026-11-28",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401922224": {
    "matchup": "North Florida at Columbia",
@@ -628,7 +631,8 @@
    "pregame_total": 145.5,
    "alerted_at": "2026-11-28T14:45:02",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 136.5 -110 \u2014 Troy at Chattanooga (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 136.5 (gap -20.5, bar 5) | H1 58 | as of 14:45:01 ET"
+   "alert_detail": "PLAY: Under 136.5 -110 \u2014 Troy at Chattanooga (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 136.5 (gap -20.5, bar 5) | H1 58 | as of 14:45:01 ET",
+   "final": true
   },
   "401920859": {
    "matchup": "East Texas A&M at Marshall",
@@ -721,7 +725,8 @@
   "401917920": {
    "matchup": "SW Christian U at C Arkansas",
    "date": "2026-11-28",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401911202": {
    "matchup": "Fordham at Harvard",
@@ -762,12 +767,15 @@
   "401928848": {
    "matchup": "Toledo at Valparaiso",
    "date": "2026-11-28",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Valparaiso",
    "dog_team": "Toledo",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "alerted_at": "2026-11-28T15:49:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 145.5 -110 \u2014 Toledo at Valparaiso (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 145.5 (gap -21.5, bar 5) | H1 62 | as of 15:49:02 ET"
   },
   "401926796": {
    "matchup": "Liberty at UNC Wilmington",
@@ -912,7 +920,7 @@
    "spread": 6.5,
    "fav_team": "Stony Brook",
    "dog_team": "Delaware",
-   "pregame_total": 136.5
+   "pregame_total": 135.5
   },
   "401920436": {
    "matchup": "San Jos\u00e9 St at Utah Valley",
