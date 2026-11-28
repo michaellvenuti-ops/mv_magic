@@ -13379,3 +13379,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 17:34:37 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 17:34:38 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-11-28 17:34:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 17:57:33 ET] sync_to_github.py: FAILED (exit 1) in 1375s — http.client.RemoteDisconnected: Remote end closed connection without response
+[2026-11-28 17:58:06 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (57 with odds), db total 333481 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 17:58:21 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA BKN Nets CHA Hornets Today 6:15 PM / Today 6:15 PM / table / Rebounds B. Miller Under 5.5 / Alt Rebounds B. Miller 6+ / table | BetParx | FanDuel
+[2026-11-28 17:58:35 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 17:58:36 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA BKN Nets CHA Hornets Today 6:15 PM — Total — Over 211.5 ProphetX -114 ($105) / Under 212 ProphetX +107 ($95) — win+push at 212 — push +$92.11, mi
+[2026-11-28 17:58:36 ET] syncing to GitHub (wide-builds banked new builds)
