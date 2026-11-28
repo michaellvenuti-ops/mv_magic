@@ -39,3 +39,8 @@ NEW FLAG: FBS New Mexico State @ Middle Tennessee | 2026-11-28 — Kalshi still 
 NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Caesars still dealing spread -37.5 on Louisiana Tech (pre-move median -34.5, now -1.5)
 NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Caesars still dealing total 44.5 on Over (pre-move median 44.5, now 52.5)
 NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Kalshi still dealing total 44.5 on Over (pre-move median 44.5, now 52.5)
+## 2026-11-28T17:31:47-05:00 — 69 games, 6 steam events, 4 NEW flags, 43 started games skipped
+NEW FLAG: FBS Florida Atlantic @ East Carolina | 2026-11-28 — Caesars still dealing spread 25.5 on East Carolina (pre-move median 25.5, now -2.5)
+NEW FLAG: FBS Kennesaw State @ Western Kentucky | 2026-11-28 — Caesars still dealing total 59.5 on Under (pre-move median 56.5, now 54.5)
+NEW FLAG: FBS Marshall @ Louisiana-Monroe | 2026-11-28 — Caesars still dealing spread 12.5 on Louisiana-Monroe (pre-move median 8.5, now 7.0)
+NEW FLAG: FBS New Mexico State @ Middle Tennessee | 2026-11-28 — Caesars still dealing spread -28.5 on New Mexico State (pre-move median -20.5, now -3.5)
