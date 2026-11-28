@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Over 147.5 -110 — Wofford at Purdue FW (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 161.5 -115 — Alcorn St at Georgia Tech (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 161.5 (gap -9.5, bar 5) | H1 76 | as of 13:55:02 ET
 ## 2026-11-28 14:08:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 150.5 — NC Central at Gardner-Webb (2ND BITE) | 1H total 77 cleared implied 1H line 68.25 by +8.8; pace proj 154.0 vs live total 150.5 -- take the Over again at the half | H1 77 | as of 14:08:02 ET
+## 2026-11-28 14:18:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 160.5 — Lehigh at Pepperdine (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 160.5 -- take the Over again at the half | H1 82 | as of 14:18:02 ET
