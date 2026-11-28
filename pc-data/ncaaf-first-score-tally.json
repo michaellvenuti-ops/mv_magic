@@ -1,5 +1,5 @@
 {
- "through": "2026-11-27",
+ "through": "2026-11-28",
  "games": [
   {
    "away": "Hawai'i Rainbow Warriors",
@@ -11692,18 +11692,116 @@
    "winner": "UTSA Roadrunners"
   },
   {
-   "date": "2026-11-27",
    "away": "West Virginia Mountaineers",
-   "home": "Utah Utes",
+   "date": "2026-11-27",
+   "final": "28-52",
    "first": "Utah Utes",
+   "first_elapsed_sec": 241,
+   "first_kind": "TD",
+   "first_side": "home",
+   "home": "Utah Utes",
+   "lead_changes": 0,
+   "seq": "0-7>0-10>0-17>0-24>0-31>0-38>7-38>7-45>7-52>14-52>21-52>28-52",
+   "ties": 0,
+   "winner": "Utah Utes"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Boston College Eagles",
+   "home": "Miami Hurricanes",
+   "first": "Boston College Eagles",
+   "first_side": "away",
+   "first_kind": "FG",
+   "first_elapsed_sec": 428,
+   "winner": "Miami Hurricanes",
+   "seq": "3-0>3-7>3-14>3-21>3-28>3-31>11-31>11-38>11-45",
+   "lead_changes": 1,
+   "ties": 0,
+   "final": "11-45"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Central Michigan Chippewas",
+   "home": "Ball State Cardinals",
+   "first": "Ball State Cardinals",
    "first_side": "home",
    "first_kind": "TD",
-   "first_elapsed_sec": 241,
-   "winner": "Utah Utes",
-   "seq": "0-7>0-10>0-17>0-24>0-31>0-38>7-38>7-45>7-52>14-52>21-52>28-52",
+   "first_elapsed_sec": 820,
+   "winner": "Central Michigan Chippewas",
+   "seq": "0-7>6-7>6-10>9-10>17-10",
+   "lead_changes": 1,
+   "ties": 0,
+   "final": "17-10"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Louisiana Tech Bulldogs",
+   "home": "Georgia Southern Eagles",
+   "first": "Georgia Southern Eagles",
+   "first_side": "home",
+   "first_kind": "FG",
+   "first_elapsed_sec": 659,
+   "winner": "Georgia Southern Eagles",
+   "seq": "0-3>0-10>0-17>0-24>3-24>3-31>3-34>3-41",
    "lead_changes": 0,
    "ties": 0,
-   "final": "28-52"
+   "final": "3-41"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "NC State Wolfpack",
+   "home": "North Carolina Tar Heels",
+   "first": "North Carolina Tar Heels",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 425,
+   "winner": "North Carolina Tar Heels",
+   "seq": "0-7>0-14>3-14>6-14>6-21>6-28>6-35",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "6-35"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Navy Midshipmen",
+   "home": "Charlotte 49ers",
+   "first": "Charlotte 49ers",
+   "first_side": "home",
+   "first_kind": "FG",
+   "first_elapsed_sec": 609,
+   "winner": "Navy Midshipmen",
+   "seq": "0-3>7-3>7-10>7-17>14-17>21-17>21-20>28-20>28-26",
+   "lead_changes": 3,
+   "ties": 0,
+   "final": "28-26"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Notre Dame Fighting Irish",
+   "home": "Syracuse Orange",
+   "first": "Syracuse Orange",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 326,
+   "winner": "Notre Dame Fighting Irish",
+   "seq": "0-7>7-7>14-7>21-7>21-10>28-10>35-10>42-10>49-10>49-17>52-17",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "52-17"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "UConn Huskies",
+   "home": "Wyoming Cowboys",
+   "first": "Wyoming Cowboys",
+   "first_side": "home",
+   "first_kind": "FG",
+   "first_elapsed_sec": 221,
+   "winner": "UConn Huskies",
+   "seq": "0-3>3-3>3-10>10-10>17-10",
+   "lead_changes": 1,
+   "ties": 2,
+   "final": "17-10"
   }
  ],
  "tally": {
@@ -11804,7 +11902,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "NC State Wolfpack": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 5,
    "kinds": {
     "FG": 1,
@@ -11814,9 +11912,9 @@
    "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 41.7,
    "win_pct_when_first": 80.0,
-   "win_pct_when_not_first": 16.7,
+   "win_pct_when_not_first": 14.3,
    "won_by_one_when_first_pct": 0.0
   },
   "Virginia Cavaliers": {
@@ -11868,18 +11966,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "North Carolina Tar Heels": {
-   "gp": 11,
-   "scored_first": 7,
+   "gp": 12,
+   "scored_first": 8,
    "kinds": {
     "FG": 2,
-    "TD": 5,
+    "TD": 6,
     "Safety": 0
    },
-   "won_when_first": 4,
+   "won_when_first": 5,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
-   "win_pct_when_first": 57.1,
+   "scored_first_pct": 66.7,
+   "win_pct_when_first": 62.5,
    "win_pct_when_not_first": 25.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -12396,7 +12494,7 @@
    "won_by_one_when_first_pct": 12.5
   },
   "Miami Hurricanes": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 8,
    "kinds": {
     "FG": 2,
@@ -12404,11 +12502,11 @@
     "Safety": 0
    },
    "won_when_first": 8,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 72.7,
+   "scored_first_pct": 66.7,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 66.7,
+   "win_pct_when_not_first": 75.0,
    "won_by_one_when_first_pct": 0.0
   },
   "North Carolina A&T Aggies": {
@@ -12620,20 +12718,20 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Ball State Cardinals": {
-   "gp": 11,
-   "scored_first": 5,
+   "gp": 12,
+   "scored_first": 6,
    "kinds": {
     "FG": 1,
-    "TD": 4,
+    "TD": 5,
     "Safety": 0
    },
    "won_when_first": 2,
    "won_when_not_first": 1,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 45.5,
-   "win_pct_when_first": 40.0,
+   "scored_first_pct": 50.0,
+   "win_pct_when_first": 33.3,
    "win_pct_when_not_first": 16.7,
-   "won_by_one_when_first_pct": 20.0
+   "won_by_one_when_first_pct": 16.7
   },
   "Ohio State Buckeyes": {
    "gp": 11,
@@ -12716,18 +12814,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Boston College Eagles": {
-   "gp": 10,
-   "scored_first": 4,
+   "gp": 11,
+   "scored_first": 5,
    "kinds": {
-    "FG": 0,
+    "FG": 1,
     "TD": 4,
     "Safety": 0
    },
    "won_when_first": 3,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 40.0,
-   "win_pct_when_first": 75.0,
+   "scored_first_pct": 45.5,
+   "win_pct_when_first": 60.0,
    "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 0.0
   },
@@ -12780,7 +12878,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Central Michigan Chippewas": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "kinds": {
     "FG": 3,
@@ -12788,11 +12886,11 @@
     "Safety": 0
    },
    "won_when_first": 3,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 40.0,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "New Mexico Lobos": {
@@ -12828,18 +12926,18 @@
    "won_by_one_when_first_pct": null
   },
   "Georgia Southern Eagles": {
-   "gp": 11,
-   "scored_first": 7,
+   "gp": 12,
+   "scored_first": 8,
    "kinds": {
-    "FG": 3,
+    "FG": 4,
     "TD": 4,
     "Safety": 0
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
-   "win_pct_when_first": 71.4,
+   "scored_first_pct": 66.7,
+   "win_pct_when_first": 75.0,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -13244,7 +13342,7 @@
    "won_by_one_when_first_pct": null
   },
   "UConn Huskies": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 7,
    "kinds": {
     "FG": 1,
@@ -13252,11 +13350,11 @@
     "Safety": 0
    },
    "won_when_first": 5,
-   "won_when_not_first": 1,
+   "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 58.3,
    "win_pct_when_first": 71.4,
-   "win_pct_when_not_first": 25.0,
+   "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Lamar Cardinals": {
@@ -13564,20 +13662,20 @@
    "won_by_one_when_first_pct": null
   },
   "Syracuse Orange": {
-   "gp": 11,
-   "scored_first": 6,
+   "gp": 12,
+   "scored_first": 7,
    "kinds": {
     "FG": 3,
-    "TD": 3,
+    "TD": 4,
     "Safety": 0
    },
    "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 54.5,
-   "win_pct_when_first": 66.7,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 57.1,
    "win_pct_when_not_first": 20.0,
-   "won_by_one_when_first_pct": 16.7
+   "won_by_one_when_first_pct": 14.3
   },
   "Nicholls Colonels": {
    "gp": 2,
@@ -13788,7 +13886,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Louisiana Tech Bulldogs": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 7,
    "kinds": {
     "FG": 1,
@@ -13798,9 +13896,9 @@
    "won_when_first": 7,
    "won_when_not_first": 2,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 58.3,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 14.3
   },
   "Ohio Bobcats": {
@@ -14204,18 +14302,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Charlotte 49ers": {
-   "gp": 11,
-   "scored_first": 4,
+   "gp": 12,
+   "scored_first": 5,
    "kinds": {
-    "FG": 2,
+    "FG": 3,
     "TD": 2,
     "Safety": 0
    },
    "won_when_first": 1,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 36.4,
-   "win_pct_when_first": 25.0,
+   "scored_first_pct": 41.7,
+   "win_pct_when_first": 20.0,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -14236,7 +14334,7 @@
    "won_by_one_when_first_pct": null
   },
   "Navy Midshipmen": {
-   "gp": 10,
+   "gp": 11,
    "scored_first": 6,
    "kinds": {
     "FG": 1,
@@ -14244,11 +14342,11 @@
     "Safety": 0
    },
    "won_when_first": 4,
-   "won_when_not_first": 0,
+   "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 60.0,
+   "scored_first_pct": 54.5,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 0.0,
+   "win_pct_when_not_first": 20.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Tulane Green Wave": {
@@ -14508,18 +14606,18 @@
    "won_by_one_when_first_pct": 20.0
   },
   "Wyoming Cowboys": {
-   "gp": 11,
-   "scored_first": 6,
+   "gp": 12,
+   "scored_first": 7,
    "kinds": {
-    "FG": 3,
+    "FG": 4,
     "TD": 3,
     "Safety": 0
    },
    "won_when_first": 6,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
-   "win_pct_when_first": 100.0,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 85.7,
    "win_pct_when_not_first": 20.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -14652,7 +14750,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Notre Dame Fighting Irish": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 7,
    "kinds": {
     "FG": 2,
@@ -14660,11 +14758,11 @@
     "Safety": 0
    },
    "won_when_first": 7,
-   "won_when_not_first": 3,
+   "won_when_not_first": 4,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 58.3,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 75.0,
+   "win_pct_when_not_first": 80.0,
    "won_by_one_when_first_pct": 0.0
   },
   "SMU Mustangs": {
@@ -15517,20 +15615,20 @@
   }
  },
  "league": {
-  "games": 836,
-  "home_scored_first": 493,
-  "first_team_won": 587,
+  "games": 843,
+  "home_scored_first": 499,
+  "first_team_won": 589,
   "first_team_won_by_one": 12,
   "first_team_won_by_one_pct": 1.4,
   "kinds": {
-   "FG": 232,
-   "TD": 602,
+   "FG": 236,
+   "TD": 605,
    "Safety": 2
   },
   "avg_lead_changes": 0.99,
-  "median_first_score_sec": 341,
-  "home_scored_first_pct": 59.0,
-  "first_team_win_pct": 70.2
+  "median_first_score_sec": 342,
+  "home_scored_first_pct": 59.2,
+  "first_team_win_pct": 69.9
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -15564,9 +15662,9 @@
    "avg_per_game": 1.45
   },
   "NC State Wolfpack": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 6,
-   "avg_per_game": 0.55
+   "avg_per_game": 0.5
   },
   "Virginia Cavaliers": {
    "games": 11,
@@ -15584,9 +15682,9 @@
    "avg_per_game": 1.25
   },
   "North Carolina Tar Heels": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 16,
-   "avg_per_game": 1.45
+   "avg_per_game": 1.33
   },
   "TCU Horned Frogs": {
    "games": 12,
@@ -15749,9 +15847,9 @@
    "avg_per_game": 1.64
   },
   "Miami Hurricanes": {
-   "games": 11,
-   "lead_changes": 10,
-   "avg_per_game": 0.91
+   "games": 12,
+   "lead_changes": 11,
+   "avg_per_game": 0.92
   },
   "North Carolina A&T Aggies": {
    "games": 1,
@@ -15819,9 +15917,9 @@
    "avg_per_game": 1.09
   },
   "Ball State Cardinals": {
-   "games": 11,
-   "lead_changes": 16,
-   "avg_per_game": 1.45
+   "games": 12,
+   "lead_changes": 17,
+   "avg_per_game": 1.42
   },
   "Ohio State Buckeyes": {
    "games": 11,
@@ -15849,9 +15947,9 @@
    "avg_per_game": 1.18
   },
   "Boston College Eagles": {
-   "games": 10,
-   "lead_changes": 11,
-   "avg_per_game": 1.1
+   "games": 11,
+   "lead_changes": 12,
+   "avg_per_game": 1.09
   },
   "Cincinnati Bearcats": {
    "games": 11,
@@ -15869,9 +15967,9 @@
    "avg_per_game": 1.5
   },
   "Central Michigan Chippewas": {
-   "games": 11,
-   "lead_changes": 13,
-   "avg_per_game": 1.18
+   "games": 12,
+   "lead_changes": 14,
+   "avg_per_game": 1.17
   },
   "New Mexico Lobos": {
    "games": 12,
@@ -15884,9 +15982,9 @@
    "avg_per_game": 0.0
   },
   "Georgia Southern Eagles": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 4,
-   "avg_per_game": 0.36
+   "avg_per_game": 0.33
   },
   "Clemson Tigers": {
    "games": 11,
@@ -16014,9 +16112,9 @@
    "avg_per_game": 0.0
   },
   "UConn Huskies": {
-   "games": 11,
-   "lead_changes": 13,
-   "avg_per_game": 1.18
+   "games": 12,
+   "lead_changes": 14,
+   "avg_per_game": 1.17
   },
   "Lamar Cardinals": {
    "games": 1,
@@ -16114,9 +16212,9 @@
    "avg_per_game": 0.0
   },
   "Syracuse Orange": {
-   "games": 11,
-   "lead_changes": 21,
-   "avg_per_game": 1.91
+   "games": 12,
+   "lead_changes": 22,
+   "avg_per_game": 1.83
   },
   "Nicholls Colonels": {
    "games": 2,
@@ -16184,9 +16282,9 @@
    "avg_per_game": 1.0
   },
   "Louisiana Tech Bulldogs": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 10,
-   "avg_per_game": 0.91
+   "avg_per_game": 0.83
   },
   "Ohio Bobcats": {
    "games": 12,
@@ -16314,9 +16412,9 @@
    "avg_per_game": 2.0
   },
   "Charlotte 49ers": {
-   "games": 11,
-   "lead_changes": 15,
-   "avg_per_game": 1.36
+   "games": 12,
+   "lead_changes": 18,
+   "avg_per_game": 1.5
   },
   "Towson Tigers": {
    "games": 2,
@@ -16324,9 +16422,9 @@
    "avg_per_game": 0.0
   },
   "Navy Midshipmen": {
-   "games": 10,
-   "lead_changes": 14,
-   "avg_per_game": 1.4
+   "games": 11,
+   "lead_changes": 17,
+   "avg_per_game": 1.55
   },
   "Tulane Green Wave": {
    "games": 11,
@@ -16409,9 +16507,9 @@
    "avg_per_game": 1.0
   },
   "Wyoming Cowboys": {
-   "games": 11,
-   "lead_changes": 5,
-   "avg_per_game": 0.45
+   "games": 12,
+   "lead_changes": 6,
+   "avg_per_game": 0.5
   },
   "Colorado State Rams": {
    "games": 11,
@@ -16454,9 +16552,9 @@
    "avg_per_game": 0.75
   },
   "Notre Dame Fighting Irish": {
-   "games": 11,
-   "lead_changes": 9,
-   "avg_per_game": 0.82
+   "games": 12,
+   "lead_changes": 10,
+   "avg_per_game": 0.83
   },
   "SMU Mustangs": {
    "games": 11,
