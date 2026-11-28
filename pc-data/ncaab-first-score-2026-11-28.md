@@ -36,3 +36,24 @@
 - 2026-11-28: Prairie View A&M Panthers @ Iowa Hawkeyes — first: Iowa Hawkeyes (2PT, 1:40 in); lead changes 2; final 47-88
 - 2026-11-28: Southwestern Christian U Eagles @ Central Arkansas Bears — first: Central Arkansas Bears (3PT, 0:16 in); lead changes 0; final 68-120
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T17:34:34-05:00 -- NCAAB FIRST SCORE (PC): 19 new final(s) tallied; season 1349 games through 2026-11-28
+- 2026-11-28: Paul Quinn Tigers @ Sam Houston Bearkats — first: Sam Houston Bearkats (3PT, 0:44 in); lead changes 2; final 61-73
+- 2026-11-28: Merrimack Warriors @ Hofstra Pride — first: Hofstra Pride (2PT, 2:26 in); lead changes 5; final 65-54
+- 2026-11-28: Buffalo Bulls @ Towson Tigers — first: Buffalo Bulls (3PT, 0:21 in); lead changes 1; final 69-73
+- 2026-11-28: North Florida Ospreys @ Columbia Lions — first: North Florida Ospreys (2PT, 0:41 in); lead changes 0; final 93-89
+- 2026-11-28: Delaware State Hornets @ North Carolina A&T Aggies — first: North Carolina A&T Aggies (FT, 1:45 in); lead changes 2; final 61-72
+- 2026-11-28: Georgia Southern Eagles @ UNC Asheville Bulldogs — first: Georgia Southern Eagles (2PT, 0:03 in); lead changes 3; final 84-91
+- 2026-11-28: Sacramento State Hornets @ Presbyterian Blue Hose — first: Sacramento State Hornets (2PT, 0:20 in); lead changes 1; final 72-74
+- 2026-11-28: Le Moyne Dolphins @ Niagara Purple Eagles — first: Niagara Purple Eagles (2PT, 0:58 in); lead changes 11; final 83-75
+- 2026-11-28: Chicago State Cougars @ Bradley Braves — first: Chicago State Cougars (2PT, 2:19 in); lead changes 4; final 57-49
+- 2026-11-28: Ball State Cardinals @ Southern Indiana Screaming Eagles — first: Ball State Cardinals (2PT, 0:14 in); lead changes 8; final 62-60
+- 2026-11-28: Western Illinois Leathernecks @ Coastal Carolina Chanticleers — first: Coastal Carolina Chanticleers (2PT, 0:39 in); lead changes 6; final 57-60
+- 2026-11-28: Toledo Rockets @ Valparaiso Beacons — first: Valparaiso Beacons (2PT, 1:35 in); lead changes 0; final 64-74
+- 2026-11-28: Liberty Flames @ UNC Wilmington Seahawks — first: UNC Wilmington Seahawks (3PT, 1:12 in); lead changes 10; final 80-83
+- 2026-11-28: Kentucky Christian Knights @ UT Martin Skyhawks — first: UT Martin Skyhawks (2PT, 0:05 in); lead changes 0; final 65-108
+- 2026-11-28: Denver Pioneers @ New Mexico State Aggies — first: New Mexico State Aggies (FT, 2:51 in); lead changes 4; final 54-65
+- 2026-11-28: UT Rio Grande Valley Vaqueros @ UNLV Rebels — first: UT Rio Grande Valley Vaqueros (2PT, 0:28 in); lead changes 7; final 76-99
+- 2026-11-28: Southeast Missouri State Redhawks @ Kansas City Roos — first: Southeast Missouri State Redhawks (2PT, 1:18 in); lead changes 9; final 83-91
+- 2026-11-28: Northern Illinois Huskies @ Eastern Illinois Panthers — first: Northern Illinois Huskies (2PT, 0:12 in); lead changes 4; final 72-68
+- 2026-11-28: Brown Bears @ Air Force Falcons — first: Brown Bears (2PT, 0:49 in); lead changes 11; final 72-83
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
