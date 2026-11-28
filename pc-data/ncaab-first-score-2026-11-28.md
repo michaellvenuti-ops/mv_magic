@@ -21,3 +21,18 @@
 - 2026-11-28: Hampton Pirates @ Radford Highlanders — first: Hampton Pirates (2PT, 0:19 in); lead changes 3; final 54-74
 - 2026-11-28: Vermont Catamounts @ Colgate Raiders — first: Vermont Catamounts (2PT, 0:19 in); lead changes 5; final 58-63
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T16:02:58-05:00 -- NCAAB FIRST SCORE (PC): 13 new final(s) tallied; season 1330 games through 2026-11-28
+- 2026-11-28: Clinton Golden Bears @ Winthrop Eagles — first: Winthrop Eagles (2PT, 0:58 in); lead changes 6; final 68-107
+- 2026-11-28: East Texas A&M Lions @ Marshall Thundering Herd — first: Marshall Thundering Herd (3PT, 0:13 in); lead changes 4; final 59-88
+- 2026-11-28: The Citadel Bulldogs @ High Point Panthers — first: The Citadel Bulldogs (3PT, 0:37 in); lead changes 7; final 89-95
+- 2026-11-28: Marist Red Foxes @ George Mason Patriots — first: Marist Red Foxes (2PT, 1:18 in); lead changes 1; final 42-75
+- 2026-11-28: Fordham Rams @ Harvard Crimson — first: Fordham Rams (2PT, 0:28 in); lead changes 2; final 63-60
+- 2026-11-28: North Carolina Central Eagles @ Gardner-Webb Runnin' Bulldogs — first: North Carolina Central Eagles (2PT, 0:47 in); lead changes 1; final 69-82
+- 2026-11-28: Lehigh Mountain Hawks @ Pepperdine Waves — first: Pepperdine Waves (FT, 0:24 in); lead changes 0; final 82-88
+- 2026-11-28: Manhattan Jaspers @ Morgan State Bears — first: Manhattan Jaspers (2PT, 0:51 in); lead changes 0; final 86-60
+- 2026-11-28: New College Mighty Banyans @ Stetson Hatters — first: Stetson Hatters (2PT, 0:24 in); lead changes 2; final 48-94
+- 2026-11-28: Central Connecticut Blue Devils @ Navy Midshipmen — first: Navy Midshipmen (2PT, 0:20 in); lead changes 8; final 49-50
+- 2026-11-28: Troy Trojans @ Chattanooga Mocs — first: Troy Trojans (2PT, 0:14 in); lead changes 1; final 62-80
+- 2026-11-28: Prairie View A&M Panthers @ Iowa Hawkeyes — first: Iowa Hawkeyes (2PT, 1:40 in); lead changes 2; final 47-88
+- 2026-11-28: Southwestern Christian U Eagles @ Central Arkansas Bears — first: Central Arkansas Bears (3PT, 0:16 in); lead changes 0; final 68-120
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
