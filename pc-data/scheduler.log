@@ -13314,3 +13314,9 @@
 [2026-11-28 16:23:18 ET] rlm.py: OK in 3s
 [2026-11-28 16:23:21 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (84 games, 1 new leads, no book at 3 yet).
 [2026-11-28 16:23:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 16:53:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 16:53:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (61 with odds), db total 333292 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 16:54:11 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA ORL Magic WAS Wizards Today 5:15 PM / Today 5:15 PM / table / Pts+Ast+Rebs W. Carter Under 23.5 / Pts+Ast+Rebs W. Carter 24+ / table | Bet365 | F
+[2026-11-28 16:54:27 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 16:54:28 ET] wide_builds.py: OK in 1s — NEW BUILD: NHL MIN Wild CHI Blackhawks Nov-29 2:00 PM — Total — Over 6 Caesars -108 ($100) / Under 6 BetMGM -110 ($100) — win+push at 6 — push +$0.00, miss -9.0
+[2026-11-28 16:54:28 ET] syncing to GitHub (wide-builds banked new builds)
