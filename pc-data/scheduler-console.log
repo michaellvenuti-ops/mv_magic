@@ -13183,3 +13183,31 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 08:58:31 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
 [2026-11-28 08:58:34 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL NY Jets MIA Dolphins Nov-29 1:00 PM — Rec + Rush Yards O. Gordon — Over 89.5 DraftKings +116 ($92) / Under 93.5 BetParx -121 ($108) — both win 90
 [2026-11-28 08:58:34 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-28 09:28:34 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 09:29:51 ET] dh_game_middles.py: OK in 77s — GAME MIDDLE: NCAAB Robert Morris Northern Iowa Today 1:00 PM / Today 1:00 PM / table / Alt Total Over 142.5 / Alt Total Under 143 / table | Caesars | Bet365 — w
+[2026-11-28 09:30:52 ET] dh_nhl_totals_middles.py: OK in 60s — NHL TOTAL MIDDLE: NHL TOR Maple Leafs PIT Penguins Today 7:00 PM / Today 7:00 PM / table / Total Over 6.5 / Total Under 7 / table | DraftKings | BetMGM — window
+[2026-11-28 09:33:32 ET] dh_key_number_middles.py: OK in 161s — key-number-middles: 460 basketball rows excluded (football-only rule).
+[2026-11-28 09:36:14 ET] dh_basketball_key_middles.py: OK in 162s — basketball-key-middles: no new basketball middles.
+[2026-11-28 09:36:56 ET] hung_number.py: FAILED (exit 2) in 42s — write state. Re-run with --dump and send the dump file.
+[2026-11-28 09:37:00 ET] rlm.py: OK in 5s
+[2026-11-28 09:37:05 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
+[2026-11-28 09:37:08 ET] steam_side.py: OK in 3s — STEAM-SIDE FLAG: FBS UTEP @ Northern Illinois | 2026-11-28 | Kalshi | Northern Illinois spread -4.5 (median -4.5 -> -5.5)
+[2026-11-28 09:38:13 ET] dh_prop_middles.py: OK in 65s — PROP MIDDLE : NFL NY Giants IND Colts Nov-29 1:00 PM / Nov-29 1:00 PM / table / Alt Recv Yards A. Gould 15+ / Receiving Yards A. Gould Under 17.5 / table | FanD
+[2026-11-28 09:39:52 ET] dh_sog_middles.py: OK in 99s — - 0 deliverables this run
+[2026-11-28 09:39:55 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Cleveland 22.5/24.5 sits at -3.0c vs +EV
+[2026-11-28 09:39:56 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-28 09:39:57 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 268 total tallied.
+[2026-11-28 09:39:58 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 406 total tallied.
+[2026-11-28 09:39:59 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 1 unverified, 1308 total tallied.
+[2026-11-28 09:40:01 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 836 total tallied.
+[2026-11-28 09:40:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
+[2026-11-28 09:40:04 ET] fetch_nba_snapshot.py: OK in 2s — snapshot: 30 teams, 5 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-11-28.json
+[2026-11-28 09:41:20 ET] dh_sleeping_book_sweep.py: FAILED (exit 2) in 76s — positive-ev-sweep: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-positive-ev-sweep-2026-11-28.txt. No 
+[2026-11-28 09:41:21 ET] nba_overs_daily.py: OK in 1s — }
+[2026-11-28 09:41:22 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-11-28 09:41:26 ET] nhl_totals_scan.py: OK in 4s — NHL TOTALS FLAG UNDER: EDM @ SEA — predicted 5.4 vs book 6.5 (-108)
+[2026-11-28 09:41:29 ET] total_projectors_scan.py: FAILED (exit 2) in 2s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
+[2026-11-28 09:41:32 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 5, 'NCAAB': 63}, new 0, moved 0, baselines 68.
+[2026-11-28 09:41:39 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-11-28.json (5 markets).
+[2026-11-28 09:56:51 ET] yahoo_brief.py: OK in 911s — SUMMARY: signed_in=True, rows=137, matched=53, lanes={'urgent': 3, 'miles_earn_and_burn': 2, 'doctor_of_credit': 3, 'gift_cards': 40, 'sportsbook': 5}, errors=5
+[2026-11-28 09:56:51 ET] syncing to GitHub (regular 10-minute sync)
