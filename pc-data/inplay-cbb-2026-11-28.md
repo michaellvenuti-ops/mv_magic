@@ -41,3 +41,5 @@ NEW IN-PLAY CBB: PLAY: Over 159.5 — North Florida at Columbia (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 125.5 — Delaware St at NC A&T (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 125.5 (gap -21.5, bar 5) | H1 52 | as of 14:53:02 ET
 ## 2026-11-28 14:58:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 167.5 — GA Southern at UNC Asheville (TRAILING FAVE) | pregame favorite GA Southern trails at half (UNC Asheville leads); pace is slow (proj 166.0 vs live 167.5) — the comeback-fave rule bets Over anyway | H1 83 | as of 14:58:02 ET
+## 2026-11-28 14:58:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 114.5 -110 — Chicago St at Bradley (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 114.5 (gap -22.5, bar 5) | H1 46 | as of 14:58:02 ET
