@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -115 — Robert Morris at Northern Iowa (PACE
 NEW IN-PLAY CBB: PLAY: Over 145.5 — Hampton at Radford (2ND BITE) | 1H total 74 cleared implied 1H line 66.75 by +7.2; pace proj 148.0 vs live total 145.5 -- take the Over again at the half | H1 74 | as of 13:48:02 ET
 ## 2026-11-28 13:53:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 147.5 -110 — Wofford at Purdue FW (TRAILING FAVE) | pregame favorite Purdue FW trails at half (Wofford leads); pace is slow (proj 130.0 vs live 147.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 13:53:02 ET
+## 2026-11-28 13:55:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 161.5 -115 — Alcorn St at Georgia Tech (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 161.5 (gap -9.5, bar 5) | H1 76 | as of 13:55:02 ET
