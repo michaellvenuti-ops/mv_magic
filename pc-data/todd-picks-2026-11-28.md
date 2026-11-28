@@ -7,3 +7,5 @@ NEW TODD PLAY: 1st Half Total 7.5 -154 :: raw: "@everyone un7.5 -154 tt nc st cf
 NEW TODD PLAY: Total 50.5 -118 :: raw: "@everyone ov50.5 -118 navy cfb" :: msg 1576295063041089717 :: posted 2026-11-28T17:53:49.175Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 13:20:52 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread -2.5 -118 :: raw: "@everyone nc -2.5 -118 3q cfb" :: msg 1576301800057864414 :: posted 2026-11-28T18:20:35.405Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 13:44:34 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -113 :: raw: "@everyone c mich -113 ml (at the half" :: msg 1576307746691612804 :: posted 2026-11-28T18:44:13.193Z :: Novig: https://app.novig.us/AppEntry
