@@ -13211,3 +13211,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 09:41:39 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-11-28.json (5 markets).
 [2026-11-28 09:56:51 ET] yahoo_brief.py: OK in 911s — SUMMARY: signed_in=True, rows=137, matched=53, lanes={'urgent': 3, 'miles_earn_and_burn': 2, 'doctor_of_credit': 3, 'gift_cards': 40, 'sportsbook': 5}, errors=5
 [2026-11-28 09:56:51 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 10:26:51 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 10:27:47 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 176 events (73 with odds), db total 332158 snapshots / 1988 events, feeds ok 6 fail 0
+[2026-11-28 10:28:08 ET] dh_arbitrage.py: OK in 21s — ARBITRAGE: NCAAB Denver New Mexico St. Today 3:00 PM / Today 3:00 PM / table / Alt Total Over 135.5 / Alt Total Under 135.5 / table | Fanatics-NJ | Bet365
+[2026-11-28 10:28:23 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 10:28:24 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA PHI 76ers HOU Rockets Today 8:45 PM — Total — Over 218.5 theScore -115 ($105) / Under 219 ProphetX +108 ($95) — win+push at 219 — push +$91.30, m
+[2026-11-28 10:28:24 ET] syncing to GitHub (wide-builds banked new builds)
