@@ -35,3 +35,5 @@ NEW IN-PLAY CBB: PLAY: Under 109.5 -115 — C Connecticut at Navy (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Under 115.5 -125 — Marist at George Mason (PACE) | pace proj 96.0 (H1 48 x 2) vs live total 115.5 (gap -19.5, bar 5) | H1 48 | as of 14:49:01 ET
 ## 2026-11-28 14:51:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 148.5 — Sacramento St at Presbyterian (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Sacramento St leads); pace is slow (proj 136.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 14:51:01 ET
+## 2026-11-28 14:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 159.5 — North Florida at Columbia (TRAILING FAVE) | pregame favorite Columbia trails at half (North Florida leads); pace is slow (proj 152.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 14:52:02 ET
