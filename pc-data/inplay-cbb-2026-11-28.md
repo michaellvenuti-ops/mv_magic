@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Over 150.5 — NC Central at Gardner-Webb (2ND BITE) | 1H
 NEW IN-PLAY CBB: PLAY: Over 160.5 — Lehigh at Pepperdine (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 160.5 -- take the Over again at the half | H1 82 | as of 14:18:02 ET
 ## 2026-11-28 14:42:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 137.5 — Fordham at Harvard (TRAILING FAVE) | pregame favorite Fordham trails at half (Harvard leads); pace is slow (proj 132.0 vs live 137.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 14:42:02 ET
+## 2026-11-28 14:44:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 146.5 — Manhattan at Morgan St (TRAILING FAVE) | pregame favorite Morgan St trails at half (Manhattan leads); pace is slow (proj 130.0 vs live 146.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:44:01 ET
