@@ -13328,3 +13328,31 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 15:20:39 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 15:20:40 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-28 15:20:40 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 15:50:40 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 15:51:38 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 189 events (76 with odds), db total 332914 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 15:51:58 ET] dh_arbitrage.py: OK in 20s — ARBITRAGE: NFL NE Patriots LA Chargers Nov-29 4:05 PM / Nov-29 4:05 PM / table / Alt Receptions Q. Johnston 2+ / Receptions Q. Johnston Under 1.5 / table | Draf
+[2026-11-28 15:52:18 ET] dh_kalshi_poly_arb.py: OK in 21s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 15:52:20 ET] wide_builds.py: OK in 1s — wide_builds: 25 qualifying builds, 0 NEW (banked wide-builds-2026-11-28.md)
+[2026-11-28 15:53:30 ET] dh_game_middles.py: OK in 70s — GAME MIDDLE: NFL NE Patriots LA Chargers Nov-29 4:05 PM / Nov-29 4:05 PM / table / Alt Total Over 33.5 / Alt Total Under 34 / table bar_chart | HardRock | Proph
+[2026-11-28 15:54:26 ET] dh_nhl_totals_middles.py: OK in 57s — NHL TOTAL MIDDLE: NHL MIN Wild CHI Blackhawks Nov-29 2:00 PM / Nov-29 2:00 PM / table / Total Over 5.5 / Total Under 6 / table | Fanatics-NJ | Caesars — window 
+[2026-11-28 15:57:11 ET] dh_key_number_middles.py: OK in 165s — key-number-middles: 665 basketball rows excluded (football-only rule).
+[2026-11-28 16:00:00 ET] dh_basketball_key_middles.py: OK in 168s — basketball-key-middles: no new basketball middles.
+[2026-11-28 16:00:04 ET] steam_side.py: OK in 4s — STEAM-SIDE FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 | Kalshi | Over total 44.5 (median 44.5 -> 52.5)
+[2026-11-28 16:01:10 ET] dh_prop_middles.py: OK in 66s — PROP MIDDLE CLEAN : NFL BAL Ravens HOU Texans Nov-29 1:00 PM / Nov-29 1:00 PM / table / Rush Yards W. Marks Under 30.5 / Alt Rush Yards W. Marks 30+ / table | B
+[2026-11-28 16:02:50 ET] dh_sog_middles.py: OK in 100s — - 0 deliverables this run
+[2026-11-28 16:02:52 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Baltimore 19.5/24.5 sits at -2.6c vs +EV
+[2026-11-28 16:02:53 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-28 16:02:54 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 268 total tallied.
+[2026-11-28 16:02:55 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 406 total tallied.
+[2026-11-28 16:02:58 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 13 new, 1 unverified, 1330 total tallied.
+[2026-11-28 16:03:00 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 3 new, 0 unverified, 846 total tallied.
+[2026-11-28 16:03:01 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
+[2026-11-28 16:03:02 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-11-28 16:03:02 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 16:21:13 ET] sync_to_github.py: FAILED (exit 1) in 1091s — FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\venut\\pc-scans\\data\\podcast-worker.lock'
+[2026-11-28 16:22:24 ET] odds_recorder.py: OK in 40s — SUMMARY: recorded 189 events (62 with odds), db total 333103 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 16:22:42 ET] dh_low_holds.py: OK in 18s — LOW-HOLDS: NBA OKC Thunder MIL Bucks Today 8:15 PM / Today 8:15 PM / table / Rebounds B. Burries Over 5.5 / Rebounds B. Burries Under 5.5 / table | FanDuel | Dr
+[2026-11-28 16:23:15 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-11-28 16:23:18 ET] rlm.py: OK in 3s
+[2026-11-28 16:23:21 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (84 games, 1 new leads, no book at 3 yet).
+[2026-11-28 16:23:21 ET] syncing to GitHub (regular 10-minute sync)
