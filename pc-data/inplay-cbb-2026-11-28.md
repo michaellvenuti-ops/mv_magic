@@ -59,3 +59,5 @@ NEW IN-PLAY CBB: PLAY: Over 128.5 — Merrimack at Hofstra (TRAILING FAVE) | pre
 NEW IN-PLAY CBB: PLAY: Under 154.5 -110 — North Texas at Boise St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 154.5 (gap -12.5, bar 5) | H1 71 | as of 16:38:02 ET
 ## 2026-11-28 16:42:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 134.5 -110 — Delaware at Stony Brook (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 134.5 (gap -10.5, bar 5) | H1 62 | as of 16:42:02 ET
+## 2026-11-28 16:42:22 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 161.5 — San José St at Utah Valley (TRAILING FAVE) | pregame favorite Utah Valley trails at half (San José St leads); pace agrees (proj 164.0 vs live 161.5) — comeback-fave Over | H1 82 | as of 16:42:02 ET
