@@ -13,3 +13,11 @@ NEW FLAG: FBS Southern Miss @ Old Dominion | 2026-11-28 — Kalshi still dealing
 NEW FLAG: FBS Kansas State @ Iowa State | 2026-11-28 — DraftKings still dealing spread -4.5 on Iowa State (pre-move median -4.5, now -5.5)
 ## 2026-11-28T12:42:55-05:00 — 69 games, 3 steam events, 1 NEW flags, 20 started games skipped
 NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — DraftKings still dealing spread -1.5 on Georgia Southern (pre-move median -1.5, now -2.5)
+## 2026-11-28T14:03:48-05:00 — 64 games, 7 steam events, 7 NEW flags, 24 started games skipped
+NEW FLAG: FBS Central Michigan @ Ball State | 2026-11-28 — Kalshi still dealing spread -3.5 on Central Michigan (pre-move median -2.5, now 0.0)
+NEW FLAG: FBS Louisiana Tech @ Georgia Southern | 2026-11-28 — Kalshi still dealing spread -2.5 on Georgia Southern (pre-move median -2.5, now -20.0)
+NEW FLAG: FBS Kennesaw State @ Western Kentucky | 2026-11-28 — DraftKings still dealing total 53.5 on Over (pre-move median 54.5, now 56.5)
+NEW FLAG: FBS Florida Atlantic @ East Carolina | 2026-11-28 — Kalshi still dealing spread -2.5 on Florida Atlantic (pre-move median -2.5, now 9.5)
+NEW FLAG: FBS Sam Houston @ Florida International | 2026-11-28 — FanDuel still dealing spread -11.5 on Florida International (pre-move median -11.5, now -12.5)
+NEW FLAG: FBS Sam Houston @ Florida International | 2026-11-28 — Kalshi still dealing spread -11.5 on Florida International (pre-move median -11.5, now -12.5)
+NEW FLAG: FBS Penn State @ Maryland | 2026-11-28 — Kalshi still dealing spread 7.5 on Penn State (pre-move median 7.5, now 8.5)
