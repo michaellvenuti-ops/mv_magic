@@ -13265,3 +13265,24 @@
 [2026-11-28 14:38:35 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
 [2026-11-28 14:38:36 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAF South Carolina Clemson Today 3:00 PM — Total — Over 42 Fanatics-NJ -115 ($105) / Under 42.5 ProphetX +107 ($95) — win+push at 42 — push +$101.6
 [2026-11-28 14:38:36 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-28 15:08:36 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 15:09:49 ET] dh_low_holds.py: FAILED (exit 2) in 73s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-11-28 15:11:04 ET] dh_game_middles.py: FAILED (exit 2) in 75s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-11-28 15:11:23 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-11-28 15:14:13 ET] dh_key_number_middles.py: OK in 170s — key-number-middles: 587 basketball rows excluded (football-only rule).
+[2026-11-28 15:16:55 ET] dh_basketball_key_middles.py: OK in 162s — basketball-key-middles: no new basketball middles.
+[2026-11-28 15:17:30 ET] hung_number.py: FAILED (exit 2) in 35s — write state. Re-run with --dump and send the dump file.
+[2026-11-28 15:17:37 ET] rlm.py: OK in 7s
+[2026-11-28 15:17:42 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
+[2026-11-28 15:17:45 ET] steam_side.py: OK in 3s — STEAM-SIDE FLAG: FBS Central Michigan @ Ball State | 2026-11-28 | Caesars | Over total 27.5 (median 42.0 -> 48.5)
+[2026-11-28 15:18:48 ET] dh_prop_middles.py: OK in 63s — PROP MIDDLE CLEAN : NFL NY Jets MIA Dolphins Nov-29 1:00 PM / Nov-29 1:00 PM / table / Rush Yards B. Hall Under 61.5 / Alt Rush Yards B. Hall 60+ / table | Caes
+[2026-11-28 15:20:30 ET] dh_sog_middles.py: OK in 102s — - 0 deliverables this run
+[2026-11-28 15:20:31 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Baltimore 19.5/24.5 sits at -2.6c vs +EV
+[2026-11-28 15:20:32 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-28 15:20:33 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 268 total tallied.
+[2026-11-28 15:20:34 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 406 total tallied.
+[2026-11-28 15:20:37 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 8 new, 1 unverified, 1317 total tallied.
+[2026-11-28 15:20:39 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 7 new, 0 unverified, 843 total tallied.
+[2026-11-28 15:20:39 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
+[2026-11-28 15:20:40 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-11-28 15:20:40 ET] syncing to GitHub (regular 10-minute sync)
