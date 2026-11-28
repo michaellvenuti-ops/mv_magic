@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Over 149.5 — The Citadel at High Point (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Over 158.5 — East Texas A&M at Marshall (2ND BITE) | 1H total 81 cleared implied 1H line 72.75 by +8.2; pace proj 162.0 vs live total 158.5 -- take the Over again at the half | H1 81 | as of 14:46:01 ET
 ## 2026-11-28 14:48:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 132.5 -110 — Prairie View at Iowa (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 132.5 (gap -8.5, bar 5) | H1 62 | as of 14:48:02 ET
+## 2026-11-28 14:49:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 109.5 -115 — C Connecticut at Navy (PACE) | pace proj 86.0 (H1 43 x 2) vs live total 109.5 (gap -23.5, bar 5) | H1 43 | as of 14:49:01 ET
