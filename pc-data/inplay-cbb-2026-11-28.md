@@ -71,3 +71,5 @@ NEW IN-PLAY CBB: PLAY: Under 113.5 -110 — McNeese at Louisiana (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 139.5 -115 — Drexel at Mount St Marys (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 139.5 (gap -5.5, bar 5) | H1 67 | as of 16:58:02 ET
 ## 2026-11-28 17:34:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 141.5 — Maine at Lafayette (TRAILING FAVE) | pregame favorite Lafayette trails at half (Maine leads); pace agrees (proj 142.0 vs live 141.5) — comeback-fave Over | H1 71 | as of 17:34:02 ET
+## 2026-11-28 17:42:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 178.5 -115 — Weber St at Fullerton (2ND BITE) | 1H total 90 cleared implied 1H line 83.25 by +6.8; pace proj 180.0 vs live total 178.5 -- take the Over again at the half | H1 90 | as of 17:42:02 ET
