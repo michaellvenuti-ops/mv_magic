@@ -21,3 +21,5 @@ NEW TODD PLAY: Total 136.5 -102 :: raw: "@everyone un136.5 -102 Hampton cbb" :: 
 NEW TODD PLAY: Total 80.5 -115 :: raw: "@everyone ov80.5 team total Columbia cbb -115 (at the half" :: msg 1576328530105606306 :: posted 2026-11-28T20:06:48.345Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 15:23:10 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 72.5 -108 :: raw: "@everyone ov72.5 -108 liberty cfb" :: msg 1576332575683907839 :: posted 2026-11-28T20:22:52.886Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 15:47:53 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -175 :: raw: "@everyone Colorado -175 3q ml ..risk 1 for .57" :: msg 1576338868054266008 :: posted 2026-11-28T20:47:53.104Z :: Novig: https://app.novig.us/AppEntry
