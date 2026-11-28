@@ -67,3 +67,5 @@ NEW IN-PLAY CBB: PLAY: Under 132.5 -110 — UMass Lowell at American (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 144.5 — Austin Peay at Furman (TRAILING FAVE) | pregame favorite Furman trails at half (Austin Peay leads); pace is slow (proj 134.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 16:55:02 ET
 ## 2026-11-28 16:58:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 113.5 -110 — McNeese at Louisiana (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 113.5 (gap -31.5, bar 5) | H1 41 | as of 16:58:02 ET
+## 2026-11-28 16:58:23 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 -115 — Drexel at Mount St Marys (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 139.5 (gap -5.5, bar 5) | H1 67 | as of 16:58:02 ET
