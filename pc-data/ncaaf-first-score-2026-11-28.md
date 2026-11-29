@@ -26,3 +26,19 @@
 - 2026-11-28: Army Black Knights @ Rice Owls — first: Rice Owls (FG, 8:15 in); lead changes 3; final 35-17
 - 2026-11-28: Coastal Carolina Chanticleers @ James Madison Dukes — first: James Madison Dukes (TD, 1:28 in); lead changes 0; final 10-66
 - 2026-11-28: Louisiana Ragin' Cajuns @ Georgia State Panthers — first: Georgia State Panthers (TD, 5:38 in); lead changes 1; final 40-38
+## 2026-11-28T19:41:45-05:00 -- NCAAF FIRST SCORE (PC): 15 new final(s) tallied; season 874 games through 2026-11-28
+- 2026-11-28: Michigan State Spartans @ Rutgers Scarlet Knights — first: Rutgers Scarlet Knights (TD, 5:24 in); lead changes 3; final 25-21
+- 2026-11-28: Georgia Tech Yellow Jackets @ Georgia Bulldogs — first: Georgia Bulldogs (TD, 8:02 in); lead changes 0; final 0-63
+- 2026-11-28: Duke Blue Devils @ Wake Forest Demon Deacons — first: Duke Blue Devils (TD, 16:25 in); lead changes 1; final 7-31
+- 2026-11-28: USC Trojans @ UCLA Bruins — first: USC Trojans (TD, 4:54 in); lead changes 0; final 45-10
+- 2026-11-28: Cincinnati Bearcats @ BYU Cougars — first: BYU Cougars (TD, 0:17 in); lead changes 0; final 10-42
+- 2026-11-28: Virginia Cavaliers @ Virginia Tech Hokies — first: Virginia Cavaliers (FG, 6:03 in); lead changes 0; final 37-13
+- 2026-11-28: Troy Trojans @ Arkansas State Red Wolves — first: Troy Trojans (TD, 15:35 in); lead changes 1; final 7-21
+- 2026-11-28: South Carolina Gamecocks @ Clemson Tigers — first: Clemson Tigers (TD, 17:01 in); lead changes 2; final 17-21
+- 2026-11-28: SMU Mustangs @ Stanford Cardinal — first: SMU Mustangs (TD, 2:23 in); lead changes 3; final 34-35
+- 2026-11-28: Penn State Nittany Lions @ Maryland Terrapins — first: Maryland Terrapins (TD, 2:00 in); lead changes 1; final 27-26
+- 2026-11-28: Tulane Green Wave @ South Florida Bulls — first: South Florida Bulls (FG, 5:19 in); lead changes 2; final 24-34
+- 2026-11-28: UTEP Miners @ Northern Illinois Huskies — first: Northern Illinois Huskies (TD, 8:19 in); lead changes 0; final 24-31
+- 2026-11-28: Massachusetts Minutemen @ Bowling Green Falcons — first: Bowling Green Falcons (TD, 6:07 in); lead changes 3; final 16-13
+- 2026-11-28: Jacksonville State Gamecocks @ Delaware Blue Hens — first: Jacksonville State Gamecocks (TD, 3:36 in); lead changes 0; final 28-14
+- 2026-11-28: UAB Blazers @ North Texas Mean Green — first: North Texas Mean Green (FG, 14:43 in); lead changes 0; final 8-23
