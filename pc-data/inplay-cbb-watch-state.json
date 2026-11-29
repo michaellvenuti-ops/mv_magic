@@ -1196,12 +1196,15 @@
   "401917550": {
    "matchup": "Utah Tech at Santa Clara",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 17.5,
    "fav_team": "Santa Clara",
    "dog_team": "Utah Tech",
-   "pregame_total": 164.5
+   "pregame_total": 164.5,
+   "alerted_at": "2026-11-28T19:49:02",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 140.5 -120 \u2014 Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET"
   },
   "401912232": {
    "matchup": "Rider at Army",
@@ -1216,12 +1219,15 @@
   "401911381": {
    "matchup": "Morehead St at Charleston So",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Charleston So",
    "dog_team": "Morehead St",
-   "pregame_total": 151.5
+   "pregame_total": 151.5,
+   "alerted_at": "2026-11-28T19:49:22",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 164.5 -120 \u2014 Morehead St at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (Morehead St leads); pace agrees (proj 168.0 vs live 164.5) \u2014 comeback-fave Over | H1 84 | as of 19:49:01 ET"
   },
   "401925783": {
    "matchup": "SC State at Duquesne",
@@ -1263,7 +1269,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 1.5,
+   "spread": 2.5,
    "fav_team": "UC San Diego",
    "dog_team": "LMU",
    "pregame_total": 153.5
