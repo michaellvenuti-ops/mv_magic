@@ -37,3 +37,5 @@ NEW IN-PLAY CBB: PLAY: Under 161.5 -115 — IU Indy at Tulsa (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Over 165.5 — Rice at Arkansas St (TRAILING FAVE) | pregame favorite Arkansas St trails at half (Rice leads); pace is slow (proj 158.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 79 | as of 14:56:02 ET
 ## 2026-11-29 14:57:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 161.5 -120 — Utah State at New Mexico (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 161.5 (gap -5.5, bar 5) | H1 78 | as of 14:57:02 ET
+## 2026-11-29 15:26:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -120 — Milwaukee at Oregon St (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 150.5 (gap -16.5, bar 5) | H1 67 | as of 15:26:02 ET
