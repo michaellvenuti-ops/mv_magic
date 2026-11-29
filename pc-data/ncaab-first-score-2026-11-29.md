@@ -17,3 +17,18 @@
 - 2026-11-29: Dartmouth Big Green @ App State Mountaineers — first: App State Mountaineers (2PT, 1:02 in); lead changes 12; final 84-85
 - 2026-11-29: Canisius Golden Griffins @ UIC Flames — first: Canisius Golden Griffins (2PT, 0:33 in); lead changes 1; final 66-83
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T16:49:28-05:00 -- NCAAB FIRST SCORE (PC): 13 new final(s) tallied; season 1405 games through 2026-11-29
+- 2026-11-29: North Dakota Fighting Hawks @ Green Bay Phoenix — first: North Dakota Fighting Hawks (2PT, 1:14 in); lead changes 16; final 75-67
+- 2026-11-29: Howard Bison @ Charleston Cougars — first: Charleston Cougars (3PT, 0:50 in); lead changes 8; final 78-86
+- 2026-11-29: IU Indianapolis Jaguars @ Tulsa Golden Hurricane — first: Tulsa Golden Hurricane (3PT, 0:26 in); lead changes 0; final 62-93
+- 2026-11-29: Utah State Aggies @ New Mexico Lobos — first: Utah State Aggies (3PT, 0:59 in); lead changes 9; final 71-77
+- 2026-11-29: Central Connecticut Blue Devils @ Fairfield Stags — first: Central Connecticut Blue Devils (3PT, 0:28 in); lead changes 5; final 46-71
+- 2026-11-29: Quinnipiac Bobcats @ Yale Bulldogs — first: Yale Bulldogs (2PT, 1:28 in); lead changes 10; final 56-63
+- 2026-11-29: Davidson Wildcats @ Florida Atlantic Owls — first: Davidson Wildcats (2PT, 0:38 in); lead changes 4; final 78-72
+- 2026-11-29: New Hampshire Wildcats @ Holy Cross Crusaders — first: New Hampshire Wildcats (3PT, 0:21 in); lead changes 0; final 70-64
+- 2026-11-29: NJIT Highlanders @ Sacred Heart Pioneers — first: Sacred Heart Pioneers (3PT, 0:19 in); lead changes 10; final 103-108
+- 2026-11-29: UL Monroe Warhawks @ Tulane Green Wave — first: Tulane Green Wave (2PT, 0:11 in); lead changes 2; final 68-88
+- 2026-11-29: West Georgia Wolves @ South Carolina Upstate Spartans — first: South Carolina Upstate Spartans (2PT, 0:19 in); lead changes 14; final 72-82
+- 2026-11-29: Vermont Catamounts @ Hofstra Pride — first: Hofstra Pride (2PT, 0:15 in); lead changes 0; final 64-82
+- 2026-11-29: Le Moyne Dolphins @ Lafayette Leopards — first: Lafayette Leopards (FT, 1:29 in); lead changes 0; final 64-75
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
