@@ -31,3 +31,7 @@ NEW IN-PLAY CBB: PLAY: Over 155.5 — New Hampshire at Holy Cross (2ND BITE) | 1
 NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — UL Monroe at Tulane (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 152.5 (gap -8.5, bar 5) | H1 72 | as of 14:49:02 ET
 ## 2026-11-29 14:52:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Quinnipiac at Yale (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 14:52:02 ET
+## 2026-11-29 14:54:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 161.5 -115 — IU Indy at Tulsa (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 161.5 (gap -9.5, bar 5) | H1 76 | as of 14:54:02 ET
+## 2026-11-29 14:56:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 165.5 — Rice at Arkansas St (TRAILING FAVE) | pregame favorite Arkansas St trails at half (Rice leads); pace is slow (proj 158.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 79 | as of 14:56:02 ET
