@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markinson Momentum — Brolin / Markinson pullback system</title>
+<style>
+body{background:#0e1116;color:#e6e9ef;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:26px 0 8px;border-bottom:1px solid #2a3140;padding-bottom:4px}
+p,li{font-size:14px;line-height:1.55;color:#c6ccd6}.sub{color:#8b93a3;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:7px 8px;border-bottom:1px solid #232936;text-align:left;vertical-align:top}
+th{color:#9aa3b2;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+tr.buy td{background:#12291a}tr.fade td{background:#2d1a12}tr.avoid td{background:#1c1f26;color:#8b93a3}tr.watch td{background:#12151c}
+.det{color:#8b93a3;font-size:12px}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.card{background:#171b23;border:1px solid #2a3140;border-radius:8px;padding:12px 16px;min-width:130px}
+.card .v{font-size:22px;font-weight:700}.card .l{font-size:12px;color:#8b93a3}
+.box{background:#171b23;border:1px solid #2a3140;border-radius:8px;padding:14px 16px;margin:12px 0}
+.box.warn{border-color:#6b4d1f;background:#221a10}
+a{color:#7fb3ff}code{background:#232936;padding:1px 5px;border-radius:4px;font-size:13px}
+</style></head><body>
+<h1>Markinson Momentum</h1>
+<p class="sub">The Brolin / Markinson pullback system, reconstructed as testable rules — paper only, no real money.
+As of close <b>2026-11-27</b> (last trading day). Data: Yahoo Finance daily closes, split/dividend-adjusted. 25-stock universe of liquid large caps.</p>
+
+<h2>5-year backtest — paper $100 flat per trade</h2>
+<div class="cards">
+<div class="card"><div class="v">137</div><div class="l">trades (5 yrs, 25 names)</div></div>
+<div class="card"><div class="v">48.2%</div><div class="l">win rate</div></div>
+<div class="card"><div class="v">+4.21% / -2.29%</div><div class="l">avg win / avg loss</div></div>
+<div class="card"><div class="v">+0.84%</div><div class="l">expectancy per trade</div></div>
+<div class="card"><div class="v">+$115.10</div><div class="l">total, $100 flat × 137 trades</div></div>
+</div>
+<p>Exits: 58 hit the 2.2×ATR target, 70 hit the 1.1×ATR stop, 4 exited on a stochastic overbought cross, 5 hit the 20-day time stop.
+Stops hit more often than targets, but wins run ~1.8× the size of losses — that gap is the whole edge. Modest and positive, not a money machine.
+In-sample rules (no out-of-sample split yet); excludes commissions, slippage and borrow costs.</p>
+
+<h2>Today's board — 2026-11-27</h2>
+<p><b>0 BUY THE DIP signals today.</b> Closest: XOM — stochastic 15.0, oversold in an uptrend, 2.2% above its 20-day support, no cross up yet.
+4 names flag OVEREXTENDED (fade watch): HD, WMT, COST, DIS. 10 names are AVOID (below their 200-day average — the system does not buy dips in downtrends).</p>
+<table><tr><th>Symbol</th><th>Close</th><th>200-day</th><th>vs 200d</th><th>%K</th><th>%D</th><th>Support (20d low)</th><th>Resistance (20d high)</th><th>Signal</th></tr>
+<tr class='fade'><td><b>HD</b></td><td>$362.15</td><td>$328.14</td><td>+10.4%</td><td>87.0</td><td>69.4</td><td>$328.54 (+10.2%)</td><td>$363.65 (+0.4%)</td><td><b>OVEREXTENDED — fade watch</b><br><span class='det'>Up >3% in 5 days with stoch > 80 (StockMood overoptimism proxy)</span></td></tr>
+<tr class='fade'><td><b>WMT</b></td><td>$133.13</td><td>$118.76</td><td>+12.1%</td><td>95.3</td><td>86.3</td><td>$122.75 (+8.5%)</td><td>$133.19 (+0.0%)</td><td><b>OVEREXTENDED — fade watch</b><br><span class='det'>Up >3% in 5 days with stoch > 80 (StockMood overoptimism proxy)</span></td></tr>
+<tr class='fade'><td><b>COST</b></td><td>$1,097.81</td><td>$952.29</td><td>+15.3%</td><td>92.9</td><td>87.0</td><td>$979.06 (+12.1%)</td><td>$1,101.30 (+0.3%)</td><td><b>OVEREXTENDED — fade watch</b><br><span class='det'>Up >3% in 5 days with stoch > 80 (StockMood overoptimism proxy)</span></td></tr>
+<tr class='fade'><td><b>DIS</b></td><td>$127.24</td><td>$104.01</td><td>+22.3%</td><td>94.5</td><td>83.1</td><td>$110.76 (+14.9%)</td><td>$127.48 (+0.2%)</td><td><b>OVEREXTENDED — fade watch</b><br><span class='det'>Up >3% in 5 days with stoch > 80 (StockMood overoptimism proxy)</span></td></tr>
+<tr class='watch'><td><b>XOM</b></td><td>$160.18</td><td>$155.09</td><td>+3.3%</td><td>15.0</td><td>9.4</td><td>$156.67 (+2.2%)</td><td>$187.32 (+16.9%)</td><td><b>WATCH — oversold, no cross yet</b><br><span class='det'>Stochastic still below 20; wait for the cross up</span></td></tr>
+<tr class='watch'><td><b>PG</b></td><td>$172.86</td><td>$148.79</td><td>+16.2%</td><td>87.1</td><td>80.7</td><td>$161.03 (+7.3%)</td><td>$174.56 (+1.0%)</td><td><b>WATCH — overbought</b><br><span class='det'>Stochastic above 80; wait for a pullback</span></td></tr>
+<tr class='watch'><td><b>AAPL</b></td><td>$358.54</td><td>$304.38</td><td>+17.8%</td><td>78.7</td><td>66.6</td><td>$325.08 (+10.3%)</td><td>$360.83 (+0.6%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>MSFT</b></td><td>$492.85</td><td>$443.69</td><td>+11.1%</td><td>20.0</td><td>16.9</td><td>$477.39 (+3.2%)</td><td>$558.07 (+13.2%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>AMZN</b></td><td>$254.12</td><td>$246.03</td><td>+3.3%</td><td>30.3</td><td>25.7</td><td>$229.36 (+10.8%)</td><td>$275.34 (+8.4%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>META</b></td><td>$628.96</td><td>$626.67</td><td>+0.4%</td><td>56.7</td><td>42.8</td><td>$558.68 (+12.6%)</td><td>$648.45 (+3.1%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>V</b></td><td>$429.56</td><td>$349.82</td><td>+22.8%</td><td>69.9</td><td>45.8</td><td>$400.74 (+7.2%)</td><td>$441.41 (+2.8%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>MA</b></td><td>$666.96</td><td>$545.31</td><td>+22.3%</td><td>72.1</td><td>46.7</td><td>$624.11 (+6.9%)</td><td>$681.99 (+2.3%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>CRM</b></td><td>$198.21</td><td>$197.28</td><td>+0.5%</td><td>38.6</td><td>26.0</td><td>$179.92 (+10.2%)</td><td>$234.62 (+18.4%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>LLY</b></td><td>$1,392.38</td><td>$1,122.21</td><td>+24.1%</td><td>44.4</td><td>37.5</td><td>$1,331.60 (+4.6%)</td><td>$1,475.25 (+6.0%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='watch'><td><b>ABBV</b></td><td>$291.88</td><td>$241.48</td><td>+20.9%</td><td>67.9</td><td>60.6</td><td>$279.88 (+4.3%)</td><td>$302.98 (+3.8%)</td><td><b>WATCH</b><br><span class='det'>In an uptrend; no pullback entry right now</span></td></tr>
+<tr class='avoid'><td><b>NVDA</b></td><td>$150.49</td><td>$202.43</td><td>-25.7%</td><td>41.7</td><td>38.5</td><td>$124.50 (+20.9%)</td><td>$209.98 (+39.5%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>GOOGL</b></td><td>$274.96</td><td>$335.88</td><td>-18.1%</td><td>30.0</td><td>30.8</td><td>$262.73 (+4.7%)</td><td>$304.97 (+10.9%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>AVGO</b></td><td>$312.34</td><td>$366.29</td><td>-14.7%</td><td>25.5</td><td>23.0</td><td>$278.00 (+12.4%)</td><td>$369.82 (+18.4%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>JPM</b></td><td>$322.96</td><td>$322.97</td><td>-0.0%</td><td>23.9</td><td>17.2</td><td>$309.18 (+4.5%)</td><td>$359.80 (+11.4%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>UNH</b></td><td>$351.41</td><td>$367.31</td><td>-4.3%</td><td>28.4</td><td>23.6</td><td>$319.13 (+10.1%)</td><td>$416.11 (+18.4%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>NFLX</b></td><td>$60.93</td><td>$79.50</td><td>-23.4%</td><td>37.1</td><td>24.3</td><td>$56.56 (+7.7%)</td><td>$67.49 (+10.8%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>AMD</b></td><td>$424.54</td><td>$434.01</td><td>-2.2%</td><td>16.3</td><td>16.4</td><td>$370.40 (+14.6%)</td><td>$594.00 (+39.9%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>BAC</b></td><td>$49.07</td><td>$54.26</td><td>-9.6%</td><td>39.7</td><td>28.6</td><td>$46.88 (+4.7%)</td><td>$53.03 (+8.1%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>CSCO</b></td><td>$97.04</td><td>$102.32</td><td>-5.2%</td><td>38.6</td><td>33.6</td><td>$89.99 (+7.8%)</td><td>$108.77 (+12.1%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+<tr class='avoid'><td><b>ORCL</b></td><td>$107.13</td><td>$151.31</td><td>-29.2%</td><td>23.2</td><td>26.2</td><td>$99.34 (+7.8%)</td><td>$135.20 (+26.2%)</td><td><b>AVOID — no uptrend</b><br><span class='det'>Below 200-day average; system only buys dips in uptrends</span></td></tr>
+</table>
+
+<h2>The rules (the reconstruction)</h2>
+<ol>
+<li><b>Universe:</b> liquid large caps with a solid foundation. No meme names, no stocks collapsing on news — Brolin's early lesson was that playing Google and news-driven plungers was "stupid."</li>
+<li><b>Trend filter:</b> close above the 200-day average. The system only buys dips <i>inside</i> uptrends. ChartingLens tested this exact filter on the S&amp;P 500 (1990–2026): oversold stochastic crosses above the 200-day averaged +1.51% over the next 20 days, 74% up — vs +0.76% / 64% with no filter.</li>
+<li><b>Entry trigger:</b> slow stochastic (14,3,3) %K crosses above %D from below 20 — the pullback turning up — AND price within 2% above the 20-day swing low (support). Signal at the close, enter at the next day's open.</li>
+<li><b>No chasing:</b> skip the entry if the open gaps more than 1× ATR above the prior close.</li>
+<li><b>Risk:</b> stop at entry − 1.1× ATR(14); target at entry + 2.2× ATR(14). Exit early if %K crosses below %D above 80, or after 20 trading days.</li>
+<li><b>Discipline (the Markinson rule):</b> after a stopped-out loss, no re-entry on the same stock for 10 trading days. No revenge trading — never add to a loser because you're sure it will bounce.</li>
+<li><b>Sentiment overlay (StockMood idea):</b> a stock up &gt;3% in 5 days with stochastic above 80 flags OVEREXTENDED — the StockMood finding was that at peaks of overoptimism, trading <i>against</i> the news direction had edge. Here it is a price-action proxy, not a news feed.</li>
+</ol>
+
+<div class="box warn"><b>Honest label:</b> there is no published "Markinson system" with exact rules. This page is a reconstruction from what Brolin says Markinson taught him (stochastics, support/resistance, buy dips in uptrends in solid stocks, fear-and-greed discipline) plus the standard stochastic-pullback literature and Markinson's own StockMood work on sentiment extremes.
+Markinson's companies were systematic — Quant the News scored news sentiment, TradeFollowr let users follow automated systems — but the entries, exits and risk rules above are mine, fitted to his stated principles, and the backtest is the receipt.</div>
+
+<h2>Sources</h2>
+<ul>
+<li>Josh Brolin, <i>The Great Creators with Guy Raz</i> — "How I Became a Day Trader" (<a href="https://youtu.be/aomL_083OWA">YouTube</a>)</li>
+<li><i>Cigar Aficionado</i>, "The Professional" (Jul/Aug 2024) — Markinson's fear-and-greed advice, Brolin's early mistakes — <a href="https://www.fohcigars.com/forum/topic/160795-the-professional-cigar-aficionado-article-on-josh-brolin/">fohcigars.com</a></li>
+<li>StockMood / Quant the News — mood + sentiment thresholds, 5-day alerts, fade-the-extreme finding — <a href="https://www.crunchbase.com/organization/quant-the-news">Crunchbase</a></li>
+<li>ChartingLens, "Stochastic Oscillator: Settings and Signals Tested" (S&amp;P 500, 1990–2026) — <a href="https://chartinglens.com/blog/stochastic-oscillator-guide">chartinglens.com</a></li>
+<li>TradingView, "Buy-Dip / Sell-Pullback" strategy — EOD confirmation, ATR stops/targets — <a href="https://www.tradingview.com/script/WwRV7Pov-Buy-Dip-Sell-Pullback/">tradingview.com</a></li>
+<li>George Lane, stochastic oscillator (1950s) — "works best with the trend and with divergences, not as a standalone overbought-oversold switch" — via <a href="https://www.quantpower.tech/stochastic-strategy">quantpower.tech</a></li>
+</ul>
+<p class="sub">Paper only. Not investment advice. Refresh: re-run markinson_model.py, rebuild, republish. Model v1 — 2026-11-27.</p>
+</body></html>
