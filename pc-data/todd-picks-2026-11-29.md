@@ -15,3 +15,7 @@ NEW TODD PLAY: Total 144.5 -120 :: raw: "@everyone ov144.5 -120 Memphis (at the 
 NEW TODD PLAY: Total 40.5 -120 :: raw: "@everyone ov40.5 -120 stroud Texans attempts ..risk .60 for .50" :: msg 1576678479636734144 :: posted 2026-11-29T19:17:22.815Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 14:37:54 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 32.5 -132 :: raw: "@everyone ov32.5 -132 team tot colts ..risk 1.1 for .83" :: msg 1576683586810159266 :: posted 2026-11-29T19:37:40.460Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 14:53:11 ET — 1 NEW Todd play
+NEW TODD PLAY: Spread +1.5 -118 :: raw: "@everyone titans +1.5 4q -118" :: msg 1576687461768372427 :: posted 2026-11-29T19:53:04.322Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 14:58:13 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 136.5 -120 :: raw: "@everyone un136.5 Memphis -120 late game cbb" :: msg 1576688683673849959 :: posted 2026-11-29T19:57:55.647Z :: Novig: https://app.novig.us/AppEntry
