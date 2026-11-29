@@ -160,3 +160,49 @@ NBA MIA Heat CLE Cavaliers Today 3:45 PM — Total — Over 241 Bet365 +115 ($87
 NBA ATL Hawks NY Knicks Today 6:15 PM — Total — Over 219 ProphetX +117 ($91) / Under 219.5 Fanatics-NJ -125 ($109) — win+push at 219 — push +$87.20, miss -3.80 / -2.53 on ~$200 balanced
 NCAAB Drake North Texas Today 6:30 PM — Total — Over 144 Bet365 +135 ($83) / Under 144.5 FanDuel -148 ($117) — win+push at 144 — push +$79.05, miss -3.95 / -4.95 on ~$200 balanced
 NBA PHO Suns UTA Jazz Today 5:15 PM — Total — Over 221.5 DraftKings -119 ($98) / Under 225.5 HardRock -130 ($102) — both win 222, 223, 224, 225 — land +$160.81, miss -19.54 / -19.65 on ~$200 balanced
+## 2026-11-29T08:26:04-05:00 — wide-builds: 6 NEW wide builds
+NEW BUILD: NCAAB Queens NC 1 Houston Today 4:00 PM — Total — Over 152.5 Caesars -145 ($108) / Under 156 Bet365 +100 ($92) — both win 153, 154, 155 — push at 156 — land +$166.48, miss -16.00 / -17.52 on ~$200 balanced
+NEW BUILD: NBA MIA Heat CLE Cavaliers Today 3:45 PM — Total — Over 240.5 Bet365 +110 ($86) / Under 245.5 DraftKings -168 ($114) — both win 241, 242, 243, 244, 245 — land +$162.46, miss -18.14 / -19.40 on ~$200 balanced
+NEW BUILD: NFL NO Saints CIN Bengals Today 1:00 PM — Total — Over 48.5 ProphetX +106 ($89) / Under 51 Bally Bet -150 ($111) — both win 49, 50 — push at 51 — land +$168.34, miss -15.00 / -16.66 on ~$200 balanced
+NEW BUILD: NCAAB North Dakota St. Boise St. Today 4:00 PM — Total — Over 159 Bet365 +150 ($78) / Under 159.5 DraftKings -166 ($122) — win+push at 159 — push +$73.49, miss -4.51 / -5.00 on ~$200 balanced
+NEW BUILD: NCAAB Tarleton State Texas Southern Today 4:00 PM — Total — Over 147.5 DraftKings -166 ($122) / Under 148 Bet365 +150 ($78) — win+push at 148 — push +$73.49, miss -5.00 / -4.51 on ~$200 balanced
+NEW BUILD: NBA NO Pelicans POR Trail Blazers Today 6:15 PM — Total — Over 226.5 Fanatics-NJ -140 ($114) / Under 227 ProphetX +129 ($86) — win+push at 227 — push +$81.43, miss -3.06 / -4.57 on ~$200 balanced
+(end of new builds — full list below)
+NBA ATL Hawks NY Knicks Today 6:15 PM — Total — Over 215.5 theScore -125 ($109) / Under 216 ProphetX +115 ($91) — win+push at 216 — push +$87.20, miss -4.35 / -3.80 on ~$200 balanced
+NBA ATL Hawks NY Knicks Today 6:15 PM — Total — Over 216.5 theScore -115 ($105) / Under 217 ProphetX +108 ($95) — win+push at 217 — push +$91.30, miss -2.40 / -3.70 on ~$200 balanced
+NBA ATL Hawks NY Knicks Today 6:15 PM — Total — Over 219 ProphetX +117 ($91) / Under 219.5 Fanatics-NJ -125 ($109) — win+push at 219 — push +$87.20, miss -3.80 / -2.53 on ~$200 balanced
+NBA BOS Celtics SA Spurs Today 4:15 PM — Total — Over 211.5 HardRock -130 ($103) / Under 215.5 ProphetX -113 ($97) — both win 212, 213, 214, 215 — land +$165.07, miss -17.16 / -17.77 on ~$200 balanced
+NBA BOS Celtics SA Spurs Today 4:15 PM — Total — Over 213.5 DraftKings -105 ($96) / Under 216 ProphetX -122 ($104) — both win 214, 215 — push at 216 — land +$176.67, miss -10.75 / -12.57 on ~$200 balanced
+NBA BOS Celtics SA Spurs Today 4:15 PM — Total — Over 213 ProphetX -115 ($100) / Under 215.5 theScore -115 ($100) — both win 214, 215 — push at 213 — land +$173.91, miss -13.04 / -13.04 on ~$200 balanced
+NBA DEN Nuggets TOR Raptors Today 6:15 PM — Total — Over 221.5 FanDuel -122 ($99) / Under 226 ProphetX -128 ($101) — both win 222, 223, 224, 225 — push at 226 — land +$160.05, miss -20.09 / -19.85 on ~$200 balanced
+NBA DEN Nuggets TOR Raptors Today 6:15 PM — Total — Over 222.5 FanDuel -110 ($103) / Under 223 ProphetX +102 ($97) — win+push at 223 — push +$93.64, miss -4.06 / -3.36 on ~$200 balanced
+NBA LA Lakers MEM Grizzlies Today 4:15 PM — Total — Over 232 ProphetX +129 ($86) / Under 232.5 Fanatics-NJ -140 ($114) — win+push at 232 — push +$81.43, miss -4.57 / -3.06 on ~$200 balanced
+NBA MIA Heat CLE Cavaliers Today 3:45 PM — Total — Over 240 Bet365 +105 ($90) / Under 243.5 DraftKings -148 ($110) — both win 241, 242, 243 — push at 240 — land +$168.82, miss -15.68 / -15.50 on ~$200 balanced
+NBA MIA Heat CLE Cavaliers Today 3:45 PM — Total — Over 241 Bet365 +115 ($87) / Under 243.5 theScore -150 ($113) — both win 242, 243 — push at 241 — land +$175.38, miss -11.67 / -12.95 on ~$200 balanced
+NBA NO Pelicans POR Trail Blazers Today 6:15 PM — Total — Over 227.5 HardRock -130 ($104) / Under 231 ProphetX -109 ($96) — both win 228, 229, 230 — push at 231 — land +$168.07, miss -15.93 / -16.00 on ~$200 balanced
+NBA NO Pelicans POR Trail Blazers Today 6:15 PM — Total — Over 227.5 Bally Bet -125 ($100) / Under 232 ProphetX -123 ($100) — both win 228, 229, 230, 231 — push at 232 — land +$161.30, miss -18.70 / -20.00 on ~$200 balanced
+NBA ORL Magic DET Pistons Today 6:15 PM — Total — Over 209 ProphetX +104 ($97) / Under 209.5 Bally Bet -110 ($103) — win+push at 209 — push +$93.64, miss -3.36 / -2.12 on ~$200 balanced
+NBA PHO Suns UTA Jazz Today 5:15 PM — Total — Over 221.5 DraftKings -119 ($98) / Under 225.5 HardRock -130 ($102) — both win 222, 223, 224, 225 — land +$160.81, miss -19.54 / -19.65 on ~$200 balanced
+NBA PHO Suns UTA Jazz Today 5:15 PM — Total — Over 223 ProphetX +100 ($92) / Under 226.5 BetMGM -140 ($108) — both win 224, 225, 226 — push at 223 — land +$169.14, miss -14.86 / -16.00 on ~$200 balanced
+NBA PHO Suns UTA Jazz Today 5:15 PM — Total — Over 224 ProphetX +106 ($97) / Under 224.5 Bally Bet -108 ($103) — win+push at 224 — push +$95.37, miss -1.63 / -0.18 on ~$200 balanced
+NCAAB Drake North Texas Today 4:30 PM — Total — Over 136.5 DraftKings -166 ($122) / Under 137 Bet365 +150 ($78) — win+push at 137 — push +$73.49, miss -5.00 / -4.51 on ~$200 balanced
+NCAAB Drake North Texas Today 6:30 PM — Total — Over 144 Bet365 +135 ($83) / Under 144.5 FanDuel -148 ($117) — win+push at 144 — push +$79.05, miss -3.95 / -4.95 on ~$200 balanced
+NCAAB Hampton American University Today 4:00 PM — Total — Over 138 Bet365 +150 ($78) / Under 138.5 DraftKings -166 ($122) — win+push at 138 — push +$73.49, miss -4.51 / -5.00 on ~$200 balanced
+NCAAB Iona Bryant Today 4:00 PM — Total — Over 122.5 DraftKings -166 ($123) / Under 123 Bet365 +155 ($77) — win+push at 123 — push +$74.10, miss -3.65 / -2.90 on ~$200 balanced
+NCAAB New Hampshire Holy Cross Today 2:00 PM — Total — Over 137.5 Caesars -110 ($104) / Under 138 Bet365 +105 ($96) — win+push at 138 — push +$94.55, miss -3.20 / -1.45 on ~$200 balanced
+NCAAB Niagara Maine Today 12:00 PM — Total — Over 138 Bet365 +105 ($96) / Under 138.5 Caesars -110 ($104) — win+push at 138 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
+NCAAB Niagara Maine Today 12:00 PM — Total — Over 141 Bet365 +150 ($79) / Under 141.5 FanDuel -160 ($121) — win+push at 141 — push +$75.62, miss -3.38 / -2.50 on ~$200 balanced
+NCAAB Norfolk St. Washington Today 7:30 PM — Total — Over 146 Bet365 +112 ($95) / Under 146.5 FanDuel -110 ($105) — win+push at 146 — push +$95.45, miss +0.45 / +1.40 on ~$200 balanced
+NCAAB Portland Stanford Today 4:00 PM — Total — Over 141.5 Caesars -170 ($118) / Under 144 Bet365 +130 ($82) — both win 142, 143 — push at 144 — land +$176.01, miss -11.40 / -12.59 on ~$200 balanced
+NCAAB Portland Stanford Today 4:00 PM — Total — Over 143.5 ProphetX -137 ($114) / Under 144 Bet365 +130 ($86) — win+push at 144 — push +$83.21, miss -2.20 / -2.79 on ~$200 balanced
+NCAAB Portland Stanford Today 4:00 PM — Total — Over 145.5 Bally Bet -105 ($102) / Under 146 Bet365 +105 ($98) — win+push at 146 — push +$97.14, miss +0.90 / -0.86 on ~$200 balanced
+NCAAB Queens NC 1 Houston Today 4:00 PM — Total — Over 157 Bet365 +105 ($96) / Under 157.5 Bally Bet -110 ($104) — win+push at 157 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
+NCAAB Tarleton State Texas Southern Today 4:00 PM — Total — Over 153 Bet365 +100 ($98) / Under 153.5 Fanatics-NJ -110 ($102) — win+push at 153 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB West Georgia S. Carolina UpState Today 2:00 PM — Total — Over 150 Bet365 +100 ($98) / Under 150.5 Caesars -110 ($102) — win+push at 150 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NFL NO Saints CIN Bengals Today 1:00 PM — Spread — CIN Bengals -10.5 ProphetX +116 ($86) / NO Saints +13.5 Fanatics-NJ -160 ($114) — both win 11, 12, 13 — land +$171.01, miss -14.75 / -14.24 on ~$200 balanced
+NCAAB Queens NC 1 Houston Today 4:00 PM — Total — Over 152.5 Caesars -145 ($108) / Under 156 Bet365 +100 ($92) — both win 153, 154, 155 — push at 156 — land +$166.48, miss -16.00 / -17.52 on ~$200 balanced
+NBA MIA Heat CLE Cavaliers Today 3:45 PM — Total — Over 240.5 Bet365 +110 ($86) / Under 245.5 DraftKings -168 ($114) — both win 241, 242, 243, 244, 245 — land +$162.46, miss -18.14 / -19.40 on ~$200 balanced
+NFL NO Saints CIN Bengals Today 1:00 PM — Total — Over 48.5 ProphetX +106 ($89) / Under 51 Bally Bet -150 ($111) — both win 49, 50 — push at 51 — land +$168.34, miss -15.00 / -16.66 on ~$200 balanced
+NCAAB North Dakota St. Boise St. Today 4:00 PM — Total — Over 159 Bet365 +150 ($78) / Under 159.5 DraftKings -166 ($122) — win+push at 159 — push +$73.49, miss -4.51 / -5.00 on ~$200 balanced
+NCAAB Tarleton State Texas Southern Today 4:00 PM — Total — Over 147.5 DraftKings -166 ($122) / Under 148 Bet365 +150 ($78) — win+push at 148 — push +$73.49, miss -5.00 / -4.51 on ~$200 balanced
+NBA NO Pelicans POR Trail Blazers Today 6:15 PM — Total — Over 226.5 Fanatics-NJ -140 ($114) / Under 227 ProphetX +129 ($86) — win+push at 227 — push +$81.43, miss -3.06 / -4.57 on ~$200 balanced
