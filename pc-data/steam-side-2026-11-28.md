@@ -47,3 +47,4 @@ NEW FLAG: FBS New Mexico State @ Middle Tennessee | 2026-11-28 — Caesars still
 ## 2026-11-28T19:39:05-05:00 — 69 games, 2 steam events, 2 NEW flags, 51 started games skipped
 NEW FLAG: FBS Sam Houston @ Florida International | 2026-11-28 — Caesars still dealing total 44.5 on Under (pre-move median 44.5, now 41.5)
 NEW FLAG: FBS Jacksonville State @ Delaware | 2026-11-28 — Caesars still dealing total 48.5 on Over (pre-move median 48.5, now 57.5)
+## 2026-11-28T20:51:33-05:00 — 69 games, 0 steam events, 0 NEW flags, 51 started games skipped
