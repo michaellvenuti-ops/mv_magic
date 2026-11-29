@@ -32,3 +32,17 @@
 - 2026-11-29: Vermont Catamounts @ Hofstra Pride — first: Hofstra Pride (2PT, 0:15 in); lead changes 0; final 64-82
 - 2026-11-29: Le Moyne Dolphins @ Lafayette Leopards — first: Lafayette Leopards (FT, 1:29 in); lead changes 0; final 64-75
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T18:01:18-05:00 -- NCAAB FIRST SCORE (PC): 12 new final(s) tallied; season 1417 games through 2026-11-29
+- 2026-11-29: Queens University Royals @ Houston Cougars — first: Queens University Royals (2PT, 0:28 in); lead changes 1; final 60-95
+- 2026-11-29: Rice Owls @ Arkansas State Red Wolves — first: Rice Owls (2PT, 0:27 in); lead changes 15; final 115-118
+- 2026-11-29: Milwaukee Panthers @ Oregon State Beavers — first: Oregon State Beavers (2PT, 1:06 in); lead changes 20; final 76-85
+- 2026-11-29: Western Carolina Catamounts @ Charlotte 49ers — first: Western Carolina Catamounts (3PT, 0:29 in); lead changes 1; final 77-84
+- 2026-11-29: West Florida Argonauts @ Florida State Seminoles — first: Florida State Seminoles (3PT, 0:25 in); lead changes 0; final 72-93
+- 2026-11-29: Maryland Eastern Shore Hawks @ Longwood Lancers — first: Longwood Lancers (FT, 1:17 in); lead changes 0; final 68-86
+- 2026-11-29: Eastern Washington Eagles @ Wyoming Cowboys — first: Wyoming Cowboys (2PT, 1:15 in); lead changes 0; final 45-88
+- 2026-11-29: Tennessee State Tigers @ Oklahoma State Cowboys — first: Oklahoma State Cowboys (3PT, 0:28 in); lead changes 0; final 71-85
+- 2026-11-29: Malone Pioneers @ Kent State Golden Flashes — first: Kent State Golden Flashes (2PT, 0:40 in); lead changes 0; final 51-93
+- 2026-11-29: Iona Gaels @ Bryant Bulldogs — first: Iona Gaels (FT, 0:22 in); lead changes 5; final 72-83
+- 2026-11-29: Portland Pilots @ Stanford Cardinal — first: Stanford Cardinal (3PT, 0:58 in); lead changes 4; final 60-81
+- 2026-11-29: Hampton Pirates @ American University Eagles — first: Hampton Pirates (3PT, 1:49 in); lead changes 1; final 61-78
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
