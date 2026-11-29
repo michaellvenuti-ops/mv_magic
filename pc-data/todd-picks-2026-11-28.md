@@ -38,5 +38,3 @@ NEW TODD PLAY: Total 74.5 -114 :: raw: "@everyone ov74.5 -114 Okla st cfb" :: ms
 NEW TODD PLAY: 1st Half Total 43.5 :: raw: "@everyone ov43.5 team tot n dame 1h even cbb (edited) Saturday, November 28, 2026 at 8:20 PM" :: msg 1576407394974441503 :: posted 2026-11-29T01:20:11.195Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 20:36:00 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread -5.5 -122 :: raw: "@everyone Washington st cfb -5.5 -122" :: msg 1576411248785096857 :: posted 2026-11-29T01:35:30.015Z :: Novig: https://app.novig.us/AppEntry
-## 2026-11-28 20:49:26 ET — 1 NEW Todd play
-NEW TODD PLAY: 1st Half Total 66.5 -132 :: raw: "@everyone ov66.5 -132 1h Minn cbb..risk 1 for .76" :: msg 1576414669864697857 :: posted 2026-11-29T01:49:05.664Z :: Novig: https://app.novig.us/AppEntry
