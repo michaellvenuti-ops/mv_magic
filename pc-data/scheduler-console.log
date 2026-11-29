@@ -13516,3 +13516,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 00:29:24 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-11-29 00:29:25 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-29 00:29:25 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 00:59:25 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 01:00:42 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 189 events (11 with odds), db total 334615 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-29 01:00:57 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA PHO Suns UTA Jazz Today 5:15 PM / Today 5:15 PM / table / Pts+Rebs D. Brooks Under 19.5 / Pts+Rebs D. Brooks 20+ / table | FanDuel | Bet365
+[2026-11-29 01:01:13 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 01:01:13 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Drake North Texas Today 4:30 PM — Total — Over 136.5 DraftKings -166 ($122) / Under 137 Bet365 +150 ($78) — win+push at 137 — push +$73.49, mis
+[2026-11-29 01:01:13 ET] syncing to GitHub (wide-builds banked new builds)
