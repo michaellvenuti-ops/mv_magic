@@ -13655,3 +13655,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 07:54:15 ET] pace_board.py: OK in 0s — pace: already built for 2026-11-29; skipping.
 [2026-11-29 07:54:16 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-29 07:54:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 08:24:16 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 08:25:13 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 189 events (11 with odds), db total 335749 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-29 08:25:41 ET] dh_arbitrage.py: OK in 28s — ARBITRAGE: NBA PHO Suns UTA Jazz Today 5:15 PM / Today 5:15 PM / table / Points A. Bailey Under 14.5 / Alt Points A. Bailey 15+ / table | Bet365 | FanDuel
+[2026-11-29 08:26:02 ET] dh_kalshi_poly_arb.py: OK in 21s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 08:26:05 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA NO Pelicans POR Trail Blazers Today 6:15 PM — Total — Over 226.5 Fanatics-NJ -140 ($114) / Under 227 ProphetX +129 ($86) — win+push at 227 — push
+[2026-11-29 08:26:07 ET] syncing to GitHub (wide-builds banked new builds)
