@@ -23,3 +23,5 @@ NEW TODD PLAY: Total 136.5 -120 :: raw: "@everyone un136.5 Memphis -120 late gam
 NEW TODD PLAY: Total 150.5 -114 :: raw: "@everyone un150.5 -114 uic cbb" :: msg 1576691062892666941 :: posted 2026-11-29T20:07:22.897Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 16:15:53 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 40.5 -115 :: raw: "@everyone ov40.5 niners +104 ..risk .50 for .52 and also ov39.5 -115 ..risk .60 for .52" :: msg 1576708272038354955 :: posted 2026-11-29T21:15:45.877Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 16:59:50 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 152.5 -110 :: raw: "@everyone ov152.5 -110 utsa cbb" :: msg 1576719330010206269 :: posted 2026-11-29T21:59:42.303Z :: Novig: https://app.novig.us/AppEntry
