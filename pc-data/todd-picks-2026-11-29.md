@@ -9,3 +9,5 @@ NEW TODD PLAY: Moneyline -200 :: raw: "@everyone nyg ml -200 ..risk 1 for .50" :
 NEW TODD PLAY: 1st Half Total 31 -115 :: raw: "@everyone ov31 -115 1h Vikings ..risk .58 for .50" :: msg 1576669733678227517 :: posted 2026-11-29T18:42:37.616Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 13:44:50 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 30.5 -130 :: raw: "@everyone ov30.5 -130 1h Vikings ..risk .50 for .38" :: msg 1576670195714359330 :: posted 2026-11-29T18:44:27.774Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 13:56:26 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 144.5 -120 :: raw: "@everyone ov144.5 -120 Memphis (at the half" :: msg 1576673168167280651 :: posted 2026-11-29T18:56:16.462Z :: Novig: https://app.novig.us/AppEntry
