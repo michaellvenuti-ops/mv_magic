@@ -21,3 +21,5 @@ NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — Howard at Charleston (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Over 174.5 — NJIT at Sacred Heart (2ND BITE) | 1H total 95 cleared implied 1H line 75.75 by +19.2; pace proj 190.0 vs live total 174.5 -- take the Over again at the half | H1 95 | as of 14:45:02 ET
 ## 2026-11-29 14:45:44 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 147.5 -110 — West Georgia at SC Upstate (TRAILING FAVE) | pregame favorite West Georgia trails at half (SC Upstate leads); pace is slow (proj 134.0 vs live 147.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 14:45:02 ET
+## 2026-11-29 14:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 129.5 -120 — C Connecticut at Fairfield (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 14:47:02 ET
