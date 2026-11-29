@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>NFL Monte Carlo Simulator (Chet)</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:920px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;line-height:1.3} h2{font-size:20px;margin:28px 0 6px} h3{font-size:17px;margin:22px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+p{margin:10px 0}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;margin:12px 0;width:100%}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:right;vertical-align:top}
+th{background:#161b22;color:#9da7b3;text-align:right}
+td:first-child,th:first-child{text-align:left}
+input,select{font-size:14px;padding:6px 8px;background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:6px;width:90px}
+input[type=text]{width:140px}
+button{font-size:15px;padding:9px 18px;background:#238636;color:#fff;border:none;border-radius:6px;cursor:pointer;margin:6px 6px 6px 0}
+button:hover{background:#2ea043}
+label{display:inline-block;min-width:260px;margin:4px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
+.note{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{color:#f0883e}
+.good{color:#3fb950}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.back{font-size:13px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<p class="back"><a href="podcast-edges.html">&larr; Back to Podcast Edges</a> &nbsp;|&nbsp; <a href="circles-off-nfl-sim.html">The episode&rsquo;s edges report</a></p>
+<h1>NFL Monte Carlo Simulator (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated Nov 29, 2026 by Chet</p>
+<p class="sub">Rob Pizzola&rsquo;s Circles Off simulator (Nov 25, 2026), rebuilt in the browser from his Excel workbook and his Python kit. Same model, same inputs, same dice. Change the yellow inputs, press Run, and every probability updates. <b>It is not an edge.</b> The sim turns your assumptions into probabilities consistently. If the assumptions are season averages, the probabilities are worth about what season averages are worth.</p>
+
+<h2>The game</h2>
+<div class="grid">
+<div><label>Preset game
+<select id="preset" style="width:260px"></select></label></div>
+<div><label>Simulations <input id="sims" type="number" value="10000" min="1000" max="100000" step="1000"></label></div>
+<div><label>Home team <input id="home" type="text" value="Home"></label></div>
+<div><label>Away team <input id="away" type="text" value="Road"></label></div>
+<div><label>Home: points scored / game <input id="home_pf" type="number" step="0.1" value="25.0"></label></div>
+<div><label>Home: points allowed / game <input id="home_pa" type="number" step="0.1" value="22.0"></label></div>
+<div><label>Away: points scored / game <input id="away_pf" type="number" step="0.1" value="24.0"></label></div>
+<div><label>Away: points allowed / game <input id="away_pa" type="number" step="0.1" value="22.0"></label></div>
+<div><label>League average points / team / game <input id="lg_avg" type="number" step="0.1" value="23.0"></label></div>
+<div><label>Home field advantage (points) <input id="hfa" type="number" step="0.1" value="1.5"></label></div>
+<div><label>Drives per team (average) <input id="drives" type="number" step="0.1" value="11"></label></div>
+<div><label>Drives per team (game-to-game spread) <input id="drives_sd" type="number" step="0.1" value="1"></label></div>
+<div><label>Plays per drive (rushes + pass attempts) <input id="ppd" type="number" step="0.1" value="5.7"></label></div>
+<div><label>League: TDs per drive <input id="lg_td" type="number" step="0.001" value="0.230"></label></div>
+<div><label>League: FGs per drive <input id="lg_fg" type="number" step="0.001" value="0.161"></label></div>
+</div>
+
+<h2>Players</h2>
+<div class="grid">
+<div><label>Home RB name <input id="home_rb" type="text" value="Home RB"></label></div>
+<div><label>Away RB name <input id="away_rb" type="text" value="Road RB"></label></div>
+<div><label>Home RB: carries / game <input id="home_rb_car" type="number" step="0.1" value="18"></label></div>
+<div><label>Away RB: carries / game <input id="away_rb_car" type="number" step="0.1" value="16"></label></div>
+<div><label>Home RB: yards / carry <input id="home_rb_ypc" type="number" step="0.1" value="4.6"></label></div>
+<div><label>Away RB: yards / carry <input id="away_rb_ypc" type="number" step="0.1" value="4.3"></label></div>
+<div><label>Home team: rush attempts / game <input id="home_rush" type="number" step="0.1" value="28"></label></div>
+<div><label>Away team: rush attempts / game <input id="away_rush" type="number" step="0.1" value="26"></label></div>
+<div><label>Home team: pass attempts / game <input id="home_pass" type="number" step="0.1" value="33"></label></div>
+<div><label>Away team: pass attempts / game <input id="away_pass" type="number" step="0.1" value="35"></label></div>
+<div><label>Home QB name <input id="home_qb" type="text" value="Home QB"></label></div>
+<div><label>Away QB name <input id="away_qb" type="text" value="Road QB"></label></div>
+<div><label>Home QB: yards / attempt <input id="home_qb_ypa" type="number" step="0.1" value="7.5"></label></div>
+<div><label>Away QB: yards / attempt <input id="away_qb_ypa" type="number" step="0.1" value="7.0"></label></div>
+<div><label>Game script: extra run rate per point of lead <input id="script_k" type="number" step="0.001" value="0.004"></label></div>
+<div><label>Yards / carry variability (lognormal spread) <input id="rb_sd" type="number" step="0.05" value="0.40"></label></div>
+<div><label>Yards / attempt variability (lognormal spread) <input id="qb_sd" type="number" step="0.05" value="0.30"></label></div>
+</div>
+
+<p>
+<button onclick="runSim(false)">Run simulation</button>
+<button onclick="runSim(true)">Run with end-of-game behavior</button>
+</p>
+<p class="sub">End-of-game behavior (the fix from the episode): on each team&rsquo;s last two drives, a leading team&rsquo;s TD chance is halved (running clock); trailing by 1&ndash;3 doubles the FG chance; trailing by 4&ndash;8 raises the TD chance 30%.</p>
+
+<div id="out"></div>
+
+<div class="note">
+<h3>Does it look like football? (the shape check)</h3>
+<p>Rob checked the sim against 5,199 real NFL regular-season games (2006&ndash;2025, nflverse). Real football, margin vs the pregame spread: standard deviation <b>13.2</b>, <b>45.5%</b> within 7 points of the spread, <b>14.5%</b> decided by exactly 3, <b>8.9%</b> by exactly 7, overtime rate <b>5.8%</b>. The base sim is too wide and misses the 3-point games (about 39% within 7, about 8% exactly 3). The end-of-game fix narrows it to about the right width (about 47% within 7) but overshoots ties (about 8% vs 5.8% real) and still misses the 3s (about 9%). The fix gets something wrong too &mdash; that is the honest result, not a failure to report.</p>
+<p>Why it misses the 3s: the sim has no clock, no field position, and no kneel-downs. Real games cluster on 3 and 7 because of how football actually ends. A sim that cannot produce enough 3-point finals will misprice every spread near a key number. Treat prices near &minus;3 / +3 with extra suspicion.</p>
+</div>
+
+<div class="note">
+<h3>How to read the gap</h3>
+<p>Paste a market price next to the sim&rsquo;s fair price in the tables below and the gap shows. A gap is a gap, not an edge. The sim only knows what you told it. If you fed it season averages, it gives you season-average probabilities. An edge needs something the market doesn&rsquo;t know &mdash; the sim is the calculator, not the something.</p>
+</div>
+
+<p class="foot">Source: Rob Pizzola, Circles Off, &ldquo;How To Actually Build An NFL Game Simulator In Excel (And Claude)&rdquo; (Nov 25, 2026), presented by ProphetX. Excel workbook NFL_MonteCarlo_Sim.xlsx and Python kit NFL_MonteCarlo_Kit (PROMPTS.md, nfl_sim.py) are the episode&rsquo;s free downloads; this page re-implements the same model in JavaScript. Team scoring averages for the presets are 2026 regular-season points scored/allowed per game through Week 12 (nflverse games.csv). Player numbers in the presets are the episode&rsquo;s hypothetical defaults &mdash; type in real players&rsquo; numbers to price real props. Nothing here is a live pick.</p>
+</main>
+<script>
+// ---- Port of nfl_sim.py (Rob Pizzola's Circles Off kit) ----
+function randn(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
+function clamp(x,lo,hi){return Math.max(lo,Math.min(hi,x));}
+function american(pr){if(pr<=0)return 0;if(pr>=1)return 0;return pr>=0.5?-100*pr/(1-pr):100*(1-pr)/pr;}
+function fmtOdds(pr){const o=american(pr);return (o>0?'+':'')+Math.round(o);}
+function pct(x){return (100*x).toFixed(1)+'%';}
+function num(id){return parseFloat(document.getElementById(id).value);}
+function str(id){return document.getElementById(id).value;}
+
+const PRESETS=[
+ {name:'Hypothetical: Home vs Road (the episode’s made-up game)',home:'Home',away:'Road',hpf:25.0,hpa:22.0,apf:24.0,apa:22.0},
+ {name:'Sun Nov 29 — New Orleans at Cincinnati (CIN −9.5, total 48.5)',home:'Cincinnati',away:'New Orleans',hpf:29.8,hpa:21.5,apf:21.5,apa:25.7},
+ {name:'Sun Nov 29 — Baltimore at Houston (HOU −6.5, total 47.5)',home:'Houston',away:'Baltimore',hpf:25.9,hpa:22.2,apf:22.0,apa:26.7},
+ {name:'Sun Nov 29 — NY Giants at Indianapolis (IND −4.5, total 41.5)',home:'Indianapolis',away:'NY Giants',hpf:19.2,hpa:27.0,apf:22.6,apa:21.4},
+ {name:'Sun Nov 29 — Tennessee at Jacksonville (JAX −13.5, total 48.5)',home:'Jacksonville',away:'Tennessee',hpf:28.7,hpa:16.7,apf:19.7,apa:29.0},
+ {name:'Sun Nov 29 — NY Jets at Miami (MIA −5.5, total 39.5)',home:'Miami',away:'NY Jets',hpf:15.7,hpa:25.0,apf:20.1,apa:25.3},
+ {name:'Sun Nov 29 — Atlanta at Minnesota (MIN −6.5, total 41.5)',home:'Minnesota',away:'Atlanta',hpf:18.6,hpa:16.1,apf:20.1,apa:25.8},
+ {name:'Sun Nov 29 — New England at LA Chargers (LAC −3, total 35.5)',home:'LA Chargers',away:'New England',hpf:16.8,hpa:26.6,apf:22.1,apa:24.2},
+ {name:'Sun Nov 29 — Washington at Arizona (ARI −6.5, total 41.5)',home:'Arizona',away:'Washington',hpf:17.4,hpa:29.4,apf:21.8,apa:24.3},
+ {name:'Sun Nov 29 — Seattle at San Francisco (SF −1.5, total 41.5)',home:'San Francisco',away:'Seattle',hpf:31.6,hpa:20.6,apf:22.3,apa:17.5},
+ {name:'Sun Nov 29 — Las Vegas at Cleveland (CLE −6, total 38.5)',home:'Cleveland',away:'Las Vegas',hpf:18.8,hpa:22.0,apf:25.0,apa:29.7},
+ {name:'Mon Nov 30 — Carolina at Tampa Bay (TB −3, total 43.5)',home:'Tampa Bay',away:'Carolina',hpf:22.3,hpa:20.9,apf:25.4,apa:26.9},
+ {name:'Thu Dec 3 — Kansas City at LA Rams (LAR −1.5, total 44.5)',home:'LA Rams',away:'Kansas City',hpf:24.9,hpa:18.2,apf:25.5,apa:16.0},
+];
+const sel=document.getElementById('preset');
+PRESETS.forEach((p,i)=>{const o=document.createElement('option');o.value=i;o.textContent=p.name;sel.appendChild(o);});
+sel.addEventListener('change',()=>{const p=PRESETS[+sel.value];
+ document.getElementById('home').value=p.home;document.getElementById('away').value=p.away;
+ document.getElementById('home_pf').value=p.hpf;document.getElementById('home_pa').value=p.hpa;
+ document.getElementById('away_pf').value=p.apf;document.getElementById('away_pa').value=p.apa;});
+
+function derive(p){
+ const d={};
+ d.home_exp=p.home_pf+p.away_pa-p.lg_avg+p.hfa/2;
+ d.away_exp=p.away_pf+p.home_pa-p.lg_avg-p.hfa/2;
+ const lg_ppd=7*p.lg_td+3*p.lg_fg;
+ for(const s of ['home','away']){
+   const ppd=d[s+'_exp']/p.drives;
+   d[s+'_td']=Math.min(0.6,p.lg_td*ppd/lg_ppd);
+   d[s+'_fg']=Math.min(0.3,p.lg_fg*ppd/lg_ppd);
+ }
+ d.home_run_rate=p.home_rush/(p.home_rush+p.home_pass);
+ d.away_run_rate=p.away_rush/(p.away_rush+p.away_pass);
+ d.home_rb_share=p.home_rb_car/p.home_rush;
+ d.away_rb_share=p.away_rb_car/p.away_rush;
+ return d;
+}
+function logn(mean,s){return Math.exp(Math.log(mean)-s*s/2+randn()*s);}
+
+function runSim(endgame){
+ const p={home:str('home'),away:str('away'),home_pf:num('home_pf'),home_pa:num('home_pa'),away_pf:num('away_pf'),away_pa:num('away_pa'),lg_avg:num('lg_avg'),hfa:num('hfa'),drives:num('drives'),drives_sd:num('drives_sd'),plays_per_drive:num('ppd'),lg_td:num('lg_td'),lg_fg:num('lg_fg'),
+ home_rb:str('home_rb'),home_rb_car:num('home_rb_car'),home_rb_ypc:num('home_rb_ypc'),home_rush:num('home_rush'),home_pass:num('home_pass'),home_qb:str('home_qb'),home_qb_ypa:num('home_qb_ypa'),
+ away_rb:str('away_rb'),away_rb_car:num('away_rb_car'),away_rb_ypc:num('away_rb_ypc'),away_rush:num('away_rush'),away_pass:num('away_pass'),away_qb:str('away_qb'),away_qb_ypa:num('away_qb_ypa'),
+ script_k:num('script_k'),rb_sd:num('rb_sd'),qb_sd:num('qb_sd')};
+ const n=Math.round(num('sims'));
+ const d=derive(p);
+ const hp=new Float64Array(n),ap=new Float64Array(n),margin=new Float64Array(n),total=new Float64Array(n);
+ const hrb=new Float64Array(n),arb=new Float64Array(n),hqb=new Float64Array(n),aqb=new Float64Array(n);
+ for(let i=0;i<n;i++){
+   const hd=clamp(Math.round(p.drives+randn()*p.drives_sd),7,15);
+   const ad=clamp(hd+Math.floor(Math.random()*3)-1,7,15);
+   let h=0,a=0;
+   if(!endgame){
+     for(let k=0;k<hd;k++){const u=Math.random();h+=u<d.home_td?7:(u<d.home_td+d.home_fg?3:0);}
+     for(let k=0;k<ad;k++){const u=Math.random();a+=u<d.away_td?7:(u<d.away_td+d.away_fg?3:0);}
+   }else{
+     const maxd=Math.max(hd,ad);
+     for(let k=0;k<maxd;k++){
+       for(const side of [0,1]){
+         const nd=side?ad:hd, pts=side?a:h, opp=side?h:a;
+         if(k>=nd)continue;
+         const late=k>=nd-2, lead=pts-opp;
+         let td=side?d.away_td:d.home_td, fg=side?d.away_fg:d.home_fg;
+         if(late&&lead>0)td*=0.5;
+         if(late&&lead<0&&lead>=-3)fg=Math.min(fg*2,0.6);
+         if(late&&lead<-3&&lead>=-8)td=Math.min(td*1.3,0.6);
+         const u=Math.random(), s=u<td?7:(u<td+fg?3:0);
+         if(side)a+=s;else h+=s;
+       }
+     }
+   }
+   hp[i]=h;ap[i]=a;margin[i]=h-a;total[i]=h+a;
+   const hplays=Math.round(hd*p.plays_per_drive*(1+randn()*0.08));
+   const aplays=Math.round(ad*p.plays_per_drive*(1+randn()*0.08));
+   const hrr=clamp(d.home_run_rate+p.script_k*margin[i],0.25,0.75);
+   const arr=clamp(d.away_run_rate-p.script_k*margin[i],0.25,0.75);
+   const hcar=Math.max(0,Math.round(hplays*hrr*d.home_rb_share));
+   const acar=Math.max(0,Math.round(aplays*arr*d.away_rb_share));
+   const hatt=Math.max(0,Math.round(hplays*(1-hrr)));
+   const aatt=Math.max(0,Math.round(aplays*(1-arr)));
+   hrb[i]=Math.round(hcar*logn(p.home_rb_ypc,p.rb_sd));
+   arb[i]=Math.round(acar*logn(p.away_rb_ypc,p.rb_sd));
+   hqb[i]=Math.round(hatt*logn(p.home_qb_ypa,p.qb_sd));
+   aqb[i]=Math.round(aatt*logn(p.away_qb_ypa,p.qb_sd));
+ }
+ const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+ const sd=a=>{const m=mean(a);return Math.sqrt(a.reduce((s,x)=>s+(x-m)*(x-m),0)/a.length);};
+ const frac=(a,fn)=>a.reduce((s,x)=>s+(fn(x)?1:0),0)/a.length;
+ const med=a=>{const s=[...a].sort((x,y)=>x-y);return s[Math.floor(s.length/2)];};
+ const spread=d.home_exp-d.away_exp, tot=d.home_exp+d.away_exp;
+ const hw=frac(margin,x=>x>0)+0.5*frac(margin,x=>x===0);
+ let h='<h2>Results &mdash; '+p.away+' at '+p.home+' ('+n.toLocaleString()+' simulated games'+(endgame?', with end-of-game behavior':'')+')</h2>';
+ h+='<p>Expected points: <b>'+p.home+' '+d.home_exp.toFixed(1)+'</b>, <b>'+p.away+' '+d.away_exp.toFixed(1)+'</b> &rarr; sim spread <b>'+p.home+' by '+spread.toFixed(1)+'</b>, total <b>'+tot.toFixed(1)+'</b><br>';
+ h+='Per drive: '+p.home+' TD '+pct(d.home_td)+' FG '+pct(d.home_fg)+' &nbsp;|&nbsp; '+p.away+' TD '+pct(d.away_td)+' FG '+pct(d.away_fg)+'<br>';
+ h+='Average margin '+ (mean(margin)>=0?'+':'')+mean(margin).toFixed(2)+', average total '+mean(total).toFixed(2)+', std dev of margin '+sd(margin).toFixed(1)+' (real NFL vs the pregame spread: 13.2)<br>';
+ h+='Within a TD of expected: <b>'+pct(frac(margin,x=>Math.abs(x-spread)<=7))+'</b> (real 45.5%) &nbsp;|&nbsp; exactly 3: <b>'+pct(frac(margin,x=>Math.abs(x)===3))+'</b> (real 14.5%) &nbsp;|&nbsp; exactly 7: <b>'+pct(frac(margin,x=>Math.abs(x)===7))+'</b> (real 8.9%) &nbsp;|&nbsp; tied after regulation: <b>'+pct(frac(margin,x=>x===0))+'</b> (real OT 5.8%)</p>';
+ h+='<h3>Moneyline</h3><p><b>'+p.home+' '+pct(hw)+' ('+fmtOdds(hw)+')</b> &nbsp;&nbsp; '+p.away+' '+pct(1-hw)+' ('+fmtOdds(1-hw)+')</p>';
+ h+='<h3>Alternate spreads ('+p.home+')</h3><table><tr><th>Line</th><th>Cover</th><th>Push</th><th>Fair (no push)</th><th>Fair odds</th><th>Market price</th><th>Gap</th></tr>';
+ for(const line of [-14,-10.5,-7.5,-7,-6.5,-3.5,-3,-2.5,-1.5,0,1.5,2.5,3,3.5,6.5,7,7.5,10.5,14]){
+   const cover=frac(margin,x=>x>-line), push=Number.isInteger(line)?frac(margin,x=>x===-line):0, fair=cover/(1-push);
+   h+='<tr><td>'+(line>0?'+':'')+line+'</td><td>'+pct(cover)+'</td><td>'+pct(push)+'</td><td>'+pct(fair)+'</td><td>'+fmtOdds(fair)+'</td><td><input data-fair="'+fair+'" class="mkt" style="width:80px" placeholder="e.g. -110"></td><td class="gap"></td></tr>';
+ }
+ h+='</table><h3>Alternate totals</h3><table><tr><th>Line</th><th>Over</th><th>Push</th><th>Fair (no push)</th><th>Fair odds</th><th>Market price</th><th>Gap</th></tr>';
+ for(const line of [36,38.5,41.5,44.5,47.5,50.5,51,52.5,54.5,57.5,60,62]){
+   const over=frac(total,x=>x>line), push=Number.isInteger(line)?frac(total,x=>x===line):0, fair=over/(1-push);
+   h+='<tr><td>'+line+'</td><td>'+pct(over)+'</td><td>'+pct(push)+'</td><td>'+pct(fair)+'</td><td>'+fmtOdds(fair)+'</td><td><input data-fair="'+fair+'" class="mkt" style="width:80px" placeholder="e.g. -110"></td><td class="gap"></td></tr>';
+ }
+ h+='</table><h3>Players (chance of finishing at or above)</h3><table><tr><th>Player</th><th>Average</th><th>Median</th><th>Thresholds</th></tr>';
+ const players=[[p.home_rb,hrb,[40,50,60,80,100,125]],[p.away_rb,arb,[40,50,60,80,100,125]],[p.home_qb,hqb,[200,225,250,275,300,350]],[p.away_qb,aqb,[200,225,250,275,300,350]]];
+ for(const [nm,arr,ths] of players){
+   h+='<tr><td>'+nm+'</td><td>'+mean(arr).toFixed(1)+'</td><td>'+med(arr)+'</td><td>'+ths.map(t=>t+'+: '+pct(frac(arr,x=>x>=t))).join(' &nbsp; ')+'</td></tr>';
+ }
+ h+='</table><h3>Things that happen together (sim joint vs product of the legs)</h3><table><tr><th>Combination</th><th>Legs</th><th>If independent</th><th>Sim says</th></tr>';
+ const combos=[
+  [p.home+' wins AND '+p.home_rb+' 80+',x=>x>0,hrb,x=>x>=80],
+  [p.home+' wins AND '+p.away_qb+' 300+',x=>x>0,aqb,x=>x>=300],
+  ['Over '+tot.toFixed(1)+' AND '+p.home+' covers '+(-spread).toFixed(1),x=>x>tot,margin,x=>x>spread],
+ ];
+ for(const [label,fa,arr,fb] of combos){
+   const a=frac(margin,fa), b=frac(arr,fb);
+   const joint=margin.reduce((s,x,i)=>s+((fa(x)&&fb(arr[i]))?1:0),0)/n;
+   h+='<tr><td>'+label+'</td><td>'+pct(a)+' &times; '+pct(b)+'</td><td>'+pct(a*b)+'</td><td><b>'+pct(joint)+'</b></td></tr>';
+ }
+ h+='</table>';
+ document.getElementById('out').innerHTML=h;
+ document.querySelectorAll('input.mkt').forEach(inp=>{
+   inp.addEventListener('input',()=>{
+     const v=parseFloat(inp.value.replace('+',''));
+     const gap=inp.closest('tr').querySelector('.gap');
+     if(isNaN(v)){gap.textContent='';return;}
+     const imp=v<0?(-v)/(-v+100):100/(v+100);
+     const fair=parseFloat(inp.dataset.fair);
+     const edge=(fair-imp)*100;
+     gap.textContent=(edge>=0?'+':'')+edge.toFixed(1)+' pts';
+     gap.className='gap '+(edge>=0?'good':'warn');
+   });
+ });
+ document.getElementById('out').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body></html>
