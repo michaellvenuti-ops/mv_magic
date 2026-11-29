@@ -712,7 +712,8 @@
    "pregame_total": 140.5,
    "alerted_at": "2026-11-29T15:50:02",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 140.5 -120 \u2014 MD Eastern at Longwood (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 140.5 (gap -10.5, bar 5) | H1 65 | as of 15:50:02 ET"
+   "alert_detail": "PLAY: Under 140.5 -120 \u2014 MD Eastern at Longwood (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 140.5 (gap -10.5, bar 5) | H1 65 | as of 15:50:02 ET",
+   "final": true
   },
   "401920722": {
    "matchup": "E Washington at Wyoming",
@@ -805,12 +806,15 @@
   "401925831": {
    "matchup": "N Dakota St at Boise St",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 14.5,
    "fav_team": "Boise St",
    "dog_team": "N Dakota St",
-   "pregame_total": 153.5
+   "pregame_total": 153.5,
+   "alerted_at": "2026-11-29T17:02:03",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 165.5 \u2014 N Dakota St at Boise St (2ND BITE) | 1H total 83 cleared implied 1H line 76.75 by +6.2; pace proj 166.0 vs live total 165.5 -- take the Over again at the half | H1 83 | as of 17:02:02 ET"
   },
   "401925665": {
    "matchup": "UA Monticello at Alabama St",
