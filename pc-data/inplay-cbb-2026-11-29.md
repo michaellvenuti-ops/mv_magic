@@ -55,3 +55,5 @@ NEW IN-PLAY CBB: PLAY: Over 150.5 -120 — UTSA at SIUE (2ND BITE) | 1H total 77
 NEW IN-PLAY CBB: PLAY: Under 127.5 -110 — Grambling at Southern Miss (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 127.5 (gap -23.5, bar 5) | H1 52 | as of 16:49:11 ET
 ## 2026-11-29 16:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 120.5 -115 — Hampton at American (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 120.5 (gap -16.5, bar 5) | H1 52 | as of 16:50:03 ET
+## 2026-11-29 16:53:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 163.5 -120 — Queens at Houston (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 163.5 (gap -5.5, bar 5) | H1 79 | as of 16:53:01 ET
