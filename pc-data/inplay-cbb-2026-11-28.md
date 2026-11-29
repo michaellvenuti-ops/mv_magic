@@ -93,3 +93,5 @@ NEW IN-PLAY CBB: PLAY: Under 134.5 -105 — Rider at Army (PACE) | pace proj 126
 NEW IN-PLAY CBB: PLAY: Under 151.5 -115 — Bethune at San Francisco (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 151.5 (gap -11.5, bar 5) | H1 70 | as of 19:54:02 ET
 ## 2026-11-28 20:26:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — SC State at Duquesne (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 133.5 (gap -15.5, bar 5) | H1 59 | as of 20:26:02 ET
+## 2026-11-28 20:46:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Stonehill at Notre Dame (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 145.5 (gap -13.5, bar 5) | H1 66 | as of 20:46:04 ET
