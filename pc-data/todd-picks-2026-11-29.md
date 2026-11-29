@@ -33,3 +33,5 @@ NEW TODD PLAY: Total 159.5 -130 :: raw: "@everyone un159.5 -130 etsu cbb ..risk 
 NEW TODD PLAY: Moneyline -148 :: raw: "@everyone Seahawks -148 3q ml ..risk 1 for .68" :: msg 1576734724964089888 :: posted 2026-11-29T23:00:52.746Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 18:04:08 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 87.5 -110 :: raw: "@everyone ov87.5 -110 Texas state team tot" :: msg 1576735478328197132 :: posted 2026-11-29T23:03:52.362Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 18:25:10 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 52.5 -120 :: raw: "@everyone un52.5 -120 pats game" :: msg 1576740748089626815 :: posted 2026-11-29T23:24:48.771Z :: Novig: https://app.novig.us/AppEntry
