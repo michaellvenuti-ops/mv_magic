@@ -43,3 +43,5 @@ NEW IN-PLAY CBB: PLAY: Under 150.5 -120 — Milwaukee at Oregon St (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Over 151.5 — W Carolina at Charlotte (2ND BITE) | 1H total 78 cleared implied 1H line 72.25 by +5.8; pace proj 156.0 vs live total 151.5 -- take the Over again at the half | H1 78 | as of 15:45:02 ET
 ## 2026-11-29 15:49:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 154.5 -115 — Tennessee St at Oklahoma St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 154.5 (gap -22.5, bar 5) | H1 66 | as of 15:49:01 ET
+## 2026-11-29 15:50:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — MD Eastern at Longwood (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 140.5 (gap -10.5, bar 5) | H1 65 | as of 15:50:02 ET
