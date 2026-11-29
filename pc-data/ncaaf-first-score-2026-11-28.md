@@ -42,3 +42,5 @@
 - 2026-11-28: Massachusetts Minutemen @ Bowling Green Falcons — first: Bowling Green Falcons (TD, 6:07 in); lead changes 3; final 16-13
 - 2026-11-28: Jacksonville State Gamecocks @ Delaware Blue Hens — first: Jacksonville State Gamecocks (TD, 3:36 in); lead changes 0; final 28-14
 - 2026-11-28: UAB Blazers @ North Texas Mean Green — first: North Texas Mean Green (FG, 14:43 in); lead changes 0; final 8-23
+## 2026-11-28T20:54:12-05:00 -- NCAAF FIRST SCORE (PC): 1 new final(s) tallied; season 875 games through 2026-11-28
+- 2026-11-28: Oklahoma Sooners @ Missouri Tigers — first: Missouri Tigers (FG, 5:14 in); lead changes 1; final 34-31
