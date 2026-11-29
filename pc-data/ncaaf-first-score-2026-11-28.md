@@ -44,3 +44,6 @@
 - 2026-11-28: UAB Blazers @ North Texas Mean Green — first: North Texas Mean Green (FG, 14:43 in); lead changes 0; final 8-23
 ## 2026-11-28T20:54:12-05:00 -- NCAAF FIRST SCORE (PC): 1 new final(s) tallied; season 875 games through 2026-11-28
 - 2026-11-28: Oklahoma Sooners @ Missouri Tigers — first: Missouri Tigers (FG, 5:14 in); lead changes 1; final 34-31
+## 2026-11-28T22:06:25-05:00 -- NCAAF FIRST SCORE (PC): 2 new final(s) tallied; season 877 games through 2026-11-28
+- 2026-11-28: San Diego State Aztecs @ Washington State Cougars — first: San Diego State Aztecs (TD, 4:22 in); lead changes 1; final 14-20
+- 2026-11-28: Boise State Broncos @ Colorado State Rams — first: Colorado State Rams (TD, 4:15 in); lead changes 1; final 49-28
