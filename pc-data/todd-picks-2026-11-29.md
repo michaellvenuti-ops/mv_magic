@@ -5,3 +5,5 @@ NEW TODD PLAY: 1st Half Total 68.5 -110 :: raw: "@everyone ov68.5 -110 1h Maine"
 NEW TODD PLAY: Total 4 -108 :: raw: "@everyone ov4 recp iosivas bengals -108" :: msg 1576664208714502357 :: posted 2026-11-29T18:20:40.362Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 13:40:04 ET — 1 NEW Todd play
 NEW TODD PLAY: Moneyline -200 :: raw: "@everyone nyg ml -200 ..risk 1 for .50" :: msg 1576668964283621427 :: posted 2026-11-29T18:39:34.178Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 13:42:43 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 31 -115 :: raw: "@everyone ov31 -115 1h Vikings ..risk .58 for .50" :: msg 1576669733678227517 :: posted 2026-11-29T18:42:37.616Z :: Novig: https://app.novig.us/AppEntry
