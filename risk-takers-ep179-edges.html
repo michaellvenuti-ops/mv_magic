@@ -1,0 +1,176 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Risk Takers Ep 179 &mdash; Edges Report (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:860px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;line-height:1.3} h2{font-size:20px;margin:28px 0 6px} h3{font-size:17px;margin:22px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+p{margin:10px 0}
+ul{margin:8px 0;padding-left:24px}
+li{margin:4px 0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+a{color:#58a6ff}
+code{background:#161b22;padding:1px 5px;border-radius:4px;font-size:13px}
+hr{border:none;border-top:1px solid #30363d;margin:24px 0}
+blockquote{border-left:3px solid #30363d;margin:12px 0;padding:2px 14px;color:#c9d1d9}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.back{font-size:13px}
+</style></head><body><main>
+<p class="back"><a href="podcast-edges.html">&larr; Back to Podcast Edges</a></p>
+<h1>Risk Takers Ep 179 &mdash; Edges Report (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated Nov 29, 2026 by Chet</p>
+<p><strong>Episode:</strong> The Risk Takers Podcast, Ep 179, "Midterm Election Recap w/ Top Politics Trader Lostzemblan"
+<strong>Host:</strong> GoldenPants13 / John Shilling (GP) + SportsProjections (SP)
+<strong>Guest:</strong> Liam, aka Lostzemblan — politics trader, full-time since 2021
+<strong>Published:</strong> Nov 11, 2026 | <strong>Duration:</strong> 59:14 | <strong>Audio:</strong> Buzzsprout | <strong>Transcript:</strong> <code>goldenpants-ep179-transcript.md</code> (11,985 words)
+<strong>Transcription:</strong> faster-whisper base model, local, Nov 12, 2026. 60/60 chunks, full coverage.</p>
+<p><strong>Headline:</strong> this episode contains <strong>no live picks and no actionable prices</strong>. Every edge here is structural — how a top election trader thinks about models, polls, sizing, and live trading, and why elections pay 30% edges while sports pays 4%. The value is in the process, not in a bet to place today.</p>
+<p><strong>Transcription caveats:</strong> Whisper renders names phonetically. "Navikov" = Nabokov, "taleriko/taloriko" = Talarico, "tesis" = Texas, "Hague Seth" = Hegseth, "Trifaluer" = Trafalgar, "NYG Sienna" = NYT Siena, "calcium" = Kalshi, "magma/maggot" = MAGA, "dispenser Pratt" = Spencer Pratt, "SPF/SP" = SportsProjections. Uncertain renderings are marked [?] below and are NOT silently corrected. Quotes are close paraphrases where Whisper's wording is garbled; timestamps let you check the audio.</p>
+<hr />
+<h2>The story in 60 seconds</h2>
+<ul>
+<li><strong>Liam (Lostzemblan):</strong> started election betting in 2016 in high school (mom signed him up — under 18), won his two big 2016 bets, tinkered through college, went full-time in 2021. Works with a team. Bets "all sorts of things" but focuses on elections; currently tinkering with a UFC model.</li>
+<li><strong>His 2026 midterms:</strong> biggest week of the two-year cycle. All in on Democrats. Called the national environment D+14 (it was D+14) and Talarico (Texas) worth over 95. Went to Texas himself and knocked on doors.</li>
+<li><strong>His split:</strong> ~85% of his bets have been on Democrats since going full-time (2020, 2022, 2025 all-in on Democrats; 2024 the exception — agnostic on the environment, bet Harris to win + Trump to win the popular vote, which added to under 100¢).</li>
+<li><strong>SP's confession:</strong> SP did no real research for the show — half his election-night trading was tailing sentiment from people he respected on Twitter. His "square" momentum strategy worked, and he knows it might have been luck.</li>
+</ul>
+<hr />
+<h2>Edges mined (timestamped)</h2>
+<h3>E1 — A model translates intuition into usable form; it does not generate alpha from thin air [06:05–08:20]</h3>
+<p><strong>Who:</strong> Liam, answering GP's question about vibes vs modeling.
+<strong>What:</strong> "It should be purely subjective. It should be purely intuition based on the purpose of a model. In my opinion, it's to transform your intuition from like its native form into a usable form, right? Because we've got necessarily we have intuitions about all sorts of things. We don't necessarily have intuitions about like what the exact fair value is for candidate x versus candidate y, or what the, you know, the exact correlation is between these two candidates, between this candidate and the national environment. So, my opinion, the entire purpose of a model, at least in elections, is to translate your intuition into a usable form. It's not to kind of generate alpha out of thin air."
+- Candidate quality ratings are <strong>purely subjective</strong> — "just subjectively trying to assess" how good each candidate is, like player ratings in sports. Pollster grades should be subjective too: "you can have an intuition about polls, too. You can kind of look and say, oh, I think that firm's good. I think that firm's bad."
+- <strong>Status:</strong> NEW as a stated rule. Directly relevant to his own models (Elo, BPM, Monte Carlo props, Total Projectors) — all of which are built from hard data and have no explicit "subjective intuition" input. The episode argues the subjective layer is the point, not a flaw.
+- <strong>Implementability:</strong> a rule, not a build — when a model output disagrees with a strong subjective read, the model should be able to take the subjective number as an input, not just be overridden silently.</p>
+<h3>E2 — Elections have near-zero irreducible randomness, which is why 30% edges exist [16:45–18:00, 18:20–20:00]</h3>
+<p><strong>Who:</strong> Liam + SP.
+<strong>What:</strong> "I think it's nearly zero. And I've seen some people try to make arguments, like, oh, maybe there'll be, like, randomly rain in some county. But, I don't know, rain usually doesn't affect turnout. Like, it's just very hard to point to any sources of terror [irreducible] randomness." SP: "in sports, we say... the ball bouncing... is not as big of a factor in elections... there's way less irreducible uncertainty."
+- The consequence: "it's also why you can have such big edges, by the way, because, like, there's just a huge amount of information that you can theoretically find. It's just very hard to, but then, in theory, if you find enough information, you just know what's going to happen pretty much 100%, which my impression is makes it very difficult in sports."
+- "We show 30% edges all the time. And my impression for listening to [sports bettors] is that, like, they say, oh, if you show 30% edges, you're a moron, but like, I bet [them] fairly, I'm like, 30% edges. I'm not bankrupt. I'm like the opposite."
+- The variance is in YOUR process, not the event: "the variance is, like, your internal variance, right, of the process, like, oh, I kind of, maybe I went knocked on the wrong doors."
+- <strong>Status:</strong> NEW as a framing. This is the theoretical justification for the prediction-middles goal and for taking one-off/event markets seriously — the edge is findable information, not luck.
+- <strong>Implementability:</strong> a rule for sizing and for which markets to bother with — in a low-randomness market, research effort converts to edge far more directly than in sports.</p>
+<h3>E3 — Comparison elections: price a race by its closest past analogues [11:00–12:30]</h3>
+<p><strong>Who:</strong> Liam, on small samples.
+<strong>What:</strong> "Candidates are in some kind of extremely multi-dimensional space, and we don't have very many of them. You can use your intuition to try to think about... which prior candidates are closest to the candidate that you're wondering about. And then you can try to estimate how well they did. So this way I spend a lot of time on, is like, saying, especially in primaries, I'll be like, OK, I think, you know, the most similar situations to this race are race X, race Y and race Z. Now, we need to figure out, like, how well the comparison candidate did, by demographic, after controlling for [boundaries], and after controlling for as many factors as we can. And then, basically, trying to model out, OK, if that election was held here... what would the result be?"
+- GP's parallel, unprompted: "It's so funny, because I do that for golf courses. Like, there's a new golf course this week. So I'll be like, oh, what do I think this golf course is like? Like, which golf courses? ... what, which few courses do I want to add to the model to mix it up?"
+- <strong>Status:</strong> NEW as a method. This is the small-sample answer: when you have no direct data, you borrow from the nearest neighbours and adjust. Directly applicable to any new market (a new golf course, a new candidate, a new team).
+- <strong>Implementability:</strong> a process, not a build — for any new/rare event, list the 3 closest analogues, get their outcomes by segment, adjust for the differences, and price from that.</p>
+<h3>E4 — Public models (Nate Silver / 538) optimize for defensibility, not accuracy — ignore them as a starting point [30:40–34:50]</h3>
+<p><strong>Who:</strong> Liam.
+<strong>What:</strong> "I have a fairly low opinion of 538. I think it's very impressive that they put a price on everything and have this extremely rigorous model. But it doesn't do a very good job of creating, like, an edge for someone to [bet] on. ... I think the number one issue is he feels it's more important to be objective and defensible than to be maximally accurate. So, like, candidate quality, he doesn't just go down saying, I think this candidate's great. I think this candidate's terrible. He doesn't include subjective candidate quality at all. He doesn't include subjective pollster quality at all. And so, he gives high ratings to really lousy pollsters. He doesn't include early voting at all."
+- "If you want to have an election model, you should just take a completely different approach and completely ignore what he's doing."
+- The charitable read: "he's doing something very different from trying to beat the market. He's trying to provide a public service of something like, what does the, like, objectively defensible way to model this election, say, about the election, which is probably, like, an interesting and worthwhile thing to produce. It's just not very relevant to betting."
+- Why the market was closer to Silver in 2026 than 2024: Silver was too bearish on Democrats; Republican money pushed the market back toward Silver. In 2024 Silver's model was "a lot more bullish on Democrats than the markets" because it "was really bad, and didn't understand" that Trump was the sharp side.
+- <strong>Status:</strong> NEW as a stated rule. Relevant because his own stack leans on public models and consensus prices (DK-via-ESPN fair, Pinnacle/Circa as gold standard). The episode says: a public model that refuses subjective inputs is not a starting point for beating a market — it's a different product.
+- <strong>Implementability:</strong> a rule — when a public model and a subjective read disagree, the subjective read is not automatically the error.</p>
+<h3>E5 — The partisan-flow bias: MAGA money pushes prices Republican; the urban-elite candidate is overpriced internationally [20:20–24:30]</h3>
+<p><strong>Who:</strong> Liam, answering whether his Democrat lean is a repeatable edge.
+<strong>What:</strong> "I would say maybe 85% of my bets have been on Democrats. ... Do I think it's a repeatable edge? I'm not sure. I think that there can be more MAGA money in prediction markets, that tends to [skew] prices towards Republicans on average. And I think 2016 kind of demoralized a lot of Democrats. Like, I think it's much harder to find opinionated Democrats who are like, delusionally confident that their candidates will win, than it is to find a opinionated Republican to do that."
+- "Most sharps are Democrats. I'd say I'm probably one of the very few Republicans in prediction markets. Like, actual Republicans... I think I'm one of the very few people who are actually America first. And so, I definitely think there's some bias among sharps, but it also is profitable for them because the markets do almost always overestimate Democrats."
+- Internationally the pattern is clearer: "there's a very clear pattern [in] international elections where the candidate of the urban elite is almost always like [honestly] overpriced. And I think it makes a lot of sense, like those are the people who are on Polymarket... all across the world, you see a very clear bias where the candidate of the urban elite [candidate] is like vastly overpriced. And I'm pretty confident that's a real bias. I'm really not as confident about U.S. It could easily just be a small sample size."
+- His summary rule: "It's like basically every single time I'm just betting on whoever [fewer] people like. And sometimes that [loses], but I think it's a pretty solid edge."
+- <strong>Status:</strong> NEW as a stated bias. This is a fade-the-crowd rule with a mechanism (who is on the platform, who is demoralized, who bets their beliefs). The US version is explicitly uncertain; the international version he calls a real bias.
+- <strong>Implementability:</strong> a rule for one-off/event markets — when the crowd's favourite is the urban-elite / consensus candidate, check the other side first. Pairs with Ep 181's E6 (one-off process).</p>
+<h3>E6 — Live election trading is lower variance than pre-election: price the smallest unit, compare as results land [24:30–28:00]</h3>
+<p><strong>Who:</strong> Liam.
+<strong>What:</strong> "Live trading is definitely a lot lower variance because you can have a lot more like uncorrelated bets during live trading. I think the best framework to think about it is your pre-election model. If it's spitting out a price for the country, it really ought to be spitting out a price for like the smallest administrative unit in the country. ... And then so then in an election that you can just compare the results as they're coming in, you can compare the results to your model and then see like who's overperforming [or] underperforming and then look at, you know, maybe they're overperforming in certain demographic areas, so underperforming [in] certain demographic areas and then adjust that way."
+- "These are like completely uncorrelated opinions that are just about like my priors for state A relative to state B, whereas pre-election, it's generally in the U.S., for example, it's generally all pretty correlated based on your [view of] the national environment."
+- Split: ~70% in the month leading up to the election, ~30% day-of.
+- <strong>Status:</strong> NEW as a process. This is the election version of his in-play CBB watcher: a pre-computed model at fine granularity, then live comparison as data lands. The uncorrelated-bets point is the key — it is why live trading can be sized bigger.
+- <strong>Implementability:</strong> a process for any live event with granular reporting — pre-compute the fine-grained expectation, then trade the deviations as they land.</p>
+<h3>E7 — Sizing: half-Kelly, drifting down — and election-night trading smooths variance because positions don't go to 0 or 1 [28:00–30:40]</h3>
+<p><strong>Who:</strong> Liam.
+<strong>What:</strong> "I said half-Kelly and I used to be a pretty strong adherent to half-Kelly, but right now I just can't emotionally tolerate like the size of the bet that half-Kelly would imply. So I've ended up kind of drifting down just purely [on] emotion."
+- "Kelly is about a bet that will pay out at 1 or 0, but if you do a lot of trading on election night, that really smooths the variance out enormously. And so it's less risky to have large bets going in."
+- The mechanism: a position doesn't just go to 1 or 0 — "at each hour during the election night, we get some new set of partial data that moves both my price and the fair, but it doesn't move it to 1 or 0, it moves it, you know, in between 0 and 100. And so then that reduces variance because... if I'm, let's say the [candidate] ends up losing, well, we'll be getting data that's like updating my fair down. And ideally, it's going to be updating my fair down, like more sharply than the market if I'm doing a good job of trading on election night. And so I'll be able to sell out for more than 0."
+- GP's parallel: "It's like, yeah, oversized in a golf tournament. Exactly. ... I feel okay now with prediction markets taking like, a big position in golf for that exact same reason. So you'll go in and you'll size knowing that x percent of the time, you'll be getting a plus EV way to work out of it."
+- <strong>Status:</strong> NEW as a sizing rule. Directly relevant to his Kalshi/Novig positions — all of which are sized $35 flat, not Kelly. The episode's point is that the ability to exit at intermediate prices changes the sizing math.
+- <strong>Implementability:</strong> a rule — when a position can be exited at intermediate prices as information lands, the variance is lower than a binary bet of the same size, so the sizing can be bigger than a naive Kelly number would suggest. And the honest half: if you can't emotionally tolerate the Kelly size, size down and say so.</p>
+<h3>E8 — SP's momentum hypothesis: in elections, a 50-50 to 70-30 move in a minute is revealed information, not a changed game [42:04–49:00]</h3>
+<p><strong>Who:</strong> SP, with Liam's framework behind him.
+<strong>What:</strong> SP's hypothesis: "in, like, the live election markets, I'm guessing it actually is probably profitable to just, like, swing or, like, momentum trade... because... there's way less... irreducible uncertainty. Like, in an election truly, if you could ask everybody... you would have the result with no uncertainty... And so that's the other sort of thing is, like, I think the writing on the wall came out very early. Like, I think the Democrats really overperformed in those two... Indiana race [and] a Kentucky race... they, like, immediately shot, like, 40%."
+- "When a sporting event goes to 70-30, like, it's very reasonable to think a sporting event has a 70% chance. A team has a 70% chance to win. But, like, if an election moves to, like, from, like, 50-50 to 70-30 or something, that is quite different... for something, let's say it's 50-50, and that goes to 70-30 in one minute, for a sporting event for that to happen, like, the game state must [have] totally changed. And, in an election, I guess you could argue, like, what results come out is the game state changing. But, fundamentally, it really didn't. You just got [an] additional glimmer into the true game state. It's not, like, anything actually changed. It's, like, you just got some revealed information. And, that, to me, is different. And, my guess is people would generally under-react to that."
+- "Every bias will, again, if it goes to, like, 70-30 or even worse, like, 90-10, every single human bias, basically, will say, I should buy a 10, whether it's... favorite long shot... people trying to cash out of their positions. Like, I thought, if there's going to be a price that is, if it's biased in any way, like, it can't be that bad."
+- The honest caveat, from SP himself: "it could totally have not [worked]. So, I mean, I think the other, it was a bunch of factors... my prior of... smart people who take this really seriously, having [an] opinion, the early results... validate that opinion stronger." And 2020 is the counterexample: Clinton/Trump went out to a huge lead, then swung back overnight.
+- <strong>Status:</strong> NEW as a hypothesis, explicitly unproven. SP labels it "square" himself — "the square ball strategy that... worked out, I guess." It is not Liam's edge; it is SP's guess about why a simple strategy worked once. Do not present it as a proven edge.
+- <strong>Implementability:</strong> a hypothesis to test, not a rule — in a low-randomness market, fast moves are revealed information and the market under-reacts; the other side's flow (favourite-longshot bias, cash-outs) can push the price past fair. Test it on the next big one-off before sizing it.</p>
+<h3>E9 — Private polling is real alpha if done right; neighbour polls are nonsense [34:52–38:00]</h3>
+<p><strong>Who:</strong> Liam.
+<strong>What:</strong> "I think, I think in-person polling can be good. I think a lot of people try to do this and they do it in a very unsystematic way. ... I think it's possible to do it very well. I think it's a huge source of alpha. The, the, the, the Trump whale betting on his neighbor polls was completely moronic. These neighbor polls are completely useless. ... I think you can get some edge out of commissioning your own, like, phone polling and then trying to weight it more appropriately, but the gap between that and just like trying to do a good job of analyzing public polling, is it very big? Where is, within person polling, you just get a much different sample from phone polling. So it can be possible to learn a lot more."
+- Public polling's problems: "One is [response rates]. It's extremely low. And number two, with most of the public polls, those don't have strong incentives for accuracy." NYT Siena is the exception — "Nate Cohn [is] good Nate and Nate Silver [is] bad Nate, because Nate Cohn, he is really smart, and could certainly crush markets if you wanted to, and said, provides a great public service of high quality polling and high quality modeling."
+- Overcorrection is a live problem: "They have really absurd polls. They're [weighted] to the 2024 electorate, [weighted] to the 2024 approval rating, when the 2025 electorate would be totally different."
+- The "shy Trump" theory: "I've always been pretty skeptical of the shy Trump thing. I think it's a lot more logical that just demographics [that] are more likely to support Trump are also less likely to pick up the [phone], and you need to account for that properly."
+- <strong>Status:</strong> NEW. This is the "do your own research" edge in its most literal form — go ask people. The neighbour-poll warning matters: the famous "Trump whale" method is specifically called moronic.
+- <strong>Implementability:</strong> manual, no build — if you ever commission polling, do it systematically (proper sampling + weighting) or don't do it at all. And never use neighbour polls.</p>
+<h3>E10 — High-SES vs low-SES voters: the coalition that looks invincible is the fragile one [00:00–00:30, 38:00–40:00]</h3>
+<p><strong>Who:</strong> Liam (the cold open is his tweet, retweeted with pride).
+<strong>What:</strong> "It's harder to move like high political engagement, high socioeconomic status voters than it is to move low SES voters. And so, Trump was like, he looked invincible because he was slowly losing status with high SES voters and like gaining enormously with low SES voters. But then low SES voters are a lot more swingy. And so, if something goes wrong, like gas prices or immigration rates or Iran or whatever, then they can all leave at once. And so, you can have, like, the tide go out enormously."
+- "I think Trump's three election results look strong on the surface, but [they're] concealing quite a lot of weakness under the surface. ... there's this strong MAGA cult around Trump that will never abandon Trump. Half the country loves Trump and, you know, will never do anything about it because look at these past election results. But I think [that] conceals quite a lot of weakness."
+- <strong>Status:</strong> NEW as a framework. This is a coalition-fragility model: a coalition built on swingy voters looks strong in good times and collapses fast in bad times. It applies beyond Trump — any coalition (or team, or market position) built on the most elastic segment is fragile.
+- <strong>Implementability:</strong> a lens, not a build — when a side looks invincible, ask which voters/players/customers it gained, and how swingy they are.</p>
+<hr />
+<h2>What is NOT new (duplicates — do not present as discoveries)</h2>
+<table>
+<thead>
+<tr>
+<th>Episode claim</th>
+<th>He already has it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Election / politics PM edges</td>
+<td>Prediction-middles goal exists; Ep 181 E6 covers one-off/event markets</td>
+</tr>
+<tr>
+<td>"Probability is a heuristic for making money"</td>
+<td>His whole +EV / CLV framework already treats probability as a pricing tool, not a metaphysical claim</td>
+</tr>
+<tr>
+<td>Side markets are softer than the main market</td>
+<td>His wide-builds and prop-middles scans already hunt the less efficient side markets</td>
+</tr>
+<tr>
+<td>Big one-off markets are worth a look</td>
+<td>Ep 181 E6 (one-off process) + the new-program watch (P1)</td>
+</tr>
+</tbody>
+</table>
+<h2>What is NOT implementable for him</h2>
+<ul>
+<li><strong>Commissioning private polls.</strong> Liam does in-person polling and commissions phone polls. That needs a polling operation, a budget, and a systematic method — and Liam's own warning is that most people do it badly. Not a build for one person.</li>
+<li><strong>A full election model.</strong> Liam's model is a team effort with candidate ratings, demographic trends, comparison elections, and subjective priors. He is one person with a sports stack. Take the process pieces (E1, E3), not the org chart.</li>
+<li><strong>Betting 85% Democrats as a rule.</strong> Liam's split is his read of a specific flow bias, and he explicitly says the US version "could easily just be a small sample size." Do not turn it into a system.</li>
+</ul>
+<hr />
+<h2>Ranked implementation proposals (proposals only — nothing built)</h2>
+<p>Ranked by expected value vs effort. All need his tap before any build starts.</p>
+<h3>P1 — Comparison-election pricing for one-offs (E3) — a checklist, no build</h3>
+<p><strong>Effort: LOW. EV: MEDIUM, episodic.</strong>
+When a new one-off market appears (an election, a CEO succession, an award), write down the 3 closest past analogues, what happened in each by segment, and what changes here. Price from that before looking at the market. This is the same checklist as Ep 181's P5 (one-off desk process) — the two episodes agree on it, which is why it is first.</p>
+<h3>P2 — Fine-grained live model for election night (E6) — a process, no build</h3>
+<p><strong>Effort: LOW–MEDIUM. EV: MEDIUM, episodic.</strong>
+Before the next big election night, pre-compute the expectation at the smallest reporting unit (county/precinct) for the races he follows, then compare incoming results to the model as they land and trade the deviations. Same shape as his in-play CBB watcher, applied to elections.</p>
+<h3>P3 — Subjective-input slot in his models (E1 + E4) — a tweak</h3>
+<p><strong>Effort: LOW. EV: MEDIUM, steady.</strong>
+Give his models (starting with Total Projectors or Elo) one explicit subjective input — a number he types in when his read disagrees with the data — and log whether the subjective override or the data was right. The episode's argument is that the subjective layer is the point; the log is what makes it testable instead of vibes.</p>
+<h3>P4 — Test SP's momentum hypothesis on the next big one-off (E8) — a test, not a rule</h3>
+<p><strong>Effort: LOW. EV: UNKNOWN.</strong>
+On the next big one-off market, paper-log the momentum play: when the price jumps 20+ points in minutes on revealed information, does the market under-react (buy the mover) or over-react (fade it)? One event, paper only, then decide. Do not size it until the test says something.</p>
+<hr />
+<h2>Transcription uncertainty log (things I did not clean up silently)</h2>
+<ul>
+<li>"Navikov" = Nabokov, "taleriko/taloriko" = Talarico, "tesis" = Texas, "Hague Seth" = Hegseth, "Trifaluer" = Trafalgar, "NYG Sienna" = NYT Siena, "calcium" = Kalshi, "magma/maggot" = MAGA, "dispenser Pratt" = Spencer Pratt, "SPF/SP" = SportsProjections, "GP" = GoldenPants (John Shilling).</li>
+<li>"detra ting" = "trading" (garbled). "hand-groll" = bankroll. "nd" = "and" (Whisper dropping the 'a'). "tes" = "test" / "Texas" by context.</li>
+<li>"forexed our bankroll" does not appear in this episode (that was Ep 181). "half-galleted" = half-Kelly (garbled).</li>
+<li>Numbers double-checked in the transcript: 85% Democrat bets, 70% pre-election / 30% day-of, D+14 national environment, Talarico over 95, 30% edges "all the time", 2016 two big bets won, full-time since 2021, 59:14 duration, 11,985 words.</li>
+</ul>
+<hr />
+<h2>Files</h2>
+<ul>
+<li><code>goldenpants-ep179-transcript.md</code> — transcript (11,985 words, faster-whisper base, Nov 12, 2026)</li>
+<li><code>risk-takers-ep179-edges.md</code> — this report</li>
+</ul>
+<p class="foot">Source: The Risk Takers Podcast, Ep 179, &ldquo;Midterm Election Recap w/ Top Politics Trader Lostzemblan&rdquo; (Nov 11, 2026). Transcript kept with the report files. Nothing in this report is a live pick.</p>
+</main></body></html>
