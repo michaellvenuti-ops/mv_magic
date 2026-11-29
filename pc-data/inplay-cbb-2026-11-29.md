@@ -3,3 +3,5 @@
 NEW IN-PLAY CBB: PLAY: Under 123.5 -110 — Merrimack at Colgate (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 123.5 (gap -11.5, bar 5) | H1 56 | as of 12:49:02 ET
 ## 2026-11-29 12:52:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 130.5 — Niagara at Maine (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 130.5 (gap -20.5, bar 5) | H1 55 | as of 12:52:02 ET
+## 2026-11-29 13:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 140.5 -120 — Radford at UMass Lowell (TRAILING FAVE) | pregame favorite UMass Lowell trails at half (Radford leads); pace is slow (proj 132.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 13:47:02 ET
