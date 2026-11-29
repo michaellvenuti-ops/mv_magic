@@ -13466,3 +13466,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 22:06:25 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 22:06:26 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-28 22:06:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 22:36:26 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 22:37:22 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 189 events (12 with odds), db total 334237 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 22:37:46 ET] dh_arbitrage.py: OK in 24s — arbitrage: no new qualifying pairs (silent).
+[2026-11-28 22:38:03 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 22:38:05 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAF Sacramento St. Hawai'i Today 11:00 PM — Total — Over 36 Fanatics-NJ -160 ($120) / Under 36.5 ProphetX +146 ($80) — win+push at 36 — push +$116.
+[2026-11-28 22:38:05 ET] syncing to GitHub (wide-builds banked new builds)
