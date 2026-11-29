@@ -1073,7 +1073,8 @@
    "spread": 6.5,
    "fav_team": "Bakersfield",
    "dog_team": "N Arizona",
-   "pregame_total": 147.5
+   "pregame_total": 147.5,
+   "final": true
   },
   "401917548": {
    "matchup": "UC Irvine at Seattle U",
@@ -1086,7 +1087,8 @@
    "pregame_total": 136.5,
    "alerted_at": "2026-11-28T17:47:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 136.5 -120 \u2014 UC Irvine at Seattle U (TRAILING FAVE) | pregame favorite Seattle U trails at half (UC Irvine leads); pace is slow (proj 132.0 vs live 136.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 17:47:02 ET"
+   "alert_detail": "PLAY: Over 136.5 -120 \u2014 UC Irvine at Seattle U (TRAILING FAVE) | pregame favorite Seattle U trails at half (UC Irvine leads); pace is slow (proj 132.0 vs live 136.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 17:47:02 ET",
+   "final": true
   },
   "401911459": {
    "matchup": "Humboldt at Nevada",
@@ -1171,12 +1173,15 @@
   "401920954": {
    "matchup": "Portland St at S Illinois",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 6.5,
    "fav_team": "S Illinois",
    "dog_team": "Portland St",
-   "pregame_total": 155.5
+   "pregame_total": 155.5,
+   "alerted_at": "2026-11-28T19:47:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 144.5 \u2014 Portland St at S Illinois (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 19:47:01 ET"
   },
   "401920197": {
    "matchup": "Saint Joseph's at Monmouth",
@@ -1233,7 +1238,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 29.5,
+   "spread": 27.5,
    "fav_team": "Notre Dame",
    "dog_team": "Stonehill",
    "pregame_total": 149.5
