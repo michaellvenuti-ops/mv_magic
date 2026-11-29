@@ -87,3 +87,5 @@ LEAD: Kalshi on Kennesaw State @ Western Kentucky | 2026-11-28 (total)
 ## 2026-11-28T20:51:30-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 spread (BetMGM, DraftKings, FanDuel)
 ## 2026-11-28T20:51:30-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 total (BetMGM, DraftKings, FanDuel)
 ## 2026-11-28T20:51:31-05:00 — 85 games, 0 leads credited, 56 started games skipped
+## 2026-11-28T23:15:47-05:00 — pack move, never credited: Giants @ Colts | 2026-11-28 spread (Caesars, DraftKings)
+## 2026-11-28T23:15:48-05:00 — 85 games, 0 leads credited, 62 started games skipped
