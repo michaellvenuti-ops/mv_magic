@@ -81,3 +81,5 @@ NEW IN-PLAY CBB: PLAY: Over 161.5 — VMI at Richmond (2ND BITE) | 1H total 85 c
 NEW IN-PLAY CBB: PLAY: Over 141.5 -105 — South Alabama at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (South Alabama leads); pace is slow (proj 136.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 18:52:02 ET
 ## 2026-11-28 19:06:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 154.5 — Drake at N Dakota St (2ND BITE) | 1H total 79 cleared implied 1H line 70.75 by +8.2; pace proj 158.0 vs live total 154.5 -- take the Over again at the half | H1 79 | as of 19:06:02 ET
+## 2026-11-28 19:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 144.5 — Portland St at S Illinois (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 19:47:01 ET
