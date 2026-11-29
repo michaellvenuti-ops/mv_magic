@@ -85,3 +85,5 @@ NEW IN-PLAY CBB: PLAY: Over 154.5 — Drake at N Dakota St (2ND BITE) | 1H total
 NEW IN-PLAY CBB: PLAY: Under 144.5 — Portland St at S Illinois (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 19:47:01 ET
 ## 2026-11-28 19:49:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET
+## 2026-11-28 19:49:22 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 164.5 -120 — Morehead St at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (Morehead St leads); pace agrees (proj 168.0 vs live 164.5) — comeback-fave Over | H1 84 | as of 19:49:01 ET
