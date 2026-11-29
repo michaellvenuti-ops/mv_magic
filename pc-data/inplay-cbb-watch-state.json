@@ -466,7 +466,8 @@
   "401929389": {
    "matchup": "GA South-East at Mercer",
    "date": "2026-11-29",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401928808": {
    "matchup": "North Dakota at Green Bay",
@@ -708,12 +709,15 @@
   "401919043": {
    "matchup": "Tennessee St at Oklahoma St",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Oklahoma St",
    "dog_team": "Tennessee St",
-   "pregame_total": 169.5
+   "pregame_total": 169.5,
+   "alerted_at": "2026-11-29T15:49:02",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 154.5 -115 \u2014 Tennessee St at Oklahoma St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 154.5 (gap -22.5, bar 5) | H1 66 | as of 15:49:01 ET"
   },
   "401911255": {
    "matchup": "South Florida at Saint Louis",
@@ -860,10 +864,10 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 25.5,
+   "spread": 24.5,
    "fav_team": "Ohio State",
    "dog_team": "Lipscomb",
-   "pregame_total": 160.5
+   "pregame_total": 161.5
   },
   "401929182": {
    "matchup": "S Dakota St at Fresno St",
