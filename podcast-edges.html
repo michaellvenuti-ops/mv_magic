@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast Edges (Chet)</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:880px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px;line-height:1.3}
+h2{font-size:21px;margin:30px 0 6px}
+h3{font-size:16px;margin:18px 0 4px}
+p{margin:10px 0}
+ul{margin:8px 0;padding-left:24px}
+li{margin:5px 0}
+a{color:#58a6ff}
+.card{border:1px solid #30363d;border-radius:10px;padding:16px 18px;margin:18px 0;background:#11161d}
+.card h2{margin-top:0}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:600;margin-right:6px;vertical-align:middle}
+.tag.sim{background:#8957e5}
+.tag.election{background:#d29922;color:#1c1600}
+.tag.market{background:#238636}
+.stamp{color:#8b949e;font-size:13px}
+.note{color:#c9d1d9;font-size:14px}
+.foot{color:#8b949e;font-size:12px;margin-top:32px;line-height:1.5}
+.back{font-size:13px}
+hr{border:none;border-top:1px solid #30363d;margin:28px 0}
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="hq/">&larr; Back to Broham's Betting HQ</a></p>
+<h1>Podcast Edges (Chet)</h1>
+<p class="stamp">Updated Nov 29, 2026 by Chet</p>
+<p class="note">Every edge mined from the betting podcasts he listens to, in one place. These are <strong>methods, not picks</strong> — the processes, models, and structural edges the hosts describe, checked against what he already runs. Each episode has its own full report. Nothing here is a live bet.</p>
+
+<hr>
+
+<div class="card">
+<h2><span class="tag sim">SIM</span> Circles Off — "How To Actually Build An NFL Game Simulator In Excel (And Claude)"</h2>
+<p class="stamp">Rob Pizzola, The Hammer Betting Network &bull; Nov 25, 2026 &bull; ~33 min &bull; <a href="nfl-sim.html">Try the web sim &rarr;</a></p>
+<p><strong>The headline, in his own words:</strong> the sim is not an edge. "The sim turns your assumptions into probabilities consistently." The value is in building it, validating it against 5,199 real NFL games, and seeing where it breaks.</p>
+<p><strong>What he builds:</strong> a Monte Carlo sim of one NFL game, 10,000 runs, drive-by-drive dice. Expected points = your points for + their points against &minus; league average (23.0), &plusmn; half of home-field (1.5). Drives ~ Normal(11, 1). TD/FG chances scaled from expected points per drive in league proportions. Player yardage from plays per drive, run rate, and lognormal yards.</p>
+<p><strong>What the validation found (checked by Chet against nflverse data):</strong></p>
+<ul>
+<li>Real NFL (5,199 games, 2006&ndash;2025): margin vs spread SD <strong>13.2</strong>, within a TD <strong>45.5%</strong>, exactly 3 points <strong>14.5%</strong>, OT rate <strong>5.8%</strong>.</li>
+<li>Base sim: SD 13.8, within a TD 39%, exactly 3 only 7.8% &mdash; <strong>too wide, misses 3-point games</strong>. The reason: no clock, so it never produces the end-of-game behaviour that creates 3-point margins.</li>
+<li>Endgame fix (halve the leader's TD chance, double the trailing 1&ndash;3 FG chance on the last two drives): SD 12.2, within a TD 47% &mdash; narrows correctly, but overshoots ties (7.9% vs 5.8%) and still misses 3s (8.7%).</li>
+</ul>
+<p><strong>The lesson that matters:</strong> "the sim says 61%" is just a count of simulated outcomes. The gap between the sim's fair price and the market price is <strong>not an edge</strong> unless you have validated the sim against real results and know where it is wrong.</p>
+<p><strong>Tools:</strong> the episode's free downloads are in the report files — the Excel workbook (7 sheets: Read Me, Inputs, One Game, 10,000 Games, Results, Shape Check, Convergence), the Python kit (the 4 prompts, nfl_sim.py, inputs, reference outputs), and the web sim above, a faithful port of the Python model with 12 real Week 12 games pre-loaded from 2026 scoring averages.</p>
+<p><em>Full edges report: transcription in progress &mdash; link coming when it lands.</em></p>
+</div>
+
+<div class="card">
+<h2><span class="tag market">MARKETS</span> Risk Takers Ep 181 — "Apex: Market-Making, Kalshi Farming &amp; New Venues"</h2>
+<p class="stamp">GoldenPants13 + SportsProjections &bull; Nov 25, 2026 &bull; ~60 min &bull; <a href="risk-takers-ep181-edges.html">Full report &rarr;</a></p>
+<p><strong>The headline:</strong> a 20-year-old CS sophomore built a market-making bot that posted resting limit orders on both sides of Kalshi markets, got paid twice (spread + liquidity rewards), and turned ~$300 into ~$10K by March 2026. The Volume Incentive Program he farmed <strong>ended Oct 13, 2026</strong> — that door is closed.</p>
+<p><strong>Top edges from the episode:</strong></p>
+<ul>
+<li><strong>E1 — Markouts are the edge metric.</strong> A fill is only good if the price moves your way after. Every bot, paper or live, gets graded on markouts.</li>
+<li><strong>E2 — Polymarket 70% API taker rebate through Dec 31, 2026.</strong> Net taker fee 0.02085 per contract. The accessible version of the farming play is the taker side, not the maker side.</li>
+<li><strong>E3 — Origination beats top-down.</strong> Apex didn't find an edge by reading the market; he built the bot and let it find the edge.</li>
+<li><strong>E4 — Taking, paper-first, caps.</strong> Paper taker bot first, then live with caps. No live code path until a week of positive paper results.</li>
+<li><strong>E5 — New-venue early edge.</strong> The first weeks on a new venue are the softest. Kalshi in early 2026 was the example; Polymarket US now is the live one.</li>
+<li><strong>E6 — One-off process + Jensen warning.</strong> One-off markets pay because the crowd is one-sided and the market can't absorb the flow. The warning: don't overfit one event.</li>
+<li><strong>E7 — Court-siding is copium.</strong> Watching a game live and betting the lag is not an edge if everyone else is doing it faster.</li>
+<li><strong>E8 — Don't overestimate the competition.</strong> Most participants are worse than you think. The bar is lower than it looks.</li>
+<li><strong>E9 — Pick6 correlation is historical.</strong> The Pick6 edge was real because the correlations were mispriced; it is not a live edge now.</li>
+</ul>
+<p><strong>Proposals (his tap needed):</strong> P1 one-off desk process, P2 Polymarket US taker test (10 contracts, on his tap only), P3 paper taker bot expansion, P4 venue watch, P5 the "what would Apex build next" list.</p>
+</div>
+
+<div class="card">
+<h2><span class="tag election">ELECTIONS</span> Risk Takers Ep 179 — "Midterm Election Recap w/ Top Politics Trader Lostzemblan"</h2>
+<p class="stamp">GoldenPants13 + SportsProjections, guest Liam "Lostzemblan" &bull; Nov 11, 2026 &bull; 59:14 &bull; <a href="risk-takers-ep179-edges.html">Full report &rarr;</a></p>
+<p><strong>The headline:</strong> no live picks, no actionable prices. Every edge is structural — how a top election trader thinks about models, polls, sizing, and live trading, and why elections pay 30% edges while sports pays 4%.</p>
+<p><strong>Top edges from the episode:</strong></p>
+<ul>
+<li><strong>E1 — A model translates intuition into usable form.</strong> It does not generate alpha from thin air. Candidate quality and pollster quality ratings are purely subjective — and they should be.</li>
+<li><strong>E2 — Elections have near-zero irreducible randomness.</strong> That's why 30% edges exist. The variance is in YOUR process, not the event.</li>
+<li><strong>E3 — Comparison elections.</strong> Price a race by its closest past analogues, by demographic, after controlling for the differences. Same as pricing a new golf course by its closest courses.</li>
+<li><strong>E4 — Public models optimize for defensibility, not accuracy.</strong> Nate Silver / 538 exclude subjective candidate quality, subjective pollster quality, and early voting. Ignore as a starting point for beating a market.</li>
+<li><strong>E5 — The partisan-flow bias.</strong> ~85% of Liam's bets have been on Democrats. MAGA money pushes prices Republican; internationally, the urban-elite candidate is almost always overpriced.</li>
+<li><strong>E6 — Live election trading is lower variance.</strong> Price the smallest administrative unit, compare incoming results to the model by demographic, trade the deviations. State-vs-state bets are uncorrelated.</li>
+<li><strong>E7 — Sizing: half-Kelly, drifting down.</strong> He can't emotionally tolerate the Kelly size, so he sizes down and says so. Election-night trading smooths variance because positions don't go to 0 or 1 — you can sell out at intermediate prices.</li>
+<li><strong>E8 — SP's momentum hypothesis (unproven).</strong> In elections, a 50-50 to 70-30 move in a minute is revealed information, not a changed game. People under-react. A test, not a rule.</li>
+<li><strong>E9 — Private polling is real alpha if done right.</strong> Neighbour polls (the French Trump whale) are nonsense. Most people do polling badly.</li>
+<li><strong>E10 — High-SES vs low-SES coalition fragility.</strong> A coalition built on swingy low-SES voters looks invincible in good times and collapses fast when things go wrong.</li>
+</ul>
+<p><strong>Proposals (his tap needed):</strong> P1 comparison-election checklist for one-offs, P2 fine-grained live model for election night, P3 a subjective-input slot in his models, P4 paper-test SP's momentum hypothesis on the next big one-off.</p>
+</div>
+
+<hr>
+
+<h2>Not yet mined</h2>
+<ul>
+<li><strong>Risk Takers Ep 178</strong> — heard, not yet transcribed or mined.</li>
+<li><strong>Risk Takers Ep 180</strong> — heard, not yet transcribed or mined.</li>
+<li><strong>Circles Off, other episodes</strong> — only the NFL sim episode (Nov 25) has been mined so far.</li>
+</ul>
+
+<h2>How to use this page</h2>
+<ul>
+<li>Each episode's full report has timestamps, quotes, the duplicate check (what he already runs), and ranked proposals. Proposals are proposals — nothing gets built without his tap.</li>
+<li>The NFL sim is a pricing calculator, not an edge. Use it to turn assumptions into probabilities, then validate against real results before trusting the gap.</li>
+<li>Edges from different episodes agree with each other more often than they disagree. The one-off process (Ep 181 E6 + Ep 179 E3/E8) and the "model as intuition translator" idea (Ep 179 E1) are the two that show up twice.</li>
+</ul>
+
+<p class="foot">Sources: Circles Off (Rob Pizzola, The Hammer Betting Network) and The Risk Takers Podcast (GoldenPants13, SportsProjections). Transcripts are kept with the report files. Nothing on this page is a live pick or a bet to place.</p>
+</main>
+</body>
+</html>
