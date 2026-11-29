@@ -47,3 +47,9 @@
 ## 2026-11-28T22:06:25-05:00 -- NCAAF FIRST SCORE (PC): 2 new final(s) tallied; season 877 games through 2026-11-28
 - 2026-11-28: San Diego State Aztecs @ Washington State Cougars — first: San Diego State Aztecs (TD, 4:22 in); lead changes 1; final 14-20
 - 2026-11-28: Boise State Broncos @ Colorado State Rams — first: Colorado State Rams (TD, 4:15 in); lead changes 1; final 49-28
+## 2026-11-28T23:18:29-05:00 -- NCAAF FIRST SCORE (PC): 5 new final(s) tallied; season 882 games through 2026-11-28
+- 2026-11-28: Auburn Tigers @ Alabama Crimson Tide — first: Auburn Tigers (TD, 2:32 in); lead changes 2; final 30-23
+- 2026-11-28: Tennessee Volunteers @ Vanderbilt Commodores — first: Tennessee Volunteers (FG, 17:35 in); lead changes 0; final 26-12
+- 2026-11-28: Purdue Boilermakers @ Indiana Hoosiers — first: Indiana Hoosiers (TD, 18:24 in); lead changes 0; final 14-41
+- 2026-11-28: Kansas Jayhawks @ Oklahoma State Cowboys — first: Kansas Jayhawks (TD, 8:51 in); lead changes 3; final 47-49
+- 2026-11-28: Pittsburgh Panthers @ California Golden Bears — first: California Golden Bears (FG, 6:24 in); lead changes 2; final 17-41
