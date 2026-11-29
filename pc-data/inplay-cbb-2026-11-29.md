@@ -49,3 +49,5 @@ NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — MD Eastern at Longwood (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — E Washington at Wyoming (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 141.5 (gap -21.5, bar 5) | H1 60 | as of 16:01:01 ET
 ## 2026-11-29 16:42:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 144.5 — Iona at Bryant (TRAILING FAVE) | pregame favorite Bryant trails at half (Iona leads); pace agrees (proj 156.0 vs live 144.5) — comeback-fave Over | H1 78 | as of 16:42:02 ET
+## 2026-11-29 16:48:08 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 150.5 -120 — UTSA at SIUE (2ND BITE) | 1H total 77 cleared implied 1H line 71.25 by +5.8; pace proj 154.0 vs live total 150.5 -- take the Over again at the half | H1 77 | as of 16:48:08 ET
