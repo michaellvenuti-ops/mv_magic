@@ -11720,6 +11720,20 @@
    "winner": "Army Black Knights"
   },
   {
+   "date": "2026-11-28",
+   "away": "Boise State Broncos",
+   "home": "Colorado State Rams",
+   "first": "Colorado State Rams",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 255,
+   "winner": "Boise State Broncos",
+   "seq": "0-7>0-14>7-14>7-21>14-21>21-21>28-21>35-21>42-21>42-28>49-28",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "49-28"
+  },
+  {
    "away": "Boston College Eagles",
    "date": "2026-11-28",
    "final": "11-45",
@@ -12056,18 +12070,18 @@
    "winner": "Notre Dame Fighting Irish"
   },
   {
-   "date": "2026-11-28",
    "away": "Oklahoma Sooners",
-   "home": "Missouri Tigers",
+   "date": "2026-11-28",
+   "final": "34-31",
    "first": "Missouri Tigers",
-   "first_side": "home",
-   "first_kind": "FG",
    "first_elapsed_sec": 314,
-   "winner": "Oklahoma Sooners",
-   "seq": "0-3>0-10>0-17>0-20>7-20>14-20>21-20>24-20>24-23>31-23>31-31>34-31",
+   "first_kind": "FG",
+   "first_side": "home",
+   "home": "Missouri Tigers",
    "lead_changes": 1,
+   "seq": "0-3>0-10>0-17>0-20>7-20>14-20>21-20>24-20>24-23>31-23>31-31>34-31",
    "ties": 1,
-   "final": "34-31"
+   "winner": "Oklahoma Sooners"
   },
   {
    "away": "Penn State Nittany Lions",
@@ -12110,6 +12124,20 @@
    "seq": "0-7>3-7>3-14>10-14>10-21>10-28>16-28",
    "ties": 0,
    "winner": "Florida International Panthers"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "San Diego State Aztecs",
+   "home": "Washington State Cougars",
+   "first": "San Diego State Aztecs",
+   "first_side": "away",
+   "first_kind": "TD",
+   "first_elapsed_sec": 262,
+   "winner": "Washington State Cougars",
+   "seq": "7-0>7-7>7-10>7-17>14-17>14-20",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "14-20"
   },
   {
    "away": "South Carolina Gamecocks",
@@ -13230,7 +13258,7 @@
    "won_by_one_when_first_pct": 25.0
   },
   "Boise State Broncos": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 8,
    "kinds": {
     "FG": 1,
@@ -13238,9 +13266,9 @@
     "Safety": 0
    },
    "won_when_first": 6,
-   "won_when_not_first": 3,
+   "won_when_not_first": 4,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 72.7,
+   "scored_first_pct": 66.7,
    "win_pct_when_first": 75.0,
    "win_pct_when_not_first": 100.0,
    "won_by_one_when_first_pct": 12.5
@@ -14462,18 +14490,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "San Diego State Aztecs": {
-   "gp": 11,
-   "scored_first": 3,
+   "gp": 12,
+   "scored_first": 4,
    "kinds": {
     "FG": 2,
-    "TD": 1,
+    "TD": 2,
     "Safety": 0
    },
    "won_when_first": 2,
    "won_when_not_first": 4,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 27.3,
-   "win_pct_when_first": 66.7,
+   "scored_first_pct": 33.3,
+   "win_pct_when_first": 50.0,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -15070,18 +15098,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Colorado State Rams": {
-   "gp": 11,
-   "scored_first": 4,
+   "gp": 12,
+   "scored_first": 5,
    "kinds": {
     "FG": 0,
-    "TD": 4,
+    "TD": 5,
     "Safety": 0
    },
    "won_when_first": 3,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 36.4,
-   "win_pct_when_first": 75.0,
+   "scored_first_pct": 41.7,
+   "win_pct_when_first": 60.0,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -15150,7 +15178,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Washington State Cougars": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 5,
    "kinds": {
     "FG": 1,
@@ -15158,11 +15186,11 @@
     "Safety": 0
    },
    "won_when_first": 2,
-   "won_when_not_first": 0,
+   "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 41.7,
    "win_pct_when_first": 40.0,
-   "win_pct_when_not_first": 0.0,
+   "win_pct_when_not_first": 14.3,
    "won_by_one_when_first_pct": 0.0
   },
   "Washington Huskies": {
@@ -16063,20 +16091,20 @@
   }
  },
  "league": {
-  "games": 875,
-  "home_scored_first": 518,
+  "games": 877,
+  "home_scored_first": 519,
   "first_team_won": 609,
   "first_team_won_by_one": 12,
   "first_team_won_by_one_pct": 1.4,
   "kinds": {
    "FG": 243,
-   "TD": 630,
+   "TD": 632,
    "Safety": 2
   },
   "avg_lead_changes": 0.98,
   "median_first_score_sec": 342,
   "home_scored_first_pct": 59.2,
-  "first_team_win_pct": 69.6
+  "first_team_win_pct": 69.4
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -16385,8 +16413,8 @@
    "avg_per_game": 0.45
   },
   "Boise State Broncos": {
-   "games": 11,
-   "lead_changes": 11,
+   "games": 12,
+   "lead_changes": 12,
    "avg_per_game": 1.0
   },
   "Oregon Ducks": {
@@ -16770,8 +16798,8 @@
    "avg_per_game": 0.5
   },
   "San Diego State Aztecs": {
-   "games": 11,
-   "lead_changes": 11,
+   "games": 12,
+   "lead_changes": 12,
    "avg_per_game": 1.0
   },
   "Rhode Island Rams": {
@@ -16960,9 +16988,9 @@
    "avg_per_game": 0.5
   },
   "Colorado State Rams": {
-   "games": 11,
-   "lead_changes": 5,
-   "avg_per_game": 0.45
+   "games": 12,
+   "lead_changes": 6,
+   "avg_per_game": 0.5
   },
   "Youngstown State Penguins": {
    "games": 1,
@@ -16985,9 +17013,9 @@
    "avg_per_game": 0.5
   },
   "Washington State Cougars": {
-   "games": 11,
-   "lead_changes": 3,
-   "avg_per_game": 0.27
+   "games": 12,
+   "lead_changes": 4,
+   "avg_per_game": 0.33
   },
   "Washington Huskies": {
    "games": 11,
