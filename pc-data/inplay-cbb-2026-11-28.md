@@ -91,3 +91,5 @@ NEW IN-PLAY CBB: PLAY: Over 164.5 -120 — Morehead St at Charleston So (TRAILIN
 NEW IN-PLAY CBB: PLAY: Under 134.5 -105 — Rider at Army (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 134.5 (gap -8.5, bar 5) | H1 63 | as of 19:52:02 ET
 ## 2026-11-28 19:54:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 -115 — Bethune at San Francisco (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 151.5 (gap -11.5, bar 5) | H1 70 | as of 19:54:02 ET
+## 2026-11-28 20:26:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — SC State at Duquesne (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 133.5 (gap -15.5, bar 5) | H1 59 | as of 20:26:02 ET
