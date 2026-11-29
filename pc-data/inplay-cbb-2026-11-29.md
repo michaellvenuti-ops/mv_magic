@@ -67,3 +67,5 @@ NEW IN-PLAY CBB: PLAY: Over 162.5 -115 — Morehead St at ETSU (TRAILING FAVE) |
 NEW IN-PLAY CBB: PLAY: Over 165.5 — N Dakota St at Boise St (2ND BITE) | 1H total 83 cleared implied 1H line 76.75 by +6.2; pace proj 166.0 vs live total 165.5 -- take the Over again at the half | H1 83 | as of 17:02:02 ET
 ## 2026-11-29 17:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Nicholls at Texas St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 140.5 (gap -8.5, bar 5) | H1 66 | as of 17:49:02 ET
+## 2026-11-29 18:21:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 164.5 -120 — Lipscomb at Ohio State (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 164.5 (gap -10.5, bar 5) | H1 77 | as of 18:21:01 ET
