@@ -2168,7 +2168,8 @@
    "fav": "home",
    "spread": 6.0,
    "fav_team": "Oklahoma St",
-   "dog_team": "Kansas"
+   "dog_team": "Kansas",
+   "final": true
   },
   "401860929": {
    "sport": "CFB",
@@ -2178,7 +2179,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Washington St",
-   "dog_team": "San Diego St"
+   "dog_team": "San Diego St",
+   "final": true
   },
   "401858538": {
    "sport": "CFB",
@@ -2188,7 +2190,8 @@
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Indiana",
-   "dog_team": "Purdue"
+   "dog_team": "Purdue",
+   "final": true
   },
   "401856765": {
    "sport": "CFB",
@@ -2198,7 +2201,8 @@
    "fav": "away",
    "spread": 14.0,
    "fav_team": "Tennessee",
-   "dog_team": "Vanderbilt"
+   "dog_team": "Vanderbilt",
+   "final": true
   },
   "401856757": {
    "sport": "CFB",
@@ -2218,7 +2222,8 @@
    "alert_fav_score": 0,
    "alert_dog_score": 7,
    "alert_ml": -193,
-   "ml_read_at": "2026-11-28T20:14:06"
+   "ml_read_at": "2026-11-28T20:14:06",
+   "final": true
   },
   "401858541": {
    "sport": "CFB",
@@ -2238,7 +2243,8 @@
    "alert_fav_score": 3,
    "alert_dog_score": 10,
    "alert_ml": -177,
-   "ml_read_at": "2026-11-28T20:42:03"
+   "ml_read_at": "2026-11-28T20:42:03",
+   "final": true
   },
   "401858315": {
    "sport": "CFB",
@@ -2248,7 +2254,8 @@
    "fav": "away",
    "spread": 10.0,
    "fav_team": "Pitt",
-   "dog_team": "California"
+   "dog_team": "California",
+   "final": true
   },
   "401856873": {
    "sport": "CFB",
@@ -2304,11 +2311,21 @@
    "sport": "CFB",
    "matchup": "Sacramento St at Hawai'i",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Hawai'i",
-   "dog_team": "Sacramento St"
+   "dog_team": "Sacramento St",
+   "live_ml": -197,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-11-29T00:06:02",
+   "board_read_at": "2026-11-29T00:06:02",
+   "alert_expires_at": "2026-11-29T00:11:02",
+   "alert_detail": "8:53 - 2nd Quarter",
+   "alert_fav_score": 7,
+   "alert_dog_score": 10,
+   "alert_ml": -197,
+   "ml_read_at": "2026-11-29T00:06:02"
   },
   "401868354": {
    "sport": "CFB",
@@ -4225,7 +4242,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "away",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "Giants",
    "dog_team": "Colts"
   },
@@ -4235,7 +4252,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "away",
-   "spread": 5.5,
+   "spread": 6.0,
    "fav_team": "Jets",
    "dog_team": "Dolphins"
   },
@@ -4255,7 +4272,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 14.0,
+   "spread": 13.5,
    "fav_team": "Jaguars",
    "dog_team": "Titans"
   },
@@ -6180,7 +6197,8 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Pacers",
-   "dog_team": "Bulls"
+   "dog_team": "Bulls",
+   "final": true
   },
   "401910049": {
    "sport": "NBA",
@@ -6200,7 +6218,8 @@
    "alert_fav_score": 82,
    "alert_dog_score": 90,
    "alert_ml": 100,
-   "ml_read_at": "2026-11-28T21:40:02"
+   "ml_read_at": "2026-11-28T21:40:02",
+   "final": true
   },
   "401910050": {
    "sport": "NBA",
@@ -6212,7 +6231,8 @@
    "fav_team": "Rockets",
    "dog_team": "76ers",
    "live_ml": -400,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401920890": {
    "sport": "NCAAB",
@@ -6988,7 +7008,8 @@
    "fav_team": "Duquesne",
    "dog_team": "SC State",
    "live_ml": -950,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401919851": {
    "sport": "NCAAB",
@@ -6998,13 +7019,15 @@
    "fav": "home",
    "spread": 27.5,
    "fav_team": "Notre Dame",
-   "dog_team": "Stonehill"
+   "dog_team": "Stonehill",
+   "final": true
   },
   "401917968": {
    "sport": "NCAAB",
    "matchup": "Dallas at Abilene Chrstn",
    "date": "2026-11-29",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401916308": {
    "sport": "NCAAB",
@@ -7014,7 +7037,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Minnesota",
-   "dog_team": "California"
+   "dog_team": "California",
+   "final": true
   },
   "401917551": {
    "sport": "NCAAB",
