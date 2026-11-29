@@ -1,5 +1,5 @@
 {
- "through": "2026-11-27",
+ "through": "2026-11-28",
  "games": [
   {
    "away": "Buffalo Sabres",
@@ -6386,36 +6386,36 @@
    "winner": "Ottawa Senators"
   },
   {
-   "date": "2026-11-27",
    "away": "Pittsburgh Penguins",
-   "home": "Buffalo Sabres",
+   "date": "2026-11-27",
+   "final": "6-3",
    "first": "Buffalo Sabres",
+   "first_elapsed_sec": 1169,
+   "first_scorer": "Jiri Kulich",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Jiri Kulich",
-   "first_elapsed_sec": 1169,
-   "winner": "Pittsburgh Penguins",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>3-2>4-2>4-3>5-3>6-3",
+   "home": "Buffalo Sabres",
    "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>3-2>4-2>4-3>5-3>6-3",
+   "shootout": false,
    "ties": 2,
-   "final": "6-3"
+   "winner": "Pittsburgh Penguins"
   },
   {
-   "date": "2026-11-27",
    "away": "Seattle Kraken",
-   "home": "Edmonton Oilers",
+   "date": "2026-11-27",
+   "final": "4-2",
    "first": "Seattle Kraken",
+   "first_elapsed_sec": 519,
+   "first_scorer": "Jordan Eberle",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Jordan Eberle",
-   "first_elapsed_sec": 519,
-   "winner": "Seattle Kraken",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>2-2>3-2>4-2",
+   "home": "Edmonton Oilers",
    "lead_changes": 2,
+   "seq": "1-0>1-1>1-2>2-2>3-2>4-2",
+   "shootout": false,
    "ties": 2,
-   "final": "4-2"
+   "winner": "Seattle Kraken"
   },
   {
    "away": "Toronto Maple Leafs",
@@ -6482,20 +6482,36 @@
    "winner": "San Jose Sharks"
   },
   {
-   "date": "2026-11-27",
    "away": "Winnipeg Jets",
-   "home": "New York Islanders",
+   "date": "2026-11-27",
+   "final": "3-1",
    "first": "Winnipeg Jets",
+   "first_elapsed_sec": 176,
+   "first_scorer": "Kyle Connor",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Kyle Connor",
-   "first_elapsed_sec": 176,
-   "winner": "Winnipeg Jets",
-   "shootout": false,
-   "seq": "1-0>2-0>3-0>3-1",
+   "home": "New York Islanders",
    "lead_changes": 0,
+   "seq": "1-0>2-0>3-0>3-1",
+   "shootout": false,
    "ties": 0,
-   "final": "3-1"
+   "winner": "Winnipeg Jets"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Montreal Canadiens",
+   "home": "Vegas Golden Knights",
+   "first": "Vegas Golden Knights",
+   "first_side": "home",
+   "first_strength": "PP",
+   "first_scorer": "Trevor Connelly",
+   "first_elapsed_sec": 822,
+   "winner": "Vegas Golden Knights",
+   "shootout": false,
+   "seq": "0-1>1-1>1-2>1-3>2-3>2-4>2-5>2-6",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "2-6"
   }
  ],
  "tally": {
@@ -6772,20 +6788,20 @@
    "won_by_one_when_first_pct": 25.0
   },
   "Vegas Golden Knights": {
-   "gp": 26,
-   "scored_first": 10,
+   "gp": 27,
+   "scored_first": 11,
    "strengths": {
     "EV": 4,
-    "PP": 5,
+    "PP": 6,
     "SH": 1
    },
-   "won_when_first": 9,
+   "won_when_first": 10,
    "won_when_not_first": 5,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 38.5,
-   "win_pct_when_first": 90.0,
+   "scored_first_pct": 40.7,
+   "win_pct_when_first": 90.9,
    "win_pct_when_not_first": 31.2,
-   "won_by_one_when_first_pct": 20.0
+   "won_by_one_when_first_pct": 18.2
   },
   "Boston Bruins": {
    "gp": 24,
@@ -6916,7 +6932,7 @@
    "won_by_one_when_first_pct": 18.2
   },
   "Montreal Canadiens": {
-   "gp": 25,
+   "gp": 26,
    "scored_first": 10,
    "strengths": {
     "EV": 10,
@@ -6926,9 +6942,9 @@
    "won_when_first": 5,
    "won_when_not_first": 8,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 40.0,
+   "scored_first_pct": 38.5,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 53.3,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 10.0
   },
   "Pittsburgh Penguins": {
@@ -7013,21 +7029,21 @@
   }
  },
  "league": {
-  "games": 406,
-  "games_with_goal": 404,
+  "games": 407,
+  "games_with_goal": 405,
   "shootouts": 34,
-  "home_scored_first": 197,
-  "first_team_won": 262,
+  "home_scored_first": 198,
+  "first_team_won": 263,
   "first_team_won_by_one": 78,
   "first_team_won_by_one_pct": 19.3,
   "strengths": {
    "EV": 311,
-   "PP": 87,
+   "PP": 88,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 873,
-  "home_scored_first_pct": 48.8,
+  "home_scored_first_pct": 48.9,
   "first_team_win_pct": 64.9
  },
  "lead_change_team_avgs": {
@@ -7117,9 +7133,9 @@
    "avg_per_game": 0.52
   },
   "Vegas Golden Knights": {
-   "games": 26,
+   "games": 27,
    "lead_changes": 12,
-   "avg_per_game": 0.46
+   "avg_per_game": 0.44
   },
   "Boston Bruins": {
    "games": 24,
@@ -7162,9 +7178,9 @@
    "avg_per_game": 0.41
   },
   "Montreal Canadiens": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 16,
-   "avg_per_game": 0.64
+   "avg_per_game": 0.62
   },
   "Pittsburgh Penguins": {
    "games": 24,
