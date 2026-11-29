@@ -13374,3 +13374,9 @@
 [2026-11-28 19:41:45 ET] pace_board.py: OK in 0s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 19:41:47 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
 [2026-11-28 19:41:47 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 20:11:47 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 20:12:20 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 189 events (24 with odds), db total 333859 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 20:12:35 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: Challenger Hersonissos Qual M. Whitehouse L. Raquillet Nov-29 6:00 AM / Nov-29 6:00 AM / table / Moneyline L. Raquillet / Moneyline M. Whitehouse / t
+[2026-11-28 20:12:50 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 20:12:51 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL ATL Falcons MIN Vikings Nov-29 1:00 PM — Total — Over 39 HardRock -150 ($117) / Under 39.5 theScore +135 ($83) — win+push at 39 — push +$112.05, 
+[2026-11-28 20:12:51 ET] syncing to GitHub (wide-builds banked new builds)
