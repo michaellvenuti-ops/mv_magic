@@ -13678,3 +13678,9 @@
 [2026-11-29 10:33:52 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
 [2026-11-29 10:34:21 ET] score_pred.py: FAILED (exit 2) in 29s — 0 teams parsed — refusing to write state. Re-run with --dump and send the dump file.
 [2026-11-29 10:34:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 11:04:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 11:05:51 ET] odds_recorder.py: OK in 60s — SUMMARY: recorded 178 events (13 with odds), db total 336116 snapshots / 2084 events, feeds ok 6 fail 0
+[2026-11-29 11:07:23 ET] dh_arbitrage.py: OK in 92s — ARBITRAGE: NCAAB Queens NC 1 Houston Today 4:00 PM / Today 4:00 PM / table / Alt Spread Houston -29.5 / Alt Spread Queens NC +29.5 / table | Caesars | Bally Bet
+[2026-11-29 11:07:50 ET] dh_kalshi_poly_arb.py: OK in 27s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 11:07:53 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Radford UMass Lowell Today 1:00 PM — Total — Over 139.5 Fanatics-NJ +100 ($98) / Under 140 Bet365 -110 ($102) — win+push at 140 — push +$98.00,
+[2026-11-29 11:07:54 ET] syncing to GitHub (wide-builds banked new builds)
