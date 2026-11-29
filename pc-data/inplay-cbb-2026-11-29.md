@@ -59,3 +59,5 @@ NEW IN-PLAY CBB: PLAY: Under 120.5 -115 — Hampton at American (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 163.5 -120 — Queens at Houston (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 163.5 (gap -5.5, bar 5) | H1 79 | as of 16:53:01 ET
 ## 2026-11-29 16:54:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 172.5 — William & Mary at James Madison (2ND BITE) | 1H total 90 cleared implied 1H line 80.25 by +9.8; pace proj 180.0 vs live total 172.5 -- take the Over again at the half | H1 90 | as of 16:54:02 ET
+## 2026-11-29 16:58:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -115 — Tarleton St at Texas Southern (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 16:58:02 ET
