@@ -45,3 +45,5 @@ NEW IN-PLAY CBB: PLAY: Over 151.5 — W Carolina at Charlotte (2ND BITE) | 1H to
 NEW IN-PLAY CBB: PLAY: Under 154.5 -115 — Tennessee St at Oklahoma St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 154.5 (gap -22.5, bar 5) | H1 66 | as of 15:49:01 ET
 ## 2026-11-29 15:50:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — MD Eastern at Longwood (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 140.5 (gap -10.5, bar 5) | H1 65 | as of 15:50:02 ET
+## 2026-11-29 16:01:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — E Washington at Wyoming (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 141.5 (gap -21.5, bar 5) | H1 60 | as of 16:01:01 ET
