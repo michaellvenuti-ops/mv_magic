@@ -5,3 +5,5 @@
 - 2026-11-27: Golden State Warriors @ Portland Trail Blazers — first: Portland Trail Blazers (3PT, 0:14 in); lead changes 0; final 94-116
 ## 2026-11-28T19:41:37-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 269 games through 2026-11-28
 - 2026-11-28: Orlando Magic @ Washington Wizards — first: Orlando Magic (2PT, 1:24 in); lead changes 10; final 116-91
+## 2026-11-28T20:54:02-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 270 games through 2026-11-28
+- 2026-11-28: Brooklyn Nets @ Charlotte Hornets — first: Charlotte Hornets (2PT, 0:29 in); lead changes 1; final 118-116
