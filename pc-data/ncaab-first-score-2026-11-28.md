@@ -75,3 +75,10 @@
 - 2026-11-28: UC Irvine Anteaters @ Seattle U Redhawks — first: UC Irvine Anteaters (2PT, 1:05 in); lead changes 4; final 83-80
 - 2026-11-28: Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack — first: Nevada Wolf Pack (FT, 0:13 in); lead changes 0; final 51-87
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T20:54:10-05:00 -- NCAAB FIRST SCORE (PC): 5 new final(s) tallied; season 1370 games through 2026-11-28
+- 2026-11-28: Drake Bulldogs @ North Dakota State Bison — first: Drake Bulldogs (3PT, 0:48 in); lead changes 2; final 82-70
+- 2026-11-28: Bucknell Bison @ Pennsylvania Quakers — first: Bucknell Bison (2PT, 0:30 in); lead changes 1; final 68-83
+- 2026-11-28: Trinity College of Jacksonville Eagles @ Jacksonville Dolphins — first: Jacksonville Dolphins (2PT, 0:34 in); lead changes 0; final 60-96
+- 2026-11-28: VMI Keydets @ Richmond Spiders — first: Richmond Spiders (2PT, 0:15 in); lead changes 0; final 87-89
+- 2026-11-28: Toccoa Falls Eagles @ Middle Tennessee Blue Raiders — first: Middle Tennessee Blue Raiders (2PT, 0:17 in); lead changes 0; final 56-91
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
