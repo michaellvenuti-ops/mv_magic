@@ -80,3 +80,10 @@ LEAD: Kalshi on Kennesaw State @ Western Kentucky | 2026-11-28 (total)
 ## 2026-11-28T18:31:12-05:00 — pack move, never credited: New Mexico State @ Middle Tennessee | 2026-11-28 spread (BetMGM, DraftKings, FanDuel, Kalshi)
 ## 2026-11-28T18:31:12-05:00 — pack move, never credited: New Mexico State @ Middle Tennessee | 2026-11-28 total (BetMGM, DraftKings, FanDuel, Kalshi)
 ## 2026-11-28T18:31:12-05:00 — 85 games, 0 leads credited, 51 started games skipped
+## 2026-11-28T20:51:30-05:00 — kickoff passed, dropped 1 pending candidate(s) uncredited: Auburn @ Alabama | 2026-11-28
+## 2026-11-28T20:51:30-05:00 — no-follow: Fanatics Arizona State @ Arizona | 2026-11-28 total (only 0 followed)
+## 2026-11-28T20:51:30-05:00 — pack move, never credited: Nevada @ UNLV | 2026-11-28 spread (FanDuel, Kalshi, bet365)
+## 2026-11-28T20:51:30-05:00 — pack move, never credited: Texas State @ Utah State | 2026-11-28 spread (Kalshi, bet365)
+## 2026-11-28T20:51:30-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 spread (BetMGM, DraftKings, FanDuel)
+## 2026-11-28T20:51:30-05:00 — pack move, never credited: Jacksonville State @ Delaware | 2026-11-28 total (BetMGM, DraftKings, FanDuel)
+## 2026-11-28T20:51:31-05:00 — 85 games, 0 leads credited, 56 started games skipped
