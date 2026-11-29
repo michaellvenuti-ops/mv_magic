@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 130.5 — Niagara at Maine (PACE) | pace proj 110.0
 NEW IN-PLAY CBB: PLAY: Over 140.5 -120 — Radford at UMass Lowell (TRAILING FAVE) | pregame favorite UMass Lowell trails at half (Radford leads); pace is slow (proj 132.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 13:47:02 ET
 ## 2026-11-29 13:49:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 148.5 — Dartmouth at App State (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 13:49:01 ET
+## 2026-11-29 13:53:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 146.5 -120 — Memphis at Dayton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 13:53:01 ET
