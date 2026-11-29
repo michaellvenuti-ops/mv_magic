@@ -13821,3 +13821,24 @@
 [2026-11-29 17:20:33 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 157 events (13 with odds), db total 337058 snapshots / 2144 events, feeds ok 6 fail 0
 [2026-11-29 17:20:34 ET] wide_builds.py: OK in 1s — NEW BUILD: NHL CBJ Blue Jackets PIT Penguins Nov-30 7:00 PM — Total — Over 6 BetMGM -135 ($105) / Under 6.5 HardRock -110 ($95) — win+push at 6 — push +$86.36, 
 [2026-11-29 17:20:34 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-29 17:50:34 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 17:51:08 ET] dh_low_holds.py: OK in 34s — LOW-HOLDS: NHL MTL Canadiens Utah Mammoth Nov-30 9:30 PM / Nov-30 9:30 PM / table / Alt Spread Utah Mammoth +2.5 / Alt Spread MTL Canadiens -2.5 / table | Caesa
+[2026-11-29 17:52:14 ET] dh_game_middles.py: OK in 66s — GAME MIDDLE: NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table bar_chart / Alt Total Over 34.5 / Alt Total Under 35 / table | ProphetX | Bally Bet
+[2026-11-29 17:52:52 ET] dh_nhl_totals_middles.py: OK in 37s — NHL TOTAL MIDDLE: NHL CHI Blackhawks WPG Jets Nov-30 7:30 PM / Nov-30 7:30 PM / table / Total Under 6.5 / Total Over 6 / table | DraftKings | Caesars — window 0
+[2026-11-29 17:55:23 ET] dh_key_number_middles.py: OK in 151s — key-number-middles: 1370 basketball rows excluded (football-only rule).
+[2026-11-29 17:57:53 ET] dh_basketball_key_middles.py: OK in 150s — basketball-key-middles: no new basketball middles.
+[2026-11-29 17:58:28 ET] hung_number.py: FAILED (exit 2) in 36s — write state. Re-run with --dump and send the dump file.
+[2026-11-29 17:58:32 ET] rlm.py: OK in 4s
+[2026-11-29 17:58:35 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
+[2026-11-29 17:58:38 ET] steam_side.py: OK in 2s — steam-side: 69 games, no new flags (silent).
+[2026-11-29 17:59:37 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table / Receiving Yards J. Nailor Under 15.5 / Alt Recv Yards J. Nailor 15+ / tabl
+[2026-11-29 18:01:10 ET] dh_sog_middles.py: OK in 93s — - 0 deliverables this run
+[2026-11-29 18:01:11 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 10 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tampa Bay 23.5/24.5 sits at -3.5c vs +EV
+[2026-11-29 18:01:12 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 173 total tallied.
+[2026-11-29 18:01:13 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 273 total tallied.
+[2026-11-29 18:01:14 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 420 total tallied.
+[2026-11-29 18:01:18 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 12 new, 2 unverified, 1417 total tallied.
+[2026-11-29 18:01:19 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-29 18:01:19 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
+[2026-11-29 18:01:20 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-11-29 18:01:21 ET] syncing to GitHub (regular 10-minute sync)
