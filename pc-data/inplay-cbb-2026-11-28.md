@@ -95,3 +95,5 @@ NEW IN-PLAY CBB: PLAY: Under 151.5 -115 — Bethune at San Francisco (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — SC State at Duquesne (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 133.5 (gap -15.5, bar 5) | H1 59 | as of 20:26:02 ET
 ## 2026-11-28 20:46:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Stonehill at Notre Dame (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 145.5 (gap -13.5, bar 5) | H1 66 | as of 20:46:04 ET
+## 2026-11-28 20:55:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 141.5 — California at Minnesota (TRAILING FAVE) | pregame favorite Minnesota trails at half (California leads); pace is slow (proj 136.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 20:55:01 ET
