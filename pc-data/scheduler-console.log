@@ -13493,3 +13493,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 23:18:29 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-28; skipping.
 [2026-11-28 23:18:30 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-28 23:18:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 23:48:30 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 23:49:29 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 189 events (11 with odds), db total 334426 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 23:49:44 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA PHO Suns UTA Jazz Nov-29 5:15 PM / Nov-29 5:15 PM / table / Ast+Rebs J. Green Under 7.5 / Ast+Rebs J. Green 8+ / table | FanDuel | Bet365
+[2026-11-28 23:49:59 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 23:50:02 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL BAL Ravens HOU Texans Nov-29 1:00 PM — Total — Over 43.5 Bally Bet -167 ($122) / Under 44 ProphetX +152 ($78) — win+push at 44 — push +$73.05, mi
+[2026-11-28 23:50:02 ET] syncing to GitHub (wide-builds banked new builds)
