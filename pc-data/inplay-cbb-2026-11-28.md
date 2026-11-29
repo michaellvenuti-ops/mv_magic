@@ -87,3 +87,5 @@ NEW IN-PLAY CBB: PLAY: Under 144.5 — Portland St at S Illinois (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET
 ## 2026-11-28 19:49:22 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 164.5 -120 — Morehead St at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (Morehead St leads); pace agrees (proj 168.0 vs live 164.5) — comeback-fave Over | H1 84 | as of 19:49:01 ET
+## 2026-11-28 19:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 134.5 -105 — Rider at Army (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 134.5 (gap -8.5, bar 5) | H1 63 | as of 19:52:02 ET
