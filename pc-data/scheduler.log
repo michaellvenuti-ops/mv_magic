@@ -13563,3 +13563,9 @@
 [2026-11-29 05:26:50 ET] pace_board.py: OK in 43s — pace: already built for 2026-11-29; skipping.
 [2026-11-29 05:28:11 ET] nba_overs_pregame.py: OK in 81s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-29 05:28:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 05:58:11 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 05:59:07 ET] odds_recorder.py: OK in 25s — SUMMARY: recorded 189 events (11 with odds), db total 335371 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-29 05:59:42 ET] dh_arbitrage.py: OK in 35s — ARBITRAGE: NBA MIA Heat CLE Cavaliers Today 3:45 PM / Today 3:45 PM / table / Points S. Merrill Under 9.5 / Alt Points S. Merrill 10+ / table | DraftKings | Bet
+[2026-11-29 06:00:26 ET] dh_kalshi_poly_arb.py: OK in 43s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 06:00:29 ET] wide_builds.py: OK in 3s — NEW BUILD: NBA BOS Celtics SA Spurs Today 4:15 PM — Total — Over 213.5 DraftKings -105 ($96) / Under 216 ProphetX -122 ($104) — both win 214, 215 — push at 216 
+[2026-11-29 06:00:29 ET] syncing to GitHub (wide-builds banked new builds)
