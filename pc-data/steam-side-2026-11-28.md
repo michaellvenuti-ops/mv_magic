@@ -44,3 +44,6 @@ NEW FLAG: FBS Florida Atlantic @ East Carolina | 2026-11-28 — Caesars still de
 NEW FLAG: FBS Kennesaw State @ Western Kentucky | 2026-11-28 — Caesars still dealing total 59.5 on Under (pre-move median 56.5, now 54.5)
 NEW FLAG: FBS Marshall @ Louisiana-Monroe | 2026-11-28 — Caesars still dealing spread 12.5 on Louisiana-Monroe (pre-move median 8.5, now 7.0)
 NEW FLAG: FBS New Mexico State @ Middle Tennessee | 2026-11-28 — Caesars still dealing spread -28.5 on New Mexico State (pre-move median -20.5, now -3.5)
+## 2026-11-28T19:39:05-05:00 — 69 games, 2 steam events, 2 NEW flags, 51 started games skipped
+NEW FLAG: FBS Sam Houston @ Florida International | 2026-11-28 — Caesars still dealing total 44.5 on Under (pre-move median 44.5, now 41.5)
+NEW FLAG: FBS Jacksonville State @ Delaware | 2026-11-28 — Caesars still dealing total 48.5 on Over (pre-move median 48.5, now 57.5)
