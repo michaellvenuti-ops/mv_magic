@@ -6,3 +6,5 @@
 ## 2026-11-29T11:45:58-05:00 — pack move, never credited: Raiders @ Browns | 2026-11-29 spread (FanDuel, Kalshi)
 ## 2026-11-29T11:45:58-05:00 — 85 games, 1 leads credited, 62 started games skipped
 LEAD: bet365 on Jets @ Dolphins | 2026-11-29 (spread)
+## 2026-11-29T13:54:44-05:00 — kickoff passed, dropped 1 pending candidate(s) uncredited: Saints @ Bengals | 2026-11-29
+## 2026-11-29T13:54:44-05:00 — 85 games, 0 leads credited, 68 started games skipped
