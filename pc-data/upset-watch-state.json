@@ -2157,7 +2157,8 @@
    "alert_fav_score": 7,
    "alert_dog_score": 21,
    "alert_ml": -199,
-   "ml_read_at": "2026-11-28T18:48:03"
+   "ml_read_at": "2026-11-28T18:48:03",
+   "final": true
   },
   "401856877": {
    "sport": "CFB",
@@ -2255,7 +2256,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 9.5,
+   "spread": 8.5,
    "fav_team": "Arizona",
    "dog_team": "Arizona St"
   },
@@ -2265,7 +2266,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 4.0,
+   "spread": 3.5,
    "fav_team": "UNLV",
    "dog_team": "Nevada"
   },
@@ -6185,13 +6186,21 @@
    "sport": "NBA",
    "matchup": "Thunder at Bucks",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 13.5,
    "fav_team": "Thunder",
    "dog_team": "Bucks",
-   "live_ml": -600,
-   "ml_bucket": "strong"
+   "live_ml": 100,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-11-28T21:40:03",
+   "board_read_at": "2026-11-28T21:40:02",
+   "alert_expires_at": "2026-11-28T21:43:03",
+   "alert_detail": "1:10 - 3rd Quarter",
+   "alert_fav_score": 82,
+   "alert_dog_score": 90,
+   "alert_ml": 100,
+   "ml_read_at": "2026-11-28T21:40:02"
   },
   "401910050": {
    "sport": "NBA",
@@ -6201,7 +6210,9 @@
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Rockets",
-   "dog_team": "76ers"
+   "dog_team": "76ers",
+   "live_ml": -400,
+   "ml_bucket": "strong"
   },
   "401920890": {
    "sport": "NCAAB",
@@ -6896,7 +6907,8 @@
    "sport": "NCAAB",
    "matchup": "St Lawrence at Cornell",
    "date": "2026-11-29",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921065": {
    "sport": "NCAAB",
@@ -6906,7 +6918,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "San Francisco",
-   "dog_team": "Bethune"
+   "dog_team": "Bethune",
+   "final": true
   },
   "401920954": {
    "sport": "NCAAB",
@@ -6916,7 +6929,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "S Illinois",
-   "dog_team": "Portland St"
+   "dog_team": "Portland St",
+   "final": true
   },
   "401920197": {
    "sport": "NCAAB",
@@ -6926,7 +6940,8 @@
    "fav": "away",
    "spread": 4.5,
    "fav_team": "Saint Joseph's",
-   "dog_team": "Monmouth"
+   "dog_team": "Monmouth",
+   "final": true
   },
   "401917550": {
    "sport": "NCAAB",
@@ -6938,7 +6953,8 @@
    "fav_team": "Santa Clara",
    "dog_team": "Utah Tech",
    "live_ml": -660,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401912232": {
    "sport": "NCAAB",
@@ -6948,7 +6964,8 @@
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Army",
-   "dog_team": "Rider"
+   "dog_team": "Rider",
+   "final": true
   },
   "401911381": {
    "sport": "NCAAB",
@@ -6958,7 +6975,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Charleston So",
-   "dog_team": "Morehead St"
+   "dog_team": "Morehead St",
+   "final": true
   },
   "401925783": {
    "sport": "NCAAB",
