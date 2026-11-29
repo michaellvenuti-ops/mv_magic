@@ -13740,3 +13740,11 @@
 [2026-11-29 13:23:18 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 157 events (56 with odds), db total 336430 snapshots / 2144 events, feeds ok 6 fail 0
 [2026-11-29 13:23:19 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA ORL Magic DET Pistons Today 6:15 PM — Total — Over 207 ProphetX +126 ($87) / Under 207.5 Bally Bet -132 ($113) — win+push at 207 — push +$85.61, 
 [2026-11-29 13:23:19 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-29 13:53:19 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 13:54:02 ET] dh_low_holds.py: OK in 43s — LOW-HOLDS: NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table / Completions D. Watson Under 18.5 / Completions D. Watson Over 18.5 / table | BetPar
+[2026-11-29 13:54:38 ET] hung_number.py: FAILED (exit 2) in 35s — write state. Re-run with --dump and send the dump file.
+[2026-11-29 13:54:41 ET] rlm.py: OK in 3s
+[2026-11-29 13:54:44 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
+[2026-11-29 13:54:47 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=0 queued_total=82
+[2026-11-29 13:54:48 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=82, limit=1)
+[2026-11-29 13:54:48 ET] syncing to GitHub (regular 10-minute sync)
