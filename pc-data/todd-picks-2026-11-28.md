@@ -34,3 +34,5 @@ NEW TODD PLAY: Total 10.5 -112 :: raw: "@everyone un10.5 -178 Uab cfb tt risk .3
 NEW TODD PLAY: Total 49 -129 :: raw: "@everyone pregame ov49 -129 team tot Boise ..risk 1 for .78 cfb (edited) Saturday, November 28, 2026 at 6:02 PM" :: msg 1576372670415507547 :: posted 2026-11-28T23:02:12.215Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-28 19:24:58 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 74.5 -114 :: raw: "@everyone ov74.5 -114 Okla st cfb" :: msg 1576393491011870895 :: posted 2026-11-29T00:24:56.232Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-28 20:20:28 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 43.5 :: raw: "@everyone ov43.5 team tot n dame 1h even cbb (edited) Saturday, November 28, 2026 at 8:20 PM" :: msg 1576407394974441503 :: posted 2026-11-29T01:20:11.195Z :: Novig: https://app.novig.us/AppEntry
