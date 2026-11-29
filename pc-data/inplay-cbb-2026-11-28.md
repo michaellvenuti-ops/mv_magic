@@ -83,3 +83,5 @@ NEW IN-PLAY CBB: PLAY: Over 141.5 -105 — South Alabama at S Dakota St (TRAILIN
 NEW IN-PLAY CBB: PLAY: Over 154.5 — Drake at N Dakota St (2ND BITE) | 1H total 79 cleared implied 1H line 70.75 by +8.2; pace proj 158.0 vs live total 154.5 -- take the Over again at the half | H1 79 | as of 19:06:02 ET
 ## 2026-11-28 19:47:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 — Portland St at S Illinois (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 19:47:01 ET
+## 2026-11-28 19:49:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET
