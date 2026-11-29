@@ -13645,3 +13645,9 @@
 [2026-11-29 09:07:23 ET] total_projectors_scan.py: FAILED (exit 2) in 1s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
 [2026-11-29 09:07:26 ET] spread_cover_daily.py: OK in 3s — spread-cover: games {'NBA': 10, 'NCAAB': 45}, new 0, moved 0, baselines 55.
 [2026-11-29 09:07:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 09:37:26 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 09:38:26 ET] odds_recorder.py: OK in 30s — SUMMARY: recorded 189 events (11 with odds), db total 335938 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-29 09:38:49 ET] dh_arbitrage.py: OK in 23s — ARBITRAGE: NFL WAS Commanders ARI Cardinals Today 4:25 PM / Today 4:25 PM / table / Receptions S. Fehoko Under 2.5 / Alt Receptions S. Fehoko 3+ / table | BetPa
+[2026-11-29 09:39:07 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 09:39:09 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Nicholls Texas St. Today 5:00 PM — Total — Over 140.5 DraftKings -115 ($106) / Under 141 Bet365 +112 ($94) — win+push at 141 — push +$92.17, mi
+[2026-11-29 09:39:09 ET] syncing to GitHub (wide-builds banked new builds)
