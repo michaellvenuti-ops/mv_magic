@@ -13748,3 +13748,24 @@
 [2026-11-29 13:54:47 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=0 queued_total=82
 [2026-11-29 13:54:48 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=82, limit=1)
 [2026-11-29 13:54:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 14:24:48 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 14:25:44 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 157 events (42 with odds), db total 336587 snapshots / 2144 events, feeds ok 6 fail 0
+[2026-11-29 14:26:13 ET] dh_arbitrage.py: OK in 29s — ARBITRAGE: NCAAB Queens NC 1 Houston Today 4:00 PM / Today 4:00 PM / table / Alt Spread Queens NC +41.5 / Alt Spread Houston -41.5 / table | Caesars | Bally Bet
+[2026-11-29 14:26:28 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 14:26:30 ET] wide_builds.py: OK in 1s — wide_builds: 11 qualifying builds, 0 NEW (banked wide-builds-2026-11-29.md)
+[2026-11-29 14:27:39 ET] dh_game_middles.py: OK in 69s — GAME MIDDLE: NBA ORL Magic DET Pistons Today 6:15 PM / Today 6:15 PM / table / Alt Total Over 203.5 / Alt Total Under 204 / table bar_chart | HardRock | Prophet
+[2026-11-29 14:28:18 ET] dh_nhl_totals_middles.py: OK in 38s — NHL TOTAL MIDDLE: NHL PHI Flyers TOR Maple Leafs Nov-30 7:30 PM / Nov-30 7:30 PM / table / Total Under 6.5 / Total Over 6 / table | HardRock | Caesars — window 
+[2026-11-29 14:30:59 ET] dh_key_number_middles.py: OK in 161s — key-number-middles: 1123 basketball rows excluded (football-only rule).
+[2026-11-29 14:33:41 ET] dh_basketball_key_middles.py: OK in 162s — basketball-key-middles: no new basketball middles.
+[2026-11-29 14:33:46 ET] steam_side.py: OK in 4s — steam-side: 69 games, no new flags (silent).
+[2026-11-29 14:34:52 ET] dh_prop_middles.py: OK in 66s — PROP MIDDLE CLEAN : NFL SEA Seahawks SF 49ers Today 4:25 PM / Today 4:25 PM / table / Longest Compl. M. Jones Under 33.5 / Longest Compl. M. Jones Over 31.5 / t
+[2026-11-29 14:36:33 ET] dh_sog_middles.py: OK in 101s — - 0 deliverables this run
+[2026-11-29 14:36:34 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Atlanta 17.5/20.5 sits at -0.9c vs +EV.
+[2026-11-29 14:36:35 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-29 14:36:36 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 273 total tallied.
+[2026-11-29 14:36:37 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 419 total tallied.
+[2026-11-29 14:36:40 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 2 new, 2 unverified, 1385 total tallied.
+[2026-11-29 14:36:41 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-29 14:36:42 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
+[2026-11-29 14:36:44 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
+[2026-11-29 14:36:44 ET] syncing to GitHub (regular 10-minute sync)
