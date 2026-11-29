@@ -82,3 +82,16 @@
 - 2026-11-28: VMI Keydets @ Richmond Spiders — first: Richmond Spiders (2PT, 0:15 in); lead changes 0; final 87-89
 - 2026-11-28: Toccoa Falls Eagles @ Middle Tennessee Blue Raiders — first: Middle Tennessee Blue Raiders (2PT, 0:17 in); lead changes 0; final 56-91
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T22:06:23-05:00 -- NCAAB FIRST SCORE (PC): 11 new final(s) tallied; season 1381 games through 2026-11-28
+- 2026-11-28: Stonehill Skyhawks @ Notre Dame Fighting Irish — first: Notre Dame Fighting Irish (2PT, 0:16 in); lead changes 0; final 51-70
+- 2026-11-28: California Golden Bears @ Minnesota Golden Gophers — first: California Golden Bears (2PT, 0:30 in); lead changes 4; final 66-54
+- 2026-11-28: St. Lawrence Saints @ Cornell Big Red — first: Cornell Big Red (3PT, 0:20 in); lead changes 2; final 49-82
+- 2026-11-28: Bethune-Cookman Wildcats @ San Francisco Dons — first: Bethune-Cookman Wildcats (3PT, 0:30 in); lead changes 11; final 74-75
+- 2026-11-28: Portland State Vikings @ Southern Illinois Salukis — first: Portland State Vikings (2PT, 0:20 in); lead changes 8; final 85-80
+- 2026-11-28: Saint Joseph's Hawks @ Monmouth Hawks — first: Saint Joseph's Hawks (2PT, 0:31 in); lead changes 0; final 79-68
+- 2026-11-28: Utah Tech Trailblazers @ Santa Clara Broncos — first: Santa Clara Broncos (2PT, 1:13 in); lead changes 4; final 52-79
+- 2026-11-28: Rider Broncs @ Army Black Knights — first: Army Black Knights (2PT, 0:46 in); lead changes 14; final 64-65
+- 2026-11-28: Morehead State Eagles @ Charleston Southern Buccaneers — first: Morehead State Eagles (FT, 1:06 in); lead changes 7; final 86-88
+- 2026-11-28: South Carolina State Bulldogs @ Duquesne Dukes — first: South Carolina State Bulldogs (2PT, 0:23 in); lead changes 3; final 53-79
+- 2026-11-28: Dallas Crusaders @ Abilene Christian Wildcats — first: Abilene Christian Wildcats (2PT, 0:32 in); lead changes 8; final 62-106
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
