@@ -1,0 +1,3 @@
+# In-play CBB (Todd mimic) — 2026-11-29 (PC watch, live NCAAB)
+## 2026-11-29 12:49:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 123.5 -110 — Merrimack at Colgate (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 123.5 (gap -11.5, bar 5) | H1 56 | as of 12:49:02 ET
