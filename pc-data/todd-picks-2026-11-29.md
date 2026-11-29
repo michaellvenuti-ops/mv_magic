@@ -19,3 +19,5 @@ NEW TODD PLAY: Total 32.5 -132 :: raw: "@everyone ov32.5 -132 team tot colts ..r
 NEW TODD PLAY: Spread +1.5 -118 :: raw: "@everyone titans +1.5 4q -118" :: msg 1576687461768372427 :: posted 2026-11-29T19:53:04.322Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 14:58:13 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 136.5 -120 :: raw: "@everyone un136.5 Memphis -120 late game cbb" :: msg 1576688683673849959 :: posted 2026-11-29T19:57:55.647Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 15:07:42 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 150.5 -114 :: raw: "@everyone un150.5 -114 uic cbb" :: msg 1576691062892666941 :: posted 2026-11-29T20:07:22.897Z :: Novig: https://app.novig.us/AppEntry
