@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Over 144.5 — Iona at Bryant (TRAILING FAVE) | pregame f
 NEW IN-PLAY CBB: PLAY: Over 150.5 -120 — UTSA at SIUE (2ND BITE) | 1H total 77 cleared implied 1H line 71.25 by +5.8; pace proj 154.0 vs live total 150.5 -- take the Over again at the half | H1 77 | as of 16:48:08 ET
 ## 2026-11-29 16:49:12 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 127.5 -110 — Grambling at Southern Miss (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 127.5 (gap -23.5, bar 5) | H1 52 | as of 16:49:11 ET
+## 2026-11-29 16:50:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 120.5 -115 — Hampton at American (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 120.5 (gap -16.5, bar 5) | H1 52 | as of 16:50:03 ET
