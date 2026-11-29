@@ -1213,7 +1213,8 @@
    "pregame_total": 164.5,
    "alerted_at": "2026-11-28T19:49:02",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 140.5 -120 \u2014 Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET"
+   "alert_detail": "PLAY: Under 140.5 -120 \u2014 Utah Tech at Santa Clara (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 140.5 (gap -30.5, bar 5) | H1 55 | as of 19:49:01 ET",
+   "final": true
   },
   "401912232": {
    "matchup": "Rider at Army",
@@ -1275,12 +1276,15 @@
   "401916308": {
    "matchup": "California at Minnesota",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Minnesota",
    "dog_team": "California",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-11-28T20:55:02",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 141.5 \u2014 California at Minnesota (TRAILING FAVE) | pregame favorite Minnesota trails at half (California leads); pace is slow (proj 136.0 vs live 141.5) \u2014 the comeback-fave rule bets Over anyway | H1 68 | as of 20:55:01 ET"
   },
   "401917551": {
    "matchup": "LMU at UC San Diego",
