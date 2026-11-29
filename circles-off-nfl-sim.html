@@ -1,0 +1,175 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Circles Off NFL Sim &mdash; Edges Report (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:860px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;line-height:1.3} h2{font-size:20px;margin:28px 0 6px} h3{font-size:17px;margin:22px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+p{margin:10px 0}
+ul{margin:8px 0;padding-left:24px}
+li{margin:4px 0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+a{color:#58a6ff}
+code{background:#161b22;padding:1px 5px;border-radius:4px;font-size:13px}
+hr{border:none;border-top:1px solid #30363d;margin:24px 0}
+blockquote{border-left:3px solid #30363d;margin:12px 0;padding:2px 14px;color:#c9d1d9}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.back{font-size:13px}
+</style></head><body><main>
+<p class="back"><a href="podcast-edges.html">&larr; Back to Podcast Edges</a></p>
+<h1>Circles Off NFL Sim &mdash; Edges Report (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated Nov 29, 2026 by Chet</p>
+<p><a href="nfl-sim.html">Try the web sim &rarr;</a> &mdash; a faithful port of Rob&rsquo;s Python model, verified against his reference output.</p>
+<p><strong>Episode:</strong> Circles Off (Rob Pizzola, The Hammer Betting Network), "How To Actually Build An NFL Game Simulator In Excel (And Claude) | Presented by ProphetX"
+<strong>Published:</strong> Nov 25, 2026, 6:30 PM ET | <strong>Duration:</strong> 33:36 | <strong>Audio:</strong> Spotify / Megaphone
+<strong>Transcript:</strong> <code>transcript.md</code> (578 segments, 5,126 words, faster-whisper small, Mac, Nov 29, 2026)
+<strong>Files:</strong> <code>NFL_MonteCarlo_Sim.xlsx</code> (the free workbook, 7 sheets), <code>NFL_MonteCarlo_Kit.zip</code> (the 4 prompts, <code>nfl_sim.py</code>, inputs, reference outputs), <code>nfl-sim.html</code> (the web sim — a faithful port, verified against the Python reference)</p>
+<p><strong>Headline:</strong> this episode is a build tutorial, not a picks show. There are no bets in it. The edges are all methodological — how to build a Monte Carlo sim, how to validate it, and why the gap between the sim and the market is <strong>not</strong> an edge. The most important sentence in the episode is at [01:39]: "It's not an edge."</p>
+<p><strong>Transcription caveats:</strong> "Rotein 43 percent" [10:44] is garbled — almost certainly "Road team 43 percent" (57 + 43 = 100). "Hammer Bedding Network" [23:28] = Hammer Betting Network. "into clock" [23:58] = into Claude. "by no.inv" [09:41] = BINOM.INV. Sponsor reads: Google Chrome pre-roll [00:00]–[00:21], ProphetX [04:05]–[04:50], Universal Pictures Violent Night 2 [32:40]–[33:05], Coca-Cola outro [33:22]–[33:33]. Real content runs roughly [00:21]–[33:22].</p>
+<hr />
+<h2>The story in 60 seconds</h2>
+<ul>
+<li><strong>The build:</strong> a Monte Carlo sim of one NFL game in Excel, for a made-up game (home 25 PF / 22 PA, road 24 PF / 22 PA, league average 23, home field 1.5). Expected points = your points for + their points against − league average ± half of home field. Drives ~11 per team, TD/FG chances scaled from expected points per drive in league proportions (23% TD, 16% FG). Roll the dice drive by drive, count what happened. 10,000 games in ~1 second with BINOM.INV.</li>
+<li><strong>The outputs:</strong> moneyline (home wins ~57%, fair ~−135), every alternate spread (−14 to +14) and total, a rushing-yards ladder for one RB, a passing-yards ladder for both QBs, and three joint probabilities (the SGP table).</li>
+<li><strong>The validation:</strong> he checks the sim's margins against 20 seasons of real NFL games (2006–2025, 5,199 games). The sim is too wide and misses 3-point games — because it has no clock. He fixes the endgame with one sentence to Claude, and the shape improves but still isn't right.</li>
+<li><strong>The rebuild:</strong> the same thing in Claude, four prompts — build the sim, add players, run the shape check and fix the endgame, make it real with two actual teams. Excel and Python agree within a point. That proves the math is right, not the model.</li>
+<li><strong>The point:</strong> "Today, I'm teaching you to build the calculator, not the something." [02:11] The edge, if there is one, lives in the inputs — a rating or a pace the market doesn't have — not in the sim itself.</li>
+</ul>
+<hr />
+<h2>Edges mined (timestamped)</h2>
+<h3>E1 — "The sim is a calculator, not an edge" [01:24–02:11]</h3>
+<p><strong>What:</strong> "Here's what a simulation is in one sentence. You build a version of the game with the randomness left in. You play it thousands of times and you count what happened. That's it. The counts are the probabilities. It's not an edge. People mock Sims online all the time. Oh, your Sim said this. And honestly, the way most people use them, they probably deserve to be mocked because the simulation doesn't know anything that you didn't tell it. It's just a calculator for probabilities. If you feed it season long averages, you get season average probabilities. If you feed it something that the market doesn't know, potentially, you get something that the market doesn't know. Today, I'm teaching you to build the calculator, not the something."
+- <strong>Status:</strong> NEW as a stated rule, and it governs the whole episode. It is also the governing rule for his entire stack — every one of his models (Elo, BPM, Monte Carlo props, Total Projectors, the Kalshi scanner) is a calculator. The edge lives in the inputs, not the math.
+- <strong>Implementability:</strong> a rule, not a build — when a model produces a number, the question is always "what did I tell it?" before "what does it say?"</p>
+<h3>E2 — One set of assumptions prices everything at once [02:46–03:12]</h3>
+<p><strong>What:</strong> "A sim takes one set of assumptions and it prices everything all at once. You make the home team a three point favorite in the game. You get a price on minus six and a half. You get a price on the total. You get a price on a running back over 80 yards. And you don't have to do a separate calculation for each one. It's a lot easier to navigate."
+- <strong>Status:</strong> NEW as a workflow point. His scans price one market at a time (game middles, prop middles, NHL totals, each a separate scan). The sim prices the whole board from one rating. That is the efficiency gain.
+- <strong>Implementability:</strong> the web sim already does this — one input set, spread ladder, total ladder, player ladders, joint probabilities, all at once.</p>
+<h3>E3 — Correlation is the sim's real product [03:15–03:44, 21:33–23:27]</h3>
+<p><strong>What:</strong> "It handles things that happen together. If the home team is winning, its running back [is] probably getting more carries late in the game. Some parlay prices out there assume that these things are independent. Now, the books did figure that out for the same game parlays years ago, at least for the most part, which is why those are priced the way they are. The sim knows that these things aren't independent because it's the same set of dice."
+- The joint-probability table: home wins AND the back goes over 80 rushing yards — home wins in regulation ~55% (57 minus ties, since a tie isn't a win for the parlay), back 80+ ~50%. Multiply them and you get ~27%. The sim says almost 32%. "Real parlay prices nowadays... build in the correlation 99 times out of 100, even higher than that. But if you were to just take those two outcomes, multiply them, you're going to get a different number than the sim."
+- Home wins AND road QB 300+: independently ~14.5%, sim says 18% — trailing quarterbacks throw more.
+- Home covers AND the game goes over: independently 24%, sim 24% — no relationship. "In this sim, that's partly by construction. Two offenses rolling their own dice. So I checked it against 20 seasons of real games and real NFL games agree as well. Favorite covers and the game goes over happen together about as often as chance says that they'll happen. That's the other half of the value. A sim will tell you when things aren't connected."
+- <strong>Status:</strong> NEW as a tool. This is the SGP-pricing edge, and it is the method he uses for his own watch-along SGPs on the Forward Progress YouTube channel: "This is the methodology that I use to arrive at those parlays and price them relative to what the market is offering." [23:43–23:53]
+- <strong>Implementability:</strong> the web sim already has the joint-probability table (three combos, sim vs independent). This is the one place the sim does something his existing tools can't — the DarkHorse converter finder is single-leg-only, so it cannot price correlation at all. See P3.</p>
+<h3>E4 — Always check the shape against real games [16:29–19:55]</h3>
+<p><strong>What:</strong> "I took every regular season game in the NFL from 2006 to 2025, about five thousand two hundred games, roughly. And measured how far the final margin landed from the pregame spread. Then I measured the same thing on the sim's 10,000 games."
+- Real NFL: SD of margin vs spread ~13 points; sim ~13.5. Real within a touchdown of the closing spread ~45%; sim ~39%. Real exactly 3 points ~14.5%; sim only ~7%. "So the sim is a little too wide and it has no idea that three is a special number."
+- Why: "The dice don't know the score of the game. In real football, a team that's up 10 with a few minutes left probably runs the ball. They potentially kneel on it at some point if the other team is out of time outs. A team down two kicks a field goal instead of throwing to the end zone. Games get managed towards a close finish. And that's exactly where all those three point margins come from in the NFL. The sim I built here plays every drive the same, whether it's up 20 or down one. It doesn't know there's a clock."
+- "A simulation in this case for football is a list of the things that you told it about football. Nothing more. Mine knows about scoring rates and drives. It doesn't know about clock management. So it gets to the end of these games and it gets them wrong."
+- "Remember. That this only happened because I checked it against actual games. Always check it against actual games in the sport that you are modeling. I cannot stress that enough."
+- <strong>Status:</strong> NEW as a validation rule for sims. The discipline itself is not new — his closing-lines grading and scan-board grading already check outputs against real results. What is new is applying it to a <em>simulator's shape</em> (the distribution of margins, not just the win rate).
+- <strong>Implementability:</strong> a rule — no sim output gets trusted until its margin distribution has been checked against real games. <strong>Chet's verification (Nov 28):</strong> against nflverse data (5,199 REG games 2006–2025 with a spread line): SD 13.21, within-7 45.5%, exactly 3: 14.5%, exactly 7: 8.9%, OT 5.8%. Base sim (10k, seed 42): SD 13.8, within-TD 38.9%, exactly 3: 7.8%, tied 4.8%. His numbers check out.</p>
+<h3>E5 — Convergence: precision is about the dice, not the model [19:55–21:33]</h3>
+<p><strong>What:</strong> "The same home team win probability. Counted from the first hundred games and the first thousand, the first 10,000. At 100 games, the answer bounces around a lot. It bounces around by five points every time you press F9. At a thousand, it reduces to a point and a half. At 10,000, it goes to half a point at 50,000, two tenths of a point. So more simulations gives you a steadier number. But the steadiness, if that's even a word, the steadiness is about the dice, not the model. If your rating on the home team is two points too high. Your cover probability is going to be off by five or six points. No number of simulations is ever going to fix that. If you run 50,000 sims on a bad input. You're going to get a very precise wrong answer."
+- Long shots are the exception: "If you're pricing a big long shot, let's say something that has a three percent chance of happening. Yeah, you definitely want to run more sims. That's the one place that these big counts really earn their keep. But for the main markets, the actual inputs, what goes into the sim are going to matter a lot more than running it 50,000 times versus 150,000 times."
+- <strong>Status:</strong> NEW as a stated rule. His Monte Carlo props tracker already runs 10,000 sims — the lesson is that the input rating matters more than the run count, and that 10,000 is enough for the main markets.
+- <strong>Implementability:</strong> a rule — don't chase run counts; chase the inputs.</p>
+<h3>E6 — The endgame fix and the endless loop [25:41–28:07]</h3>
+<p><strong>What:</strong> Prompt 3 to Claude: "Go get 20 seasons of real games, measure how far the margins land from the pregame spread and put the sim next to it." Same finding — too wide, not enough threes. "Then I told it why. And I asked for the fix on each team's last two drives. If you're ahead, cut your touchdown chance in half. You're running the clock. If you're down one to three, double your field goal chance; down four to eight, press for the touchdown. One sentence. And it completely changes the shape. The spread of the misses: 13.5 down to 12. Within a touchdown, 39% up to 47%, which now starts to mirror real NFL games. Now, three point games go up from about seven and a half percent to about eight and a half. Better, still not anywhere close to 14 and a half. Because the sim still doesn't know about two minute drills. It doesn't know about timeouts. And that's where you could take this even further. It also overshoots ties now, which is another knob that you can play with. It moves something else. The average margin dropped from two and a half to about two. The total dropped a point. Of course, it did. I just told the team that's ahead to stop scoring. But the season averages, I fed it earlier, already have that behavior baked in as well. So now I'm counting it twice. And I have to recenter that. And this is like the endless loop. And it's the one that I've personally been walking through for years since I first started building sims for sports. Whether it's football, basketball, baseball, whatever sport, you add a piece, check the shape, check the averages, adjust, repeat. It's an endless cycle and it doesn't end. Think about rule changes in sports. The NFL changing the kickoff rule is going to change how you want to simulate that game. Last week, I had to start adjusting for some late game scenarios for specific teams who might pull starters playing on a short week on Thanksgiving."
+- <strong>Status:</strong> NEW as a maintenance reality. The fix improves the shape (SD 12.2, within-TD 47%) but overshoots ties and still misses 3s — and it double-counts behaviour already in the season averages, so the averages have to be recentered. <strong>Chet's verification (Nov 28):</strong> endgame run (10k, seed 42): SD 12.2, within-TD 47.2%, exactly 3: 8.7%, tied 7.9% (vs real 5.8%), margin +2.39 → ~+2.0, total 47.17 → ~46. His numbers check out.
+- <strong>Implementability:</strong> a process — add a piece, check the shape, check the averages, adjust, repeat. See P5 for the recentering step he named but didn't finish on air.</p>
+<h3>E7 — The inputs are the work [28:09–29:17]</h3>
+<p><strong>What:</strong> "The last thing I did was make it real. Two actual teams, their actual numbers, one message and the whole ladder comes back for a game that you can bet this week. Same thing in the spreadsheet. Type the names and the numbers into the yellow cells and the made up game is gone. Once you build it out, the build isn't necessarily the work anymore. Like I said, there's certainly upkeep. You've got to stay on top of it. But knowing what to put in it and knowing how to check what comes out, that starts to become the work. It's at least where I spend most of my time nowadays."
+- "Replace the season averages with your own numbers, a rating that you believe, a pace that you expect. The sim is only ever as good as that cell. Everything I've shown you today is downstream of that cell. If those numbers are junk, you're going to get junk."
+- <strong>Status:</strong> NEW as a priority statement. The build is the easy part (Claude does it in five minutes); the inputs and the checking are the work. This is the same lesson as Ep 179 E1 (a model translates intuition into usable form) — the two episodes agree.
+- <strong>Implementability:</strong> a rule — spend the time on the rating, not on the sim. The web sim's 12 pre-loaded Week 12 games use 2026 scoring averages (the "laziest possible rating"); replacing them with a real rating is the upgrade.
+- <strong>Note:</strong> he never names the "real game" on air. "Two actual teams, their actual numbers" — no teams, no numbers are spoken. The kit's reference outputs use the hypothetical defaults. Do not invent a game he used.</p>
+<h3>E8 — The player ladders are NOT validated [14:48–15:27]</h3>
+<p><strong>What:</strong> "One more thing on the players, since I like to do videos where I explain concepts, but also the importance of checking your work. I check the game margins against 20 seasons of real games, which is coming up next, but I have not done that for the player ladders. Going to repeat that. I have not checked this against real games, real NFL games for the player ladders. So the spread of the running back's yards in the sim is just a number that I picked myself, which makes sense to me. But you should check it against real running back games before you trust any single rung on that ladder."
+- The numbers he picked: RB carries = team plays × run rate × his share, with the game-script twist (ahead → run more, behind → run less); yards = carries × ypc from a skewed (lognormal) distribution. The RB averages ~87 yards in the sim, median ~79 — the average is dragged up by the big days. 60+ ~75%, 80+ ~50%, 100+ ~30%. Home QB 300+ ~25%; road QB 300+ ~26.5% (higher despite half a yard less per attempt, because the road team throws more and trails more often).
+- <strong>Status:</strong> NEW as an honest limit, and it matters — the web sim uses those same unvalidated defaults (RB yardage SD 0.40 rushing / 0.30 passing from the kit). The median-vs-mean gap (87 vs 79) is a real feature of the skewed distribution; the spread itself is his pick, not a measured number.
+- <strong>Implementability:</strong> a validation job, not a build — pull real RB game logs and measure the actual spread before trusting any rung. See P1.</p>
+<h3>E9 — The "my sim says" pet peeve / sanity check [30:15–31:13]</h3>
+<p><strong>What:</strong> "I hate when I see people say, I see this online on Twitter all the time. My sim says this and then they post these numbers that are wildly off market. That sim is an indicator of what that person told it. If I can't see their inputs and they've posted numbers that are wildly off market, you know what, I don't think I'm wrong to laugh because they've not constructed this properly. If the point spread of the game is minus three and your sim says that the game should be minus 13, well, it's broken. It's garbage. It's useless. I'm not saying everything has to come back to be exactly minus three. But something with your inputs is wildly wrong."
+- <strong>Status:</strong> NEW as a sanity-check rule. A sim that is wildly off market is a broken sim, not a market-beating sim. This is a good guard for his own models — if a model flags something wildly off market, check the inputs before trusting the flag.
+- <strong>Implementability:</strong> a rule for the scans — a flag more than a few points off market gets an "inputs check" tag, not a blind delivery. See P4.</p>
+<h3>E10 — The Claude rebuild: settle the math first, then the inputs [23:53–25:18]</h3>
+<p><strong>What:</strong> Four prompts: (1) build the sim (expected points, drives, league rates, inputs, 10,000 games, ML, every alt spread, every alt total, fair odds); (2) players (carries from plays and share, game-script effect, skewed yards draw, thresholds, three combinations); (3) shape check vs 20 seasons + the endgame fix; (4) make it real with two actual teams.
+- "It wrote the code. It ran it. And here are the tables. And here's the first thing I did with those tables and the thing I would tell you to do. If you want to check your work, I put them next to the spreadsheet that I built earlier. Home team, 57 percent minus three, roughly a coin flip after the pushes minus six and a half, 39 over 47 and a half, 47. Two completely different builds. One in Excel, one in Python, which is what Claude uses, same answers to within a point. That doesn't prove the model is right. It's just telling us that the math is right, whether the inputs are right is a completely separate question. But you have to settle the math first. And this is how."
+- <strong>Status:</strong> NEW as a verification method — two independent builds agreeing within a point settles the math, not the model. This is exactly what Chet did for the web sim: the JS port was verified against the Python reference (home 57.2% vs 57.1%, margin +2.50 vs +2.47, total 47.04 vs 46.96, SD 13.7, within-TD 38.8% vs 39.0%, exactly 3: 7.8% vs 7.7%) before it was published.
+- <strong>Implementability:</strong> a method — when a model is ported or rebuilt, run the old and new side by side and demand agreement within a point before trusting either.</p>
+<h3>E11 — What's missing (his own list) [31:13–31:31]</h3>
+<p><strong>What:</strong> "If you were going to add one more piece of NFL to this sim first, what would it be? I mean, off the top of my head, we're missing turnovers, weather, pace, how the two minute drill works. What do you think would be an important factor here?"
+- <strong>Status:</strong> NEW as a to-do list, from him. Weather is already his live system (the weather alerts + the gameday watch); turnovers and pace are not in the sim; the two-minute drill is the missing piece behind the 3-point gap.
+- <strong>Implementability:</strong> see P2.</p>
+<hr />
+<h2>What is NOT new (duplicates — do not present as discoveries)</h2>
+<table>
+<thead>
+<tr>
+<th>Episode claim</th>
+<th>He already has it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monte Carlo simulation itself</td>
+<td>His Monte Carlo props tracker already runs 10,000 sims. The method is the same; the application (full-game spread/total ladders + player ladders + joint probabilities from one input set) is what's new</td>
+</tr>
+<tr>
+<td>Key numbers — 3 is the biggest</td>
+<td>His key-number system already has 3, 4, 6, 7, 10, 14, 17. The episode confirms <em>why</em> 3 is special (end-of-game management), but the numbers are already his</td>
+</tr>
+<tr>
+<td>Correlation pricing for parlays</td>
+<td>His promo converter already prices parlay legs; the sim is a better tool for it, not a new idea</td>
+</tr>
+<tr>
+<td>"Check against real games"</td>
+<td>His closing-lines grading and scan-board grading already do this. The episode's shape check is the same discipline applied to a sim's distribution</td>
+</tr>
+<tr>
+<td>A rating that beats season averages</td>
+<td>His Elo/BPM/Total Projectors already replace raw averages with ratings. The episode's point is that the rating is the work — which his stack already assumes</td>
+</tr>
+</tbody>
+</table>
+<h2>What is NOT implementable for him</h2>
+<ul>
+<li><strong>Betting the gap.</strong> The episode is explicit, twice: the gap between the sim and the market is not an edge. The sim is a pricing calculator. Do not present any sim-vs-market gap as a bet.</li>
+<li><strong>A full NFL sim with turnovers, weather, pace, two-minute drill, timeouts.</strong> That is a multi-week build, and the episode itself says it is an endless loop. Take the pieces (P1–P5), not the whole rebuild.</li>
+<li><strong>The "make it real" game.</strong> He never names it on air, and the kit's reference outputs use the hypothetical defaults. There is no game to reproduce.</li>
+</ul>
+<hr />
+<h2>Ranked implementation proposals (proposals only — nothing built)</h2>
+<p>Ranked by expected value vs effort. All need his tap before any build starts.</p>
+<h3>P1 — Validate the player ladders against real games (E8) — a validation job</h3>
+<p><strong>Effort: MEDIUM. EV: MEDIUM.</strong>
+The RB yardage spread in the sim is a number Rob picked himself. Pull real RB game logs (2024–2025 seasons), measure the actual spread of rushing yards for bell-cow backs, and re-center the lognormal SD (currently 0.40 rushing / 0.30 passing in the kit). Same for QB passing yards. This is the one piece he explicitly left unchecked — and the web sim uses his unvalidated numbers, so it determines whether any rung on the player ladder is trustworthy.</p>
+<h3>P2 — Add the missing pieces he named (E11) — turnovers, weather, pace, two-minute drill</h3>
+<p><strong>Effort: MEDIUM-HIGH. EV: MEDIUM.</strong>
+Weather is already his live system — the sim could take a weather alert as an input (wind/rain → total adjustment). Turnovers: a per-drive turnover rate that ends drives scoreless. Pace: drives per game as a team-specific input instead of a fixed 11. Two-minute drill: the missing piece behind the 3-point gap. Each piece goes through the loop (add → check shape → recenter). Take them one at a time, not all at once.</p>
+<h3>P3 — Use the sim as the SGP correlator for the promo converter (E3) — a use, not a build</h3>
+<p><strong>Effort: LOW. EV: MEDIUM.</strong>
+The DarkHorse finder is single-leg-only; it cannot price correlation at all. When a 3-leg parlay/SGP boost comes in, run the legs through the web sim first (it already has the joint-probability table) and check whether the shop has priced the correlation. This is the one place the sim does something his existing tools can't.</p>
+<h3>P4 — The sanity-check rule as a scan guard (E9) — a rule</h3>
+<p><strong>Effort: LOW. EV: LOW-MEDIUM.</strong>
+If a model flags something wildly off market (sim spread −13 vs market −3), check the inputs before trusting the flag. Add it as a rule to the +EV scan and the Mack trackers: a flag more than a few points off market gets an "inputs check" tag, not a blind delivery. It prevents the embarrassing flag, not a new edge.</p>
+<h3>P5 — Recenter after the endgame fix (E6) — one adjustment</h3>
+<p><strong>Effort: LOW. EV: LOW-MEDIUM.</strong>
+The endgame fix double-counts behaviour already in the season averages, so the average margin (2.5 → 2.0) and total (47 → 46) drift from the inputs. Recenter the expected points after applying the endgame rules so the averages match the inputs again. This is the "endless loop" step he named but didn't finish on air.</p>
+<hr />
+<h2>Transcription uncertainty log (things I did not clean up silently)</h2>
+<ul>
+<li>"Rotein 43 percent" [10:44] = almost certainly "Road team 43 percent" (57 + 43 = 100, ties as half-wins). Flagged, not silently corrected.</li>
+<li>"Hammer Bedding Network" [23:28] = Hammer Betting Network.</li>
+<li>"into clock" [23:58] = into Claude.</li>
+<li>"by no.inv" [09:41] = BINOM.INV (binomial inverse).</li>
+<li>"Profit X" in the sponsor read [04:05] = ProphetX (the episode is presented by ProphetX).</li>
+<li>"minus one 35" [10:41] = −135. The kit's reference output says home 57.1% (−133); the −135 on air is a rounding/presentation difference.</li>
+<li>"one and four" [14:00] = 1 in 4 (25%).</li>
+<li>Numbers double-checked against the kit and nflverse: home 57% / road 43%, −3 covers 47% / pushes 4%, −6.5 39%, −10.5 28%, +3 65%, Over 44.5 54% / Over 47.5 47% / Over 50.5 39%, RB 60+ 75% / 80+ 50% / 100+ 30%, median 79 vs mean 87, joint home-win + RB 80+: independent 27% vs sim 32%, home-win + road QB 300+: independent 14.5% vs sim 18%, covers + over: 24% both ways. Shape: real SD 13.21 / sim 13.8, within-TD 45.5% / 38.9%, exactly 3: 14.5% / 7.8%. Endgame: SD 12.2, within-TD 47.2%, exactly 3: 8.7%, tied 7.9% (real 5.8%).</li>
+</ul>
+<hr />
+<h2>Files</h2>
+<ul>
+<li><code>transcript.md</code> — transcript (578 segments, 5,126 words, faster-whisper small, Mac, Nov 29, 2026)</li>
+<li><code>transcript.json</code> — raw faster-whisper segment output (word-level timestamps included)</li>
+<li><code>NFL_MonteCarlo_Sim.xlsx</code> — the episode's free workbook (7 sheets)</li>
+<li><code>NFL_MonteCarlo_Kit.zip</code> — the 4 prompts, <code>nfl_sim.py</code>, inputs, reference outputs</li>
+<li><code>circles-off-nfl-sim-edges.md</code> — this report</li>
+<li><code>nfl-sim.html</code> — the web sim (faithful JS port, verified against the Python reference)</li>
+</ul>
+<p class="foot">Source: Circles Off (Rob Pizzola, The Hammer Betting Network), &ldquo;How To Actually Build An NFL Game Simulator In Excel (And Claude)&rdquo; (Nov 25, 2026). Transcript kept with the report files. Nothing in this report is a live pick.</p>
+</main></body></html>
