@@ -6498,20 +6498,36 @@
    "winner": "Winnipeg Jets"
   },
   {
-   "date": "2026-11-28",
    "away": "Montreal Canadiens",
-   "home": "Vegas Golden Knights",
+   "date": "2026-11-28",
+   "final": "2-6",
    "first": "Vegas Golden Knights",
+   "first_elapsed_sec": 822,
+   "first_scorer": "Trevor Connelly",
    "first_side": "home",
    "first_strength": "PP",
-   "first_scorer": "Trevor Connelly",
-   "first_elapsed_sec": 822,
-   "winner": "Vegas Golden Knights",
-   "shootout": false,
+   "home": "Vegas Golden Knights",
+   "lead_changes": 0,
    "seq": "0-1>1-1>1-2>1-3>2-3>2-4>2-5>2-6",
+   "shootout": false,
+   "ties": 1,
+   "winner": "Vegas Golden Knights"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Tampa Bay Lightning",
+   "home": "Florida Panthers",
+   "first": "Tampa Bay Lightning",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Gage Goncalves",
+   "first_elapsed_sec": 218,
+   "winner": "Tampa Bay Lightning",
+   "shootout": false,
+   "seq": "1-0>1-1>2-1",
    "lead_changes": 0,
    "ties": 1,
-   "final": "2-6"
+   "final": "2-1"
   }
  ],
  "tally": {
@@ -6612,7 +6628,7 @@
    "won_by_one_when_first_pct": 12.5
   },
   "Florida Panthers": {
-   "gp": 25,
+   "gp": 26,
    "scored_first": 11,
    "strengths": {
     "EV": 5,
@@ -6622,9 +6638,9 @@
    "won_when_first": 9,
    "won_when_not_first": 5,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 44.0,
+   "scored_first_pct": 42.3,
    "win_pct_when_first": 81.8,
-   "win_pct_when_not_first": 35.7,
+   "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 18.2
   },
   "San Jose Sharks": {
@@ -6740,20 +6756,20 @@
    "won_by_one_when_first_pct": 25.0
   },
   "Tampa Bay Lightning": {
-   "gp": 25,
-   "scored_first": 14,
+   "gp": 26,
+   "scored_first": 15,
    "strengths": {
-    "EV": 9,
+    "EV": 10,
     "PP": 5,
     "SH": 0
    },
-   "won_when_first": 12,
+   "won_when_first": 13,
    "won_when_not_first": 3,
-   "won_by_one_when_first": 1,
-   "scored_first_pct": 56.0,
-   "win_pct_when_first": 85.7,
+   "won_by_one_when_first": 2,
+   "scored_first_pct": 57.7,
+   "win_pct_when_first": 86.7,
    "win_pct_when_not_first": 27.3,
-   "won_by_one_when_first_pct": 7.1
+   "won_by_one_when_first_pct": 13.3
   },
   "New York Rangers": {
    "gp": 24,
@@ -7029,22 +7045,22 @@
   }
  },
  "league": {
-  "games": 407,
-  "games_with_goal": 405,
+  "games": 408,
+  "games_with_goal": 406,
   "shootouts": 34,
   "home_scored_first": 198,
-  "first_team_won": 263,
-  "first_team_won_by_one": 78,
-  "first_team_won_by_one_pct": 19.3,
+  "first_team_won": 264,
+  "first_team_won_by_one": 79,
+  "first_team_won_by_one_pct": 19.5,
   "strengths": {
-   "EV": 311,
+   "EV": 312,
    "PP": 88,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 873,
-  "home_scored_first_pct": 48.9,
-  "first_team_win_pct": 64.9
+  "home_scored_first_pct": 48.8,
+  "first_team_win_pct": 65.0
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -7078,9 +7094,9 @@
    "avg_per_game": 0.3
   },
   "Florida Panthers": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 15,
-   "avg_per_game": 0.6
+   "avg_per_game": 0.58
   },
   "San Jose Sharks": {
    "games": 28,
@@ -7118,9 +7134,9 @@
    "avg_per_game": 0.48
   },
   "Tampa Bay Lightning": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 6,
-   "avg_per_game": 0.24
+   "avg_per_game": 0.23
   },
   "New York Rangers": {
    "games": 24,
