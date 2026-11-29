@@ -13859,3 +13859,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 16:49:31 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
 [2026-11-29 16:49:36 ET] nba_overs_pregame.py: OK in 4s — nba-overs-pregame: 5 game(s) refreshed, 0 deliverable change(s).
 [2026-11-29 16:49:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 17:19:37 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 17:20:33 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 157 events (13 with odds), db total 337058 snapshots / 2144 events, feeds ok 6 fail 0
+[2026-11-29 17:20:34 ET] wide_builds.py: OK in 1s — NEW BUILD: NHL CBJ Blue Jackets PIT Penguins Nov-30 7:00 PM — Total — Over 6 BetMGM -135 ($105) / Under 6.5 HardRock -110 ($95) — win+push at 6 — push +$86.36, 
+[2026-11-29 17:20:34 ET] syncing to GitHub (wide-builds banked new builds)
