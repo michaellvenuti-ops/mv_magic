@@ -11721,17 +11721,31 @@
   },
   {
    "date": "2026-11-28",
-   "away": "Boise State Broncos",
-   "home": "Colorado State Rams",
-   "first": "Colorado State Rams",
-   "first_side": "home",
+   "away": "Auburn Tigers",
+   "home": "Alabama Crimson Tide",
+   "first": "Auburn Tigers",
+   "first_side": "away",
    "first_kind": "TD",
+   "first_elapsed_sec": 152,
+   "winner": "Auburn Tigers",
+   "seq": "7-0>14-0>14-3>14-10>21-10>21-17>21-20>21-23>24-23>30-23",
+   "lead_changes": 2,
+   "ties": 0,
+   "final": "30-23"
+  },
+  {
+   "away": "Boise State Broncos",
+   "date": "2026-11-28",
+   "final": "49-28",
+   "first": "Colorado State Rams",
    "first_elapsed_sec": 255,
-   "winner": "Boise State Broncos",
-   "seq": "0-7>0-14>7-14>7-21>14-21>21-21>28-21>35-21>42-21>42-28>49-28",
+   "first_kind": "TD",
+   "first_side": "home",
+   "home": "Colorado State Rams",
    "lead_changes": 1,
+   "seq": "0-7>0-14>7-14>7-21>14-21>21-21>28-21>35-21>42-21>42-28>49-28",
    "ties": 1,
-   "final": "49-28"
+   "winner": "Boise State Broncos"
   },
   {
    "away": "Boston College Eagles",
@@ -11858,6 +11872,20 @@
    "seq": "7-0>14-0>21-0>21-7>21-14>28-14",
    "ties": 0,
    "winner": "Jacksonville State Gamecocks"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Kansas Jayhawks",
+   "home": "Oklahoma State Cowboys",
+   "first": "Kansas Jayhawks",
+   "first_side": "away",
+   "first_kind": "TD",
+   "first_elapsed_sec": 531,
+   "winner": "Oklahoma State Cowboys",
+   "seq": "7-0>7-7>14-7>21-7>21-14>21-17>24-17>24-20>24-27>24-34>31-34>34-34>41-34>41-41>41-49>47-49",
+   "lead_changes": 3,
+   "ties": 3,
+   "final": "47-49"
   },
   {
    "away": "Kansas State Wildcats",
@@ -12098,6 +12126,34 @@
    "winner": "Penn State Nittany Lions"
   },
   {
+   "date": "2026-11-28",
+   "away": "Pittsburgh Panthers",
+   "home": "California Golden Bears",
+   "first": "California Golden Bears",
+   "first_side": "home",
+   "first_kind": "FG",
+   "first_elapsed_sec": 384,
+   "winner": "California Golden Bears",
+   "seq": "0-3>0-6>7-6>7-13>7-20>10-20>17-20>17-27>17-34>17-41",
+   "lead_changes": 2,
+   "ties": 0,
+   "final": "17-41"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Purdue Boilermakers",
+   "home": "Indiana Hoosiers",
+   "first": "Indiana Hoosiers",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 1104,
+   "winner": "Indiana Hoosiers",
+   "seq": "0-7>0-10>0-13>0-20>0-27>0-34>0-41>7-41>14-41",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "14-41"
+  },
+  {
    "away": "SMU Mustangs",
    "date": "2026-11-28",
    "final": "34-35",
@@ -12126,18 +12182,18 @@
    "winner": "Florida International Panthers"
   },
   {
-   "date": "2026-11-28",
    "away": "San Diego State Aztecs",
-   "home": "Washington State Cougars",
+   "date": "2026-11-28",
+   "final": "14-20",
    "first": "San Diego State Aztecs",
-   "first_side": "away",
-   "first_kind": "TD",
    "first_elapsed_sec": 262,
-   "winner": "Washington State Cougars",
-   "seq": "7-0>7-7>7-10>7-17>14-17>14-20",
+   "first_kind": "TD",
+   "first_side": "away",
+   "home": "Washington State Cougars",
    "lead_changes": 1,
+   "seq": "7-0>7-7>7-10>7-17>14-17>14-20",
    "ties": 1,
-   "final": "14-20"
+   "winner": "Washington State Cougars"
   },
   {
    "away": "South Carolina Gamecocks",
@@ -12166,6 +12222,20 @@
    "seq": "7-0>7-7>14-7>17-7>24-7>24-10>27-10",
    "ties": 1,
    "winner": "Southern Miss Golden Eagles"
+  },
+  {
+   "date": "2026-11-28",
+   "away": "Tennessee Volunteers",
+   "home": "Vanderbilt Commodores",
+   "first": "Tennessee Volunteers",
+   "first_side": "away",
+   "first_kind": "FG",
+   "first_elapsed_sec": 1055,
+   "winner": "Tennessee Volunteers",
+   "seq": "3-0>10-0>17-0>20-0>20-3>23-3>26-3>26-9>26-12",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "26-12"
   },
   {
    "away": "Troy Trojans",
@@ -12922,7 +12992,7 @@
    "won_by_one_when_first_pct": null
   },
   "Purdue Boilermakers": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 5,
    "kinds": {
     "FG": 4,
@@ -12932,7 +13002,7 @@
    "won_when_first": 3,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 41.7,
    "win_pct_when_first": 60.0,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 0.0
@@ -12954,20 +13024,20 @@
    "won_by_one_when_first_pct": null
   },
   "Kansas Jayhawks": {
-   "gp": 11,
-   "scored_first": 8,
+   "gp": 12,
+   "scored_first": 9,
    "kinds": {
     "FG": 5,
-    "TD": 3,
+    "TD": 4,
     "Safety": 0
    },
    "won_when_first": 4,
    "won_when_not_first": 0,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 72.7,
-   "win_pct_when_first": 50.0,
+   "scored_first_pct": 75.0,
+   "win_pct_when_first": 44.4,
    "win_pct_when_not_first": 0.0,
-   "won_by_one_when_first_pct": 12.5
+   "won_by_one_when_first_pct": 11.1
   },
   "Miami Hurricanes": {
    "gp": 12,
@@ -13178,7 +13248,7 @@
    "won_by_one_when_first_pct": null
   },
   "Vanderbilt Commodores": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 8,
    "kinds": {
     "FG": 6,
@@ -13188,9 +13258,9 @@
    "won_when_first": 3,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 72.7,
+   "scored_first_pct": 66.7,
    "win_pct_when_first": 37.5,
-   "win_pct_when_not_first": 33.3,
+   "win_pct_when_not_first": 25.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Ball State Cardinals": {
@@ -13242,20 +13312,20 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Auburn Tigers": {
-   "gp": 11,
-   "scored_first": 4,
+   "gp": 12,
+   "scored_first": 5,
    "kinds": {
     "FG": 1,
-    "TD": 3,
+    "TD": 4,
     "Safety": 0
    },
-   "won_when_first": 4,
+   "won_when_first": 5,
    "won_when_not_first": 3,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 36.4,
+   "scored_first_pct": 41.7,
    "win_pct_when_first": 100.0,
    "win_pct_when_not_first": 42.9,
-   "won_by_one_when_first_pct": 25.0
+   "won_by_one_when_first_pct": 20.0
   },
   "Boise State Broncos": {
    "gp": 12,
@@ -13530,7 +13600,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Alabama Crimson Tide": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "kinds": {
     "FG": 2,
@@ -13540,9 +13610,9 @@
    "won_when_first": 6,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 60.0,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Eastern Kentucky Colonels": {
@@ -13658,17 +13728,17 @@
    "won_by_one_when_first_pct": null
   },
   "Tennessee Volunteers": {
-   "gp": 11,
-   "scored_first": 8,
+   "gp": 12,
+   "scored_first": 9,
    "kinds": {
-    "FG": 3,
+    "FG": 4,
     "TD": 5,
     "Safety": 0
    },
-   "won_when_first": 8,
+   "won_when_first": 9,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 72.7,
+   "scored_first_pct": 75.0,
    "win_pct_when_first": 100.0,
    "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 0.0
@@ -13994,7 +14064,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Pittsburgh Panthers": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 7,
    "kinds": {
     "FG": 2,
@@ -14004,9 +14074,9 @@
    "won_when_first": 5,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 58.3,
    "win_pct_when_first": 71.4,
-   "win_pct_when_not_first": 25.0,
+   "win_pct_when_not_first": 20.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Mississippi Valley State Delta Devils": {
@@ -14266,17 +14336,17 @@
    "won_by_one_when_first_pct": 11.1
   },
   "Indiana Hoosiers": {
-   "gp": 11,
-   "scored_first": 7,
+   "gp": 12,
+   "scored_first": 8,
    "kinds": {
     "FG": 1,
-    "TD": 5,
+    "TD": 6,
     "Safety": 1
    },
-   "won_when_first": 7,
+   "won_when_first": 8,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 66.7,
    "win_pct_when_first": 100.0,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
@@ -14410,7 +14480,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Oklahoma State Cowboys": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "kinds": {
     "FG": 2,
@@ -14418,11 +14488,11 @@
     "Safety": 0
    },
    "won_when_first": 5,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 83.3,
-   "win_pct_when_not_first": 40.0,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Tulsa Golden Hurricane": {
@@ -14874,18 +14944,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "California Golden Bears": {
-   "gp": 10,
-   "scored_first": 5,
+   "gp": 11,
+   "scored_first": 6,
    "kinds": {
-    "FG": 0,
+    "FG": 1,
     "TD": 5,
     "Safety": 0
    },
-   "won_when_first": 1,
+   "won_when_first": 2,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 50.0,
-   "win_pct_when_first": 20.0,
+   "scored_first_pct": 54.5,
+   "win_pct_when_first": 33.3,
    "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -16091,20 +16161,20 @@
   }
  },
  "league": {
-  "games": 877,
-  "home_scored_first": 519,
-  "first_team_won": 609,
+  "games": 882,
+  "home_scored_first": 521,
+  "first_team_won": 613,
   "first_team_won_by_one": 12,
   "first_team_won_by_one_pct": 1.4,
   "kinds": {
-   "FG": 243,
-   "TD": 632,
+   "FG": 245,
+   "TD": 635,
    "Safety": 2
   },
-  "avg_lead_changes": 0.98,
+  "avg_lead_changes": 0.99,
   "median_first_score_sec": 342,
-  "home_scored_first_pct": 59.2,
-  "first_team_win_pct": 69.4
+  "home_scored_first_pct": 59.1,
+  "first_team_win_pct": 69.5
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -16308,9 +16378,9 @@
    "avg_per_game": 0.0
   },
   "Purdue Boilermakers": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 6,
-   "avg_per_game": 0.55
+   "avg_per_game": 0.5
   },
   "Long Island University Sharks": {
    "games": 2,
@@ -16318,9 +16388,9 @@
    "avg_per_game": 0.0
   },
   "Kansas Jayhawks": {
-   "games": 11,
-   "lead_changes": 18,
-   "avg_per_game": 1.64
+   "games": 12,
+   "lead_changes": 21,
+   "avg_per_game": 1.75
   },
   "Miami Hurricanes": {
    "games": 12,
@@ -16388,9 +16458,9 @@
    "avg_per_game": 2.0
   },
   "Vanderbilt Commodores": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 12,
-   "avg_per_game": 1.09
+   "avg_per_game": 1.0
   },
   "Ball State Cardinals": {
    "games": 12,
@@ -16408,9 +16478,9 @@
    "avg_per_game": 0.55
   },
   "Auburn Tigers": {
-   "games": 11,
-   "lead_changes": 5,
-   "avg_per_game": 0.45
+   "games": 12,
+   "lead_changes": 7,
+   "avg_per_game": 0.58
   },
   "Boise State Broncos": {
    "games": 12,
@@ -16498,9 +16568,9 @@
    "avg_per_game": 1.08
   },
   "Alabama Crimson Tide": {
-   "games": 11,
-   "lead_changes": 13,
-   "avg_per_game": 1.18
+   "games": 12,
+   "lead_changes": 15,
+   "avg_per_game": 1.25
   },
   "Eastern Kentucky Colonels": {
    "games": 1,
@@ -16538,9 +16608,9 @@
    "avg_per_game": 0.0
   },
   "Tennessee Volunteers": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 11,
-   "avg_per_game": 1.0
+   "avg_per_game": 0.92
   },
   "Hampton Pirates": {
    "games": 1,
@@ -16643,9 +16713,9 @@
    "avg_per_game": 1.58
   },
   "Pittsburgh Panthers": {
-   "games": 11,
-   "lead_changes": 7,
-   "avg_per_game": 0.64
+   "games": 12,
+   "lead_changes": 9,
+   "avg_per_game": 0.75
   },
   "Mississippi Valley State Delta Devils": {
    "games": 1,
@@ -16728,9 +16798,9 @@
    "avg_per_game": 0.42
   },
   "Indiana Hoosiers": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 8,
-   "avg_per_game": 0.73
+   "avg_per_game": 0.67
   },
   "Northern Arizona Lumberjacks": {
    "games": 1,
@@ -16773,9 +16843,9 @@
    "avg_per_game": 0.83
   },
   "Oklahoma State Cowboys": {
-   "games": 11,
-   "lead_changes": 17,
-   "avg_per_game": 1.55
+   "games": 12,
+   "lead_changes": 20,
+   "avg_per_game": 1.67
   },
   "Tulsa Golden Hurricane": {
    "games": 12,
@@ -16918,9 +16988,9 @@
    "avg_per_game": 0.67
   },
   "California Golden Bears": {
-   "games": 10,
-   "lead_changes": 14,
-   "avg_per_game": 1.4
+   "games": 11,
+   "lead_changes": 16,
+   "avg_per_game": 1.45
   },
   "UL Monroe Warhawks": {
    "games": 12,
