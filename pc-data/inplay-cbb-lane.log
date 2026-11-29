@@ -6204,3 +6204,43 @@
 [2026-11-29 14:46:04 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 18cd68af43fc9ed3f02615bb51a6a9530ca911cb but expected 07a851583dbbfb21f9e412feb654995fb6fe72a0","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
 [2026-11-29 14:46:09 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 8f46d05736a63eaea3780fbe5503fccb01942aee but expected f4243ce04733c585ded505694649d52a39fa7ae9","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
 [2026-11-29 14:46:09 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-11-29 14:48:00 ET] lane run: inplay_cbb_watch exit 0 in 59s -- 3 new alert(s) (C Connecticut at Fairfield; Davidson at FAU; New Hampshire at Holy Cross)
+[2026-11-29 14:48:01 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at ad58f1ba6c60cd491c0caa655efda75eec0e70e2 but expected b61695cfc9e2a395ffcec76cc21d587d393ca694","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-29 14:48:06 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at a0579468fd03dd6a52918049ca3999a65ce965d0 but expected b6bb158ba07bff009f2ada77ab0bb1109b0cff85","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-29 14:48:06 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-11-29 14:49:05 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 1 new alert(s) (UL Monroe at Tulane)
+[2026-11-29 14:49:07 ET] fast push OK (attempt 1, commit 476ee0b36967) for 1 new alert(s)
+[2026-11-29 14:50:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 14:51:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 14:52:06 ET] lane run: inplay_cbb_watch exit 0 in 5s -- 1 new alert(s) (Quinnipiac at Yale)
+[2026-11-29 14:52:07 ET] fast push OK (attempt 1, commit f1db12ba7960) for 1 new alert(s)
+[2026-11-29 14:53:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 14:54:22 ET] lane run: inplay_cbb_watch exit 0 in 21s -- 1 new alert(s) (IU Indy at Tulsa)
+[2026-11-29 14:54:24 ET] fast push OK (attempt 1, commit c0c9f42d33ce) for 1 new alert(s)
+[2026-11-29 14:55:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 14:56:39 ET] lane run: inplay_cbb_watch exit 0 in 37s -- 1 new alert(s) (Rice at Arkansas St)
+[2026-11-29 14:56:40 ET] fast push OK (attempt 1, commit 92b93848bbec) for 1 new alert(s)
+[2026-11-29 14:57:22 ET] lane run: inplay_cbb_watch exit 0 in 21s -- 1 new alert(s) (Utah State at New Mexico)
+[2026-11-29 14:57:23 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at b7168cabf4e83a0f625612c55731a7c3ea71258e but expected 26ad21a0cdc4a7bc3c9e739c78ca4ffc6c33ee64","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-11-29 14:57:27 ET] fast push OK (attempt 2, commit 5c9cd370413f) for 1 new alert(s)
+[2026-11-29 14:58:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 14:59:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:00:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:01:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:02:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:03:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:04:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:05:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:06:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:07:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:08:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:09:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:10:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:11:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:12:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:13:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:14:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:15:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-11-29 15:16:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-11-29 15:17:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-11-29 15:18:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
