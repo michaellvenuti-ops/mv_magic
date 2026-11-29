@@ -13393,3 +13393,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-28 18:31:09 ET] rlm.py: OK in 2s
 [2026-11-28 18:31:13 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
 [2026-11-28 18:31:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-28 19:01:13 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-28 19:01:45 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 189 events (48 with odds), db total 333670 snapshots / 2082 events, feeds ok 6 fail 0
+[2026-11-28 19:02:03 ET] dh_arbitrage.py: OK in 18s — ARBITRAGE: NHL NY Islanders PHI Flyers Today 7:30 PM / Today 7:30 PM / table / Shots T. Zegras Under 2.5 / Shots T. Zegras 3+ / table | Bally Bet | Fanatics-NJ
+[2026-11-28 19:02:19 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-28 19:02:20 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Davidson Florida Atlantic Nov-29 2:00 PM — Total — Over 149 Bet365 +150 ($78) / Under 149.5 DraftKings -166 ($122) — win+push at 149 — push +$7
+[2026-11-28 19:02:20 ET] syncing to GitHub (wide-builds banked new builds)
