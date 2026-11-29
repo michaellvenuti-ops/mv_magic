@@ -29,3 +29,5 @@ NEW TODD PLAY: Total 152.5 -110 :: raw: "@everyone ov152.5 -110 utsa cbb" :: msg
 NEW TODD PLAY: Total 150.5 -115 :: raw: "@everyone ov150.5 -115 Iona cbb" :: msg 1576721307398176912 :: posted 2026-11-29T22:07:33.749Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 17:48:47 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 159.5 -130 :: raw: "@everyone un159.5 -130 etsu cbb ..risk 1 for .77" :: msg 1576731657325645886 :: posted 2026-11-29T22:48:41.364Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 18:00:57 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -148 :: raw: "@everyone Seahawks -148 3q ml ..risk 1 for .68" :: msg 1576734724964089888 :: posted 2026-11-29T23:00:52.746Z :: Novig: https://app.novig.us/AppEntry
