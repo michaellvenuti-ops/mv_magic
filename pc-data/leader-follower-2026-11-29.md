@@ -3,3 +3,6 @@
 ## 2026-11-29T06:38:51-05:00 — 85 games, 0 leads credited, 62 started games skipped
 ## 2026-11-29T09:04:14-05:00 — pack move, never credited: Giants @ Colts | 2026-11-29 spread (Caesars, FanDuel, bet365)
 ## 2026-11-29T09:04:14-05:00 — 85 games, 0 leads credited, 62 started games skipped
+## 2026-11-29T11:45:58-05:00 — pack move, never credited: Raiders @ Browns | 2026-11-29 spread (FanDuel, Kalshi)
+## 2026-11-29T11:45:58-05:00 — 85 games, 1 leads credited, 62 started games skipped
+LEAD: bet365 on Jets @ Dolphins | 2026-11-29 (spread)
