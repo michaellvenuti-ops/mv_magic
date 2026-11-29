@@ -57,3 +57,21 @@
 - 2026-11-28: Northern Illinois Huskies @ Eastern Illinois Panthers — first: Northern Illinois Huskies (2PT, 0:12 in); lead changes 4; final 72-68
 - 2026-11-28: Brown Bears @ Air Force Falcons — first: Brown Bears (2PT, 0:49 in); lead changes 11; final 72-83
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-28T19:41:42-05:00 -- NCAAB FIRST SCORE (PC): 16 new final(s) tallied; season 1365 games through 2026-11-28
+- 2026-11-28: North Texas Mean Green @ Boise State Broncos — first: North Texas Mean Green (2PT, 0:28 in); lead changes 9; final 71-84
+- 2026-11-28: Tennessee Tech Golden Eagles @ Eastern Kentucky Colonels — first: Tennessee Tech Golden Eagles (2PT, 0:26 in); lead changes 0; final 95-70
+- 2026-11-28: McNeese Cowboys @ Louisiana Ragin' Cajuns — first: McNeese Cowboys (2PT, 0:57 in); lead changes 2; final 54-49
+- 2026-11-28: Azusa Pacific Cougars @ Idaho State Bengals — first: Idaho State Bengals (3PT, 1:10 in); lead changes 0; final 59-102
+- 2026-11-28: Drexel Dragons @ Mount St. Mary's Mountaineers — first: Mount St. Mary's Mountaineers (2PT, 0:18 in); lead changes 1; final 70-60
+- 2026-11-28: Delaware Blue Hens @ Stony Brook Seawolves — first: Stony Brook Seawolves (2PT, 0:16 in); lead changes 8; final 69-74
+- 2026-11-28: San José State Spartans @ Utah Valley Wolverines — first: San José State Spartans (2PT, 0:23 in); lead changes 4; final 81-66
+- 2026-11-28: Austin Peay Governors @ Furman Paladins — first: Austin Peay Governors (2PT, 1:48 in); lead changes 3; final 86-90
+- 2026-11-28: Northern Colorado Bears @ San Diego Toreros — first: Northern Colorado Bears (2PT, 0:37 in); lead changes 3; final 66-78
+- 2026-11-28: UMass Lowell River Hawks @ American University Eagles — first: American University Eagles (2PT, 0:27 in); lead changes 1; final 63-60
+- 2026-11-28: Maine Black Bears @ Lafayette Leopards — first: Maine Black Bears (2PT, 1:11 in); lead changes 4; final 82-73
+- 2026-11-28: Lincoln (CA) Oaklanders @ UC Riverside Highlanders — first: UC Riverside Highlanders (2PT, 0:18 in); lead changes 0; final 45-95
+- 2026-11-28: Weber State Wildcats @ Cal State Fullerton Titans — first: Cal State Fullerton Titans (3PT, 0:17 in); lead changes 2; final 92-102
+- 2026-11-28: Northern Arizona Lumberjacks @ Cal State Bakersfield Roadrunners — first: Cal State Bakersfield Roadrunners (3PT, 0:40 in); lead changes 7; final 67-61
+- 2026-11-28: UC Irvine Anteaters @ Seattle U Redhawks — first: UC Irvine Anteaters (2PT, 1:05 in); lead changes 4; final 83-80
+- 2026-11-28: Cal Poly Humboldt Lumberjacks @ Nevada Wolf Pack — first: Nevada Wolf Pack (FT, 0:13 in); lead changes 0; final 51-87
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
