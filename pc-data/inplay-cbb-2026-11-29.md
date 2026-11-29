@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Under 148.5 — Dartmouth at App State (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Under 146.5 -120 — Memphis at Dayton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 13:53:01 ET
 ## 2026-11-29 13:55:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 127.5 -115 — Loyola Chicago at UMass (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 127.5 (gap -23.5, bar 5) | H1 52 | as of 13:55:06 ET
+## 2026-11-29 14:23:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 150.5 — Canisius at UIC (2ND BITE) | 1H total 76 cleared implied 1H line 68.75 by +7.2; pace proj 152.0 vs live total 150.5 -- take the Over again at the half | H1 76 | as of 14:23:01 ET
