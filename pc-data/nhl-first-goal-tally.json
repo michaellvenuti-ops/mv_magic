@@ -1,5 +1,5 @@
 {
- "through": "2026-11-28",
+ "through": "2026-11-29",
  "games": [
   {
    "away": "Buffalo Sabres",
@@ -6530,20 +6530,20 @@
    "winner": "New York Rangers"
   },
   {
-   "date": "2026-11-28",
    "away": "Edmonton Oilers",
-   "home": "Seattle Kraken",
+   "date": "2026-11-28",
+   "final": "3-2",
    "first": "Seattle Kraken",
+   "first_elapsed_sec": 264,
+   "first_scorer": "Ryker Evans",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Ryker Evans",
-   "first_elapsed_sec": 264,
-   "winner": "Edmonton Oilers",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2>2-2>3-2",
+   "home": "Seattle Kraken",
    "lead_changes": 1,
+   "seq": "0-1>0-2>1-2>2-2>3-2",
+   "shootout": false,
    "ties": 1,
-   "final": "3-2"
+   "winner": "Edmonton Oilers"
   },
   {
    "away": "Montreal Canadiens",
@@ -6704,6 +6704,22 @@
    "shootout": false,
    "ties": 0,
    "winner": "New Jersey Devils"
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Minnesota Wild",
+   "home": "Chicago Blackhawks",
+   "first": "Chicago Blackhawks",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Teuvo Teravainen",
+   "first_elapsed_sec": 958,
+   "winner": "Chicago Blackhawks",
+   "shootout": false,
+   "seq": "0-1>0-2>1-2>2-2>2-3",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "2-3"
   }
  ],
  "tally": {
@@ -6740,20 +6756,20 @@
    "won_by_one_when_first_pct": 40.0
   },
   "Chicago Blackhawks": {
-   "gp": 25,
-   "scored_first": 12,
+   "gp": 26,
+   "scored_first": 13,
    "strengths": {
-    "EV": 9,
+    "EV": 10,
     "PP": 3,
     "SH": 0
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 5,
-   "won_by_one_when_first": 2,
-   "scored_first_pct": 48.0,
-   "win_pct_when_first": 41.7,
+   "won_by_one_when_first": 3,
+   "scored_first_pct": 50.0,
+   "win_pct_when_first": 46.2,
    "win_pct_when_not_first": 38.5,
-   "won_by_one_when_first_pct": 16.7
+   "won_by_one_when_first_pct": 23.1
   },
   "Utah Mammoth": {
    "gp": 28,
@@ -6836,7 +6852,7 @@
    "won_by_one_when_first_pct": 37.5
   },
   "Minnesota Wild": {
-   "gp": 28,
+   "gp": 29,
    "scored_first": 22,
    "strengths": {
     "EV": 17,
@@ -6846,9 +6862,9 @@
    "won_when_first": 16,
    "won_when_not_first": 2,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 78.6,
+   "scored_first_pct": 75.9,
    "win_pct_when_first": 72.7,
-   "win_pct_when_not_first": 33.3,
+   "win_pct_when_not_first": 28.6,
    "won_by_one_when_first_pct": 9.1
   },
   "Nashville Predators": {
@@ -7221,22 +7237,22 @@
   }
  },
  "league": {
-  "games": 419,
-  "games_with_goal": 417,
+  "games": 420,
+  "games_with_goal": 418,
   "shootouts": 34,
-  "home_scored_first": 205,
-  "first_team_won": 273,
-  "first_team_won_by_one": 85,
-  "first_team_won_by_one_pct": 20.4,
+  "home_scored_first": 206,
+  "first_team_won": 274,
+  "first_team_won_by_one": 86,
+  "first_team_won_by_one_pct": 20.6,
   "strengths": {
-   "EV": 322,
+   "EV": 323,
    "PP": 89,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 873,
-  "home_scored_first_pct": 49.2,
-  "first_team_win_pct": 65.5
+  "home_scored_first_pct": 49.3,
+  "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -7250,9 +7266,9 @@
    "avg_per_game": 0.25
   },
   "Chicago Blackhawks": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 11,
-   "avg_per_game": 0.44
+   "avg_per_game": 0.42
   },
   "Utah Mammoth": {
    "games": 28,
@@ -7280,9 +7296,9 @@
    "avg_per_game": 0.55
   },
   "Minnesota Wild": {
-   "games": 28,
+   "games": 29,
    "lead_changes": 10,
-   "avg_per_game": 0.36
+   "avg_per_game": 0.34
   },
   "Nashville Predators": {
    "games": 26,
