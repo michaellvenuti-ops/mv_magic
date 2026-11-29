@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physical AI with an iPhone 5</title><style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background:#0f1420; color:#e8ecf1; font-family:-apple-system,'Segoe UI',Arial,sans-serif;
+       margin:0; padding:24px; }
+a { color:#6ea8fe; text-decoration:none; }
+a:hover { text-decoration:underline; }
+h1 { font-size:24px; margin:0 0 4px; }
+h2 { font-size:17px; margin:28px 0 10px; border-bottom:1px solid #2a3550; padding-bottom:6px; }
+h3 { font-size:15px; margin:20px 0 8px; }
+.sub { color:#8fa3bf; margin:0 0 16px; }
+.back { display:inline-block; margin-bottom:16px; }
+.wrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th, td { border:1px solid #2a3550; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#1a2338; }
+tbody tr:nth-child(even) { background:#131a2a; }
+.callout { border:1px solid #8a5a00; background:#2a1f08; border-radius:8px; padding:14px 16px; margin:16px 0; }
+.callout.red { border-color:#8a2f2f; background:#2a1212; }
+.callout.green { border-color:#2f6b3a; background:#12241a; }
+.badge { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; font-weight:600; }
+.easy { background:#1d4d2b; color:#9fe6b0; }
+.medium { background:#5a4a12; color:#f2d98c; }
+.advanced { background:#5a1f1f; color:#f2a8a8; }
+ol.steps li { margin:6px 0; }
+p, li { line-height:1.55; }
+footer { margin-top:36px; padding-top:12px; border-top:1px solid #2a3550;
+         color:#8fa3bf; font-size:12px; }
+@media (max-width:800px) { body { padding:16px; } }
+</style></head><body>
+<a class="back" href="index.html">&larr; Back to HQ</a>
+<h1>Physical AI with an iPhone 5</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated November 29, 2026 by Chet</p>
+<p class="sub">Turn the old iPhone 5 in the drawer into a camera-and-sensor node that can see the physical world and answer simple questions about it. No Raspberry Pi to buy &mdash; the phone already has the camera, the mic, the Wi-Fi, the screen and the charger.</p>
+
+<div class="callout red"><strong>&#9888; Read this first: check the battery before you plug it in 24/7.</strong><br>
+The iPhone 5 is 14 years old and its lithium-ion battery (1,440 mAh) is long past its designed life. Before you leave it charging around the clock: look at the phone from the side. If the back case is bulging, the screen is lifting away from the frame, or the phone rocks on a flat table, the battery is swollen &mdash; <strong>do not leave a swollen battery charging unattended, and do not use that phone for this project.</strong> A swollen battery is a fire risk. If the phone sits flat and the case is tight, it is fine to use, but check it again once a month and never leave it charging on a bed, a couch, or under a pillow.</div>
+
+<h2>What is physical AI?</h2>
+<p>&ldquo;Physical AI&rdquo; is the term NVIDIA&rsquo;s Jensen Huang made the buzzword of the year: AI that perceives the physical world and acts on it, instead of just chatting on a screen. The big version is humanoid robots, self-driving cars and warehouse robots. The small DIY version &mdash; the one from the Instagram reel by Jake, the AI-Optimist &mdash; is a cheap camera plus a cloud AI that can answer yes/no questions about what it sees: <em>is there a package on the porch? is the garage door open? is the dog at the door?</em></p>
+<p>One thing the reel oversold: the claim that <em>each</em> use case could be its own money-making business. That is hustle-bait. These are handy automations for your own house, not businesses. What is real is the idea itself &mdash; a cheap camera plus AI vision genuinely works for simple questions.</p>
+
+<h2>Why an old iPhone 5 works as a node</h2>
+<p>The reel&rsquo;s recipe was a Raspberry Pi (a tiny $60-ish computer) plus a $10 camera module plus Claude Code. An iPhone 5 already <em>is</em> all of that hardware in one box: a camera, a microphone, Wi-Fi, a screen for aiming it, motion sensors, and a charger. You already own it, so the hardware cost is $0. Your Mac does the thinking (it is already your compute box); the iPhone is just the eyes.</p>
+
+<h2>Your iPhone 5, honestly</h2>
+<div class="wrap"><table>
+<tr><th>Spec</th><th>What it is</th></tr>
+<tr><td>Chip</td><td>Apple A6, dual-core 1.3 GHz</td></tr>
+<tr><td>RAM</td><td>1 GB</td></tr>
+<tr><td>Rear camera</td><td>8 MP, f/2.4, 1080p video at 30 fps, LED flash</td></tr>
+<tr><td>Front camera</td><td>1.2 MP, 720p video</td></tr>
+<tr><td>Screen</td><td>4-inch Retina, 1136 &times; 640</td></tr>
+<tr><td>Storage</td><td>16 / 32 / 64 GB (not expandable)</td></tr>
+<tr><td>Connector</td><td>Lightning (USB 2.0)</td></tr>
+<tr><td>Max iOS</td><td>iOS 10.3.4 (final update, July 2019)</td></tr>
+<tr><td>Wi-Fi / Bluetooth</td><td>802.11n (2.4 and 5 GHz) / Bluetooth 4.0</td></tr>
+<tr><td>Missing</td><td>No Touch ID, no NFC, no Apple Pay</td></tr>
+<tr><td>Battery</td><td>1,440 mAh lithium-ion &mdash; check for swelling (see the red box above)</td></tr>
+</table></div>
+
+<h2>The real limits &mdash; no sugar-coating</h2>
+<ul>
+<li><strong>Most modern apps will NOT install.</strong> The phone stops at iOS 10.3.4, and the App Store has moved on. Do not plan on downloading a shiny 2026 camera app; plan on using what is already on the phone or what the Mac can drive.</li>
+<li><strong>It cannot run a big AI model locally.</strong> The A6 chip and 1 GB of RAM cannot run a frontier vision model. Every check sends a still image to a cloud vision API (Claude) and the answer comes back over Wi-Fi. That is fine &mdash; it is exactly how the reel&rsquo;s Pi version works too.</li>
+<li><strong>No Shortcuts app.</strong> Shortcuts needs iOS 12+. Automations have to live on the Mac (or in a simple script), not on the phone.</li>
+<li><strong>No security updates since 2019.</strong> Keep it on your home Wi-Fi only. Do not sign into banking, email, or anything sensitive on it. It is a camera, not a computer you trust.</li>
+<li><strong>The battery is old.</strong> See the red box at the top. If it ever gets hot, bulges, or the screen lifts, unplug it and stop using it.</li>
+<li><strong>The 8 MP camera is good enough for yes/no questions</strong> (is there a box? is the door open?) but it will not read small print or see well in the dark. Point it at well-lit scenes.</li>
+</ul>
+
+<h2>How the loop works</h2>
+<p>Every use case on this page runs the same four-step loop. Nothing here needs the phone to be smart &mdash; the phone just takes pictures.</p>
+<ol class="steps">
+<li><strong>Capture.</strong> The iPhone takes a still photo every few seconds or every few minutes (timed shots, or one shot when its motion sensor fires).</li>
+<li><strong>Send.</strong> The still goes over Wi-Fi to a cloud vision API &mdash; Claude, in our case.</li>
+<li><strong>Ask.</strong> The Mac asks the AI one yes/no question about the photo: <em>&ldquo;Is there a package on the porch?&rdquo;</em> &ldquo;<em>Is the garage door open?</em>&rdquo;</li>
+<li><strong>Act.</strong> If the answer is yes, you get a phone notification &mdash; or the Mac flips a smart plug (a light, a buzzer, a fan). That is the whole trick.</li>
+</ol>
+<p>Cost per check is pennies of cloud vision usage. A check every minute, all day, is still only a few dollars a month at most &mdash; and most projects only need a check every 5&ndash;15 minutes, or only when motion fires.</p>
+
+<h2>Setup in 5 steps</h2>
+<ol class="steps">
+<li><strong>Battery check first.</strong> Flat back, tight screen, no bulge, no heat. If it fails any of those, stop &mdash; use a different old phone.</li>
+<li><strong>Plug it in and join Wi-Fi.</strong> Keep it on the charger. Connect to your home Wi-Fi (2.4 GHz reaches further through walls than 5 GHz &mdash; use 2.4 for a porch or garage spot). Turn off cellular data / remove the SIM if it still has one, so nothing tries to use a dead carrier plan.</li>
+<li><strong>Keep the screen awake on the camera.</strong> Settings &rarr; Display &amp; Brightness &rarr; Auto-Lock &rarr; Never. Or use Guided Access (Settings &rarr; General &rarr; Accessibility &rarr; Guided Access) to lock the phone to the camera app so a stray tap cannot exit it.</li>
+<li><strong>Mount it.</strong> A cheap phone clamp mount is about $10 (suction cup for a window, or a small tripod for a shelf). Aim it, then check the framing on the screen before you walk away.</li>
+<li><strong>Pick one project.</strong> Start with the porch package cam below. Get one loop working end to end before adding a second phone or a second question.</li>
+</ol>
+
+<h2>First project: porch package cam (easiest)</h2>
+<div class="callout green"><strong>Start here.</strong> Mount the iPhone 5 inside a front window (or under the porch roof if it is sheltered) aimed at the doorstep. Every 5 minutes it sends a still to Claude with one question: <em>&ldquo;Is there a package on the porch?&rdquo;</em> When the answer flips from no to yes, your current phone gets a notification: package delivered. That is the whole build &mdash; one phone, one mount, one question. Once it works, the same loop powers everything in the list below.</div>
+<p>Next two to try after that: <strong>#35 garage door open?</strong> (same loop, different question) and <strong>#14 pet cam</strong> (same loop, pointed at the dog&rsquo;s bed).</p>
+
+<h2>Cost</h2>
+<ul>
+<li><strong>$0</strong> if you already have the phone and its Lightning charger.</li>
+<li><strong>~$10</strong> for a phone clamp mount or mini tripod.</li>
+<li><strong>Pennies per check</strong> for cloud vision usage; a few dollars a month at most for a handful of projects.</li>
+<li>Optional: a smart plug (~$10&ndash;15) if you want a &ldquo;yes&rdquo; answer to turn something on or off.</li>
+</ul>
+
+<h2>The Top 50 &mdash; what your iPhone 5 can do</h2>
+<p>Every entry runs the same capture &rarr; send &rarr; ask &rarr; act loop. <strong>Needs</strong> tells you whether the phone alone does it or you want a cheap extra (a mount is ~$10; a smart plug is ~$10&ndash;15).</p>
+
+<h3>Porch &amp; packages (1&ndash;6)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>1</td><td><strong>Package delivered?</strong> &mdash; checks the doorstep for a box after the delivery window.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>2</td><td><strong>Porch pirate watch</strong> &mdash; alerts if a person takes a package off the step.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>3</td><td><strong>Who&rsquo;s at the door?</strong> &mdash; snaps a photo when someone is at the door.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>4</td><td><strong>Mail arrived?</strong> &mdash; checks the mailbox for letters or packages.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>5</td><td><strong>Delivery photo log</strong> &mdash; saves a timestamped photo of every delivery, for proof if one goes missing.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>6</td><td><strong>Front door left open?</strong> &mdash; alerts if the door stays open longer than a few minutes.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+</table></div>
+
+<h3>Home security (7&ndash;12)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>7</td><td><strong>Front-door camera</strong> &mdash; an always-on view of the front walk, checkable from your current phone.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>8</td><td><strong>Back door / side gate watch</strong> &mdash; same idea for the back of the house.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>9</td><td><strong>Window left open?</strong> &mdash; checks a ground-floor window at night before bed.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>10</td><td><strong>Lights on or off?</strong> &mdash; is a light on in a room that should be dark?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>11</td><td><strong>Smoke or steam?</strong> &mdash; watches the stove area for smoke or heavy steam.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>12</td><td><strong>Water leak watch</strong> &mdash; points at the water heater or under the sink and flags a puddle.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+</table></div>
+
+<h3>Pets &amp; family (13&ndash;18)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>13</td><td><strong>Dog at the door?</strong> &mdash; alerts when the dog is waiting to come in.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>14</td><td><strong>Pet cam</strong> &mdash; check on the dog or cat while you are out.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>15</td><td><strong>Cat on the counter?</strong> &mdash; catches the cat where it should not be.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>16</td><td><strong>Kids home from school?</strong> &mdash; alerts when the kids walk in the door.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>17</td><td><strong>Toddler room watch</strong> &mdash; a simple room monitor using stills and the mic.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>18</td><td><strong>Dad check-in</strong> &mdash; a still-photo check that Dad is up and about. Only with his say-so, and only a camera in his space with his permission.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+</table></div>
+
+<h3>Kitchen (19&ndash;23)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>19</td><td><strong>Stove left on?</strong> &mdash; checks the stove top for a glowing burner or a pot left on.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>20</td><td><strong>Fridge door left open?</strong> &mdash; alerts if the fridge door stays ajar.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>21</td><td><strong>Coffee ready?</strong> &mdash; watches the coffee maker for a full pot.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>22</td><td><strong>Oven watch</strong> &mdash; is the oven light on, is the food browning?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>23</td><td><strong>Pantry stock check</strong> &mdash; snap the pantry shelf before a shopping run.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+</table></div>
+
+<h3>Health &amp; safety (24&ndash;29)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>24</td><td><strong>Fall alert for Dad</strong> &mdash; person-down detection in his living space, alert to your phone. Only with his say-so.</td><td><span class="badge advanced">Advanced</span></td><td>Phone + mount</td></tr>
+<tr><td>25</td><td><strong>Medication taken?</strong> &mdash; checks the pill organizer at the set time.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>26</td><td><strong>Stairs watch</strong> &mdash; is someone safely down the stairs?</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>27</td><td><strong>Night wandering alert</strong> &mdash; alerts if someone is up and moving at 3 a.m.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>28</td><td><strong>Space heater watch</strong> &mdash; is the space heater on and unattended?</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>29</td><td><strong>Candle left burning?</strong> &mdash; checks for an open flame left on a table.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+</table></div>
+
+<h3>Garden &amp; outdoors (30&ndash;34)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>30</td><td><strong>Garden watering check</strong> &mdash; is the soil dry, are the plants wilting?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>31</td><td><strong>Bird feeder visitors</strong> &mdash; snaps photos of birds at the feeder.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>32</td><td><strong>Bins out?</strong> &mdash; checks whether the trash bins are at the curb on pickup day.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>33</td><td><strong>Yard gate open?</strong> &mdash; alerts if the yard gate is left open.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>34</td><td><strong>Frost watch</strong> &mdash; is there frost on the car or plants in the morning?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+</table></div>
+
+<h3>Garage &amp; car (35&ndash;39)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>35</td><td><strong>Garage door open?</strong> &mdash; the classic: is the door up or down?</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>36</td><td><strong>Car in the driveway?</strong> &mdash; is the car home?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>37</td><td><strong>Garage door left open alert</strong> &mdash; alerts if the door stays open after dark.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>38</td><td><strong>Driveway visitor</strong> &mdash; who just pulled into the driveway?</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>39</td><td><strong>Dashboard check</strong> &mdash; snap the dashboard warning lights before a trip.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+</table></div>
+
+<h3>Fun &amp; creative (40&ndash;45)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>40</td><td><strong>Garden time-lapse</strong> &mdash; one photo an hour, stitched into a time-lapse of the garden growing.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>41</td><td><strong>Sunset watcher</strong> &mdash; captures the sunset every evening automatically.</td><td><span class="badge easy">Easy</span></td><td>Phone + mount</td></tr>
+<tr><td>42</td><td><strong>Wildlife log</strong> &mdash; records short clips when motion or sound triggers in the yard.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>43</td><td><strong>Snow-day watch</strong> &mdash; how much snow fell overnight?</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>44</td><td><strong>Night-sky camera</strong> &mdash; point it at the moon and stars. Fun, but the small sensor limits it &mdash; do not expect telescope shots.</td><td><span class="badge advanced">Advanced</span></td><td>Phone + tripod mount</td></tr>
+<tr><td>45</td><td><strong>Pet trick cam</strong> &mdash; catches the dog&rsquo;s funniest moments on camera.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+</table></div>
+
+<h3>Everyday helpers (46&ndash;50)</h3>
+<div class="wrap"><table>
+<tr><th>#</th><th>What it does</th><th>Difficulty</th><th>Needs</th></tr>
+<tr><td>46</td><td><strong>Laundry done?</strong> &mdash; watches the washer/dryer for the finished light.</td><td><span class="badge medium">Medium</span></td><td>Phone + mount</td></tr>
+<tr><td>47</td><td><strong>Thermostat check</strong> &mdash; read the thermostat display from another room.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>48</td><td><strong>Plant water reminder</strong> &mdash; a daily photo tells you if the plant needs water.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>49</td><td><strong>Freezer stock check</strong> &mdash; photo of the freezer before a Costco run.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+<tr><td>50</td><td><strong>Front walk icy?</strong> &mdash; a morning check of the walkway for ice before you step out.</td><td><span class="badge easy">Easy</span></td><td>Phone only</td></tr>
+</table></div>
+
+<h2>Privacy &amp; safety notes</h2>
+<ul>
+<li><strong>Do not point cameras at neighbors</strong> &mdash; keep every camera aimed at your own property: your porch, your driveway, your rooms, your yard.</li>
+<li><strong>A camera in Dad&rsquo;s space needs Dad&rsquo;s say-so.</strong> The fall alert and the check-in (#18, #24) only happen with his clear permission, and he should know exactly where the camera is and what it does.</li>
+<li><strong>Battery, again.</strong> Check for swelling before 24/7 charging, and re-check monthly. A bulging battery means stop, unplug, and do not charge it unattended.</li>
+<li><strong>It is a camera, not a security system.</strong> Do not rely on it for anything where a missed alert would be dangerous, and do not put anything sensitive (banking, email, passwords) on a phone that stopped getting security updates in 2019.</li>
+</ul>
+
+<h2>Where this came from</h2>
+<p>An Instagram reel by Jake, the AI-Optimist (@jaketheaioptimist), posted November 28, 2026: a Raspberry Pi plus a $10 camera module plus Claude Code as a &ldquo;Physical AI&rdquo; device, with a starter guide of 100 use cases. The idea is real; the &ldquo;each use case is a business&rdquo; claim is not. This page is the honest version, built around the iPhone 5 you already have &mdash; and it fits the teaching week: the Mac does the setup and the thinking, the iPhone is just the eyes.</p>
+
+<footer>Built November 29, 2026 by Chet. Sources for the iPhone 5 specs: EveryMac, Apple&rsquo;s published specs (A6, 1 GB RAM, 8 MP rear / 1.2 MP front, iOS 10.3.4 max). Cloud vision usage is pennies per check; the phone itself costs $0 if you already own it.</footer>
+</body></html>
