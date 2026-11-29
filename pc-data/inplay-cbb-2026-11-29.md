@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 — Davidson at FAU (PACE) | pace proj 114.0 
 NEW IN-PLAY CBB: PLAY: Over 155.5 — New Hampshire at Holy Cross (2ND BITE) | 1H total 78 cleared implied 1H line 69.75 by +8.2; pace proj 156.0 vs live total 155.5 -- take the Over again at the half | H1 78 | as of 14:47:02 ET
 ## 2026-11-29 14:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — UL Monroe at Tulane (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 152.5 (gap -8.5, bar 5) | H1 72 | as of 14:49:02 ET
+## 2026-11-29 14:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Quinnipiac at Yale (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 14:52:02 ET
