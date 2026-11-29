@@ -398,7 +398,8 @@
    "pregame_total": 152.5,
    "alerted_at": "2026-11-29T13:53:02",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 146.5 -120 \u2014 Memphis at Dayton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 13:53:01 ET"
+   "alert_detail": "PLAY: Under 146.5 -120 \u2014 Memphis at Dayton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 13:53:01 ET",
+   "final": true
   },
   "401929036": {
    "matchup": "Mitchell at New Haven",
@@ -459,7 +460,8 @@
    "pregame_total": 137.5,
    "alerted_at": "2026-11-29T14:23:02",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 150.5 \u2014 Canisius at UIC (2ND BITE) | 1H total 76 cleared implied 1H line 68.75 by +7.2; pace proj 152.0 vs live total 150.5 -- take the Over again at the half | H1 76 | as of 14:23:01 ET"
+   "alert_detail": "PLAY: Over 150.5 \u2014 Canisius at UIC (2ND BITE) | 1H total 76 cleared implied 1H line 68.75 by +7.2; pace proj 152.0 vs live total 150.5 -- take the Over again at the half | H1 76 | as of 14:23:01 ET",
+   "final": true
   },
   "401929389": {
    "matchup": "GA South-East at Mercer",
@@ -663,12 +665,15 @@
   "401925821": {
    "matchup": "W Carolina at Charlotte",
    "date": "2026-11-29",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Charlotte",
    "dog_team": "W Carolina",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "alerted_at": "2026-11-29T15:45:04",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 151.5 \u2014 W Carolina at Charlotte (2ND BITE) | 1H total 78 cleared implied 1H line 72.25 by +5.8; pace proj 156.0 vs live total 151.5 -- take the Over again at the half | H1 78 | as of 15:45:02 ET"
   },
   "401922254": {
    "matchup": "West Florida at Florida St",
@@ -725,10 +730,10 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 36.5,
+   "spread": 35.5,
    "fav_team": "Houston",
    "dog_team": "Queens",
-   "pregame_total": 153.5
+   "pregame_total": 154.5
   },
   "401929368": {
    "matchup": "Tarleton St at Texas Southern",
@@ -738,14 +743,14 @@
    "spread": 3.5,
    "fav_team": "Tarleton St",
    "dog_team": "Texas Southern",
-   "pregame_total": 150.5
+   "pregame_total": 151.5
   },
   "401928390": {
    "matchup": "Grambling at Southern Miss",
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 6.5,
    "fav_team": "Southern Miss",
    "dog_team": "Grambling",
    "pregame_total": 148.5
@@ -783,7 +788,7 @@
    "spread": 1.5,
    "fav_team": "Bryant",
    "dog_team": "Iona",
-   "pregame_total": 127.5
+   "pregame_total": 126.5
   },
   "401920965": {
    "matchup": "Morehead St at ETSU",
@@ -810,7 +815,7 @@
    "date": "2026-11-29",
    "alerted": false,
    "fav": "home",
-   "spread": 16.5,
+   "spread": 17.5,
    "fav_team": "Stanford",
    "dog_team": "Portland",
    "pregame_total": 145.5
