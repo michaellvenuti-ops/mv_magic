@@ -97,3 +97,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — SC State at Duquesne (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Stonehill at Notre Dame (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 145.5 (gap -13.5, bar 5) | H1 66 | as of 20:46:04 ET
 ## 2026-11-28 20:55:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 141.5 — California at Minnesota (TRAILING FAVE) | pregame favorite Minnesota trails at half (California leads); pace is slow (proj 136.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 20:55:01 ET
+## 2026-11-28 22:51:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 147.5 — LMU at UC San Diego (TRAILING FAVE) | pregame favorite UC San Diego trails at half (LMU leads); pace is slow (proj 134.0 vs live 147.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 22:51:01 ET
