@@ -13759,3 +13759,26 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 12:26:20 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
 [2026-11-29 12:26:22 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA LA Lakers MEM Grizzlies Today 4:15 PM — Total — Over 228.5 FanDuel -122 ($108) / Under 229 ProphetX +113 ($92) — win+push at 229 — push +$88.52, 
 [2026-11-29 12:26:22 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-29 12:56:22 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 12:57:30 ET] dh_game_middles.py: OK in 68s — GAME MIDDLE: NFL BAL Ravens HOU Texans Today 1:00 PM / Today 1:00 PM / table / Sacks J. Clowney Under 0.5 / Sacks J. Clowney Over 0.25 / table | theScore | Ball
+[2026-11-29 12:58:09 ET] dh_nhl_totals_middles.py: OK in 39s — NHL TOTAL MIDDLE: NHL VAN Canucks BOS Bruins Today 5:00 PM / Today 5:00 PM / table / 1st Period Total Over 1.5 / 1st Period Total Under 2 / table | Bally Bet | 
+[2026-11-29 13:00:43 ET] dh_key_number_middles.py: OK in 153s — key-number-middles: 625 basketball rows excluded (football-only rule).
+[2026-11-29 13:03:12 ET] dh_basketball_key_middles.py: OK in 150s — basketball-key-middles: no new basketball middles.
+[2026-11-29 13:03:16 ET] steam_side.py: OK in 4s — steam-side: 69 games, no new flags (silent).
+[2026-11-29 13:04:15 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NFL SEA Seahawks SF 49ers Today 4:25 PM / Today 4:25 PM / table / Rush Yards D. Samuel Under 10.5 / Alt Rush Yards D. Samuel 10+ / table | B
+[2026-11-29 13:05:50 ET] dh_sog_middles.py: OK in 94s — - 0 deliverables this run
+[2026-11-29 13:05:51 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 22 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Seattle 22.5/24.5 sits at -2.0c vs +EV.
+[2026-11-29 13:05:52 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 167 total tallied.
+[2026-11-29 13:05:53 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 273 total tallied.
+[2026-11-29 13:05:54 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 419 total tallied.
+[2026-11-29 13:05:56 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 1383 total tallied.
+[2026-11-29 13:05:57 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-29 13:05:58 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
+[2026-11-29 13:05:59 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-11-29 13:06:02 ET] public_fade.py: OK in 3s
+[2026-11-29 13:07:16 ET] dh_positive_ev.py: FAILED (exit 2) in 74s — positive-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-positive-ev-2026-11-29.txt. No prices inven
+[2026-11-29 13:07:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 13:22:22 ET] sync_to_github.py: FAILED (exit 1) in 907s — http.client.RemoteDisconnected: Remote end closed connection without response
+[2026-11-29 13:23:18 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 157 events (56 with odds), db total 336430 snapshots / 2144 events, feeds ok 6 fail 0
+[2026-11-29 13:23:19 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA ORL Magic DET Pistons Today 6:15 PM — Total — Over 207 ProphetX +126 ($87) / Under 207.5 Bally Bet -132 ($113) — win+push at 207 — push +$85.61, 
+[2026-11-29 13:23:19 ET] syncing to GitHub (wide-builds banked new builds)
