@@ -13911,3 +13911,24 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 19:24:25 ET] odds_recorder.py: OK in 21s — SUMMARY: recorded 157 events (6 with odds), db total 337372 snapshots / 2144 events, feeds ok 6 fail 0
 [2026-11-29 19:24:26 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL HOU Texans PIT Steelers Dec-06 8:20 PM — Total — Over 41.5 Bally Bet -105 ($99) / Under 43.5 Bally Bet -110 ($101) — both win 42, 43 — land +$186
 [2026-11-29 19:24:26 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-29 19:54:26 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 19:54:42 ET] dh_low_holds.py: OK in 16s — LOW-HOLDS: NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +12.5 / Alt Spread Wake Forest -11.5 / table | Bet
+[2026-11-29 19:55:46 ET] dh_game_middles.py: OK in 64s — GAME MIDDLE: NCAAB Montana Arizona St. Nov-30 9:00 PM / Nov-30 9:00 PM / table / Total Under 143 / Total Over 142.5 / table | Caesars | theScore — window 210.0 
+[2026-11-29 19:56:26 ET] dh_nhl_totals_middles.py: OK in 40s — NHL TOTAL MIDDLE: NHL CAR Hurricanes NY Rangers Nov-30 7:00 PM / Nov-30 7:00 PM / table / Total Over 5.5 / Total Under 6.5 / table | HardRock | DraftKings — win
+[2026-11-29 19:58:55 ET] dh_key_number_middles.py: OK in 149s — key-number-middles: 551 basketball rows excluded (football-only rule).
+[2026-11-29 20:01:26 ET] dh_basketball_key_middles.py: OK in 150s — basketball-key-middles: no new basketball middles.
+[2026-11-29 20:01:59 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-11-29 20:02:03 ET] rlm.py: OK in 4s
+[2026-11-29 20:02:07 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (85 games, 0 new leads, no book at 3 yet).
+[2026-11-29 20:02:09 ET] steam_side.py: OK in 2s — steam-side: 69 games, no new flags (silent).
+[2026-11-29 20:03:06 ET] dh_prop_middles.py: OK in 56s — PROP MIDDLE CLEAN : NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table / Rush Yards Q. Judkins Over 59.5 / Rush Yards Q. Judkins Under 62.5 / table
+[2026-11-29 20:04:40 ET] dh_sog_middles.py: OK in 94s — - 0 deliverables this run
+[2026-11-29 20:04:42 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Cleveland 22.5/24.5 sits at -2.0c vs +EV.
+[2026-11-29 20:04:44 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 3 new, 0 unverified, 176 total tallied.
+[2026-11-29 20:04:45 ET] nba_first_score.py: OK in 1s — nba-first-score: 1 new, 0 unverified, 277 total tallied.
+[2026-11-29 20:04:46 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 421 total tallied.
+[2026-11-29 20:04:49 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 3 new, 4 unverified, 1428 total tallied.
+[2026-11-29 20:04:50 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-29 20:04:50 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
+[2026-11-29 20:04:51 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 2 game(s) refreshed, 0 deliverable change(s).
+[2026-11-29 20:04:52 ET] syncing to GitHub (regular 10-minute sync)
