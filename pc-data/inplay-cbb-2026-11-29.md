@@ -71,3 +71,5 @@ NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Nicholls at Texas St (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 164.5 -120 — Lipscomb at Ohio State (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 164.5 (gap -10.5, bar 5) | H1 77 | as of 18:21:01 ET
 ## 2026-11-29 18:50:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 -105 — S Dakota St at Fresno St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 142.5 (gap -14.5, bar 5) | H1 64 | as of 18:50:02 ET
+## 2026-11-29 19:20:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 118.5 — North Texas at Drake (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 118.5 (gap -20.5, bar 5) | H1 49 | as of 19:20:02 ET
