@@ -9,3 +9,6 @@
 - 2026-11-29: Atlanta Hawks @ New York Knicks — first: Atlanta Hawks (2PT, 0:38 in); lead changes 0; final 132-108
 - 2026-11-29: Denver Nuggets @ Toronto Raptors — first: Denver Nuggets (2PT, 2:04 in); lead changes 13; final 105-118
 - 2026-11-29: New Orleans Pelicans @ Portland Trail Blazers — first: Portland Trail Blazers (2PT, 0:18 in); lead changes 8; final 109-112
+## 2026-11-29T23:38:35-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 283 games through 2026-11-29
+- 2026-11-29: LA Clippers @ Golden State Warriors — first: LA Clippers (2PT, 0:23 in); lead changes 3; final 103-105
+- 2026-11-29: Minnesota Timberwolves @ Sacramento Kings — first: Sacramento Kings (3PT, 0:27 in); lead changes 5; final 116-98
