@@ -14375,3 +14375,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 15:22:27 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 15:22:28 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-30 15:22:28 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 15:52:28 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 15:53:23 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 63 events (33 with odds), db total 339284 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-11-30 15:53:39 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NHL CAR Hurricanes NY Rangers Today 7:00 PM / Today 7:00 PM / table / Shots J. Staal Under 1.5 / Shots J. Staal 2+ / table | Bally Bet | DraftKings
+[2026-11-30 15:53:54 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 15:53:55 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA OKC Thunder BKN Nets Today 7:45 PM — Total — Over 227 ProphetX +121 ($89) / Under 227.5 Bally Bet -132 ($111) — win+push at 227 — push +$84.09, m
+[2026-11-30 15:53:55 ET] syncing to GitHub (wide-builds banked new builds)
