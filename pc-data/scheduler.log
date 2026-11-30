@@ -14087,3 +14087,9 @@
 [2026-11-30 04:47:54 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 04:47:55 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-30 04:47:55 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 05:17:55 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 05:19:01 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 97 events (11 with odds), db total 338581 snapshots / 2163 events, feeds ok 6 fail 0
+[2026-11-30 05:19:52 ET] dh_arbitrage.py: OK in 51s — ARBITRAGE: Challenger Hersonissos 308 A. Quilez 439 O. Ovcharenko Dec-01 3:00 AM / Dec-01 3:00 AM / table / Moneyline A. Quilez / Moneyline O. Ovcharenko / tabl
+[2026-11-30 05:20:18 ET] dh_kalshi_poly_arb.py: OK in 26s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 05:20:20 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 223 ProphetX +113 ($91) / Under 224 ProphetX -128 ($109) — win+push at 223 and 224 — push +$85
+[2026-11-30 05:20:20 ET] syncing to GitHub (wide-builds banked new builds)
