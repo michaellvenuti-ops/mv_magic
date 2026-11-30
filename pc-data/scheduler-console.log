@@ -14398,3 +14398,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 16:33:28 ET] pace_board.py: OK in 0s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 16:33:29 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-30 16:33:29 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 17:03:29 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 17:04:20 ET] odds_recorder.py: OK in 22s — SUMMARY: recorded 63 events (33 with odds), db total 339347 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-11-30 17:04:36 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Ast+Rebs L. Doncic Under 13.5 / Ast+Rebs L. Doncic 14+ / table | BetParx | Bet365
+[2026-11-30 17:04:55 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 17:04:56 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA SA Spurs MIL Bucks Today 8:15 PM — Total — Over 224.5 Fanatics-NJ -145 ($116) / Under 225 ProphetX +132 ($84) — win+push at 225 — push +$80.00, m
+[2026-11-30 17:04:56 ET] syncing to GitHub (wide-builds banked new builds)
