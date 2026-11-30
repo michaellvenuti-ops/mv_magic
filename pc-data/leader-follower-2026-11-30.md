@@ -13,3 +13,5 @@
 ## 2026-11-30T13:01:55-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-11-30 spread (Caesars, Fanatics, Kalshi)
 ## 2026-11-30T13:01:55-05:00 — 26 games, 1 leads credited, 15 started games skipped
 LEAD: bet365 on San Diego State @ Boise State | 2026-11-30 (spread)
+## 2026-11-30T15:19:49-05:00 — no-follow: FanDuel Jacksonville State @ Liberty | 2026-11-30 spread (only 0 followed)
+## 2026-11-30T15:19:50-05:00 — 26 games, 0 leads credited, 15 started games skipped
