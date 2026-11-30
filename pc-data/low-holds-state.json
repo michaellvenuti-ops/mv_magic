@@ -6916,6 +6916,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "Challenger Temuco B. Perez 364 N. Kicker Dec-01 10:00 AM / Dec-01 10:00 AM / table / Moneyline N. Kicker / Moneyline B. Perez / table | BetMGM | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-2000",
+    "side": "-2000 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+2000",
+    "side": "+2000 $50 Fanatics-NJ",
+    "stake": 50.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "Challenger Trnava A. Martin D. Chan Nov-30 4:00 AM / Nov-30 4:00 AM / table / Moneyline D. Chan / Moneyline A. Martin / table | Fanatics-NJ | Bet365": {
    "arb_risk": false,
    "first_reported": "2026-11-28T20:43:05-05:00",
@@ -9611,6 +9630,25 @@
     "price": "+102",
     "side": "+102 $980 Bally Bet",
     "stake": 980.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA BOS Celtics DAL Mavericks Today 8:15 PM / Today 8:15 PM / table / Pts+Rebs N. Marshall Under 14.5 / Pts+Rebs N. Marshall 15+ / table | BetParx | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.8,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-121",
+    "side": "-121 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+125",
+    "side": "+125 $812 Bet365",
+    "stake": 812.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -13664,19 +13702,38 @@
   "NBA DEN Nuggets DET Pistons Today 7:15 PM / Today 7:15 PM / table / Alt Spread DEN Nuggets +11.5 / Alt Spread DET Pistons -11.5 / table | DraftKings | Fanatics-NJ": {
    "arb_risk": false,
    "first_reported": "2026-11-30T08:15:38-05:00",
-   "hold_pct": 0.35,
+   "hold_pct": 0.79,
    "last_seen": "2026-11-30",
    "leg1": {
     "book": "DraftKings",
-    "price": "-342",
-    "side": "-342 $1,000 DraftKings",
+    "price": "-352",
+    "side": "-352 $1,000 DraftKings",
     "stake": 1000.0
    },
    "leg2": {
     "book": "Fanatics-NJ",
-    "price": "+350",
-    "side": "+350 $287 Fanatics-NJ",
-    "stake": 287.0
+    "price": "+370",
+    "side": "+370 $273 Fanatics-NJ",
+    "stake": 273.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA DEN Nuggets DET Pistons Today 7:15 PM / Today 7:15 PM / table / Alt Spread DEN Nuggets +12.5 / Alt Spread DET Pistons -12.5 / table | DraftKings | BetMGM": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.17,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-395",
+    "side": "-395 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "BetMGM",
+    "price": "+400",
+    "side": "+400 $251 BetMGM",
+    "stake": 251.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -13848,6 +13905,44 @@
     "price": "+120",
     "side": "+120 $833 Fanatics-NJ",
     "stake": 833.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA DEN Nuggets DET Pistons Today 7:15 PM / Today 7:15 PM / table / Points K. Huerter Under 12.5 / Alt Points K. Huerter 13+ / table | Bet365 | Caesars": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-115",
+    "side": "-115 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Caesars",
+    "price": "+115",
+    "side": "+115 $870 Caesars",
+    "stake": 870.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA DEN Nuggets DET Pistons Today 7:15 PM / Today 7:15 PM / table bar_chart / Moneyline DET Pistons / Moneyline DEN Nuggets / table | ProphetX | BetMGM": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.09,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "ProphetX",
+    "price": "-112.3",
+    "side": "-112.3 [52.89%] $1,000 ProphetX",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "BetMGM",
+    "price": "+115",
+    "side": "+115 $871 BetMGM",
+    "stake": 871.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -18775,19 +18870,38 @@
   "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Alt Spread LA Lakers +13.5 / Alt Spread HOU Rockets -13.5 / table | Bally Bet | Fanatics-NJ": {
    "arb_risk": false,
    "first_reported": "2026-11-30T15:11:45-05:00",
-   "hold_pct": 0.13,
+   "hold_pct": 0.25,
    "last_seen": "2026-11-30",
    "leg1": {
     "book": "Bally Bet",
-    "price": "-278",
-    "side": "-278 $1,000 Bally Bet",
+    "price": "-286",
+    "side": "-286 $1,000 Bally Bet",
     "stake": 1000.0
    },
    "leg2": {
     "book": "Fanatics-NJ",
-    "price": "+280",
-    "side": "+280 $358 Fanatics-NJ",
-    "stake": 358.0
+    "price": "+290",
+    "side": "+290 $346 Fanatics-NJ",
+    "stake": 346.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Alt Spread LA Lakers +13.5 / Alt Spread HOU Rockets -13.5 / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.01,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-290",
+    "side": "-290 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+290",
+    "side": "+290 $345 Fanatics-NJ",
+    "stake": 345.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -19016,6 +19130,44 @@
     "price": "+109",
     "side": "+109 $913 DraftKings",
     "stake": 913.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Assists L. Doncic Under 7.5 / Alt Assists L. Doncic 8+ / table | BetParx | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.49,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-143",
+    "side": "-143 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+146",
+    "side": "+146 $691 FanDuel",
+    "stake": 691.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Assists L. Doncic Under 7.5 / Alt Assists L. Doncic Over 7.5 / table | BetParx | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.49,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-143",
+    "side": "-143 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+146",
+    "side": "+146 $691 FanDuel",
+    "stake": 691.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -19288,19 +19440,19 @@
   "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Points T. Eason Under 9.5 / Alt Points T. Eason 10+ / table | Bet365 | FanDuel": {
    "arb_risk": false,
    "first_reported": "2026-11-30T05:51:03-05:00",
-   "hold_pct": 0.86,
+   "hold_pct": -0.02,
    "last_seen": "2026-11-30",
    "leg1": {
     "book": "Bet365",
-    "price": "-112",
-    "side": "-112 $1,000 Bet365",
+    "price": "-130",
+    "side": "-130 $1,000 Bet365",
     "stake": 1000.0
    },
    "leg2": {
     "book": "FanDuel",
-    "price": "+116",
-    "side": "+116 $876 FanDuel",
-    "stake": 876.0
+    "price": "+130",
+    "side": "+130 $769 FanDuel",
+    "stake": 769.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -19380,6 +19532,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Rebounds J. LaRavia Under 4.5 / Alt Rebounds J. LaRavia Over 4.5 / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.36,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-175",
+    "side": "-175 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+178",
+    "side": "+178 $565 FanDuel",
+    "stake": 565.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Rebounds J. Smith Under 6.5 / Alt Rebounds J. Smith 7+ / table | BetRivers | Bet365": {
    "arb_risk": false,
    "first_reported": "2026-11-30T15:11:45-05:00",
@@ -19415,6 +19586,44 @@
     "price": "+132",
     "side": "+132 $763 DraftKings",
     "stake": 763.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Rebounds K. Durant Under 5.5 / Alt Rebounds K. Durant 6+ / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.62,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-150",
+    "side": "-150 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+154",
+    "side": "+154 $656 FanDuel",
+    "stake": 656.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA LA Lakers HOU Rockets Today 7:45 PM / Today 7:45 PM / table / Rebounds K. Durant Under 5.5 / Alt Rebounds K. Durant Over 5.5 / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.28,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-150",
+    "side": "-150 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+152",
+    "side": "+152 $661 FanDuel",
+    "stake": 661.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -23788,6 +23997,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NBA OKC Thunder BKN Nets Today 7:45 PM / Today 7:45 PM / table / Alt Spread BKN Nets +12.5 / Alt Spread OKC Thunder -12.5 / table | BetMGM | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-160",
+    "side": "-160 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+160",
+    "side": "+160 $625 Fanatics-NJ",
+    "stake": 625.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NBA OKC Thunder BKN Nets Today 7:45 PM / Today 7:45 PM / table / Alt Spread BKN Nets +13.5 / Alt Spread OKC Thunder -13.5 / table | DraftKings | Fanatics-NJ": {
    "arb_risk": false,
    "first_reported": "2026-11-30T08:15:38-05:00",
@@ -24000,7 +24228,7 @@
   "NBA OKC Thunder BKN Nets Today 7:45 PM / Today 7:45 PM / table / Alt Spread BKN Nets +19.5 / Alt Spread OKC Thunder -19.5 / table | BetMGM | Fanatics-NJ": {
    "arb_risk": false,
    "first_reported": "2026-11-30T15:11:45-05:00",
-   "hold_pct": 0.92,
+   "hold_pct": -0.02,
    "last_seen": "2026-11-30",
    "leg1": {
     "book": "BetMGM",
@@ -24010,9 +24238,9 @@
    },
    "leg2": {
     "book": "Fanatics-NJ",
-    "price": "+370",
-    "side": "+370 $274 Fanatics-NJ",
-    "stake": 274.0
+    "price": "+350",
+    "side": "+350 $286 Fanatics-NJ",
+    "stake": 286.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -26388,6 +26616,25 @@
     "price": "+110",
     "side": "+110 $917 Bet365",
     "stake": 917.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA PHI 76ers ATL Hawks Dec-04 7:15 PM / Dec-04 7:15 PM / table / Total Over 228.5 / Alt Total Under 228.5 / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.68,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-107",
+    "side": "-107 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+110",
+    "side": "+110 $921 Bet365",
+    "stake": 921.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -29051,6 +29298,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NBA SA Spurs MIL Bucks Today 8:15 PM / Today 8:15 PM / table / Points R. Rollins Under 13.5 / Alt Points R. Rollins 14+ / table | BetMGM | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-125",
+    "side": "-125 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+125",
+    "side": "+125 $800 Bally Bet",
+    "stake": 800.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NBA SA Spurs MIL Bucks Today 8:15 PM / Today 8:15 PM / table / Pts+Ast D. Fox Over 22.5 / Pts+Ast D. Fox Under 22.5 / table bar_chart | Bally Bet | ProphetX": {
    "arb_risk": false,
    "first_reported": "2026-11-30T15:11:45-05:00",
@@ -29067,6 +29333,25 @@
     "price": "+109.1",
     "side": "+109.1 [47.82%] $939.18 ProphetX",
     "stake": 939.18
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA SA Spurs MIL Bucks Today 8:15 PM / Today 8:15 PM / table / Pts+Ast+Rebs B. Burries Under 22.5 / Pts+Ast+Rebs B. Burries 23+ / table | Bet365 | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-120",
+    "side": "-120 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+120",
+    "side": "+120 $833 Fanatics-NJ",
+    "stake": 833.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -31749,6 +32034,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / 3PT FGs C. White Under 2.5 / 3PT FGs C. White Over 2.5 YES / table bar_chart | BetMGM | Kalshi": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.09,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-145",
+    "side": "-145 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Kalshi",
+    "price": "+145.5",
+    "side": "+145.5 [39%] $688.13 Kalshi",
+    "stake": 688.13
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Alt Assists C. White 5+ / Assists C. White Under 4.5 / table | Bally Bet | BetMGM": {
    "arb_risk": false,
    "first_reported": "2026-11-30T10:51:17-05:00",
@@ -32034,6 +32338,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Ast+Rebs A. Davis Over 11.5 / Ast+Rebs A. Davis Under 11.5 / table | FanDuel | BetParx": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "FanDuel",
+    "price": "+100",
+    "side": "+100 $1,000 FanDuel",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "BetParx",
+    "price": "+100",
+    "side": "+100 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Points B. Coulibaly Under 6.5 / Points B. Coulibaly Over 6.5 / table | Bet365 | BetMGM": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-105",
+    "side": "-105 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "BetMGM",
+    "price": "+105",
+    "side": "+105 $952 BetMGM",
+    "stake": 952.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Points K. George Over 15.5 / Points K. George Under 15.5 / table bar_chart | Bet365 | ProphetX": {
    "arb_risk": false,
    "first_reported": "2026-11-30T10:51:17-05:00",
@@ -32202,6 +32544,63 @@
     "price": "+110",
     "side": "+110 $905 Bet365",
     "stake": 905.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Rebounds S. James Under 3.5 / Alt Rebounds S. James 4+ / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.58,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-121",
+    "side": "-121 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+124",
+    "side": "+124 $815 FanDuel",
+    "stake": 815.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Rebounds S. James Under 3.5 / Rebounds S. James Over 3.5 / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.58,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-121",
+    "side": "-121 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+124",
+    "side": "+124 $815 FanDuel",
+    "stake": 815.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NBA WAS Wizards CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Steals A. Davis Under 1.5 / Steals A. Davis 2+ / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.53,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-195",
+    "side": "-195 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+200",
+    "side": "+200 $504 Fanatics-NJ",
+    "stake": 504.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -35185,6 +35584,25 @@
     "price": "+112",
     "side": "+112 $908 Bet365",
     "stake": 908.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Auburn Clemson Dec-01 7:00 PM / Dec-01 7:00 PM / table / Alt Total Over 141.5 / Alt Total Under 141.5 / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-200",
+    "side": "-200 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+200",
+    "side": "+200 $500 Bet365",
+    "stake": 500.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -39346,6 +39764,25 @@
     "price": "+220",
     "side": "+220 $461 DraftKings",
     "stake": 461.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Florida St. 11 Tennessee Dec-01 7:00 PM / Dec-01 7:00 PM / table / Total Over 148.5 / Alt Total Under 148.5 / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.01,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-110",
+    "side": "-110 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+110",
+    "side": "+110 $909 Bet365",
+    "stake": 909.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -80693,6 +81130,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NFL KC Chiefs LA Rams Dec-03 8:15 PM / Dec-03 8:15 PM / table / Passing Yards P. Mahomes Under 249.5 / Alt Pass Yards P. Mahomes 250+ / table | Caesars | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.21,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Caesars",
+    "price": "-114",
+    "side": "-114 $1,000 Caesars",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+115",
+    "side": "+115 $873 Bet365",
+    "stake": 873.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL KC Chiefs LA Rams Dec-03 8:15 PM / Dec-03 8:15 PM / table / Passing Yards P. Mahomes Under 250.5 / Alt Pass Yards P. Mahomes 250+ / table | FanDuel | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.21,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "FanDuel",
+    "price": "-114",
+    "side": "-114 $1,000 FanDuel",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+115",
+    "side": "+115 $873 Bet365",
+    "stake": 873.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NFL LA Chargers BAL Ravens Nov-16 8:15 PM / table / Moneyline BAL Ravens / Moneyline LA Chargers / table bar_chart | DraftKings | Polymarket US": {
    "arb_risk": false,
    "first_reported": "2026-11-08T21:58:30-05:00",
@@ -90801,6 +91276,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NHL CAR Hurricanes NY Rangers Today 7:00 PM / Today 7:00 PM / table / Assists W. Carrier Under 0.5 / Assists W. Carrier 1+ / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.25,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-285",
+    "side": "-285 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+290",
+    "side": "+290 $346 Bet365",
+    "stake": 346.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NHL CAR Hurricanes SEA Kraken Nov-12 12:00 PM / table / Spread SEA Kraken +2.5 / Alt Spread CAR Hurricanes -2.5 / table | BetMGM | Bally Bet": {
    "arb_risk": false,
    "first_reported": "2026-11-11T22:53:24-05:00",
@@ -91083,6 +91577,25 @@
     "price": "+425",
     "side": "+425 $238 BetMGM",
     "stake": 238.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL CBJ Blue Jackets PIT Penguins Today 7:00 PM / Today 7:00 PM / table / Points B. Rust 1+ / Points B. Rust Under 0.5 / table | Bet365 | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-120",
+    "side": "-120 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+120",
+    "side": "+120 $833 Bally Bet",
+    "stake": 833.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -92416,6 +92929,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NHL MTL Canadiens Utah Mammoth Today 9:30 PM / Today 9:30 PM / table / Assists B. Hayton Under 0.5 / Assists B. Hayton 1+ / table | Bally Bet | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.34,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-275",
+    "side": "-275 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+280",
+    "side": "+280 $359 Bet365",
+    "stake": 359.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NHL MTL Canadiens Utah Mammoth Today 9:30 PM / Today 9:30 PM / table / Assists D. Guenther Under 0.5 / Assists D. Guenther 1+ / table | DraftKings | BetMGM": {
    "arb_risk": false,
    "first_reported": "2026-11-30T08:15:38-05:00",
@@ -92641,6 +93173,25 @@
     "price": "+138",
     "side": "+138 $729 BetMGM",
     "stake": 729.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL MTL Canadiens Utah Mammoth Today 9:30 PM / Today 9:30 PM / table / Shots L. Crouse 2+ / Shots L. Crouse Under 1.5 / table | Fanatics-NJ | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Fanatics-NJ",
+    "price": "+100",
+    "side": "+100 $1,000 Fanatics-NJ",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+100",
+    "side": "+100 $1,000 Bally Bet",
+    "stake": 1000.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -93822,6 +94373,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NHL PHI Flyers TOR Maple Leafs Today 7:30 PM / Today 7:30 PM / table / Assists M. Rielly Under 0.5 / Assists M. Rielly 1+ / table | BetMGM | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-250",
+    "side": "-250 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+250",
+    "side": "+250 $400 Bet365",
+    "stake": 400.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL PHI Flyers TOR Maple Leafs Today 7:30 PM / Today 7:30 PM / table / Points A. Matthews Under 1.5 / Points A. Matthews 2+ / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.45,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-225",
+    "side": "-225 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+230",
+    "side": "+230 $438 Bet365",
+    "stake": 438.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NHL PHI Flyers TOR Maple Leafs Today 7:30 PM / Today 7:30 PM / table / Points A. Matthews Under 1.5 / Points A. Matthews 2+ / table | DraftKings | BetMGM": {
    "arb_risk": false,
    "first_reported": "2026-11-30T10:51:17-05:00",
@@ -93838,6 +94427,44 @@
     "price": "+220",
     "side": "+220 $455 BetMGM",
     "stake": 455.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL PHI Flyers TOR Maple Leafs Today 7:30 PM / Today 7:30 PM / table / Points T. Sanheim Under 0.5 / Points T. Sanheim 1+ / table | BetMGM | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.39,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-235",
+    "side": "-235 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+240",
+    "side": "+240 $419 Fanatics-NJ",
+    "stake": 419.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL PHI Flyers TOR Maple Leafs Today 7:30 PM / Today 7:30 PM / table / Shots D. Barkey Under 1.5 / Shots D. Barkey 2+ / table | BetMGM | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-200",
+    "side": "-200 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+200",
+    "side": "+200 $500 Fanatics-NJ",
+    "stake": 500.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -97147,6 +97774,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "UFC I. Dulatov L. Chokheli Dec-05 2:00 PM / Dec-05 2:00 PM / table / Moneyline I. Dulatov / Moneyline L. Chokheli / table | Caesars | BetMGM": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "Caesars",
+    "price": "-155",
+    "side": "-155 $1,000 Caesars",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "BetMGM",
+    "price": "+155",
+    "side": "+155 $645 BetMGM",
+    "stake": 645.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "UFC K. Holland U. Medic Nov-14 9:37 PM / table bar_chart / Total Rounds Under 1.5 / Total Rounds Over 1.5 / table | ProphetX | Bally Bet": {
    "arb_risk": false,
    "first_reported": "2026-11-11T22:53:24-05:00",
@@ -97714,6 +98360,44 @@
     "price": "+110",
     "side": "+110 $909 Fanatics-NJ",
     "stake": 909.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "WTA Angers 152 C. Burel C. Ngounoue Dec-01 12:30 PM / Dec-01 12:30 PM / table / Total Match Games Over 18.5 / Alt Total Match Games Under 18.5 / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.01,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-165",
+    "side": "-165 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+165",
+    "side": "+165 $606 Fanatics-NJ",
+    "stake": 606.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "WTA Angers 152 C. Burel C. Ngounoue Dec-01 12:30 PM / Dec-01 12:30 PM / table / Total Match Games Over 19.5 / Alt Total Match Games Under 19.5 / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-30T17:35:13-05:00",
+   "hold_pct": -0.02,
+   "last_seen": "2026-11-30",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-120",
+    "side": "-120 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+120",
+    "side": "+120 $833 Fanatics-NJ",
+    "stake": 833.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
