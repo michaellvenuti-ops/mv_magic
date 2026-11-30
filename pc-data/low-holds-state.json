@@ -6995,7 +6995,7 @@
   "EPL Leeds Utd Man City Dec-02 2:30 PM / Dec-02 2:30 PM / table bar_chart / 3-Way Moneyline Leeds Utd NO / 3-Way Moneyline Leeds Utd / table | Kalshi | Bally Bet": {
    "arb_risk": false,
    "first_reported": "2026-11-28T20:43:05-05:00",
-   "hold_pct": 0.52,
+   "hold_pct": -0.95,
    "last_seen": "2026-11-29",
    "leg1": {
     "book": "Kalshi",
@@ -7005,9 +7005,9 @@
    },
    "leg2": {
     "book": "Bally Bet",
-    "price": "+475",
-    "side": "+475 $212 Bally Bet",
-    "stake": 212.0
+    "price": "+430",
+    "side": "+430 $230 Bally Bet",
+    "stake": 230.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -33345,6 +33345,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NCAAB Chicago St. Evansville Nov-30 8:00 PM / Nov-30 8:00 PM / table / Moneyline Evansville / Moneyline Chicago St. / table | FanDuel | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.61,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "FanDuel",
+    "price": "-320",
+    "side": "-320 $1,000 FanDuel",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+310",
+    "side": "+310 $320 Bally Bet",
+    "stake": 320.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NCAAB Chicago St. Loyola Marymount Today 4:00 PM / table bar_chart / Moneyline Loyola Marymount YES / Moneyline Chicago St. / table | Kalshi | Bet365": {
    "arb_risk": false,
    "first_reported": "2026-11-15T06:15:29-05:00",
@@ -35451,6 +35470,44 @@
     "price": "+230",
     "side": "+230 $435 Bet365",
     "stake": 435.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Florida A&M Kennesaw St. Nov-30 7:00 PM / Nov-30 7:00 PM / table bar_chart / Moneyline Florida A&M NO / Moneyline Florida A&M / table | Kalshi | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.98,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-6500.8",
+    "side": "-6500.8 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+4500",
+    "side": "+4500 $22 Fanatics-NJ",
+    "stake": 22.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Florida A&M Kennesaw St. Nov-30 7:00 PM / Nov-30 7:00 PM / table bar_chart / Moneyline Kennesaw St. / Moneyline Florida A&M / table | Polymarket US | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.98,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Polymarket US",
+    "price": "-4900",
+    "side": "-4900 [98%] $1,000 Polymarket US",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+4500",
+    "side": "+4500 $22 Fanatics-NJ",
+    "stake": 22.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -39954,6 +40011,82 @@
     "price": "+200",
     "side": "+200 $504 Bet365",
     "stake": 504.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Montana Arizona St. Nov-30 9:00 PM / Nov-30 9:00 PM / table / Moneyline Arizona St. / Moneyline Montana / table | DraftKings | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.94,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-6500",
+    "side": "-6500 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+4000",
+    "side": "+4000 $25 Bally Bet",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Montana Arizona St. Nov-30 9:00 PM / Nov-30 9:00 PM / table bar_chart / Moneyline Arizona St. / Moneyline Montana / table | Polymarket US | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.73,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Polymarket US",
+    "price": "-5155.4",
+    "side": "-5155.4 [98%] $1,000 Polymarket US",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+4000",
+    "side": "+4000 $25 Bally Bet",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Montana Arizona St. Nov-30 9:00 PM / Nov-30 9:00 PM / table bar_chart / Moneyline Arizona St. YES / Moneyline Montana / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.59,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+4000",
+    "side": "+4000 $25 Bally Bet",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAB Montana Arizona St. Nov-30 9:00 PM / Nov-30 9:00 PM / table bar_chart / Moneyline Montana NO / Moneyline Montana / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.59,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+4000",
+    "side": "+4000 $25 Bally Bet",
+    "stake": 25.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -49118,19 +49251,19 @@
   "NCAAB Washington St. Murray St. Nov-30 8:00 PM / Nov-30 8:00 PM / table / Alt Total Over 149.5 / Alt Total Under 149.5 / table | DraftKings | Bet365": {
    "arb_risk": false,
    "first_reported": "2026-11-29T19:54:40-05:00",
-   "hold_pct": -0.03,
+   "hold_pct": -0.54,
    "last_seen": "2026-11-29",
    "leg1": {
     "book": "DraftKings",
-    "price": "-210",
-    "side": "-210 $1,000 DraftKings",
+    "price": "-215",
+    "side": "-215 $1,000 DraftKings",
     "stake": 1000.0
    },
    "leg2": {
     "book": "Bet365",
     "price": "+210",
-    "side": "+210 $476 Bet365",
-    "stake": 476.0
+    "side": "+210 $473 Bet365",
+    "stake": 473.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -52307,6 +52440,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +13 / Alt Spread Wake Forest -12.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.58,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-640",
+    "side": "-640 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+610",
+    "side": "+610 $163 DraftKings",
+    "stake": 163.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +13.5 / Alt Spread Wake Forest -12.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.02,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-660",
+    "side": "-660 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+610",
+    "side": "+610 $162 DraftKings",
+    "stake": 162.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +13.5 / Alt Spread Wake Forest -13.5 / table | Bet365 | DraftKings": {
    "arb_risk": false,
    "first_reported": "2026-11-29T19:54:40-05:00",
@@ -52345,6 +52516,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +15 / Alt Spread Wake Forest -14.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.4,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-810",
+    "side": "-810 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+780",
+    "side": "+780 $128 DraftKings",
+    "stake": 128.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +15.5 / Alt Spread Wake Forest -14.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.83,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-820",
+    "side": "-820 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+780",
+    "side": "+780 $127 DraftKings",
+    "stake": 127.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +15.5 / Alt Spread Wake Forest -15.5 / table | Bet365 | DraftKings": {
    "arb_risk": false,
    "first_reported": "2026-11-29T19:54:40-05:00",
@@ -52361,6 +52570,44 @@
     "price": "+840",
     "side": "+840 $119 DraftKings",
     "stake": 119.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +16 / Alt Spread Wake Forest -15.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.79,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-890",
+    "side": "-890 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+840",
+    "side": "+840 $118 DraftKings",
+    "stake": 118.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +16.5 / Alt Spread Wake Forest -15.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.79,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-900",
+    "side": "-900 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+840",
+    "side": "+840 $118 DraftKings",
+    "stake": 118.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -52383,6 +52630,44 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Miami (FL) +17.5 / Alt Spread Wake Forest -17.5 / table | Bet365 | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.49,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-1080",
+    "side": "-1080 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+1020",
+    "side": "+1020 $98 DraftKings",
+    "stake": 98.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Moneyline Miami (FL) / Moneyline Wake Forest / table | Bet365 | Caesars": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.55,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-140",
+    "side": "-140 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Caesars",
+    "price": "+137",
+    "side": "+137 $723 Caesars",
+    "stake": 723.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Moneyline Miami (FL) / Moneyline Wake Forest / table | Bet365 | DraftKings": {
    "arb_risk": false,
    "first_reported": "2026-11-29T19:54:40-05:00",
@@ -52399,6 +52684,44 @@
     "price": "+140",
     "side": "+140 $714 DraftKings",
     "stake": 714.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Moneyline Miami (FL) / Moneyline Wake Forest / table | Bet365 | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.92,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-140",
+    "side": "-140 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+135",
+    "side": "+135 $729 Fanatics-NJ",
+    "stake": 729.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table / Moneyline Miami (FL) / Moneyline Wake Forest YES / table bar_chart | Bet365 | Kalshi": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.03,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-140",
+    "side": "-140 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Kalshi",
+    "price": "+134.2",
+    "side": "+134.2 [41%] $731.77 Kalshi",
+    "stake": 731.77
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -69160,6 +69483,139 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Alt Spread TB Buccaneers +0.5 / Moneyline CAR Panthers / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.86,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-177",
+    "side": "-177 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+174",
+    "side": "+174 [36.50%] $578.50 ProphetX",
+    "stake": 578.5
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Alt Spread TB Buccaneers -1.5 / Alt Spread CAR Panthers +1.5 / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.99,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-155",
+    "side": "-155 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+151.7",
+    "side": "+151.7 [39.73%] $661.61 ProphetX",
+    "stake": 661.61
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Alt Spread TB Buccaneers -2.5 / Alt Spread CAR Panthers +2.5 / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.67,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-137",
+    "side": "-137 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+136",
+    "side": "+136 [42.37%] $741.57 ProphetX",
+    "stake": 741.57
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Alt Spread TB Buccaneers 0 (PK) / Moneyline CAR Panthers / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.86,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-177",
+    "side": "-177 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+174",
+    "side": "+174 [36.50%] $578.50 ProphetX",
+    "stake": 578.5
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Moneyline TB Buccaneers / Moneyline CAR Panthers / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.6,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-175",
+    "side": "-175 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+174",
+    "side": "+174 [36.50%] $580.89 ProphetX",
+    "stake": 580.89
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Moneyline TB Buccaneers / Moneyline CAR Panthers / table bar_chart | DraftKings | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.47,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-174",
+    "side": "-174 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+174",
+    "side": "+174 [36.50%] $582.11 ProphetX",
+    "stake": 582.11
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Moneyline TB Buccaneers / Moneyline CAR Panthers / table bar_chart | FanDuel | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.98,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "FanDuel",
+    "price": "-178",
+    "side": "-178 $1,000 FanDuel",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+174",
+    "side": "+174 [36.50%] $577.33 ProphetX",
+    "stake": 577.33
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Moneyline TB Buccaneers / Moneyline CAR Panthers YES / table bar_chart | Bally Bet | Kalshi": {
    "arb_risk": false,
    "first_reported": "2026-11-21T03:25:45-05:00",
@@ -69274,6 +69730,158 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Alt Recv Yards T. Johnson 15+ / table | BetParx | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.66,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-110",
+    "side": "-110 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+113",
+    "side": "+113 $896 DraftKings",
+    "stake": 896.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Alt Recv Yards T. Johnson 15+ / table | BetParx | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.89,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-110",
+    "side": "-110 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+114",
+    "side": "+114 $892 FanDuel",
+    "stake": 892.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Alt Recv Yards T. Johnson 15+ / table | BetRivers | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.2,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-112",
+    "side": "-112 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+113",
+    "side": "+113 $889 DraftKings",
+    "stake": 889.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Alt Recv Yards T. Johnson 15+ / table | BetRivers | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.42,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-112",
+    "side": "-112 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+114",
+    "side": "+114 $885 FanDuel",
+    "stake": 885.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Receiving Yards T. Johnson Over 14.5 / table bar_chart | BetParx | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.17,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-110",
+    "side": "-110 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+113",
+    "side": "+113 [46.95%] $905.90 ProphetX",
+    "stake": 905.9
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Receiving Yards T. Johnson Over 14.5 / table bar_chart | BetRivers | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.28,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-112",
+    "side": "-112 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+113",
+    "side": "+113 [46.95%] $898.20 ProphetX",
+    "stake": 898.2
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Receiving Yards T. Johnson Over 14.5 YES / table bar_chart | BetParx | Kalshi": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.07,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetParx",
+    "price": "-110",
+    "side": "-110 $1,000 BetParx",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Kalshi",
+    "price": "+110.3",
+    "side": "+110.3 [46%] $907.85 Kalshi",
+    "stake": 907.85
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receiving Yards T. Johnson Under 14.5 / Receiving Yards T. Johnson Over 14.5 YES / table bar_chart | BetRivers | Kalshi": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.38,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetRivers",
+    "price": "-112",
+    "side": "-112 $1,000 BetRivers",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Kalshi",
+    "price": "+110.3",
+    "side": "+110.3 [46%] $900.10 Kalshi",
+    "stake": 900.1
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table / Receptions C. Otton Over 2.5 / Receptions C. Otton Under 2.5 / table | FanDuel | BetParx": {
    "arb_risk": false,
    "first_reported": "2026-11-28T16:22:39-05:00",
@@ -69385,6 +69993,253 @@
     "price": "+102",
     "side": "+102 $990 BetParx",
     "stake": 990.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / First TD Scorer B. Young NO / First TD Scorer B. Young YES / table bar_chart | Kalshi | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.89,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+3595.2",
+    "side": "+3595.2 [2.71%] $28.12 ProphetX",
+    "stake": 28.12
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / First TD Scorer B. Young NO / First TD Scorer B. Young Yes / table | Kalshi | DraftKings": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.59,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "DraftKings",
+    "price": "+4000",
+    "side": "+4000 $25 DraftKings",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / First TD Scorer M. Evans NO / First TD Scorer M. Evans YES / table bar_chart | Kalshi | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.89,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+3590.8",
+    "side": "+3590.8 [2.71%] $28.16 ProphetX",
+    "stake": 28.16
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / First TD Scorer M. Evans NO / First TD Scorer M. Evans Yes / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.59,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+4000",
+    "side": "+4000 $25 Bally Bet",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / First TD Scorer T. Etienne NO / First TD Scorer T. Etienne YES / table bar_chart | Kalshi | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.98,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-10644.6",
+    "side": "-10644.6 [99%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+5218.2",
+    "side": "+5218.2 [1.88%] $19.36 ProphetX",
+    "stake": 19.36
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns B. Irving 3+ NO / Touchdowns B. Irving 3+ / table | Polymarket US | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.87,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Polymarket US",
+    "price": "-3233.3",
+    "side": "-3233.3 [97%] $1,000 Polymarket US",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+2700",
+    "side": "+2700 $37 FanDuel",
+    "stake": 37.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns B. Irving Over 2.5 NO / Touchdowns B. Irving 3+ / table | Kalshi | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.8,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-3476.2",
+    "side": "-3476.2 [97%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+2700",
+    "side": "+2700 $37 FanDuel",
+    "stake": 37.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns B. Mayfield Over 1.5 NO / Touchdowns B. Mayfield 2+ / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.94,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-10644.6",
+    "side": "-10644.6 [99%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+5500",
+    "side": "+5500 $18 Bally Bet",
+    "stake": 18.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns B. Mayfield Over 1.5 NO / Touchdowns B. Mayfield Over 1.5 / table | Kalshi | Caesars": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.04,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-10644.6",
+    "side": "-10644.6 [99%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Caesars",
+    "price": "+5000",
+    "side": "+5000 $20 Caesars",
+    "stake": 20.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns C. Hubbard Over 2.5 NO / Touchdowns C. Hubbard 3+ / table | Kalshi | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.59,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-5268.3",
+    "side": "-5268.3 [98%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+4000",
+    "side": "+4000 $25 FanDuel",
+    "stake": 25.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns T. Etienne 1+ NO / Touchdowns T. Etienne Over 0.5 / table | Polymarket US | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.01,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Polymarket US",
+    "price": "-1150",
+    "side": "-1150 [92%] $1,000 Polymarket US",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+1150",
+    "side": "+1150 $86 Bally Bet",
+    "stake": 86.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns T. Etienne Over 0.5 NO / Touchdowns T. Etienne Over 0.5 / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.94,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-1236",
+    "side": "-1236 [92%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+1150",
+    "side": "+1150 $86 Bally Bet",
+    "stake": 86.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL CAR Panthers TB Buccaneers Nov-30 8:15 PM / Nov-30 8:15 PM / table bar_chart / Touchdowns T. Etienne Over 0.5 NO / Touchdowns T. Etienne Over 0.5 / table | ProphetX | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.01,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "ProphetX",
+    "price": "-1250",
+    "side": "-1250 [92.59%] $1,000 ProphetX",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+1150",
+    "side": "+1150 $86 Bally Bet",
+    "stake": 86.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -71760,6 +72615,25 @@
     "price": "+2500",
     "side": "+2500 $40 Fanatics-NJ",
     "stake": 40.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NFL DET Lions ATL Falcons Dec-06 1:00 PM / Dec-06 1:00 PM / table / Total Over 50.5 / Alt Total Under 50.5 / table | Bally Bet | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.24,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-106",
+    "side": "-106 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+105",
+    "side": "+105 $948 Fanatics-NJ",
+    "stake": 948.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -85918,6 +86792,63 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "NHL CBJ Blue Jackets PIT Penguins Nov-30 7:00 PM / Nov-30 7:00 PM / table / Assists C. Coyle Under 0.5 / Assists C. Coyle 1+ / table | Bally Bet | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.01,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-165",
+    "side": "-165 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+165",
+    "side": "+165 $606 Bet365",
+    "stake": 606.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL CBJ Blue Jackets PIT Penguins Nov-30 7:00 PM / Nov-30 7:00 PM / table / Points C. Coyle 1+ / Points C. Coyle Under 0.5 / table | Bet365 | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.66,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bet365",
+    "price": "-115",
+    "side": "-115 $1,000 Bet365",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+112",
+    "side": "+112 $882 Bally Bet",
+    "stake": 882.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL CBJ Blue Jackets PIT Penguins Nov-30 7:00 PM / Nov-30 7:00 PM / table / Points S. Crosby Under 1.5 / Points S. Crosby 2+ / table | Bally Bet | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.75,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-275",
+    "side": "-275 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+265",
+    "side": "+265 $374 Bet365",
+    "stake": 374.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "NHL CGY Flames ANA Ducks Today 8:00 PM / table / Points C. Gauthier Under 1.5 / Points C. Gauthier 2+ / table | Bally Bet | BetMGM": {
    "arb_risk": false,
    "first_reported": "2026-11-15T17:02:46-05:00",
@@ -86200,6 +87131,25 @@
     "price": "+160",
     "side": "+160 $633 Bet365",
     "stake": 633.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL CHI Blackhawks WPG Jets Nov-30 7:30 PM / Nov-30 7:30 PM / table / Points D. Mercer Under 1.5 / Points D. Mercer 2+ / table | Bally Bet | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.63,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-770",
+    "side": "-770 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+725",
+    "side": "+725 $137 Bet365",
+    "stake": 137.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -87796,6 +88746,44 @@
     "price": "+285",
     "side": "+285 $353 Bally Bet",
     "stake": 353.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL OTT Senators NSH Predators Nov-30 1:00 PM / Nov-30 1:00 PM / table / Moneyline OTT Senators / Moneyline NSH Predators / table bar_chart | Bally Bet | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.82,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-129",
+    "side": "-129 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+127.3",
+    "side": "+127.3 [44.00%] $789.85 ProphetX",
+    "stake": 789.85
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "NHL OTT Senators NSH Predators Nov-30 1:00 PM / Nov-30 1:00 PM / table / Shots J. Sanderson Under 2.5 / Shots J. Sanderson 3+ / table | DraftKings | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.65,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-185",
+    "side": "-185 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+180",
+    "side": "+180 $550 Bet365",
+    "stake": 550.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -90668,6 +91656,25 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "UEFA-CL RB Leipzig Man United Dec-08 3:00 PM / Dec-08 3:00 PM / table bar_chart / 3-Way Moneyline RB Leipzig NO / 3-Way Moneyline RB Leipzig / table | Kalshi | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.71,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Kalshi",
+    "price": "-290.3",
+    "side": "-290.3 [73%] $1,000 Kalshi",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+280",
+    "side": "+280 $354 Bally Bet",
+    "stake": 354.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "UEFA-CL Slavia Prague B. Munich Dec-08 3:00 PM / Dec-08 3:00 PM / table / 3-Way Moneyline B. Munich / Double Chance Slavia Prague or Draw / table | Bet365 | FanDuel": {
    "arb_risk": false,
    "first_reported": "2026-11-28T16:22:39-05:00",
@@ -90684,6 +91691,44 @@
     "price": "+480",
     "side": "+480 $211 FanDuel",
     "stake": 211.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "UEFA-CL Slavia Prague B. Munich Dec-08 3:00 PM / Dec-08 3:00 PM / table / Alt Total Under 4.5 / Alt Total Over 4.5 / table | Bally Bet | FanDuel": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.7,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Bally Bet",
+    "price": "-177",
+    "side": "-177 $1,000 Bally Bet",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": "+172",
+    "side": "+172 $575 FanDuel",
+    "stake": 575.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "UEFA-CL Slavia Prague B. Munich Dec-08 3:00 PM / Dec-08 3:00 PM / table / Total Over 3.5 / Total Under 3.5 / table | FanDuel | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.76,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "FanDuel",
+    "price": "-134",
+    "side": "-134 $1,000 FanDuel",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+130",
+    "side": "+130 $759 Bally Bet",
+    "stake": 759.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -90855,6 +91900,25 @@
     "price": "+250",
     "side": "+250 $400 FanDuel",
     "stake": 400.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "UEFA-EL Torreense R. Sociedad Dec-10 3:00 PM / Dec-10 3:00 PM / table / Double Chance R. Sociedad or Draw / 3-Way Moneyline Torreense / table | BetMGM | Bet365": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.79,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "BetMGM",
+    "price": "-1600",
+    "side": "-1600 $1,000 BetMGM",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bet365",
+    "price": "+1400",
+    "side": "+1400 $71 Bet365",
+    "stake": 71.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
@@ -91314,6 +92378,63 @@
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
+  "UFC Y. Amosov I. Garry Dec-05 2:45 PM / Dec-05 2:45 PM / table / Moneyline I. Garry / Moneyline I. Garry NO / table bar_chart | Caesars | Kalshi": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -1.66,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Caesars",
+    "price": "-150",
+    "side": "-150 $1,000 Caesars",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Kalshi",
+    "price": "+145.9",
+    "side": "+145.9 [39%] $677.90 Kalshi",
+    "stake": 677.9
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "UFC Y. Amosov I. Garry Dec-05 2:45 PM / Dec-05 2:45 PM / table / Moneyline I. Garry / Moneyline Y. Amosov / table bar_chart | Caesars | ProphetX": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": 0.0,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Caesars",
+    "price": "-150",
+    "side": "-150 $1,000 Caesars",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "ProphetX",
+    "price": "+158",
+    "side": "+158 [38.76%] $654.01 ProphetX",
+    "stake": 654.01
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "UFC Y. Amosov I. Garry Dec-05 2:45 PM / Dec-05 2:45 PM / table / Moneyline I. Garry / Moneyline Y. Amosov / table | Caesars | Bally Bet": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.83,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "Caesars",
+    "price": "-150",
+    "side": "-150 $1,000 Caesars",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Bally Bet",
+    "price": "+145",
+    "side": "+145 $680 Bally Bet",
+    "stake": 680.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
   "UTR Pro College Station Women E. Morgan L. Nolan Today 11:00 AM / table / Moneyline L. Nolan / Moneyline E. Morgan / table | Bet365 | Bally Bet": {
    "arb_risk": false,
    "first_reported": "2026-11-17T10:08:03-05:00",
@@ -91444,6 +92565,44 @@
     "price": "+150",
     "side": "+150 $676 Bet365",
     "stake": 676.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "WTA Angers 150 T. Kostovic 337 M. Leonard Nov-30 2:00 PM / Nov-30 2:00 PM / table / Total Match Games Over 18.5 / Alt Total Match Games Under 18.5 / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.92,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-140",
+    "side": "-140 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+135",
+    "side": "+135 $729 Fanatics-NJ",
+    "stake": 729.0
+   },
+   "pct_label": "Conversion (tool shows no Hold % column)"
+  },
+  "WTA Angers 299 M. Bolkvadze 120 V. Podrez Dec-01 4:00 AM / Dec-01 4:00 AM / table / Total Match Games Over 18.5 / Alt Total Match Games Under 18.5 / table | DraftKings | Fanatics-NJ": {
+   "arb_risk": false,
+   "first_reported": "2026-11-29T22:17:27-05:00",
+   "hold_pct": -0.93,
+   "last_seen": "2026-11-29",
+   "leg1": {
+    "book": "DraftKings",
+    "price": "-135",
+    "side": "-135 $1,000 DraftKings",
+    "stake": 1000.0
+   },
+   "leg2": {
+    "book": "Fanatics-NJ",
+    "price": "+130",
+    "side": "+130 $757 Fanatics-NJ",
+    "stake": 757.0
    },
    "pct_label": "Conversion (tool shows no Hold % column)"
   },
