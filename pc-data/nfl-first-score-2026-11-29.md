@@ -9,3 +9,5 @@
 - 2026-11-29: New England Patriots @ Los Angeles Chargers — first: Los Angeles Chargers; lead changes 1; final 35-10
 - 2026-11-29: Washington Commanders @ Arizona Cardinals — first: Washington Commanders; lead changes 0; final 27-17
 - 2026-11-29: Seattle Seahawks @ San Francisco 49ers — first: San Francisco 49ers; lead changes 2; final 17-20
+## 2026-11-29T23:38:33-05:00 -- NFL FIRST SCORE (PC): 1 new final(s) tallied; season 177 games through 2026-11-29
+- 2026-11-29: Las Vegas Raiders @ Cleveland Browns — first: Cleveland Browns; lead changes 1; final 16-13
