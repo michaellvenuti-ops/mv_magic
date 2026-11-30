@@ -14106,3 +14106,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 03:36:12 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 03:36:13 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-30 03:36:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 04:06:13 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 04:07:39 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 97 events (11 with odds), db total 338484 snapshots / 2163 events, feeds ok 6 fail 0
+[2026-11-30 04:08:10 ET] dh_arbitrage.py: OK in 31s — ARBITRAGE: NFL BUF Bills NE Patriots Dec-06 4:25 PM / Dec-06 4:25 PM / table / Total Under 44.5 / Alt Total Over 44.5 / table | Bally Bet | Bet365
+[2026-11-30 04:08:26 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 04:08:27 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA WAS Wizards CHA Hornets Today 7:15 PM — Total — Over 216 ProphetX +117 ($90) / Under 216.5 ProphetX -127 ($110) — win+push at 216 — push +$86.61,
+[2026-11-30 04:08:28 ET] syncing to GitHub (wide-builds banked new builds)
