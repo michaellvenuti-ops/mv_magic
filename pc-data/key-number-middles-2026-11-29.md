@@ -34,3 +34,4 @@ KEY 4: NFL BAL Ravens HOU Texans Today 1:00 PM / Today 1:00 PM / table bar_chart
 ## 2026-11-29T19:58:54-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1993 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-11-29T21:10:43-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1959 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-11-29T22:21:45-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1994 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-11-29T23:33:27-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1991 + 0 rows parsed, qualifying only below — 0 NEW middles
