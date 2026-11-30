@@ -64,3 +64,7 @@
 ## 2026-11-29T21:15:45-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1429 games through 2026-11-29
 - 2026-11-29: North Texas Mean Green @ Drake Bulldogs — first: North Texas Mean Green (2PT, 0:34 in); lead changes 8; final 62-47
 - note: 4 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T22:27:33-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 1431 games through 2026-11-29
+- 2026-11-29: Norfolk State Spartans @ Washington Huskies — first: Washington Huskies (2PT, 1:19 in); lead changes 4; final 59-68
+- 2026-11-29: Incarnate Word Cardinals @ Grand Canyon Lopes — first: Grand Canyon Lopes (2PT, 1:36 in); lead changes 0; final 71-91
+- note: 4 final(s) UNVERIFIED this run — left out, retried next run.
