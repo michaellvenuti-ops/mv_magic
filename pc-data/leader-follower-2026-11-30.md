@@ -10,3 +10,6 @@
 ## 2026-11-30T10:58:51-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-11-30 spread (FanDuel, bet365)
 ## 2026-11-30T10:58:51-05:00 — pack move, never credited: North Dakota State @ New Mexico | 2026-11-30 spread (FanDuel, bet365)
 ## 2026-11-30T10:58:52-05:00 — 26 games, 0 leads credited, 15 started games skipped
+## 2026-11-30T13:01:55-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-11-30 spread (Caesars, Fanatics, Kalshi)
+## 2026-11-30T13:01:55-05:00 — 26 games, 1 leads credited, 15 started games skipped
+LEAD: bet365 on San Diego State @ Boise State | 2026-11-30 (spread)
