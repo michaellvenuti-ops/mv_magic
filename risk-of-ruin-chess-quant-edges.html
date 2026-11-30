@@ -1,0 +1,128 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Risk of Ruin - "This is My (Chess) Quant" - Edges Report (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:860px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px;line-height:1.3} h2{font-size:20px;margin:28px 0 6px} h3{font-size:17px;margin:22px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+p{margin:10px 0}
+ul{margin:8px 0;padding-left:24px}
+li{margin:4px 0}
+table{border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+a{color:#58a6ff}
+code{background:#161b22;padding:1px 5px;border-radius:4px;font-size:13px}
+hr{border:none;border-top:1px solid #30363d;margin:24px 0}
+blockquote{border-left:3px solid #30363d;margin:12px 0;padding:2px 14px;color:#c9d1d9}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.back{font-size:13px}
+</style></head><body><main>
+<p class="back"><a href="risk-of-ruin-edges.html">&larr; Back to Risk of Ruin Edges</a></p>
+<h1>Risk of Ruin - "This is My (Chess) Quant" - Edges Report (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated Nov 30, 2026 by Chet</p>
+<p><strong>Episode:</strong> Risk of Ruin (Half Kelly Media), Ep 52, "This is My (Chess) Quant"
+<strong>Guest:</strong> Professor Ken Regan, University at Buffalo (computer science) - the scientist behind chess's cheat-detection model
+<strong>Published:</strong> Nov 9, 2026
+<strong>Duration:</strong> 61:36 | <strong>Transcript:</strong> <code>transcript.md</code> (10,043 words, with timestamps from the faster-whisper segments file)
+<strong>Transcription:</strong> faster-whisper <code>small</code> model, 925 segments, 3.03x realtime. Full episode read.
+<strong>Spotify:</strong> https://open.spotify.com/episode/5Zd86ThW1YvuIJjtAwUmWA</p>
+<p><strong>Headline:</strong> this episode contains <strong>no sports picks, no live bets, and no prices he can place</strong>. It is a methods episode about inference under uncertainty: how much data you need before you can say someone cheated, what a "suspicious" result is actually worth when thousands of people are playing, and why the burden of proof has to fit the cost of being wrong. The chess is the case study; the transferable part is the statistics, and several of the edges map directly onto his own scan work - the look-elsewhere effect (E5) is the single most useful idea in the episode for a man whose scans flag hundreds of pairs a day.</p>
+<p><strong>Transcription caveats:</strong> Whisper renders names phonetically. "Krammen" / "Krammenek" = Vladimir Kramnik; "Hakaru Nakamura" = Hikaru Nakamura; "Nieman" = Hans Niemann; "Feller" = Sebastien Feller; "Rousous" / "Rousers" = Igor Rausis [?]; "Saraya Velkulu" is the young Indian player as heard [?]; "Jeremy Rothal" (University of Toronto statistics professor) as heard [?]; "Guy Howard of Reading" as heard [?]; "Frederick Friedel" = Frederic Friedel (ChessBase); "Silvio Denilov" = Silvio Danailov; "Veselant Topolov" = Veselin Topalov; "Mikhail Asandu" as heard [?]. Uncertain renderings are marked [?] below and are NOT silently corrected. Quotes are close paraphrases where Whisper's wording is garbled; timestamps let you check the audio. The transcript opens with housekeeping (YouTube channel, Substack premium archive) - no ads in this episode.</p>
+<hr />
+<h2>The story in 60 seconds</h2>
+<ul>
+<li><strong>The hook:</strong> the host opens with his own moment of scientific joy. When Hans Niemann beat Magnus Carlsen and cheating whispers followed, he pulled Niemann's 100 over-the-board tournament performances, sorted them on his scale, and found an almost perfect bell curve with a median near 51/50. No outliers, no signal. Under 30 minutes of work, with FIDE's permission to release the data.</li>
+<li><strong>The confession:</strong> the host admits he once published a false claim himself - that the Patriots filmed the Rams' practices before a Super Bowl. They did not film practices (they filmed sidelines; Spygate fines followed, then Deflategate and physicists explaining the ideal gas law to football fans). The pattern is always the same: accusation, investigation, and then the unsatisfying "we have no basis to establish cheating" - never a clean proof of innocence.</li>
+<li><strong>The guest:</strong> Ken Regan, chess player since childhood, Princeton then Oxford (Marshall scholar) on graph theory, Buffalo faculty since 1989. He fell into cheat detection in 2006 when Topalov's manager accused Kramnik of matching the Fritz 9 engine too often, and he has spent 20 years since building the model FIDE uses.</li>
+<li><strong>The through-line:</strong> every edge in the episode is the same shape - a surprising result is not evidence until you have asked how many chances there were for it to happen, how much data you actually have, and what it costs you to be wrong.</li>
+</ul>
+<hr />
+<h2>Edges mined (timestamped - see header)</h2>
+<h3>E1 - The bell-curve test: sort the whole distribution before you accuse anyone [0:59] - NEW</h3>
+<p>Regan's Niemann check was not "look at the best game." It was: take all 100 over-the-board performances, sort them by magnitude on his scale, and look at the shape. An almost perfect bell curve, median near 51/50. No cases stand out. That is a test a single spectacular game can never give you, because a single game is where the noise lives. The same move cleared the French cheating case comparisons (Frederic Friedel's grunt work showing Niemann's rating rise was not a standout against other young players). The transferable rule: a "suspicious" run in his own trackers means nothing until the full distribution of results is on the table - the best day, the worst day, and the shape in between.</p>
+<h3>E2 - The predictive-analytic model: a probability on every move, then dice math [20:33] - NEW</h3>
+<p>The model puts a probability on every move in every position, from the player's rating and the engine's value spectrum at all stages of its search, then paints the probabilities on a thousand-sided die with three-place precision and rolls it. That buys three centuries of Bernoulli dice mathematics: confidence intervals on every projection, and an expected-loss function (a move that is 20% probable and costs a pawn contributes a fifth of a pawn of expected cost). The one flaw is stated plainly: chess moves are not independent like die rolls, but the dependence is nearest-neighbor and sparse (a banded covariance matrix), so a scalar correction handles it. The transferable shape is his own grading: probabilities and expected value per leg, not win/loss - the model is the same kind of machine as his scan grading, just pointed at chess moves.</p>
+<h3>E3 - Granularity beats win/loss: Elo says who won, move quality says how well [19:52] - NEW</h3>
+<p>Elo does a very good job with the who-won part. Regan asks how well they played each move. The episode's general point is that every serious sport now deals in per-play granularity (expected points added, expected goals) because win/loss throws away the context. The transferable rule is one he already follows in spirit but the episode states cleanly: grade his systems on process metrics (edge at placement, closing-line value) rather than on whether the last ten bets won, because the record alone cannot tell a good process from a lucky one.</p>
+<h3>E4 - Four times the data to double the precision [38:29] - NEW</h3>
+<p>"Effects of skew and bias grow linearly. Your precision grows only as the square root of the number of data." That is why you need four times as much data to double your precision. Regan's model was battle-tested with tens of thousands of randomized resampling trials per rating - millions across the population - to confirm the theoretical confidence intervals really match the bell curve. The transferable rule is a pocket card for his trackers: a 20-game sample has about half the precision of an 80-game one. Do not change a system, kill a scan, or crown a winner on a small sample, and do not let a hot week rewrite a cold month.</p>
+<h3>E5 - The look-elsewhere effect: a 3.5-sigma result among 5,000 players is a coin flip [45:02] - NEW</h3>
+<p>This is the most valuable edge in the episode. A 3.5-sigma result is about 5,000-to-1 against the null hypothesis of fair play - but only under a "closed world" assumption, as if the player were the only player in the universe. On any given weekend 5,000 to 10,000 people are playing chess, so by pure chance one of them will post a 3.5-sigma result. Add the Bayesian prior (the base rate of cheating is about 1 in 5,000) and the 5,000-to-1 face-value odds divide out to 50/50. "I'm not going to cue someone on a 50/50." The same effect explains Nakamura's 45-win, 0-loss, 1-draw blitz streak (51:32): he has played tens of thousands of blitz games, so a streak could have occurred at any of those locations, and once you allow for all the other chances the probabilities are not unusual (analysis by the Toronto statistics professor, reviewed by Regan for FIDE). The transferable rule is direct: his scans evaluate thousands of pairs a day. A flag that looks 3-sigma surprising among thousands of candidates is expected noise, not an edge - the surprise has to be divided by the number of chances for it to appear.</p>
+<h3>E6 - Two-stage screening: fast screen, slow model, no magic button [34:54] - NEW</h3>
+<p>The system was deliberately built to avoid a rush to judgment. Stage 1 is a quick tally: how often the moves agree with the computer, plus total error from non-agreeing moves, against population means. It does NOT evaluate how difficult the positions were. Stage 2 is the full predictive model, and it takes six hours per game, so no quick judgment comes out of it. The design puts responsibility and information in the hands of on-site arbiters and fair-play officers, with debate often running for weeks afterward. "My system is not a magic button." The transferable point is a justification for his own pipeline: the fast flag exists to catch candidates, the slow verify exists to decide, and no alert should go out on the screen alone.</p>
+<h3>E7 - The standard must fit the cost of being wrong [36:29] - NEW</h3>
+<p>FIDE uses "comfortable satisfaction" (the Court of Arbitration for Sport standard), between balance of probabilities and beyond reasonable doubt. Regan interprets it as a final assessed probability of 99 to 99.9% after Bayesian reasoning and the look-elsewhere correction - the same 99/200 confidence a decision desk uses to call an election. The corollary is stated plainly: there will be cases where on balance of probabilities you would say it is cheating, but you are not comfortably satisfied enough to confirm an accusation, because that is a human-rights matter. A wrong call ends a career. Contrast with gambling: "lots of gambling decisions could not exist using the standards that Ken uses," because gambling needs a more accurate estimate than the opponent, faster, and then a sensible bet size so the cost of being wrong is expensive but survivable. The transferable rule: his 3% edge bar and $100 flat sizing are exactly this trade made explicit - the bar is set by what a wrong call costs, not by a universal confidence level, and different systems can carry different bars for exactly that reason.</p>
+<h3>E8 - Timing tells and the long-think paradox: a tell learned from your cases can be circular [28:03] - NEW</h3>
+<p>Two findings in one. First, the paradox: putting both players on a faster clock depresses move quality overall, but within a game the faster moves tend to be the better moves - a long think means you are unsure, and being unsure is prima facie associated with making a wrong choice, while a quick move is often one you worked out on your opponent's time. Second, the temptation: bathroom-trip cheating registers as long thinking time on that move, so feeding think-time into the model would raise its sensitivity - but it is a factor learned from the proceedings themselves, which risks biasing the test. Regan applied it once, in a single-game case, and has not rushed to apply it again. The transferable rule: timing tells in his own data (how fast a line moves, when steam arrives) need independent validation. A signal discovered by looking at the cases it then judges is circular until it is tested on fresh cases.</p>
+<h3>E9 - One critical juncture per game is worth about 150 Elo, but only at the right time [30:58] - NEW</h3>
+<p>The Rausis case is the worked example. Igor Rausis [?] cheated in small increments from 2014 into 2019 and was caught red-handed in France (a phone in the toilet, photographed over the stall). Regan measured him playing at a 2850 level while his rating never climbed out of the 2600s: his cheating was inefficient because he invoked help at the wrong times, "like a football team getting a 14-play drive but on fourth and 15." A St. Louis paper agreed: cheating at one critical juncture per game is worth about 150 Elo and roughly a 70% win expectation - but only at the right times; done randomly, the same paper found no effect. Rausis got about a third of the effect. The transferable rule: edge concentrates at decision points. For his scans, the value is in the few lines that move at the right moment, not in blanket coverage - and a system that fires everywhere will underperform its own signal, exactly as Rausis did.</p>
+<h3>E10 - Stale ratings: the map is not the territory [54:14] - NEW</h3>
+<p>COVID froze the rating lists in April 2020 while young players' brains kept improving. Regan measured the drift at 14.74 points per month, rounded to 15, tending toward 20 to 25 for the youngest players, and simply adjusted ratings himself. The showcase case: a young Indian teenager rated 1845 on the wall chart in Pontevedra, Spain in July 2023, beating 2400-rated players. The coverage site said you would never see anything like it again; the cheating whispers reached Regan after round six. His formula put her just under 2300 or just under 2400 depending on settings - and she has stayed in the 2300s since, which vindicates the adjustment three years on. "The rating is a magic number. It's like it's painted on your forehead... the map is not the territory, and the map was very far off coming out of the pandemic." The transferable rule: when a tracker flags a "suspicious" run, check whether the baseline has drifted before accusing the data. A stale rating, a stale line, or a stale model produces exactly the same shape as a real edge, and the re-baseline is cheaper than the investigation.</p>
+<h3>E11 - A past cheater is a marked man, but the prior is not a verdict [45:02] - NEW</h3>
+<p>Regan is explicit that there are no easy answers here. A player who has cheated online in the past is more likely to cheat again in some sense - the host cites John Hempton's "once a scumbag, always a scumbag" - but Regan checks himself: there is another criterion that plays the same role and is dispassionate, the look-elsewhere effect. And separately, a confessed past cheater is a "marked man" who cannot be equated with 5,000 other people or even 2,000 fellow grandmasters - he is top 50 in the world, and the interpretation of his results is different in his case. At the same time the chess world has collectively decided to segregate online guilt from over-the-board standing, so several people who cheated online are accepted in good standing over the board. The transferable rule: when a book, a system, or a source has burned him before, the prior moves - but a moved prior is not proof of the next flag. Keep the two separate in the log: what the history says, and what this case shows.</p>
+<h3>E12 - The frozen-envelope checkmate: low odds are not evidence of a method [49:54] - NEW</h3>
+<p>The host's digression: suppose he claims the 1985 NBA draft lottery was rigged for the Knicks to get Patrick Ewing. The evidence offered is that the odds were 1 in 7 against them - and then the frozen envelope, dry ice, David Stern reaching into the bowl. The checkmate is that the low-but-not-impossible odds of the event are being used as evidence for the method of subterfuge, when the event has a completely natural explanation and someone had to get the pick. "You just spent five minutes trying to make sense of the nonsensical." The episode's own summary: accusers make unfalsifiable claims with fallacious logic; losers naturally wonder if they were cheated; and sometimes cheating does happen (Ultimate Bet is the real example). The transferable rule: "this line moved, therefore it is steam" is the same fallacy in his world. The move needs its own evidence - who moved it, how much, on what book - not just the observation that the move was unlikely.</p>
+<hr />
+<h2>What is NOT new (duplicates - do not present as discoveries)</h2>
+<table>
+<thead>
+<tr>
+<th>Episode claim</th>
+<th>He already has it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elo: 200 points is about 3-to-1, 400 points about 10-to-1; Magnus over 2800, engines over 3500</td>
+<td>Background for his pricing work - rating gaps already price matches in his own models</td>
+</tr>
+<tr>
+<td>"Once a scumbag, always a scumbag" (Hempton, on shorting frauds)</td>
+<td>Already his rule; the episode complicates it (E11) rather than adding it</td>
+</tr>
+<tr>
+<td>The Patriots false-claim anecdote (filmed sidelines, not practices; ideal gas law)</td>
+<td>A cautionary tale that restates his own "verify before delivering" rule, not a new edge</td>
+</tr>
+<tr>
+<td>Humans plus computers used to beat either alone; now humans are dead weight</td>
+<td>Context on AI assistance, not a method - and his own stack already assumes the machine does the heavy work</td>
+</tr>
+<tr>
+<td>Nakamura's streak explained by the look-elsewhere effect</td>
+<td>The same edge as E5, single example - do not count it twice</td>
+</tr>
+<tr>
+<td>Young players improve fast in their early to mid teens, slow near 20, decline after about 35</td>
+<td>Background on rating dynamics; the actionable half is E10 (stale baselines), not the age curve itself</td>
+</tr>
+</tbody>
+</table>
+<h2>What is NOT implementable for him</h2>
+<ul>
+<li><strong>The six-hours-per-game full model.</strong> Not his compute, not his problem. The two-stage shape (E6) transfers; the chess computation does not.</li>
+<li><strong>Chess-specific detection.</strong> Engine-match analysis, FIDE procedures, arbiter protocols. Nothing in his stack plays chess.</li>
+<li><strong>The "beat the model" hypothetical.</strong> The host suggests a strategy to evade detection; Regan stops him: if you are going to do all that work, you could just study and actually get better. Fair enough - and the same answer applies to gaming his own scans.</li>
+<li><strong>No prices, no picks in this episode.</strong> Nothing to place, nothing to size. Any ticket presented as "from this episode" would be invented.</li>
+<li><strong>The 2850-level Rausis signal.</strong> A measurement of one man's cheating, not a system. Do not quote 2850 as a target for anything.</li>
+<li><strong>The "dog that didn't bark" silence.</strong> Regan notes FIDE restrains him from pronouncing innocence too often, because in the gap between probability and comfortable satisfaction his silence would be read as imputing guilt. That is a governance constraint on a public official, not a rule for his own log - his log should say what it found, either way.</li>
+</ul>
+<hr />
+<h2>Ranked implementation proposals (proposals only - nothing built)</h2>
+<p>Ranked by expected value vs effort. All need his tap before any build starts.</p>
+<h3>P1 - Look-elsewhere screen for scan flags (E5) - a check, no new scan</h3>
+<p><strong>Effort: LOW-MEDIUM. EV: MEDIUM (kills false alarms at the source).</strong>
+When a flag's "surprise" is computed, divide by the number of candidates examined that day before it reaches him. A 3-sigma flag among thousands of pairs is expected noise; the same flag among a dozen is a real signal. One line in the flag logic: attach the candidate count to every flag, and require the flag to survive a multiple-comparisons discount before it alerts. This is the episode's highest-value transfer because his scans already generate the volume that makes the effect bite.</p>
+<h3>P2 - Stale-baseline re-check (E10) - a checklist step, no build</h3>
+<p><strong>Effort: LOW. EV: MEDIUM (avoids chasing ghosts).</strong>
+When a tracker flags a "suspicious" run - a system suddenly hot, a player suddenly mispriced - the first step is now: has the baseline moved since it was set? Rating, line, model version, injury news. If the baseline is stale, re-baseline first and re-run the flag before opening an investigation. One line added to the existing scan postmortems: "baseline current as of ___?" No code, no new scan - a question asked before the accusation.</p>
+<h3>P3 - Sample-size honesty card (E4) - a rule card, no build</h3>
+<p><strong>Effort: LOW. EV: LOW-MEDIUM (prevents system churn).</strong>
+The 4x rule as a pocket card for his trackers: doubling precision needs four times the data, so a 20-game sample carries about half the precision of an 80-game one. No system changes, no scan killed, no winner crowned below the sample floor the card states. Stops the most common error in his own grading - rewriting a system on a hot or cold week.</p>
+<h3>P4 - Cost-of-error bar audit (E7) - an audit, no change</h3>
+<p><strong>Effort: LOW. EV: LOW (confirms the current setup).</strong>
+Write down, per system, what a wrong call costs and whether the edge bar matches it. His $100 flat plus 3% bar already is this trade made explicit, so the audit is expected to confirm rather than change. The value is having it written: when a new system is proposed, its bar gets set from its cost of error on day one instead of being argued about after the first losing week.</p>
+<h3>P5 - Timing-tell caution for steam (E8) - a validation rule, no build</h3>
+<p><strong>Effort: LOW. EV: LOW-MEDIUM (prevents circular signals).</strong>
+Line-move speed and steam timing are useful signals, but a timing tell discovered by looking at the moves it then judges is circular until tested on fresh cases. The rule: any timing-based flag needs an out-of-sample check - does it fire on games it was not tuned on? - before it becomes an alert. Same discipline as E8, applied to the one place in his stack where timing is the signal.</p>
+<p class="foot">Sources: Risk of Ruin (Half Kelly Media). Nothing on this page is a live pick or a bet to place.</p>
+</main></body></html>
