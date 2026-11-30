@@ -14348,3 +14348,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 14:09:42 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 14:09:43 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-30 14:09:43 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 14:39:43 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 14:40:39 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 63 events (33 with odds), db total 339221 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-11-30 14:40:57 ET] dh_arbitrage.py: OK in 18s — ARBITRAGE: NHL MTL Canadiens Utah Mammoth Today 9:30 PM / Today 9:30 PM / table / Shots B. Hayton Under 2.5 / Shots B. Hayton 3+ / table | Bally Bet | BetMGM
+[2026-11-30 14:41:16 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 14:41:18 ET] wide_builds.py: OK in 1s — NEW BUILD: NHL VGS Golden Knights LA Kings Dec-01 10:00 PM — Total — Over 6 Caesars -115 ($103) / Under 6 BetMGM -102 ($97) — win+push at 6 — push +$0.00, miss 
+[2026-11-30 14:41:18 ET] syncing to GitHub (wide-builds banked new builds)
