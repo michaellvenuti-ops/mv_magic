@@ -14032,3 +14032,26 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 00:50:20 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-11-30 00:50:21 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-30 00:50:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 01:20:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 01:21:17 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 97 events (11 with odds), db total 338096 snapshots / 2163 events, feeds ok 6 fail 0
+[2026-11-30 01:22:29 ET] dh_arbitrage.py: FAILED (exit 2) in 72s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-11-30 01:23:41 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 72s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-11-30 01:23:42 ET] wide_builds.py: OK in 1s — wide_builds: 4 qualifying builds, 0 NEW (banked wide-builds-2026-11-30.md)
+[2026-11-30 01:24:54 ET] dh_game_middles.py: FAILED (exit 2) in 72s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-11-30 01:25:47 ET] dh_nhl_totals_middles.py: OK in 53s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-11-30 01:28:59 ET] dh_key_number_middles.py: FAILED (exit 2) in 192s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-11-30 01:32:12 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 193s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-11-30 01:32:16 ET] steam_side.py: OK in 4s — steam-side: 69 games, no new flags (silent).
+[2026-11-30 01:33:27 ET] dh_prop_middles.py: FAILED (exit 2) in 72s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-11-30 01:34:44 ET] dh_sog_middles.py: FAILED (exit 2) in 76s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-11-30 01:34:45 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tampa Bay 23.5/24.5 sits at -3.5c vs +EV.
+[2026-11-30 01:34:46 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 177 total tallied.
+[2026-11-30 01:34:46 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 283 total tallied.
+[2026-11-30 01:34:47 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 421 total tallied.
+[2026-11-30 01:34:49 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 2 unverified, 1432 total tallied.
+[2026-11-30 01:34:50 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-30 01:34:50 ET] pace_board.py: OK in 0s — pace: already built for 2026-11-30; skipping.
+[2026-11-30 01:34:51 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-11-30 01:34:54 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=0 queued_total=81
+[2026-11-30 01:34:54 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=81, limit=5)
+[2026-11-30 01:34:54 ET] syncing to GitHub (regular 10-minute sync)
