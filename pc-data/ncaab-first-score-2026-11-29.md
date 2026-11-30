@@ -46,3 +46,13 @@
 - 2026-11-29: Portland Pilots @ Stanford Cardinal — first: Stanford Cardinal (3PT, 0:58 in); lead changes 4; final 60-81
 - 2026-11-29: Hampton Pirates @ American University Eagles — first: Hampton Pirates (3PT, 1:49 in); lead changes 1; final 61-78
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T18:53:31-05:00 -- NCAAB FIRST SCORE (PC): 8 new final(s) tallied; season 1425 games through 2026-11-29
+- 2026-11-29: Point Skyhawks @ Samford Bulldogs — first: Point Skyhawks (2PT, 0:33 in); lead changes 1; final 63-108
+- 2026-11-29: Arkansas Monticello Boll Weevils @ Alabama State Hornets — first: Arkansas Monticello Boll Weevils (2PT, 0:30 in); lead changes 1; final 60-72
+- 2026-11-29: Tarleton State Texans @ Texas Southern Tigers — first: Tarleton State Texans (2PT, 0:14 in); lead changes 6; final 76-55
+- 2026-11-29: Grambling Tigers @ Southern Miss Golden Eagles — first: Grambling Tigers (3PT, 0:46 in); lead changes 10; final 70-59
+- 2026-11-29: UTSA Roadrunners @ SIU Edwardsville Cougars — first: UTSA Roadrunners (FT, 0:22 in); lead changes 9; final 65-81
+- 2026-11-29: North Dakota State Bison @ Boise State Broncos — first: Boise State Broncos (2PT, 0:23 in); lead changes 0; final 73-97
+- 2026-11-29: Morehead State Eagles @ East Tennessee State Buccaneers — first: East Tennessee State Buccaneers (2PT, 0:19 in); lead changes 6; final 77-81
+- 2026-11-29: William & Mary Tribe @ James Madison Dukes — first: William & Mary Tribe (FT, 0:26 in); lead changes 5; final 86-90
+- note: 3 final(s) UNVERIFIED this run — left out, retried next run.
