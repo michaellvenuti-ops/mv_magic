@@ -19,17 +19,17 @@ blockquote{border-left:3px solid #30363d;margin:12px 0;padding:2px 14px;color:#c
 <p class="back"><a href="hq/">&larr; Back to Broham&rsquo;s Betting HQ</a></p>
 <h1>New Program Watch (Chet)</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated Nov 30, 2026 by Chet</p>
-<p><strong>Status: LIVE.</strong> The watch runs every 2 hours, 24/7, from the Muse side. Last run: <strong>Nov 30, 2026 3:12 PM ET</strong>. Next run about 2 hours after that. When it finds something new, it alerts in the main chat — this page is the record you can check anytime.</p>
+<p><strong>Status: LIVE.</strong> The watch runs every 2 hours, 24/7, from the Muse side. Last run: <strong>Nov 30, 2026 5:12 PM ET</strong>. Next run about 2 hours after that. When it finds something new, it alerts in the main chat — this page is the record you can check anytime.</p>
 <p>Built from Risk Takers Ep 181, edge E2 (the Polymarket API taker rebate): new programs and markets pay early, and the edge decays in weeks. Apex farmed Kalshi liquidity rewards from $300 to ~$10k; ITF tennis in its first month on Kalshi quoted 8&ndash;10&cent; wide, ~5x bankroll. The watch exists to catch the next one the moment it lands. Full background: <a href="risk-takers-ep181-edges.html">Risk Takers Ep 181 &mdash; Edges Report</a>.</p>
 <hr />
 <h2>Recent runs</h2>
 <table>
 <tr><th>Run (ET)</th><th>Duration</th><th>New candidates</th><th>Errors</th></tr>
+<tr><td>Nov 30, 5:12 PM ET</td><td>19.6s</td><td>8</td><td>none</td></tr>
 <tr><td>Nov 30, 3:12 PM ET</td><td>22.2s</td><td>6</td><td>none</td></tr>
 <tr><td>Nov 30, 1:12 PM ET</td><td>18.0s</td><td>43</td><td>none</td></tr>
 <tr><td>Nov 30, 11:12 AM ET</td><td>22.8s</td><td>2</td><td>none</td></tr>
 <tr><td>Nov 30, 9:12 AM ET</td><td>16.8s</td><td>0</td><td>none</td></tr>
-<tr><td>Nov 30, 7:12 AM ET</td><td>21.5s</td><td>1</td><td>none</td></tr>
 </table>
 <h2>Under review</h2>
 <p> candidates the watch found that have not been judged a new program yet — not alerted, no action taken on them.</p>
@@ -88,6 +88,11 @@ blockquote{border-left:3px solid #30363d;margin:12px 0;padding:2px 14px;color:#c
 <p><strong>Terms:</strong> Live fee schedule (verified in the real browser Nov 26 ~3:16 PM ET) advertises the 70% API taker-fee rebate: banner &#x27;Polymarket US - 70% API taker rebate through Dec 31&#x27; and Tip callout &#x27;70% taker rebates for API traders&#x27; — API taker trades charged flat 0.0695 coefficient, 70% of the fee rebated on straight trades (combos coming soon), program runs Nov 21-Dec 31, 2026, &#x27;We intend to extend the program based on how it performs.&#x27; App/web taker rebates unchanged (volume tiers 0-30%).</p>
 <p><strong>Watch note:</strong> Reinstatement per the watch rule in poly-us-api-taker-rebate-ended-2026-11-26 (&#x27;if Polymarket restores the language, flag that as a reinstatement&#x27;). Honest limit: cannot prove a removal-then-restoration vs a crawler artifact — the text-fetch path showed no 70% at 04:20, 05:51 and 20:13 UTC while the live browser + raw fetch show it present. Either way the live page advertises the rebate now, so the morning &#x27;ended early&#x27; alert is withdrawn and 70% edge math is back on — verify in-account before trading on it. Maintenance: the script&#x27;s fee hash flipped at 20:12 UTC on a redeploy (leaked docsConfig JSON buildId in the hashed lines) and urllib serves a different copy than the text crawler — fee-change flags need a live-browser confirm before alerting.</p>
 <p class='sub'>Source: https://docs.polymarket.us/fees (verified live in browser Nov 26, 2026 ~15:16-15:18 ET: banner + Tip callout present; full page read. Text-fetch crawl of the same URL still shows no 70% and a Nov 26 03:06 UTC timestamp — the two fetch paths disagree; live browser is authoritative for what a visitor sees.)</p>
+<h3>Kalshi launches Kalshi Cover — on-demand insurance-style markets (weather + concerts), RFQ-priced — Kalshi</h3>
+<p><strong>Expires:</strong> no expiry stated (standing terms) &nbsp;|&nbsp; <strong>Found:</strong> Nov 30, 2026 5:16 PM ET</p>
+<p><strong>Terms:</strong> On-demand, RFQ-priced cover contracts: pick what to cover, market makers quote your exact request (3 seconds to confirm per RFQ docs), nothing is bought until you accept a quote. Live now: Weather — rain total and rain hours, any location in the contiguous US, your time window and rainfall threshold; Concerts — pays $1 a contract if a show is postponed, canceled, or either. &#x27;More covers coming soon&#x27; on the page. No expiry date — ongoing product, not a dated program. No new liquidity/rewards program attached.</p>
+<p><strong>Watch note:</strong> Found via announcement sweep (search + live page read), not the script: the script&#x27;s 5 sources don&#x27;t cover kalshi.com/cover or on-demand/RFQ listings. On-demand weather RFQ has been live for API users since Nov 19 per Finance Magnates; what is new is the consumer-facing Cover page (kalshi.com/cover) with concerts live, surfaced Nov 29-30 with no public announcement. Honest limits: reported ~5,520 trades / ~$626k since Nov 19 comes from a Threads post, not verified; flight-disruption covers are reported as being prepared, not confirmed. No liquidity/rewards program attached — this is a market-format launch, not a rebate.</p>
+<p class='sub'>Source: https://kalshi.com/cover (Kalshi&#x27;s own Cover page, verified live Nov 30, 2026) + https://www.financemagnates.com/fintech/kalshi-rolls-out-on-demand-event-contracts-starting-with-custom-weather-and-concert-rfqs/ (Nov 19, 2026) + https://nexteventhorizon.substack.com/p/kalshi-cover (Nov 29, 2026)</p>
 
 <h3>Polymarket US 70% API taker-fee rebate — extra notes</h3>
 <ul>
