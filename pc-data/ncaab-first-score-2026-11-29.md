@@ -56,3 +56,8 @@
 - 2026-11-29: Morehead State Eagles @ East Tennessee State Buccaneers — first: East Tennessee State Buccaneers (2PT, 0:19 in); lead changes 6; final 77-81
 - 2026-11-29: William & Mary Tribe @ James Madison Dukes — first: William & Mary Tribe (FT, 0:26 in); lead changes 5; final 86-90
 - note: 3 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T20:04:48-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 1428 games through 2026-11-29
+- 2026-11-29: Nicholls Colonels @ Texas State Bobcats — first: Texas State Bobcats (2PT, 0:23 in); lead changes 2; final 61-82
+- 2026-11-29: Florida Gulf Coast Eagles @ LSU New Orleans Privateers — first: Florida Gulf Coast Eagles (3PT, 0:30 in); lead changes 2; final 95-86
+- 2026-11-29: Lipscomb Bisons @ Ohio State Buckeyes — first: Ohio State Buckeyes (3PT, 0:12 in); lead changes 4; final 71-93
+- note: 4 final(s) UNVERIFIED this run — left out, retried next run.
