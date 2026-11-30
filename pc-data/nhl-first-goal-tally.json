@@ -6706,20 +6706,36 @@
    "winner": "New Jersey Devils"
   },
   {
-   "date": "2026-11-29",
    "away": "Minnesota Wild",
-   "home": "Chicago Blackhawks",
+   "date": "2026-11-29",
+   "final": "2-3",
    "first": "Chicago Blackhawks",
+   "first_elapsed_sec": 958,
+   "first_scorer": "Teuvo Teravainen",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Teuvo Teravainen",
-   "first_elapsed_sec": 958,
-   "winner": "Chicago Blackhawks",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2>2-2>2-3",
+   "home": "Chicago Blackhawks",
    "lead_changes": 0,
+   "seq": "0-1>0-2>1-2>2-2>2-3",
+   "shootout": false,
    "ties": 1,
-   "final": "2-3"
+   "winner": "Chicago Blackhawks"
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Vancouver Canucks",
+   "home": "Boston Bruins",
+   "first": "Boston Bruins",
+   "first_side": "home",
+   "first_strength": "PP",
+   "first_scorer": "Pavel Zacha",
+   "first_elapsed_sec": 1033,
+   "winner": "Boston Bruins",
+   "shootout": false,
+   "seq": "0-1>0-2>1-2>2-2>2-3>3-3>3-4",
+   "lead_changes": 0,
+   "ties": 2,
+   "final": "3-4"
   }
  ],
  "tally": {
@@ -6804,7 +6820,7 @@
    "won_by_one_when_first_pct": 15.8
   },
   "Vancouver Canucks": {
-   "gp": 27,
+   "gp": 28,
    "scored_first": 8,
    "strengths": {
     "EV": 4,
@@ -6814,9 +6830,9 @@
    "won_when_first": 2,
    "won_when_not_first": 3,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 29.6,
+   "scored_first_pct": 28.6,
    "win_pct_when_first": 25.0,
-   "win_pct_when_not_first": 15.8,
+   "win_pct_when_not_first": 15.0,
    "won_by_one_when_first_pct": 12.5
   },
   "Florida Panthers": {
@@ -7012,20 +7028,20 @@
    "won_by_one_when_first_pct": 18.2
   },
   "Boston Bruins": {
-   "gp": 24,
-   "scored_first": 12,
+   "gp": 25,
+   "scored_first": 13,
    "strengths": {
     "EV": 10,
-    "PP": 2,
+    "PP": 3,
     "SH": 0
    },
-   "won_when_first": 7,
+   "won_when_first": 8,
    "won_when_not_first": 7,
-   "won_by_one_when_first": 1,
-   "scored_first_pct": 50.0,
-   "win_pct_when_first": 58.3,
+   "won_by_one_when_first": 2,
+   "scored_first_pct": 52.0,
+   "win_pct_when_first": 61.5,
    "win_pct_when_not_first": 58.3,
-   "won_by_one_when_first_pct": 8.3
+   "won_by_one_when_first_pct": 15.4
   },
   "Winnipeg Jets": {
    "gp": 28,
@@ -7237,21 +7253,21 @@
   }
  },
  "league": {
-  "games": 420,
-  "games_with_goal": 418,
+  "games": 421,
+  "games_with_goal": 419,
   "shootouts": 34,
-  "home_scored_first": 206,
-  "first_team_won": 274,
-  "first_team_won_by_one": 86,
-  "first_team_won_by_one_pct": 20.6,
+  "home_scored_first": 207,
+  "first_team_won": 275,
+  "first_team_won_by_one": 87,
+  "first_team_won_by_one_pct": 20.8,
   "strengths": {
    "EV": 323,
-   "PP": 89,
+   "PP": 90,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 873,
-  "home_scored_first_pct": 49.3,
+  "home_scored_first_pct": 49.4,
   "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
@@ -7281,9 +7297,9 @@
    "avg_per_game": 0.36
   },
   "Vancouver Canucks": {
-   "games": 27,
+   "games": 28,
    "lead_changes": 8,
-   "avg_per_game": 0.3
+   "avg_per_game": 0.29
   },
   "Florida Panthers": {
    "games": 26,
@@ -7346,9 +7362,9 @@
    "avg_per_game": 0.44
   },
   "Boston Bruins": {
-   "games": 24,
+   "games": 25,
    "lead_changes": 16,
-   "avg_per_game": 0.67
+   "avg_per_game": 0.64
   },
   "Winnipeg Jets": {
    "games": 28,
