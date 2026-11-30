@@ -61,3 +61,6 @@
 - 2026-11-29: Florida Gulf Coast Eagles @ LSU New Orleans Privateers — first: Florida Gulf Coast Eagles (3PT, 0:30 in); lead changes 2; final 95-86
 - 2026-11-29: Lipscomb Bisons @ Ohio State Buckeyes — first: Ohio State Buckeyes (3PT, 0:12 in); lead changes 4; final 71-93
 - note: 4 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-29T21:15:45-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1429 games through 2026-11-29
+- 2026-11-29: North Texas Mean Green @ Drake Bulldogs — first: North Texas Mean Green (2PT, 0:34 in); lead changes 8; final 62-47
+- note: 4 final(s) UNVERIFIED this run — left out, retried next run.
