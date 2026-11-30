@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circles Off — Edges (Rob Pizzola)</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.6;font-size:15px}
+main{max-width:880px;margin:0 auto}
+h1{font-size:28px;margin:0 0 4px;line-height:1.3}
+h2{font-size:21px;margin:30px 0 6px}
+h3{font-size:16px;margin:18px 0 4px}
+p{margin:10px 0}
+ul{margin:8px 0;padding-left:24px}
+li{margin:5px 0}
+a{color:#58a6ff}
+.card{border:1px solid #30363d;border-radius:10px;padding:16px 18px;margin:18px 0;background:#11161d}
+.card h2{margin-top:0}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:600;margin-right:6px;vertical-align:middle}
+.tag.sim{background:#8957e5}
+.tag.market{background:#238636}
+.stamp{color:#8b949e;font-size:13px}
+.note{color:#c9d1d9;font-size:14px}
+.foot{color:#8b949e;font-size:12px;margin-top:32px;line-height:1.5}
+.back{font-size:13px}
+hr{border:none;border-top:1px solid #30363d;margin:28px 0}
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="podcast-edges.html">&larr; Back to Podcast Edges</a></p>
+<h1>Circles Off — Edges (Rob Pizzola)</h1>
+<p class="stamp">Updated Nov 30, 2026 by Chet</p>
+<p class="note">Every edge mined from Rob Pizzola&rsquo;s <strong>Circles Off</strong> (The Hammer Betting Network) — <strong>methods, not picks</strong>. Nothing here is a live bet.</p>
+<p class="note">Listen to the show on Spotify: <a href="https://open.spotify.com/show/4DxhjavM1fAdYkVw2iJI9f">Circles Off</a></p>
+<hr>
+<div class="card">
+<h2><span class="tag sim">SIM</span> &ldquo;How To Actually Build An NFL Game Simulator In Excel (And Claude)&rdquo;</h2>
+<p class="stamp">Rob Pizzola &bull; Nov 25, 2026 &bull; ~33 min &bull; <a href="nfl-sim.html">Try the web sim &rarr;</a></p>
+<p><strong>The headline, in his own words:</strong> the sim is not an edge. &ldquo;The sim turns your assumptions into probabilities consistently.&rdquo; The value is in building it, validating it against 5,199 real NFL games, and seeing where it breaks.</p>
+<p><strong>What he builds:</strong> a Monte Carlo sim of one NFL game, 10,000 runs, drive-by-drive dice. Expected points = your points for + their points against &minus; league average (23.0), &plusmn; half of home-field (1.5). Drives ~ Normal(11, 1). TD/FG chances scaled from expected points per drive in league proportions. Player yardage from plays per drive, run rate, and lognormal yards.</p>
+<p><strong>What the validation found (checked by Chet against nflverse data):</strong> real NFL (5,199 games, 2006&ndash;2025): margin vs spread SD <strong>13.2</strong>, within a TD <strong>45.5%</strong>, exactly 3 points <strong>14.5%</strong>, OT rate <strong>5.8%</strong>. The base sim runs too wide and misses 3-point games (no clock, so no end-of-game behaviour). The endgame fix narrows it correctly but overshoots ties.</p>
+<p><strong>The lesson that matters:</strong> &ldquo;the sim says 61%&rdquo; is just a count of simulated outcomes. The gap between the sim&rsquo;s fair price and the market price is <strong>not an edge</strong> unless you have validated the sim against real results and know where it is wrong.</p>
+<p><a href="circles-off-nfl-sim.html">Full edges report &rarr;</a> — 11 edges mined from the transcript, with the duplicate check and 5 ranked proposals.</p>
+</div>
+<h2>Other episodes</h2>
+<p class="note">Only the NFL sim episode (Nov 25) has been mined so far. Other Circles Off episodes are not yet transcribed or mined — they will be added here as they are done.</p>
+<p class="foot">Sources: Circles Off (Rob Pizzola, The Hammer Betting Network). Nothing on this page is a live pick or a bet to place.</p>
+</main>
+</body>
+</html>
