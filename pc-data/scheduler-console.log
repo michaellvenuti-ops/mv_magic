@@ -13884,3 +13884,26 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-29 18:01:19 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
 [2026-11-29 18:01:20 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-11-29 18:01:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-29 18:31:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-29 18:32:17 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 157 events (7 with odds), db total 337215 snapshots / 2144 events, feeds ok 6 fail 0
+[2026-11-29 18:32:31 ET] dh_arbitrage.py: OK in 14s — ARBITRAGE: NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table / Completions F. Mendoza Under 17.5 / Completions F. Mendoza Over 17.5 YES / table ba
+[2026-11-29 18:32:44 ET] dh_kalshi_poly_arb.py: OK in 13s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-29 18:32:46 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA MIN Timberwolves SAC Kings Today 9:15 PM — Total — Over 219.5 Bally Bet -113 ($96) / Under 223.5 ProphetX -136 ($104) — both win 220, 221, 222, 2
+[2026-11-29 18:32:46 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-11-29 18:43:12 ET] sync_to_github.py: FAILED (exit 1) in 627s — http.client.RemoteDisconnected: Remote end closed connection without response
+[2026-11-29 18:44:15 ET] dh_game_middles.py: OK in 62s — GAME MIDDLE: NCAAB Southeast Missouri St. Wichita St. Nov-30 7:30 PM / Nov-30 7:30 PM / table / Total Under 151.5 / Alt Total Over 150.5 / table | FanDuel | Bet
+[2026-11-29 18:45:53 ET] dh_nhl_totals_middles.py: OK in 98s — NHL TOTAL MIDDLE: NHL PHI Flyers TOR Maple Leafs Nov-30 7:30 PM / Nov-30 7:30 PM / table / Total Under 6.5 / Total Over 6 / table bar_chart | FanDuel | ProphetX
+[2026-11-29 18:48:27 ET] dh_key_number_middles.py: OK in 154s — key-number-middles: 424 basketball rows excluded (football-only rule).
+[2026-11-29 18:50:55 ET] dh_basketball_key_middles.py: OK in 148s — basketball-key-middles: no new basketball middles.
+[2026-11-29 18:50:58 ET] steam_side.py: OK in 4s — steam-side: 69 games, no new flags (silent).
+[2026-11-29 18:51:54 ET] dh_prop_middles.py: OK in 56s — PROP MIDDLE CLEAN : NFL LV Raiders CLE Browns Today 8:20 PM / Today 8:20 PM / table / Rush Yards M. Washington Over 28.5 / Rush Yards M. Washington Under 29.5 /
+[2026-11-29 18:53:24 ET] dh_sog_middles.py: OK in 90s — - 0 deliverables this run
+[2026-11-29 18:53:25 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 10 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Carolina 21.5/24.5 sits at -3.3c vs +EV.
+[2026-11-29 18:53:26 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 173 total tallied.
+[2026-11-29 18:53:27 ET] nba_first_score.py: OK in 1s — nba-first-score: 3 new, 0 unverified, 276 total tallied.
+[2026-11-29 18:53:28 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 420 total tallied.
+[2026-11-29 18:53:31 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 8 new, 3 unverified, 1425 total tallied.
+[2026-11-29 18:53:33 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-11-29 18:53:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-29; skipping.
+[2026-11-29 18:53:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-11-29 18:53:34 ET] syncing to GitHub (regular 10-minute sync)
