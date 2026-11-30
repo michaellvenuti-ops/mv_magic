@@ -37,3 +37,5 @@ NEW TODD PLAY: Total 87.5 -110 :: raw: "@everyone ov87.5 -110 Texas state team t
 NEW TODD PLAY: Total 52.5 -120 :: raw: "@everyone un52.5 -120 pats game" :: msg 1576740748089626815 :: posted 2026-11-29T23:24:48.771Z :: Novig: https://app.novig.us/AppEntry
 ## 2026-11-29 18:39:41 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 174.5 -112 :: raw: "@everyone ov174.5 -112 fgcu cbb" :: msg 1576744383120810057 :: posted 2026-11-29T23:39:15.430Z :: Novig: https://app.novig.us/AppEntry
+## 2026-11-29 20:34:39 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 155.5 -118 :: raw: "@everyone un155.5 -118 Grand Canyon" :: msg 1576773377358700566 :: posted 2026-11-30T01:34:28.195Z :: Novig: https://app.novig.us/AppEntry
