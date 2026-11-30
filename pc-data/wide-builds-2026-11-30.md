@@ -127,3 +127,36 @@ NFL CAR Panthers TB Buccaneers Today 8:15 PM — Total — Over 45 ProphetX +121
 NFL KC Chiefs LA Rams Dec-03 8:15 PM — Total — Over 41.5 HardRock -135 ($112) / Under 42 ProphetX +122 ($88) — win+push at 42 — push +$82.96, miss -4.64 / -5.04 on ~$200 balanced
 NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 222 ProphetX +102 ($93) / Under 224.5 ProphetX -132 ($107) — both win 223, 224 — push at 222 — land +$175.92, miss -11.94 / -12.14 on ~$200 balanced
 NBA SA Spurs MIL Bucks Today 8:15 PM — Total — Over 222.5 ProphetX -122 ($108) / Under 223 ProphetX +113 ($92) — win+push at 223 — push +$88.52, miss -4.04 / -3.48 on ~$200 balanced
+## 2026-11-30T07:45:21-05:00 — wide-builds: 3 NEW wide builds
+NEW BUILD: NBA OKC Thunder BKN Nets Today 7:45 PM — Total — Over 221.5 Fanatics-NJ -150 ($113) / Under 224 ProphetX +115 ($87) — both win 222, 223 — push at 224 — land +$175.38, miss -12.95 / -11.67 on ~$200 balanced
+NEW BUILD: NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 218.5 ProphetX -140 ($106) / Under 222.5 Bally Bet -109 ($94) — both win 219, 220, 221, 222 — land +$161.95, miss -19.76 / -18.29 on ~$200 balanced
+NEW BUILD: NBA BOS Celtics DAL Mavericks Today 8:15 PM — Total — Over 213.5 ProphetX -127 ($109) / Under 214 Bet365 +115 ($91) — win+push at 214 — push +$85.83, miss -4.35 / -5.17 on ~$200 balanced
+(end of new builds — full list below)
+NBA BOS Celtics DAL Mavericks Today 8:15 PM — Total — Over 212.5 DraftKings -110 ($98) / Under 218 ProphetX -118 ($102) — both win 213, 214, 215, 216, 217 — push at 218 — land +$175.53, miss -11.56 / -12.91 on ~$200 balanced
+NBA BOS Celtics DAL Mavericks Today 8:15 PM — Total — Over 214.5 DraftKings -110 ($95) / Under 219.5 ProphetX -138 ($105) — both win 215, 216, 217, 218, 219 — land +$162.45, miss -18.91 / -18.64 on ~$200 balanced
+NBA BOS Celtics DAL Mavericks Today 8:15 PM — Total — Over 217 Bet365 +110 ($86) / Under 221.5 Caesars -170 ($114) — both win 218, 219, 220, 221 — push at 217 — land +$161.66, miss -18.94 / -19.40 on ~$200 balanced
+NBA DEN Nuggets DET Pistons Today 7:15 PM — Total — Over 216.5 Fanatics-NJ -120 ($107) / Under 217 ProphetX +110 ($93) — win+push at 217 — push +$89.17, miss -4.70 / -3.83 on ~$200 balanced
+NBA DEN Nuggets DET Pistons Today 7:15 PM — Total — Over 219 Bet365 +105 ($88) / Under 223.5 theScore -165 ($112) — both win 220, 221, 222, 223 — push at 219 — land +$160.28, miss -20.12 / -19.60 on ~$200 balanced
+NBA DEN Nuggets DET Pistons Today 7:15 PM — Total — Over 220 Bet365 +115 ($91) / Under 220.5 Fanatics-NJ -125 ($109) — win+push at 220 — push +$87.20, miss -3.80 / -4.35 on ~$200 balanced
+NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 219.5 ProphetX -127 ($101) / Under 223.5 FanDuel -122 ($99) — both win 220, 221, 222, 223 — land +$160.68, miss -19.85 / -19.47 on ~$200 balanced
+NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 220.5 ProphetX -118 ($99) / Under 224 Fanatics-NJ -125 ($101) — both win 221, 222, 223 — push at 224 — land +$164.70, miss -18.20 / -17.10 on ~$200 balanced
+NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 222 ProphetX +102 ($93) / Under 224.5 ProphetX -132 ($107) — both win 223, 224 — push at 222 — land +$175.92, miss -11.94 / -12.14 on ~$200 balanced
+NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 223 ProphetX +113 ($91) / Under 224 ProphetX -128 ($109) — win+push at 223 and 224 — push +$85.16 / +$102.83, miss -5.84 / -6.17 on ~$200 balanced
+NBA NO Pelicans SAC Kings Today 10:15 PM — Total — Over 225.5 theScore -130 ($111) / Under 226 ProphetX +119 ($89) — win+push at 226 — push +$85.38, miss -5.09 / -3.62 on ~$200 balanced
+NBA OKC Thunder BKN Nets Nov-30 7:45 PM — Total — Over 221.5 theScore -140 ($114) / Under 222 ProphetX +129 ($86) — win+push at 222 — push +$81.43, miss -3.06 / -4.57 on ~$200 balanced
+NBA OKC Thunder BKN Nets Today 7:45 PM — Total — Over 222.5 ProphetX -130 ($103) / Under 226 ProphetX -115 ($97) — both win 223, 224, 225 — push at 226 — land +$163.58, miss -18.65 / -17.77 on ~$200 balanced
+NBA SA Spurs MIL Bucks Today 8:15 PM — Total — Over 220.5 Fanatics-NJ -145 ($108) / Under 224 ProphetX +100 ($92) — both win 221, 222, 223 — push at 224 — land +$166.48, miss -16.00 / -17.52 on ~$200 balanced
+NBA SA Spurs MIL Bucks Today 8:15 PM — Total — Over 222.5 ProphetX -122 ($108) / Under 223 ProphetX +113 ($92) — win+push at 223 — push +$88.52, miss -4.04 / -3.48 on ~$200 balanced
+NBA WAS Wizards CHA Hornets Today 7:15 PM — Total — Over 216 ProphetX +117 ($90) / Under 216.5 ProphetX -127 ($110) — win+push at 216 — push +$86.61, miss -3.39 / -4.70 on ~$200 balanced
+NCAAB Florida A&M Kennesaw St. Nov-30 7:00 PM — Total — Over 152.5 Bally Bet -129 ($110) / Under 153 Bet365 +115 ($90) — win+push at 153 — push +$85.27, miss -6.50 / -4.73 on ~$200 balanced
+NCAAB Florida A&M Kennesaw St. Today 7:00 PM — Total — Over 160 Bet365 +150 ($78) / Under 160.5 DraftKings -166 ($122) — win+push at 160 — push +$73.49, miss -4.51 / -5.00 on ~$200 balanced
+NCAAB Southeast Missouri St. Wichita St. Nov-30 7:30 PM — Total — Over 151 Bet365 +100 ($98) / Under 151.5 HardRock -110 ($102) — win+push at 151 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Southeast Missouri St. Wichita St. Today 7:30 PM — Total — Over 154 Bet365 +150 ($78) / Under 154.5 DraftKings -166 ($122) — win+push at 154 — push +$73.49, miss -4.51 / -5.00 on ~$200 balanced
+NCAAF North Dakota St. New Mexico Dec-04 9:00 PM — Total — Over 40 Caesars -103 ($98) / Under 40.5 FanDuel -110 ($102) — win+push at 40 — push +$92.73, miss -5.27 / -6.85 on ~$200 balanced
+NCAAF Toledo Buffalo Dec-05 12:00 PM — Spread — Toledo -8.5 FanDuel +112 ($87) / Buffalo +12 Fanatics-NJ -160 ($113) — both win 9, 10, 11 — push at 12 — land +$168.06, miss -16.38 / -15.56 on ~$200 balanced
+NFL BUF Bills NE Patriots Dec-06 4:25 PM — Total — Over 44 Bet365 +115 ($95) / Under 44.5 Bally Bet -106 ($105) — win+push at 44 — push +$99.06, miss +4.06 / +4.25 on ~$200 balanced
+NFL CAR Panthers TB Buccaneers Today 8:15 PM — Total — Over 45 ProphetX +121 ($88) / Under 46 HardRock -135 ($112) — win+push at 45 and 46 — push +$82.96 / +$106.48, miss -5.04 / -5.52 on ~$200 balanced
+NFL KC Chiefs LA Rams Dec-03 8:15 PM — Total — Over 41.5 HardRock -135 ($112) / Under 42 ProphetX +122 ($88) — win+push at 42 — push +$82.96, miss -4.64 / -5.04 on ~$200 balanced
+NBA OKC Thunder BKN Nets Today 7:45 PM — Total — Over 221.5 Fanatics-NJ -150 ($113) / Under 224 ProphetX +115 ($87) — both win 222, 223 — push at 224 — land +$175.38, miss -12.95 / -11.67 on ~$200 balanced
+NBA LA Lakers HOU Rockets Today 7:45 PM — Total — Over 218.5 ProphetX -140 ($106) / Under 222.5 Bally Bet -109 ($94) — both win 219, 220, 221, 222 — land +$161.95, miss -19.76 / -18.29 on ~$200 balanced
+NBA BOS Celtics DAL Mavericks Today 8:15 PM — Total — Over 213.5 ProphetX -127 ($109) / Under 214 Bet365 +115 ($91) — win+push at 214 — push +$85.83, miss -4.35 / -5.17 on ~$200 balanced
