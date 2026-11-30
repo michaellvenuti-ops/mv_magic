@@ -1672,97 +1672,127 @@
    "ties": 0
   },
   {
-   "date": "2026-11-29",
    "away": "Atlanta Falcons",
-   "home": "Minnesota Vikings",
+   "date": "2026-11-29",
+   "final": "14-28",
    "first": "Minnesota Vikings",
+   "home": "Minnesota Vikings",
+   "lead_changes": 0,
    "seq": "0-7>0-14>7-14>14-14>14-21>14-28",
-   "lead_changes": 0,
-   "ties": 1,
-   "final": "14-28"
+   "ties": 1
   },
   {
-   "date": "2026-11-29",
    "away": "Baltimore Ravens",
-   "home": "Houston Texans",
+   "date": "2026-11-29",
+   "final": "23-26",
    "first": "Houston Texans",
-   "seq": "0-3>7-3>10-3>10-6>13-6>20-6>20-13>23-13>23-16>23-23>23-26",
+   "home": "Houston Texans",
    "lead_changes": 2,
-   "ties": 1,
-   "final": "23-26"
+   "seq": "0-3>7-3>10-3>10-6>13-6>20-6>20-13>23-13>23-16>23-23>23-26",
+   "ties": 1
   },
   {
    "date": "2026-11-29",
-   "away": "New Orleans Saints",
-   "home": "Cincinnati Bengals",
-   "first": "Cincinnati Bengals",
-   "seq": "0-6>0-9>3-9>3-12>3-19>9-19",
-   "lead_changes": 0,
-   "ties": 0,
-   "final": "9-19"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "New York Giants",
-   "home": "Indianapolis Colts",
-   "first": "Indianapolis Colts",
-   "seq": "0-7>3-7>6-7>13-7>13-10>20-10>20-13>20-20>20-23>20-30>27-30>34-30",
-   "lead_changes": 3,
-   "ties": 1,
-   "final": "34-30"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "New York Jets",
-   "home": "Miami Dolphins",
-   "first": "New York Jets",
-   "seq": "3-0>10-0>10-3>17-3>17-6>20-6>23-6>23-12",
-   "lead_changes": 0,
-   "ties": 0,
-   "final": "23-12"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "Tennessee Titans",
-   "home": "Jacksonville Jaguars",
-   "first": "Tennessee Titans",
-   "seq": "7-0>7-7>7-14>7-21>10-21>10-28>10-31>17-31>20-31>20-34>20-37",
+   "away": "New England Patriots",
+   "home": "Los Angeles Chargers",
+   "first": "Los Angeles Chargers",
+   "seq": "0-7>7-7>14-7>21-7>28-7>28-10>35-10",
    "lead_changes": 1,
    "ties": 1,
-   "final": "20-37"
+   "final": "35-10"
+  },
+  {
+   "away": "New Orleans Saints",
+   "date": "2026-11-29",
+   "final": "9-19",
+   "first": "Cincinnati Bengals",
+   "home": "Cincinnati Bengals",
+   "lead_changes": 0,
+   "seq": "0-6>0-9>3-9>3-12>3-19>9-19",
+   "ties": 0
+  },
+  {
+   "away": "New York Giants",
+   "date": "2026-11-29",
+   "final": "34-30",
+   "first": "Indianapolis Colts",
+   "home": "Indianapolis Colts",
+   "lead_changes": 3,
+   "seq": "0-7>3-7>6-7>13-7>13-10>20-10>20-13>20-20>20-23>20-30>27-30>34-30",
+   "ties": 1
+  },
+  {
+   "away": "New York Jets",
+   "date": "2026-11-29",
+   "final": "23-12",
+   "first": "New York Jets",
+   "home": "Miami Dolphins",
+   "lead_changes": 0,
+   "seq": "3-0>10-0>10-3>17-3>17-6>20-6>23-6>23-12",
+   "ties": 0
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Seattle Seahawks",
+   "home": "San Francisco 49ers",
+   "first": "San Francisco 49ers",
+   "seq": "0-3>7-3>14-3>17-3>17-10>17-17>17-20",
+   "lead_changes": 2,
+   "ties": 1,
+   "final": "17-20"
+  },
+  {
+   "away": "Tennessee Titans",
+   "date": "2026-11-29",
+   "final": "20-37",
+   "first": "Tennessee Titans",
+   "home": "Jacksonville Jaguars",
+   "lead_changes": 1,
+   "seq": "7-0>7-7>7-14>7-21>10-21>10-28>10-31>17-31>20-31>20-34>20-37",
+   "ties": 1
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Washington Commanders",
+   "home": "Arizona Cardinals",
+   "first": "Washington Commanders",
+   "seq": "7-0>7-7>10-7>17-7>24-7>24-10>27-10>27-17",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "27-17"
   }
  ],
  "tally": {
   "New England Patriots": {
-   "gp": 10,
+   "gp": 11,
    "scored_first": 6,
    "won_when_first": 4,
-   "won_when_not_first": 1,
+   "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 60.0,
+   "scored_first_pct": 54.5,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 25.0,
+   "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Seattle Seahawks": {
-   "gp": 10,
+   "gp": 11,
    "scored_first": 3,
    "won_when_first": 2,
    "won_when_not_first": 4,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 30.0,
+   "scored_first_pct": 27.3,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 57.1,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "San Francisco 49ers": {
-   "gp": 10,
-   "scored_first": 8,
-   "won_when_first": 7,
+   "gp": 11,
+   "scored_first": 9,
+   "won_when_first": 8,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 80.0,
-   "win_pct_when_first": 87.5,
+   "scored_first_pct": 81.8,
+   "win_pct_when_first": 88.9,
    "win_pct_when_not_first": 100.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -1778,24 +1808,24 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Arizona Cardinals": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 5,
    "won_when_first": 1,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 41.7,
    "win_pct_when_first": 20.0,
-   "win_pct_when_not_first": 33.3,
+   "win_pct_when_not_first": 28.6,
    "won_by_one_when_first_pct": 0.0
   },
   "Los Angeles Chargers": {
-   "gp": 10,
-   "scored_first": 3,
+   "gp": 11,
+   "scored_first": 4,
    "won_when_first": 1,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 30.0,
-   "win_pct_when_first": 33.3,
+   "scored_first_pct": 36.4,
+   "win_pct_when_first": 25.0,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2042,13 +2072,13 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Washington Commanders": {
-   "gp": 10,
-   "scored_first": 6,
-   "won_when_first": 2,
+   "gp": 11,
+   "scored_first": 7,
+   "won_when_first": 3,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 60.0,
-   "win_pct_when_first": 33.3,
+   "scored_first_pct": 63.6,
+   "win_pct_when_first": 42.9,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2087,14 +2117,14 @@
   }
  },
  "league": {
-  "games": 173,
-  "games_with_goal": 173,
-  "home_scored_first": 91,
-  "first_team_won": 110,
+  "games": 176,
+  "games_with_goal": 176,
+  "home_scored_first": 93,
+  "first_team_won": 112,
   "first_team_won_by_one": 2,
-  "first_team_won_by_one_pct": 1.2,
-  "avg_lead_changes": 1.23,
-  "home_scored_first_pct": 52.6,
+  "first_team_won_by_one_pct": 1.1,
+  "avg_lead_changes": 1.22,
+  "home_scored_first_pct": 52.8,
   "first_team_win_pct": 63.6
  },
  "lead_changes": [
@@ -3769,81 +3799,111 @@
    "ties": 0
   },
   {
-   "date": "2026-11-29",
    "away": "Atlanta Falcons",
-   "home": "Minnesota Vikings",
+   "date": "2026-11-29",
+   "final": "14-28",
    "first": "Minnesota Vikings",
+   "home": "Minnesota Vikings",
+   "lead_changes": 0,
    "seq": "0-7>0-14>7-14>14-14>14-21>14-28",
-   "lead_changes": 0,
-   "ties": 1,
-   "final": "14-28"
+   "ties": 1
   },
   {
-   "date": "2026-11-29",
    "away": "Baltimore Ravens",
-   "home": "Houston Texans",
+   "date": "2026-11-29",
+   "final": "23-26",
    "first": "Houston Texans",
-   "seq": "0-3>7-3>10-3>10-6>13-6>20-6>20-13>23-13>23-16>23-23>23-26",
+   "home": "Houston Texans",
    "lead_changes": 2,
-   "ties": 1,
-   "final": "23-26"
+   "seq": "0-3>7-3>10-3>10-6>13-6>20-6>20-13>23-13>23-16>23-23>23-26",
+   "ties": 1
   },
   {
    "date": "2026-11-29",
-   "away": "New Orleans Saints",
-   "home": "Cincinnati Bengals",
-   "first": "Cincinnati Bengals",
-   "seq": "0-6>0-9>3-9>3-12>3-19>9-19",
-   "lead_changes": 0,
-   "ties": 0,
-   "final": "9-19"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "New York Giants",
-   "home": "Indianapolis Colts",
-   "first": "Indianapolis Colts",
-   "seq": "0-7>3-7>6-7>13-7>13-10>20-10>20-13>20-20>20-23>20-30>27-30>34-30",
-   "lead_changes": 3,
-   "ties": 1,
-   "final": "34-30"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "New York Jets",
-   "home": "Miami Dolphins",
-   "first": "New York Jets",
-   "seq": "3-0>10-0>10-3>17-3>17-6>20-6>23-6>23-12",
-   "lead_changes": 0,
-   "ties": 0,
-   "final": "23-12"
-  },
-  {
-   "date": "2026-11-29",
-   "away": "Tennessee Titans",
-   "home": "Jacksonville Jaguars",
-   "first": "Tennessee Titans",
-   "seq": "7-0>7-7>7-14>7-21>10-21>10-28>10-31>17-31>20-31>20-34>20-37",
+   "away": "New England Patriots",
+   "home": "Los Angeles Chargers",
+   "first": "Los Angeles Chargers",
+   "seq": "0-7>7-7>14-7>21-7>28-7>28-10>35-10",
    "lead_changes": 1,
    "ties": 1,
-   "final": "20-37"
+   "final": "35-10"
+  },
+  {
+   "away": "New Orleans Saints",
+   "date": "2026-11-29",
+   "final": "9-19",
+   "first": "Cincinnati Bengals",
+   "home": "Cincinnati Bengals",
+   "lead_changes": 0,
+   "seq": "0-6>0-9>3-9>3-12>3-19>9-19",
+   "ties": 0
+  },
+  {
+   "away": "New York Giants",
+   "date": "2026-11-29",
+   "final": "34-30",
+   "first": "Indianapolis Colts",
+   "home": "Indianapolis Colts",
+   "lead_changes": 3,
+   "seq": "0-7>3-7>6-7>13-7>13-10>20-10>20-13>20-20>20-23>20-30>27-30>34-30",
+   "ties": 1
+  },
+  {
+   "away": "New York Jets",
+   "date": "2026-11-29",
+   "final": "23-12",
+   "first": "New York Jets",
+   "home": "Miami Dolphins",
+   "lead_changes": 0,
+   "seq": "3-0>10-0>10-3>17-3>17-6>20-6>23-6>23-12",
+   "ties": 0
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Seattle Seahawks",
+   "home": "San Francisco 49ers",
+   "first": "San Francisco 49ers",
+   "seq": "0-3>7-3>14-3>17-3>17-10>17-17>17-20",
+   "lead_changes": 2,
+   "ties": 1,
+   "final": "17-20"
+  },
+  {
+   "away": "Tennessee Titans",
+   "date": "2026-11-29",
+   "final": "20-37",
+   "first": "Tennessee Titans",
+   "home": "Jacksonville Jaguars",
+   "lead_changes": 1,
+   "seq": "7-0>7-7>7-14>7-21>10-21>10-28>10-31>17-31>20-31>20-34>20-37",
+   "ties": 1
+  },
+  {
+   "date": "2026-11-29",
+   "away": "Washington Commanders",
+   "home": "Arizona Cardinals",
+   "first": "Washington Commanders",
+   "seq": "7-0>7-7>10-7>17-7>24-7>24-10>27-10>27-17",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "27-17"
   }
  ],
  "lead_change_team_avgs": {
   "New England Patriots": {
-   "games": 10,
-   "lead_changes": 9,
-   "avg_per_game": 0.9
+   "games": 11,
+   "lead_changes": 10,
+   "avg_per_game": 0.91
   },
   "Seattle Seahawks": {
-   "games": 10,
-   "lead_changes": 9,
-   "avg_per_game": 0.9
+   "games": 11,
+   "lead_changes": 11,
+   "avg_per_game": 1.0
   },
   "San Francisco 49ers": {
-   "games": 10,
-   "lead_changes": 11,
-   "avg_per_game": 1.1
+   "games": 11,
+   "lead_changes": 13,
+   "avg_per_game": 1.18
   },
   "Los Angeles Rams": {
    "games": 11,
@@ -3851,14 +3911,14 @@
    "avg_per_game": 1.91
   },
   "Arizona Cardinals": {
-   "games": 11,
+   "games": 12,
    "lead_changes": 12,
-   "avg_per_game": 1.09
+   "avg_per_game": 1.0
   },
   "Los Angeles Chargers": {
-   "games": 10,
-   "lead_changes": 8,
-   "avg_per_game": 0.8
+   "games": 11,
+   "lead_changes": 9,
+   "avg_per_game": 0.82
   },
   "Atlanta Falcons": {
    "games": 11,
@@ -3971,9 +4031,9 @@
    "avg_per_game": 1.36
   },
   "Washington Commanders": {
-   "games": 10,
+   "games": 11,
    "lead_changes": 13,
-   "avg_per_game": 1.3
+   "avg_per_game": 1.18
   },
   "Philadelphia Eagles": {
    "games": 11,
