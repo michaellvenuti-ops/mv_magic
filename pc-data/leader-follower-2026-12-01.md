@@ -14,3 +14,8 @@
 ## 2026-12-01T16:07:26-05:00 — no-follow: Kalshi San Diego State @ Boise State | 2026-12-01 spread (only 2 followed)
 ## 2026-12-01T16:07:26-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-01 spread (DraftKings, bet365)
 ## 2026-12-01T16:07:27-05:00 — 24 games, 0 leads credited
+## 2026-12-01T18:31:05-05:00 — pack move, never credited: Bengals @ Browns | 2026-12-01 spread (Kalshi, bet365)
+## 2026-12-01T18:31:05-05:00 — no-follow: Caesars Dolphins @ Broncos | 2026-12-01 spread (only 0 followed)
+## 2026-12-01T18:31:05-05:00 — pack move, never credited: Dolphins @ Broncos | 2026-12-01 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, Kalshi, bet365)
+## 2026-12-01T18:31:05-05:00 — no-follow: FanDuel North Texas @ UTSA | 2026-12-01 spread (only 0 followed)
+## 2026-12-01T18:31:05-05:00 — 24 games, 0 leads credited
