@@ -14734,3 +14734,37 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 08:37:40 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
 [2026-12-01 08:37:40 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-01 08:37:41 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 09:07:41 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 09:08:40 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 63 events (10 with odds), db total 340229 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-12-01 09:08:55 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NFL LA Chargers TB Buccaneers Dec-06 1:00 PM / Dec-06 1:00 PM / table / 1st Half Alt Spread TB Buccaneers +1.5 / 1st Half Alt Spread LA Chargers -1.5
+[2026-12-01 09:09:13 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 09:09:15 ET] wide_builds.py: OK in 1s — wide_builds: 17 qualifying builds, 0 NEW (banked wide-builds-2026-12-01.md)
+[2026-12-01 09:09:33 ET] dh_low_holds.py: OK in 17s — LOW-HOLDS: NBA MIN Timberwolves POR Trail Blazers Today 11:15 PM / Today 11:15 PM / table / Alt Points R. Gobert 10+ / Points R. Gobert Under 9.5 / table | FanD
+[2026-12-01 09:10:51 ET] dh_game_middles.py: OK in 78s — GAME MIDDLE: NCAAF North Dakota Mercer Dec-05 12:00 PM / Dec-05 12:00 PM / table / Alt Spread Mercer +10 / Spread North Dakota -9.5 / table | Bally Bet | Bet365
+[2026-12-01 09:11:47 ET] dh_nhl_totals_middles.py: OK in 56s — NHL TOTAL MIDDLE: NHL FLA Panthers NY Islanders Today 7:00 PM / Today 7:00 PM / table / Total Over 5.5 / Alt Total Under 6 / table bar_chart | Caesars | Prophet
+[2026-12-01 09:14:54 ET] dh_key_number_middles.py: OK in 187s — key-number-middles: 1213 basketball rows excluded (football-only rule).
+[2026-12-01 09:18:00 ET] dh_basketball_key_middles.py: OK in 186s — basketball-key-middles: no new basketball middles.
+[2026-12-01 09:18:44 ET] hung_number.py: FAILED (exit 2) in 44s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 09:18:51 ET] rlm.py: OK in 7s
+[2026-12-01 09:18:54 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-01 09:18:56 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 09:18:59 ET] dh_prop_middles.py: FAILED (exit 1) in 3s —   - [pid=3980] <gracefully close end>
+[2026-12-01 09:19:02 ET] dh_sog_middles.py: FAILED (exit 1) in 3s —   - [pid=3904] <gracefully close end>
+[2026-12-01 09:19:03 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 22.5/24.5 sits at -4.0c vs 
+[2026-12-01 09:19:04 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 09:19:05 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 09:19:06 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 09:19:07 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 1446 total tallied.
+[2026-12-01 09:19:08 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 09:19:09 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 09:19:10 ET] fetch_nba_snapshot.py: OK in 1s — snapshot: 30 teams, 8 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-01.json
+[2026-12-01 09:19:13 ET] dh_sleeping_book_sweep.py: FAILED (exit 1) in 3s —   - [pid=11172] <gracefully close end>
+[2026-12-01 09:19:14 ET] nba_overs_daily.py: OK in 1s — }
+[2026-12-01 09:19:15 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-01 09:19:21 ET] nhl_totals_scan.py: OK in 6s — nhl-totals: 9 games, no flags.
+[2026-12-01 09:19:23 ET] total_projectors_scan.py: FAILED (exit 2) in 1s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
+[2026-12-01 09:19:26 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 8, 'NCAAB': 53}, new 0, moved 0, baselines 61.
+[2026-12-01 09:19:33 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-01.json (5 markets).
+[2026-12-01 09:25:05 ET] yahoo_brief.py: OK in 332s — SUMMARY: signed_in=True, rows=55, matched=17, lanes={'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 6, 'sportsbook': 7}, errors=17
+[2026-12-01 09:25:17 ET] half_percent.py: OK in 12s — half-percent: PICK MRVL ref $150.33 target $151.08 stop $149.58
+[2026-12-01 09:25:17 ET] syncing to GitHub (regular 10-minute sync)
