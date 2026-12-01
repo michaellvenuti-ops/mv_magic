@@ -14684,3 +14684,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 06:22:30 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
 [2026-12-01 06:22:31 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-01 06:22:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 06:52:31 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 06:53:28 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 63 events (10 with odds), db total 340103 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-12-01 06:53:49 ET] dh_arbitrage.py: OK in 20s — arbitrage: no new qualifying pairs (silent).
+[2026-12-01 06:54:05 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 06:54:08 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA MIN Timberwolves POR Trail Blazers Today 11:15 PM — Total — Over 218 ProphetX -109 ($102) / Under 218.5 HardRock +100 ($98) — win+push at 218 — p
+[2026-12-01 06:54:08 ET] syncing to GitHub (wide-builds banked new builds)
