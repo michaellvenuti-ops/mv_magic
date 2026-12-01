@@ -14498,3 +14498,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 21:20:39 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 21:20:40 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-11-30 21:20:41 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 21:50:41 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 21:51:36 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 63 events (11 with odds), db total 339599 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-11-30 21:51:54 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA NO Pelicans SAC Kings Today 10:15 PM / Today 10:15 PM / table / Points P. Achiuwa Under 9.5 / Alt Points P. Achiuwa Over 9.5 / table | Bet365 | F
+[2026-11-30 21:52:08 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 21:52:10 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL DET Lions ATL Falcons Dec-06 1:00 PM — Total — Over 52 Caesars -105 ($99) / Under 52.5 DraftKings -108 ($101) — win+push at 52 — push +$93.52, mi
+[2026-11-30 21:52:11 ET] syncing to GitHub (wide-builds banked new builds)
