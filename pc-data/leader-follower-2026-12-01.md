@@ -9,3 +9,8 @@
 ## 2026-12-01T11:47:47-05:00 — 24 games, 0 leads credited
 ## 2026-12-01T13:50:21-05:00 — pack move, never credited: Commanders @ Titans | 2026-12-01 total (BetMGM, FanDuel, Fanatics, Hard Rock, Kalshi, bet365)
 ## 2026-12-01T13:50:22-05:00 — 24 games, 0 leads credited
+## 2026-12-01T16:07:26-05:00 — pack move, never credited: Packers @ Saints | 2026-12-01 spread (Kalshi, bet365)
+## 2026-12-01T16:07:26-05:00 — pack move, never credited: Lions @ Falcons | 2026-12-01 total (Caesars, DraftKings, Fanatics, bet365)
+## 2026-12-01T16:07:26-05:00 — no-follow: Kalshi San Diego State @ Boise State | 2026-12-01 spread (only 2 followed)
+## 2026-12-01T16:07:26-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-01 spread (DraftKings, bet365)
+## 2026-12-01T16:07:27-05:00 — 24 games, 0 leads credited
