@@ -6739,19 +6739,83 @@
   },
   {
    "date": "2026-11-30",
-   "away": "Ottawa Senators",
-   "home": "Nashville Predators",
-   "first": "Nashville Predators",
+   "away": "Carolina Hurricanes",
+   "home": "New York Rangers",
+   "first": "Carolina Hurricanes",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Jackson Blake",
+   "first_elapsed_sec": 1140,
+   "winner": "Carolina Hurricanes",
+   "shootout": false,
+   "seq": "1-0>2-0>3-0>4-0>5-0",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "5-0"
+  },
+  {
+   "date": "2026-11-30",
+   "away": "Chicago Blackhawks",
+   "home": "Winnipeg Jets",
+   "first": "Winnipeg Jets",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Steven Stamkos",
-   "first_elapsed_sec": 823,
-   "winner": "Ottawa Senators",
+   "first_scorer": "Neal Pionk",
+   "first_elapsed_sec": 739,
+   "winner": "Chicago Blackhawks",
    "shootout": false,
+   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "lead_changes": 1,
+   "ties": 2,
+   "final": "3-2"
+  },
+  {
+   "date": "2026-11-30",
+   "away": "Columbus Blue Jackets",
+   "home": "Pittsburgh Penguins",
+   "first": "Pittsburgh Penguins",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Connor Dewar",
+   "first_elapsed_sec": 1187,
+   "winner": "Columbus Blue Jackets",
+   "shootout": false,
+   "seq": "0-1>1-1>1-2>2-2>2-3>3-3>4-3>5-3",
+   "lead_changes": 1,
+   "ties": 3,
+   "final": "5-3"
+  },
+  {
+   "away": "Ottawa Senators",
+   "date": "2026-11-30",
+   "final": "3-2",
+   "first": "Nashville Predators",
+   "first_elapsed_sec": 823,
+   "first_scorer": "Steven Stamkos",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Nashville Predators",
+   "lead_changes": 1,
    "seq": "0-1>0-2>1-2>2-2>3-2",
+   "shootout": false,
+   "ties": 1,
+   "winner": "Ottawa Senators"
+  },
+  {
+   "date": "2026-11-30",
+   "away": "Philadelphia Flyers",
+   "home": "Toronto Maple Leafs",
+   "first": "Philadelphia Flyers",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Travis Konecny",
+   "first_elapsed_sec": 1127,
+   "winner": "Toronto Maple Leafs",
+   "shootout": false,
+   "seq": "1-0>1-1>1-2>1-3>2-3",
    "lead_changes": 1,
    "ties": 1,
-   "final": "3-2"
+   "final": "2-3"
   }
  ],
  "tally": {
@@ -6772,7 +6836,7 @@
    "won_by_one_when_first_pct": 6.2
   },
   "Columbus Blue Jackets": {
-   "gp": 24,
+   "gp": 25,
    "scored_first": 10,
    "strengths": {
     "EV": 10,
@@ -6780,15 +6844,15 @@
     "SH": 0
    },
    "won_when_first": 6,
-   "won_when_not_first": 3,
+   "won_when_not_first": 4,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 41.7,
+   "scored_first_pct": 40.0,
    "win_pct_when_first": 60.0,
-   "win_pct_when_not_first": 21.4,
+   "win_pct_when_not_first": 26.7,
    "won_by_one_when_first_pct": 40.0
   },
   "Chicago Blackhawks": {
-   "gp": 26,
+   "gp": 27,
    "scored_first": 13,
    "strengths": {
     "EV": 10,
@@ -6796,11 +6860,11 @@
     "SH": 0
    },
    "won_when_first": 6,
-   "won_when_not_first": 5,
+   "won_when_not_first": 6,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 50.0,
+   "scored_first_pct": 48.1,
    "win_pct_when_first": 46.2,
-   "win_pct_when_not_first": 38.5,
+   "win_pct_when_not_first": 42.9,
    "won_by_one_when_first_pct": 23.1
   },
   "Utah Mammoth": {
@@ -6916,20 +6980,20 @@
    "won_by_one_when_first_pct": 26.7
   },
   "Philadelphia Flyers": {
-   "gp": 28,
-   "scored_first": 11,
+   "gp": 29,
+   "scored_first": 12,
    "strengths": {
-    "EV": 8,
+    "EV": 9,
     "PP": 3,
     "SH": 0
    },
    "won_when_first": 6,
    "won_when_not_first": 4,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 39.3,
-   "win_pct_when_first": 54.5,
+   "scored_first_pct": 41.4,
+   "win_pct_when_first": 50.0,
    "win_pct_when_not_first": 23.5,
-   "won_by_one_when_first_pct": 18.2
+   "won_by_one_when_first_pct": 16.7
   },
   "New Jersey Devils": {
    "gp": 27,
@@ -6996,7 +7060,7 @@
    "won_by_one_when_first_pct": 13.3
   },
   "New York Rangers": {
-   "gp": 25,
+   "gp": 26,
    "scored_first": 13,
    "strengths": {
     "EV": 10,
@@ -7006,9 +7070,9 @@
    "won_when_first": 12,
    "won_when_not_first": 2,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 52.0,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 92.3,
-   "win_pct_when_not_first": 16.7,
+   "win_pct_when_not_first": 15.4,
    "won_by_one_when_first_pct": 23.1
   },
   "Anaheim Ducks": {
@@ -7060,20 +7124,20 @@
    "won_by_one_when_first_pct": 15.4
   },
   "Winnipeg Jets": {
-   "gp": 28,
-   "scored_first": 11,
+   "gp": 29,
+   "scored_first": 12,
    "strengths": {
-    "EV": 8,
+    "EV": 9,
     "PP": 3,
     "SH": 0
    },
    "won_when_first": 8,
    "won_when_not_first": 6,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 39.3,
-   "win_pct_when_first": 72.7,
+   "scored_first_pct": 41.4,
+   "win_pct_when_first": 66.7,
    "win_pct_when_not_first": 35.3,
-   "won_by_one_when_first_pct": 18.2
+   "won_by_one_when_first_pct": 16.7
   },
   "Detroit Red Wings": {
    "gp": 26,
@@ -7140,20 +7204,20 @@
    "won_by_one_when_first_pct": 18.2
   },
   "Carolina Hurricanes": {
-   "gp": 25,
-   "scored_first": 17,
+   "gp": 26,
+   "scored_first": 18,
    "strengths": {
-    "EV": 14,
+    "EV": 15,
     "PP": 1,
     "SH": 2
    },
-   "won_when_first": 15,
+   "won_when_first": 16,
    "won_when_not_first": 5,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 68.0,
-   "win_pct_when_first": 88.2,
+   "scored_first_pct": 69.2,
+   "win_pct_when_first": 88.9,
    "win_pct_when_not_first": 62.5,
-   "won_by_one_when_first_pct": 17.6
+   "won_by_one_when_first_pct": 16.7
   },
   "Los Angeles Kings": {
    "gp": 23,
@@ -7188,20 +7252,20 @@
    "won_by_one_when_first_pct": 10.0
   },
   "Pittsburgh Penguins": {
-   "gp": 25,
-   "scored_first": 14,
+   "gp": 26,
+   "scored_first": 15,
    "strengths": {
-    "EV": 12,
+    "EV": 13,
     "PP": 2,
     "SH": 0
    },
    "won_when_first": 5,
    "won_when_not_first": 3,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 56.0,
-   "win_pct_when_first": 35.7,
+   "scored_first_pct": 57.7,
+   "win_pct_when_first": 33.3,
    "win_pct_when_not_first": 27.3,
-   "won_by_one_when_first_pct": 21.4
+   "won_by_one_when_first_pct": 20.0
   },
   "New York Islanders": {
    "gp": 25,
@@ -7236,7 +7300,7 @@
    "won_by_one_when_first_pct": 29.4
   },
   "Toronto Maple Leafs": {
-   "gp": 26,
+   "gp": 27,
    "scored_first": 10,
    "strengths": {
     "EV": 8,
@@ -7244,11 +7308,11 @@
     "SH": 0
    },
    "won_when_first": 4,
-   "won_when_not_first": 5,
+   "won_when_not_first": 6,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 38.5,
+   "scored_first_pct": 37.0,
    "win_pct_when_first": 40.0,
-   "win_pct_when_not_first": 31.2,
+   "win_pct_when_not_first": 35.3,
    "won_by_one_when_first_pct": 10.0
   },
   "Colorado Avalanche": {
@@ -7269,22 +7333,22 @@
   }
  },
  "league": {
-  "games": 422,
-  "games_with_goal": 420,
+  "games": 426,
+  "games_with_goal": 424,
   "shootouts": 34,
-  "home_scored_first": 208,
-  "first_team_won": 275,
+  "home_scored_first": 210,
+  "first_team_won": 276,
   "first_team_won_by_one": 87,
-  "first_team_won_by_one_pct": 20.7,
+  "first_team_won_by_one_pct": 20.5,
   "strengths": {
-   "EV": 324,
+   "EV": 328,
    "PP": 90,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 873,
   "home_scored_first_pct": 49.5,
-  "first_team_win_pct": 65.5
+  "first_team_win_pct": 65.1
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -7293,14 +7357,14 @@
    "avg_per_game": 0.58
   },
   "Columbus Blue Jackets": {
-   "games": 24,
-   "lead_changes": 6,
-   "avg_per_game": 0.25
+   "games": 25,
+   "lead_changes": 7,
+   "avg_per_game": 0.28
   },
   "Chicago Blackhawks": {
-   "games": 26,
-   "lead_changes": 11,
-   "avg_per_game": 0.42
+   "games": 27,
+   "lead_changes": 12,
+   "avg_per_game": 0.44
   },
   "Utah Mammoth": {
    "games": 28,
@@ -7338,9 +7402,9 @@
    "avg_per_game": 0.56
   },
   "Philadelphia Flyers": {
-   "games": 28,
-   "lead_changes": 13,
-   "avg_per_game": 0.46
+   "games": 29,
+   "lead_changes": 14,
+   "avg_per_game": 0.48
   },
   "New Jersey Devils": {
    "games": 27,
@@ -7363,9 +7427,9 @@
    "avg_per_game": 0.23
   },
   "New York Rangers": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 7,
-   "avg_per_game": 0.28
+   "avg_per_game": 0.27
   },
   "Anaheim Ducks": {
    "games": 28,
@@ -7383,9 +7447,9 @@
    "avg_per_game": 0.64
   },
   "Winnipeg Jets": {
-   "games": 28,
-   "lead_changes": 13,
-   "avg_per_game": 0.46
+   "games": 29,
+   "lead_changes": 14,
+   "avg_per_game": 0.48
   },
   "Detroit Red Wings": {
    "games": 26,
@@ -7408,9 +7472,9 @@
    "avg_per_game": 0.79
   },
   "Carolina Hurricanes": {
-   "games": 25,
+   "games": 26,
    "lead_changes": 12,
-   "avg_per_game": 0.48
+   "avg_per_game": 0.46
   },
   "Los Angeles Kings": {
    "games": 23,
@@ -7423,9 +7487,9 @@
    "avg_per_game": 0.62
   },
   "Pittsburgh Penguins": {
-   "games": 25,
-   "lead_changes": 18,
-   "avg_per_game": 0.72
+   "games": 26,
+   "lead_changes": 19,
+   "avg_per_game": 0.73
   },
   "New York Islanders": {
    "games": 25,
@@ -7438,9 +7502,9 @@
    "avg_per_game": 0.66
   },
   "Toronto Maple Leafs": {
-   "games": 26,
-   "lead_changes": 19,
-   "avg_per_game": 0.73
+   "games": 27,
+   "lead_changes": 20,
+   "avg_per_game": 0.74
   },
   "Colorado Avalanche": {
    "games": 25,
