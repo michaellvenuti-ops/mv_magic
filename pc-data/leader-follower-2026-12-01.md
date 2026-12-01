@@ -7,3 +7,5 @@
 ## 2026-12-01T09:18:54-05:00 — 24 games, 0 leads credited
 ## 2026-12-01T11:47:46-05:00 — no-follow: Kalshi Dolphins @ Broncos | 2026-12-01 spread (only 2 followed)
 ## 2026-12-01T11:47:47-05:00 — 24 games, 0 leads credited
+## 2026-12-01T13:50:21-05:00 — pack move, never credited: Commanders @ Titans | 2026-12-01 total (BetMGM, FanDuel, Fanatics, Hard Rock, Kalshi, bet365)
+## 2026-12-01T13:50:22-05:00 — 24 games, 0 leads credited
