@@ -14899,3 +14899,36 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 15:04:54 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
 [2026-12-01 15:04:56 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-01 15:04:56 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 15:34:56 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 15:35:52 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 118 events (87 with odds), db total 340831 snapshots / 2274 events, feeds ok 6 fail 0
+[2026-12-01 15:36:09 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: UFC I. Dulatov L. Chokheli Dec-05 2:00 PM / Dec-05 2:00 PM / table / Go The Distance No / Go The Distance Yes / table | Fanatics-NJ | DraftKings
+[2026-12-01 15:36:25 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 15:36:26 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL HOU Texans PIT Steelers Dec-06 8:20 PM — Total — Over 40.5 theScore +105 ($95) / Under 41 Bally Bet -117 ($105) — win+push at 41 — push +$99.75, 
+[2026-12-01 15:36:26 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-01 15:59:13 ET] sync_to_github.py: FAILED (exit 1) in 1367s — FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\venut\\pc-scans\\data\\podcast-worker.lock'
+[2026-12-01 15:59:40 ET] dh_low_holds.py: OK in 27s — LOW-HOLDS: NBA MIN Timberwolves POR Trail Blazers Today 11:15 PM / Today 11:15 PM / table / Assists D. Clingan Under 2.5 / Alt Assists D. Clingan 3+ / table | D
+[2026-12-01 16:00:51 ET] dh_game_middles.py: OK in 71s — GAME MIDDLE: NCAAF Toledo Buffalo Dec-05 12:00 PM / Dec-05 12:00 PM / table / 1st Half Spread Buffalo +5.5 / 1st Half Spread Toledo -4.5 / table | HardRock | Fa
+[2026-12-01 16:01:41 ET] dh_nhl_totals_middles.py: OK in 51s — NHL TOTAL MIDDLE: NHL WPG Jets Utah Mammoth Dec-02 9:30 PM / Dec-02 9:30 PM / table / Total Under 6.5 / Total Over 6 / table | FanDuel | BetMGM — window 0.5 pus
+[2026-12-01 16:04:17 ET] dh_key_number_middles.py: OK in 155s — key-number-middles: 977 basketball rows excluded (football-only rule).
+[2026-12-01 16:06:51 ET] dh_basketball_key_middles.py: OK in 154s — basketball-key-middles: no new basketball middles.
+[2026-12-01 16:07:23 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 16:07:24 ET] rlm.py: OK in 2s
+[2026-12-01 16:07:27 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-01 16:07:28 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 16:08:30 ET] dh_prop_middles.py: OK in 62s — PROP MIDDLE CLEAN : NFL KC Chiefs LA Rams Dec-03 8:15 PM / Dec-03 8:15 PM / table / Receiving Yards T. Atwell Under 10.5 / Alt Recv Yards T. Atwell 10+ / table 
+[2026-12-01 16:10:03 ET] dh_sog_middles.py: OK in 93s — - 0 deliverables this run
+[2026-12-01 16:10:05 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New Orleans 20.5/24.5 sits at -2.6c vs +
+[2026-12-01 16:10:05 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 16:10:06 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 16:10:07 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 16:10:08 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 2 unverified, 1448 total tallied.
+[2026-12-01 16:10:09 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 16:10:10 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 16:10:11 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-01 16:10:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 16:40:11 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 16:40:43 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 118 events (87 with odds), db total 340949 snapshots / 2274 events, feeds ok 6 fail 0
+[2026-12-01 16:40:59 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA LA Clippers PHO Suns Today 9:15 PM / Today 9:15 PM / table / Points B. Lopez Under 12.5 / Alt Points B. Lopez Over 12.5 / table | Bet365 | FanDue
+[2026-12-01 16:41:16 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 16:41:17 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Tennessee Tech Middle Tennessee Today 7:30 PM — Total — Over 163.5 Caesars -110 ($103) / Under 164 ProphetX +104 ($97) — win+push at 164 — push
+[2026-12-01 16:41:17 ET] syncing to GitHub (wide-builds banked new builds)
