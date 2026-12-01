@@ -17,3 +17,4 @@ LEAD: bet365 on San Diego State @ Boise State | 2026-11-30 (spread)
 ## 2026-11-30T15:19:50-05:00 — 26 games, 0 leads credited, 15 started games skipped
 ## 2026-11-30T17:42:43-05:00 — 26 games, 0 leads credited, 15 started games skipped
 ## 2026-11-30T20:06:08-05:00 — 26 games, 0 leads credited, 15 started games skipped
+## 2026-11-30T22:29:57-05:00 — 26 games, 0 leads credited, 16 started games skipped
