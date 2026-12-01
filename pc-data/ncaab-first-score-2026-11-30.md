@@ -20,3 +20,6 @@
 - 2026-11-30: Peru State Bobcats @ Kansas City Roos — first: Kansas City Roos (3PT, 0:44 in); lead changes 0; final 57-102
 - 2026-11-30: Chicago State Cougars @ Evansville Purple Aces — first: Chicago State Cougars (FT, 1:12 in); lead changes 3; final 81-85
 - note: 3 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-30T23:45:10-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1446 games through 2026-11-30
+- 2026-11-30: Montana Grizzlies @ Arizona State Sun Devils — first: Arizona State Sun Devils (2PT, 0:21 in); lead changes 0; final 57-72
+- note: 3 final(s) UNVERIFIED this run — left out, retried next run.
