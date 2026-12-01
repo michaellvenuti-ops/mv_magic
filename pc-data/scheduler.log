@@ -14790,3 +14790,22 @@
 [2026-12-01 12:31:35 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 72s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-01 12:31:37 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Stephen F. Austin SMU Today 8:00 PM — Total — Over 145.5 DraftKings -160 ($121) / Under 146 Bet365 +150 ($79) — win+push at 146 — push +$75.62,
 [2026-12-01 12:31:37 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-01 13:01:37 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 13:02:50 ET] dh_game_middles.py: FAILED (exit 2) in 73s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-01 13:03:07 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-01 13:04:03 ET] dh_key_number_middles.py: OK in 55s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-01 13:07:15 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 193s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-01 13:07:18 ET] steam_side.py: OK in 3s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 13:08:31 ET] dh_prop_middles.py: FAILED (exit 2) in 73s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-01 13:09:48 ET] dh_sog_middles.py: FAILED (exit 2) in 77s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-01 13:09:49 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles R 21.5/24.5 sits at -3.3c vs
+[2026-12-01 13:09:50 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 13:09:51 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 13:09:52 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 13:09:53 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 2 unverified, 1447 total tallied.
+[2026-12-01 13:09:54 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 13:09:55 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 13:09:56 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-01 13:09:58 ET] public_fade.py: OK in 2s
+[2026-12-01 13:11:14 ET] dh_positive_ev.py: FAILED (exit 2) in 76s — positive-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-positive-ev-2026-12-01.txt. No prices inven
+[2026-12-01 13:11:14 ET] syncing to GitHub (regular 10-minute sync)
