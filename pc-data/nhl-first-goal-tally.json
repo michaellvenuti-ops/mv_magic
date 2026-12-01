@@ -6738,52 +6738,68 @@
    "winner": "Boston Bruins"
   },
   {
-   "date": "2026-11-30",
    "away": "Carolina Hurricanes",
-   "home": "New York Rangers",
+   "date": "2026-11-30",
+   "final": "5-0",
    "first": "Carolina Hurricanes",
+   "first_elapsed_sec": 1140,
+   "first_scorer": "Jackson Blake",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Jackson Blake",
-   "first_elapsed_sec": 1140,
-   "winner": "Carolina Hurricanes",
-   "shootout": false,
+   "home": "New York Rangers",
+   "lead_changes": 0,
    "seq": "1-0>2-0>3-0>4-0>5-0",
+   "shootout": false,
+   "ties": 0,
+   "winner": "Carolina Hurricanes"
+  },
+  {
+   "away": "Chicago Blackhawks",
+   "date": "2026-11-30",
+   "final": "3-2",
+   "first": "Winnipeg Jets",
+   "first_elapsed_sec": 739,
+   "first_scorer": "Neal Pionk",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Winnipeg Jets",
+   "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "shootout": false,
+   "ties": 2,
+   "winner": "Chicago Blackhawks"
+  },
+  {
+   "away": "Columbus Blue Jackets",
+   "date": "2026-11-30",
+   "final": "5-3",
+   "first": "Pittsburgh Penguins",
+   "first_elapsed_sec": 1187,
+   "first_scorer": "Connor Dewar",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Pittsburgh Penguins",
+   "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>2-3>3-3>4-3>5-3",
+   "shootout": false,
+   "ties": 3,
+   "winner": "Columbus Blue Jackets"
+  },
+  {
+   "date": "2026-11-30",
+   "away": "Montreal Canadiens",
+   "home": "Utah Mammoth",
+   "first": "Utah Mammoth",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Vincent Trocheck",
+   "first_elapsed_sec": 4568,
+   "winner": "Utah Mammoth",
+   "shootout": false,
+   "seq": "0-1",
    "lead_changes": 0,
    "ties": 0,
-   "final": "5-0"
-  },
-  {
-   "date": "2026-11-30",
-   "away": "Chicago Blackhawks",
-   "home": "Winnipeg Jets",
-   "first": "Winnipeg Jets",
-   "first_side": "home",
-   "first_strength": "EV",
-   "first_scorer": "Neal Pionk",
-   "first_elapsed_sec": 739,
-   "winner": "Chicago Blackhawks",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>3-2",
-   "lead_changes": 1,
-   "ties": 2,
-   "final": "3-2"
-  },
-  {
-   "date": "2026-11-30",
-   "away": "Columbus Blue Jackets",
-   "home": "Pittsburgh Penguins",
-   "first": "Pittsburgh Penguins",
-   "first_side": "home",
-   "first_strength": "EV",
-   "first_scorer": "Connor Dewar",
-   "first_elapsed_sec": 1187,
-   "winner": "Columbus Blue Jackets",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>2-3>3-3>4-3>5-3",
-   "lead_changes": 1,
-   "ties": 3,
-   "final": "5-3"
+   "final": "0-1"
   },
   {
    "away": "Ottawa Senators",
@@ -6802,20 +6818,20 @@
    "winner": "Ottawa Senators"
   },
   {
-   "date": "2026-11-30",
    "away": "Philadelphia Flyers",
-   "home": "Toronto Maple Leafs",
+   "date": "2026-11-30",
+   "final": "2-3",
    "first": "Philadelphia Flyers",
+   "first_elapsed_sec": 1127,
+   "first_scorer": "Travis Konecny",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Travis Konecny",
-   "first_elapsed_sec": 1127,
-   "winner": "Toronto Maple Leafs",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>1-3>2-3",
+   "home": "Toronto Maple Leafs",
    "lead_changes": 1,
+   "seq": "1-0>1-1>1-2>1-3>2-3",
+   "shootout": false,
    "ties": 1,
-   "final": "2-3"
+   "winner": "Toronto Maple Leafs"
   }
  ],
  "tally": {
@@ -6868,20 +6884,20 @@
    "won_by_one_when_first_pct": 23.1
   },
   "Utah Mammoth": {
-   "gp": 28,
-   "scored_first": 11,
+   "gp": 29,
+   "scored_first": 12,
    "strengths": {
-    "EV": 6,
+    "EV": 7,
     "PP": 5,
     "SH": 0
    },
-   "won_when_first": 9,
+   "won_when_first": 10,
    "won_when_not_first": 5,
-   "won_by_one_when_first": 4,
-   "scored_first_pct": 39.3,
-   "win_pct_when_first": 81.8,
+   "won_by_one_when_first": 5,
+   "scored_first_pct": 41.4,
+   "win_pct_when_first": 83.3,
    "win_pct_when_not_first": 29.4,
-   "won_by_one_when_first_pct": 36.4
+   "won_by_one_when_first_pct": 41.7
   },
   "Edmonton Oilers": {
    "gp": 28,
@@ -7236,7 +7252,7 @@
    "won_by_one_when_first_pct": 18.2
   },
   "Montreal Canadiens": {
-   "gp": 26,
+   "gp": 27,
    "scored_first": 10,
    "strengths": {
     "EV": 10,
@@ -7246,9 +7262,9 @@
    "won_when_first": 5,
    "won_when_not_first": 8,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 38.5,
+   "scored_first_pct": 37.0,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 47.1,
    "won_by_one_when_first_pct": 10.0
   },
   "Pittsburgh Penguins": {
@@ -7333,22 +7349,22 @@
   }
  },
  "league": {
-  "games": 426,
-  "games_with_goal": 424,
+  "games": 427,
+  "games_with_goal": 425,
   "shootouts": 34,
-  "home_scored_first": 210,
-  "first_team_won": 276,
-  "first_team_won_by_one": 87,
-  "first_team_won_by_one_pct": 20.5,
+  "home_scored_first": 211,
+  "first_team_won": 277,
+  "first_team_won_by_one": 88,
+  "first_team_won_by_one_pct": 20.7,
   "strengths": {
-   "EV": 328,
+   "EV": 329,
    "PP": 90,
    "SH": 6
   },
   "avg_lead_changes": 0.49,
-  "median_first_goal_sec": 873,
-  "home_scored_first_pct": 49.5,
-  "first_team_win_pct": 65.1
+  "median_first_goal_sec": 874,
+  "home_scored_first_pct": 49.6,
+  "first_team_win_pct": 65.2
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -7367,9 +7383,9 @@
    "avg_per_game": 0.44
   },
   "Utah Mammoth": {
-   "games": 28,
+   "games": 29,
    "lead_changes": 12,
-   "avg_per_game": 0.43
+   "avg_per_game": 0.41
   },
   "Edmonton Oilers": {
    "games": 28,
@@ -7482,9 +7498,9 @@
    "avg_per_game": 0.43
   },
   "Montreal Canadiens": {
-   "games": 26,
+   "games": 27,
    "lead_changes": 16,
-   "avg_per_game": 0.62
+   "avg_per_game": 0.59
   },
   "Pittsburgh Penguins": {
    "games": 26,
