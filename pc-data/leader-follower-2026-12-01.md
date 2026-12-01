@@ -1,1 +1,3 @@
 ## 2026-12-01T00:24:37-05:00 — 26 games, 0 leads credited, 16 started games skipped
+## 2026-12-01T02:47:17-05:00 — pack move, never credited: Indiana @ UCLA | 2026-12-01 spread (FanDuel, bet365)
+## 2026-12-01T02:47:18-05:00 — 26 games, 0 leads credited, 16 started games skipped
