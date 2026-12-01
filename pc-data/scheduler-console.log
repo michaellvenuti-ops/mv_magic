@@ -14548,3 +14548,28 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-11-30 23:45:12 ET] pace_board.py: OK in 1s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 23:45:13 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-11-30 23:45:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 00:15:13 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 00:16:10 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 63 events (10 with odds), db total 339725 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-12-01 00:16:26 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA IND Pacers CLE Cavaliers Today 7:15 PM / Today 7:15 PM / table / Points J. Harden Under 21.5 / Alt Points J. Harden 22+ / table | Bet365 | Caesar
+[2026-12-01 00:16:40 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 00:16:42 ET] wide_builds.py: OK in 1s — wide_builds: 7 qualifying builds, 0 NEW (banked wide-builds-2026-12-01.md)
+[2026-12-01 00:16:59 ET] dh_low_holds.py: OK in 17s — LOW-HOLDS: NBA UTA Jazz GS Warriors Today 10:15 PM / Today 10:15 PM / table / Alt Spread GS Warriors +2.5 / Alt Spread UTA Jazz -2.5 / table | Fanatics-NJ | Cae
+[2026-12-01 00:18:07 ET] dh_game_middles.py: OK in 68s — GAME MIDDLE: NBA IND Pacers CLE Cavaliers Today 7:15 PM / Today 7:15 PM / table / Total Under 238.5 / Alt Total Over 238 / table | theScore | Bet365 — window 22
+[2026-12-01 00:18:55 ET] dh_nhl_totals_middles.py: OK in 49s — NHL TOTAL MIDDLE: NHL VGS Golden Knights LA Kings Today 10:00 PM / Today 10:00 PM / table / Total Under 6.5 / Total Over 6 / table | FanDuel | Caesars — window 
+[2026-12-01 00:21:29 ET] dh_key_number_middles.py: OK in 154s — key-number-middles: 637 basketball rows excluded (football-only rule).
+[2026-12-01 00:24:05 ET] dh_basketball_key_middles.py: OK in 156s — basketball-key-middles: no new basketball middles.
+[2026-12-01 00:24:31 ET] hung_number.py: FAILED (exit 2) in 27s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 00:24:34 ET] rlm.py: OK in 3s
+[2026-12-01 00:24:37 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (26 games, 0 new leads, no book at 3 yet).
+[2026-12-01 00:24:39 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 00:25:37 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NBA IND Pacers CLE Cavaliers Today 7:15 PM / Today 7:15 PM / table / Points J. Tyson Under 10.5 / Alt Points J. Tyson 10+ / table | DraftKin
+[2026-12-01 00:27:12 ET] dh_sog_middles.py: OK in 95s — - 0 deliverables this run
+[2026-12-01 00:27:14 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Kansas City 22.5/24.5 sits at -4.0c vs +
+[2026-12-01 00:27:15 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 178 total tallied.
+[2026-12-01 00:27:16 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 289 total tallied.
+[2026-12-01 00:27:17 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 427 total tallied.
+[2026-12-01 00:27:18 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 1446 total tallied.
+[2026-12-01 00:27:19 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 00:27:22 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
+[2026-12-01 00:27:23 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-01 00:27:23 ET] syncing to GitHub (regular 10-minute sync)
