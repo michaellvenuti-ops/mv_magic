@@ -14768,3 +14768,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 09:25:05 ET] yahoo_brief.py: OK in 332s — SUMMARY: signed_in=True, rows=55, matched=17, lanes={'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 6, 'sportsbook': 7}, errors=17
 [2026-12-01 09:25:17 ET] half_percent.py: OK in 12s — half-percent: PICK MRVL ref $150.33 target $151.08 stop $149.58
 [2026-12-01 09:25:17 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 09:55:17 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 09:56:14 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 63 events (10 with odds), db total 340292 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-12-01 09:56:15 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 222.5 theScore +100 ($98) / Under 223 ProphetX -109 ($102) — win+push at 223 — push +$98.00, mis
+[2026-12-01 09:56:15 ET] syncing to GitHub (wide-builds banked new builds)
