@@ -11,3 +11,12 @@
 - 2026-11-30: Hartwick Hawks @ Loyola Maryland Greyhounds — first: Loyola Maryland Greyhounds (FT, 1:55 in); lead changes 4; final 54-62
 - 2026-11-30: Binghamton Bearcats @ Fairleigh Dickinson Knights — first: Binghamton Bearcats (3PT, 0:11 in); lead changes 3; final 70-76
 - note: 3 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-11-30T22:32:42-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 1445 games through 2026-11-30
+- 2026-11-30: Champion Christian Tigers @ McNeese Cowboys — first: McNeese Cowboys (2PT, 0:16 in); lead changes 4; final 64-86
+- 2026-11-30: Southeast Missouri State Redhawks @ Wichita State Shockers — first: Wichita State Shockers (2PT, 0:24 in); lead changes 0; final 70-97
+- 2026-11-30: Washington State Cougars @ Murray State Racers — first: Washington State Cougars (2PT, 0:57 in); lead changes 9; final 72-76
+- 2026-11-30: Montana State Bobcats @ South Dakota Coyotes — first: Montana State Bobcats (FT, 0:14 in); lead changes 2; final 84-72
+- 2026-11-30: Western Illinois Leathernecks @ Houston Christian Huskies — first: Western Illinois Leathernecks (2PT, 0:37 in); lead changes 1; final 65-80
+- 2026-11-30: Peru State Bobcats @ Kansas City Roos — first: Kansas City Roos (3PT, 0:44 in); lead changes 0; final 57-102
+- 2026-11-30: Chicago State Cougars @ Evansville Purple Aces — first: Chicago State Cougars (FT, 1:12 in); lead changes 3; final 81-85
+- note: 3 final(s) UNVERIFIED this run — left out, retried next run.
