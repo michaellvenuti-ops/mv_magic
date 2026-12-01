@@ -14573,3 +14573,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 00:27:22 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-12-01 00:27:23 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-01 00:27:23 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 00:57:23 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 00:58:19 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 63 events (10 with odds), db total 339788 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-12-01 00:58:20 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Syracuse Oklahoma Today 9:00 PM — Total — Over 147.5 BetRivers -108 ($101) / Under 148 Bet365 -105 ($99) — win+push at 148 — push +$93.52, miss
+[2026-12-01 00:58:20 ET] syncing to GitHub (wide-builds banked new builds)
