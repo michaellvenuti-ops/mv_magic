@@ -308,7 +308,14 @@
    }
   },
   "2026-11-30": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 115.94000244140625,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 117.77,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for today (2026-11-30, after hours) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -321,6 +328,21 @@
     "ticker": "RBRK",
     "vol": 1059267
    }
+  },
+  "2026-12-01": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for today (2026-12-01, after hours) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "Marvell Technology, Inc. Common Stock",
+    "entry": 150.33,
+    "mcap": 123239522000.0,
+    "pct": 3.73,
+    "stop": 149.58,
+    "target": 151.08,
+    "ticker": "MRVL",
+    "vol": 2601964
+   }
   }
  },
  "meta": {
@@ -328,7 +350,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 10,
+   "no_trades": 11,
    "time_exits": 0,
    "wins": 2
   }
