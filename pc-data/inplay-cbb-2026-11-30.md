@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Under 146.5 -115 — Montana St at South Dakota (PACE) | 
 NEW IN-PLAY CBB: PLAY: Over 140.5 — Lindenwood at Missouri St (TRAILING FAVE) | pregame favorite Missouri St trails at half (Lindenwood leads); pace is slow (proj 130.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 20:50:01 ET
 ## 2026-11-30 20:51:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -120 — Chicago St at Evansville (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 144.5 (gap -6.5, bar 5) | H1 69 | as of 20:51:02 ET
+## 2026-11-30 20:54:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 151.5 -115 — Washington St at Murray St (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 151.5 (gap -13.5, bar 5) | H1 69 | as of 20:54:02 ET
