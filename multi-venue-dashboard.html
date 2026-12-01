@@ -49,14 +49,14 @@ label{margin-right:14px;font-size:14px}
 <div id="games"></div>
 
 <div class='foot'>
-<b>How it works.</b> Kalshi prices come from the Mac scanner (public Kalshi API, every 5 min) — Kalshi blocks browser requests, so its prices arrive as a data file in this repo. Novig prices come from Novig's public catalog, refreshed with the dashboard data (every 5 min). Polymarket prices are fetched LIVE in your browser straight from Polymarket's Gamma API (one batched call) — click any Polymarket price to see its live CLOB order book. Book prices are DraftKings via ESPN, as captured by the Kalshi scan. The "Best book" column shows the best price across the books in the dashboard data file. "Best" = lowest cost to buy $1 of payout on that exact outcome at that exact line; when Polymarket doesn't offer the book's exact line, its nearest lines are shown separately and never compared as if they were the same bet. Polymarket prices exclude its trading fee; Kalshi's 7% fee on winnings is not reflected in the ask. Book limits are n/a — books do not publish limits and limits are account-specific, so no book depth figure is ever invented. The Bet button copies a ticket ("BET — venue: game — market @ price — via Chet") to paste to Chet in chat — it places nothing. NBA / NHL games appear once the Kalshi scan covers those leagues.<br>
+<b>How it works.</b> Kalshi prices come from the Mac scanner (public Kalshi API, every 5 min) — Kalshi blocks browser requests, so its prices arrive as a data file in this repo. <b>Live pilot:</b> for games in progress, the Kalshi total column shows LIVE prices from the Mac live loop (every 5 min, labeled LIVE with an as-of time) — the book column stays at the last pregame price, and games the pregame scan has dropped appear in a "Live now" section at the top. Novig prices come from Novig's public catalog, refreshed with the dashboard data (every 5 min). Polymarket prices are fetched LIVE in your browser straight from Polymarket's Gamma API (one batched call) — click any Polymarket price to see its live CLOB order book. Book prices are DraftKings via ESPN, as captured by the Kalshi scan. The "Best book" column shows the best price across the books in the dashboard data file. "Best" = lowest cost to buy $1 of payout on that exact outcome at that exact line; when Polymarket doesn't offer the book's exact line, its nearest lines are shown separately and never compared as if they were the same bet. Polymarket prices exclude its trading fee; Kalshi's 7% fee on winnings is not reflected in the ask. Book limits are n/a — books do not publish limits and limits are account-specific, so no book depth figure is ever invented. The Bet button copies a ticket ("BET — venue: game — market @ price — via Chet") to paste to Chet in chat — it places nothing. NBA / NHL games appear once the Kalshi scan covers those leagues.<br>
 <a href="https://michaellvenuti-ops.github.io/mv_magic/">Back to HQ hub</a>
 </div>
 
 <script>
 const GAMMA = 'https://gamma-api.polymarket.com';
 const CLOB = 'https://clob.polymarket.com';
-let K = null, PMAP = null, POLY = {}, N = null, B = null;   // K: kalshi-prices.json, PMAP: poly-map.json, POLY: marketId -> gamma market, N: novig-prices.json, B: book-prices.json
+let K = null, PMAP = null, POLY = {}, N = null, B = null, KL = null;   // K: kalshi-prices.json, PMAP: poly-map.json, POLY: marketId -> gamma market, N: novig-prices.json, B: book-prices.json, KL: kalshi-live-prices.json (pilot Dec 1 2026)
 let lastPolyAt = null, polyStale = false;
 let PDEPTH_CACHE = new Map(); // CLOB token -> {at, book}; 5-min cache shared by depth fills + popup
 let PDEPTH_INFLIGHT = new Map(); // token -> Promise<book> (dedupe concurrent fetches)
@@ -128,7 +128,16 @@ function kObj(c){
   // Kalshi comparison -> price object, carrying the optional scan depth
   // (.depth {contracts, dollars}, .depth_levels [[price, contracts, dollars], ...]).
   // Absent until the data builder publishes it — then it renders, no code change.
-  return c ? {prob: c.kalshi_ask, depth: c.depth||null, depthLevels: c.depth_levels||null} : null;
+  // .live passes through for live-pilot prices (rendered with a LIVE badge).
+  return c ? {prob: c.kalshi_ask, depth: c.depth||null, depthLevels: c.depth_levels||null, live: !!c.live} : null;
+}
+
+// Live Kalshi entries go stale fast — ignore anything older than 10 min
+// (the Mac loop publishes every 5 min; a stale entry means the loop died).
+function freshLive(lv){
+  if (!lv || !lv.as_of) return false;
+  const t = new Date(lv.as_of).getTime();
+  return !isNaN(t) && (Date.now() - t) < 10*60*1000;
 }
 
 async function fetchJSON(url){
@@ -149,6 +158,8 @@ async function loadAll(){
     // Novig + Best book are newer files — a 404 must not kill the dashboard.
     N = await fetchJSON('multi-venue-data/novig-prices.json').catch(()=>null);
     B = await fetchJSON('multi-venue-data/book-prices.json').catch(()=>null);
+    // Kalshi live prices (pilot) — a 404 must not kill the dashboard.
+    KL = await fetchJSON('multi-venue-data/kalshi-live-prices.json').catch(()=>null);
   } catch(e){
     eb.innerHTML = '<div class="err">Could not load the Kalshi data file from this repo ('+e.message+'). The 5-minute publisher may be behind — try Refresh in a minute.</div>';
     return;
@@ -187,7 +198,7 @@ async function loadAll(){
     polyStale = true;
     eb.innerHTML = '<div class="err">Polymarket live feed failed ('+e.message+'). Showing Kalshi + book prices; Polymarket column will retry on the next refresh.</div>';
   }
-  sb.innerHTML = '<b>Kalshi data as of ' + (K.updated||'—') + '</b> (Mac scan, every 5 min) &nbsp;·&nbsp; <b>Polymarket ' +
+  sb.innerHTML = '<b>Kalshi data as of ' + (K.updated||'—') + '</b> (Mac scan, every 5 min) &nbsp;·&nbsp; <b>Kalshi live' + (KL ? ((KL.games||[]).filter(freshLive).length ? ' — ' + (KL.games||[]).filter(freshLive).length + ' live, as of ' + (KL.updated||'—') : ' (no live games)') : ' (not published yet)') + '</b> &nbsp;·&nbsp; <b>Polymarket ' +
     (polyStale ? 'last good ' + (lastPolyAt? lastPolyAt.toLocaleTimeString() : '—') + ' (stale)' : 'live as of ' + (lastPolyAt? lastPolyAt.toLocaleTimeString() : '—')) +
     '</b> &nbsp;·&nbsp; <b>Novig' + (N ? ' as of ' + (N.updated||'—') : ' (not published yet)') + '</b>' +
     ' &nbsp;·&nbsp; <b>Best book' + (B ? ' as of ' + (B.updated||'—') : ' (not published yet)') + '</b>' +
@@ -314,6 +325,11 @@ function render(){
   for (const g of (K.gaps||[])) gapGames[g.game] = g;
   const pmapByKey = {};
   for (const g of (PMAP.games||[])) pmapByKey[g.game+'|'+g.date] = g;
+  // Kalshi LIVE pilot: live entries by game|date, freshness-filtered.
+  const liveByKey = {};
+  for (const lv of (KL && KL.games || [])){
+    if (freshLive(lv)) liveByKey[lv.game+'|'+lv.date] = lv;
+  }
 
   const games = (K.games||[]).slice().sort((a,b)=> new Date(a.date)-new Date(b.date));
   let shown = 0;
@@ -328,16 +344,25 @@ function render(){
     const away = g.game.split(' at ')[0], home = g.game.split(' at ')[1] || '';
     const kickoff = new Date(g.date);
     const started = kickoff < now;
+    const live = liveByKey[g.game+'|'+g.date] || null;
     const pm = pmapByKey[g.game+'|'+g.date] || null;
     const gap = gapGames[g.game];
     const gapTxt = gap ? '<span class="gapbadge">Kalshi edge ≥3¢: ' + gap.comparison.market + ' ' + gap.comparison.side + ' — Kalshi ' + cents(gap.comparison.kalshi_ask) + ' vs book fair ' + (gap.comparison.fair_prob*100).toFixed(1) + '%</span>' : '';
     const polyNote = pm ? '' : ' <span class="muted">(no Polymarket event found)</span>';
     html += '<div class="'+(started?'stale':'')+'"><h2><a href="multi-venue/game.html?game=' + encodeURIComponent(g.game + '|' + g.date) + '">' + g.game + '</a> <span class="muted" style="font-size:14px">' + g.league + ' · ' +
       kickoff.toLocaleString(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}) + ' ET' +
-      (started?' · kicked off':'') + '</span>' + gapTxt + polyNote + '</h2>';
-    html += '<div class="wrap"><table><tr><th>Market</th><th>DraftKings (book)</th><th>Kalshi</th><th>Polymarket (live)</th><th>Novig</th><th>ProphetX</th><th>Best book</th><th>Best</th></tr>';
-    html += renderGameRows(g, pm, away, home);
+      (started?' · kicked off':'') + (live?' · Kalshi live as of ' + new Date(live.as_of).toLocaleTimeString():'') + '</span>' + (live?' <span class="livebadge">● LIVE Kalshi</span>':'') + gapTxt + polyNote + '</h2>';
+    html += '<div class="wrap"><table><tr><th>Market</th><th>DraftKings (book)</th><th>' + (live?'Kalshi (live)':'Kalshi') + '</th><th>Polymarket (live)</th><th>Novig</th><th>ProphetX</th><th>Best book</th><th>Best</th></tr>';
+    html += renderGameRows(g, pm, away, home, live);
     html += '</table></div></div>';
+  }
+  // Live-only games: in progress on Kalshi but dropped from the pregame
+  // scan (it lists scheduled games only), so they have no row above.
+  // They render from the live file alone — book total is the pregame
+  // reference, Kalshi prices are live.
+  const liveOnly = (KL && KL.games || []).filter(lv => freshLive(lv) && !((K.games||[]).some(g=> g.game===lv.game && g.date===lv.date)));
+  if (liveOnly.length){
+    html = '<div><h2>● Live now — Kalshi totals <span class="muted" style="font-size:14px">in-progress games · Kalshi prices live, book total is the pregame reference</span></h2>' + liveOnly.map(renderLiveGame).join('') + '</div>' + html;
   }
   let emptyMsg = '<p class="muted">No games match the filters.</p>';
   if (gapOnly) emptyMsg += '<p class="muted">The "Kalshi edge ≥ 3¢ only" box is on — right now only ' + Object.keys(gapGames).length + ' game' + (Object.keys(gapGames).length===1?'':'s') + ' have a Kalshi edge that big. A game you searched for may be hidden by it, not missing. Uncheck the box to see every game.</p>';
@@ -440,7 +465,7 @@ function outcomeRow(label, book, kalshi, poly, polyMarketId, polyTokenIdx, opts)
   })();
   return '<tr><td>'+label+'</td>' +
     cellHtml(book, bestName==='DraftKings', book ? ' <span class="muted" title="Books do not publish limits — limits are account-specific">· n/a</span>' : '') +
-    cellHtml(kalshi, bestName==='Kalshi', betBtn('Kalshi', kalshi)) +
+    cellHtml(kalshi, bestName==='Kalshi', betBtn('Kalshi', kalshi) + (kalshi && kalshi.live ? ' <span class="livebadge">LIVE</span>' : '')) +
     polyCell +
     cellHtml(opts.novig||null, bestName==='Novig', novigCellExtra) +
     '<td class="soon">soon</td>' +
@@ -448,7 +473,7 @@ function outcomeRow(label, book, kalshi, poly, polyMarketId, polyTokenIdx, opts)
     '<td class="muted">'+(bestName || '—')+'</td></tr>';
 }
 
-function renderGameRows(g, pm, away, home){
+function renderGameRows(g, pm, away, home, live){
   let h = '';
   const spreadHome = parseFloat(g.book_spread_home);
   const total = parseFloat(g.book_total);
@@ -545,6 +570,12 @@ function renderGameRows(g, pm, away, home){
   const numAfter = (s, prefix) => { const v = parseFloat((s||'').slice(prefix.length)); return isNaN(v)? null : v; };
   const oComp = compFor(g, c=> c.market && c.market.indexOf('Over ')===0 && numAfter(c.market,'Over ')===total);
   const uComp = compFor(g, c=> c.market && c.market.indexOf('Under ')===0 && numAfter(c.market,'Under ')===total);
+  // Kalshi LIVE pilot: when the live rung IS the book line, the live
+  // prices replace the frozen pregame Kalshi prices on these two rows.
+  // When the live rung is a different line, the pregame cells stand and
+  // the live prices are shown with their actual line in the note below.
+  const liveOver = (live && live.line===total && live.over_ask!=null) ? {kalshi_ask: live.over_ask, depth: live.over_depth||null, live: true} : null;
+  const liveUnder = (live && live.line===total && live.under_ask!=null) ? {kalshi_ask: live.under_ask, depth: live.under_depth||null, live: true} : null;
   let polyTotal = null, polyTotalLine = null;
   if (pm && pm.total && pm.total.market && POLY[pm.total.market.id]){
     polyTotal = POLY[pm.total.market.id];
@@ -560,14 +591,17 @@ function renderGameRows(g, pm, away, home){
   const underPred = c=> c.market && c.market.indexOf('Under ')===0 && numAfter(c.market,'Under ')===total;
   h += outcomeRow('Total Over ' + total,
     oComp? {prob: probFromAmerican(oComp.book_price)}:null,
-    kObj(oComp), po, po?po.mid:null, po?po.tok:null,
+    kObj(liveOver || oComp), po, po?po.mid:null, po?po.tok:null,
     {novig: nAsk(overPred), bookBest: bBest(overPred), game: g.game,
      polyLine: polyTotalLine, line: total});
   h += outcomeRow('Total Under ' + total,
     uComp? {prob: probFromAmerican(uComp.book_price)}:null,
-    kObj(uComp), pu, pu?pu.mid:null, pu?pu.tok:null,
+    kObj(liveUnder || uComp), pu, pu?pu.mid:null, pu?pu.tok:null,
     {novig: nAsk(underPred), bookBest: bBest(underPred), game: g.game,
      polyLine: polyTotalLine, line: total});
+  if (live && live.line!==total && (live.over_ask!=null || live.under_ask!=null)){
+    h += '<tr><td colspan="8" class="muted">Kalshi live total @ ' + live.line + ': Over ' + cents(live.over_ask) + ' / Under ' + cents(live.under_ask) + ' <span class="livebadge">LIVE</span> as of ' + new Date(live.as_of).toLocaleTimeString() + ' — book total is ' + total + ', so the live rung is a different line.</td></tr>';
+  }
   if (pm && pm.total && pm.total.kind==='nearest'){
     for (const n of (pm.total.nearest||[])){
       const m = POLY[n.market.id];
@@ -588,6 +622,31 @@ function renderGameRows(g, pm, away, home){
     h += '<tr><td colspan="8" class="muted">Book spread/total not listed for this game yet — Winner only.</td></tr>';
   }
   h += renderExtraRows(g, pm, away, home, Ng, Bg, fav);
+  return h;
+}
+
+function renderLiveGame(lv){
+  // A live-only game: in progress on Kalshi but dropped from the pregame
+  // scan, so it has no row in the main list. Shows the live Kalshi total
+  // at the live line; the book column shows the pregame book price ONLY
+  // when the live line IS the book total — otherwise no book price (a
+  // price at another line is not the same bet).
+  const total = parseFloat(lv.book_total);
+  const line = parseFloat(lv.line);
+  const sameLine = !isNaN(total) && !isNaN(line) && line===total;
+  const over = lv.over_ask!=null ? {prob: lv.over_ask, depth: lv.over_depth||null, live: true} : null;
+  const under = lv.under_ask!=null ? {prob: lv.under_ask, depth: lv.under_depth||null, live: true} : null;
+  const bookOver = (sameLine && lv.book_over_price!=null) ? {prob: probFromAmerican(lv.book_over_price)} : null;
+  const bookUnder = (sameLine && lv.book_under_price!=null) ? {prob: probFromAmerican(lv.book_under_price)} : null;
+  const score = (lv.score ? ' · ' + lv.score : '') + (lv.clock ? ' · ' + lv.clock : '');
+  let h = '<div><h2>' + lv.game + ' <span class="muted" style="font-size:14px">' + lv.league + score + ' · Kalshi live as of ' + new Date(lv.as_of).toLocaleTimeString() + '</span></h2>';
+  h += '<div class="wrap"><table><tr><th>Market</th><th>DraftKings (pregame)</th><th>Kalshi (live)</th><th>Polymarket (live)</th><th>Novig</th><th>ProphetX</th><th>Best book</th><th>Best</th></tr>';
+  h += outcomeRow('Total Over ' + lv.line, bookOver, over, null, null, null, {game: lv.game});
+  h += outcomeRow('Total Under ' + lv.line, bookUnder, under, null, null, null, {game: lv.game});
+  if (!sameLine && !isNaN(total)){
+    h += '<tr><td colspan="8" class="muted">Book total (pregame) was ' + total + ' — no book price at the live line ' + lv.line + '.</td></tr>';
+  }
+  h += '</table></div></div>';
   return h;
 }
 
