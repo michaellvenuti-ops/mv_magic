@@ -58,3 +58,23 @@ NCAAB Syracuse Oklahoma Today 9:00 PM — Total — Over 147.5 BetRivers -108 ($
 NCAAB UT Arlington Colorado St. Today 9:00 PM — Total — Over 153 Bet365 +100 ($98) / Under 153.5 theScore -110 ($102) — win+push at 153 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
 NFL KC Chiefs LA Rams Dec-03 8:15 PM — Total — Over 43 HardRock -115 ($103) / Under 44 ProphetX -103 ($97) — win+push at 43 and 44 — push +$94.17 / +$89.57, miss -8.83 / -7.43 on ~$200 balanced
 NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 220 ProphetX -117 ($104) / Under 221 ProphetX +102 ($96) — win+push at 220 and 221 — push +$97.92 / +$88.89, miss -6.08 / -7.11 on ~$200 balanced
+## 2026-12-01T04:30:17-05:00 — wide-builds: 2 NEW wide builds
+NEW BUILD: NBA MEM Grizzlies PHI 76ers Today 7:15 PM — Total — Over 226 Fanatics-NJ -115 ($103) / Under 227 Bet365 +100 ($97) — win+push at 226 and 227 — push +$97.00 / +$89.57, miss -6.00 / -7.43 on ~$200 balanced
+NEW BUILD: NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 222 Bet365 +102 ($96) / Under 223 ProphetX -117 ($104) — win+push at 222 and 223 — push +$88.89 / +$97.92, miss -7.11 / -6.08 on ~$200 balanced
+(end of new builds — full list below)
+NBA ATL Hawks MIA Heat Today 7:45 PM — Total — Over 236 ProphetX +106 ($98) / Under 236 Bet365 -104 ($102) — win+push at 236 — push +$0.00, miss +0.08 / +1.88 on ~$200 balanced
+NBA IND Pacers CLE Cavaliers Today 7:15 PM — Total — Over 237 Bet365 -105 ($101) / Under 237.5 ProphetX -102 ($99) — win+push at 237 — push +$97.06, miss -3.94 / -2.81 on ~$200 balanced
+NBA IND Pacers CLE Cavaliers Today 7:15 PM — Total — Over 238 ProphetX +108 ($95) / Under 238.5 HardRock -115 ($105) — win+push at 238 — push +$91.30, miss -3.70 / -2.40 on ~$200 balanced
+NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 219.5 theScore -105 ($101) / Under 220 Bet365 -101 ($99) — win+push at 220 — push +$96.19, miss -2.98 / -2.81 on ~$200 balanced
+NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 220 ProphetX -117 ($104) / Under 221 ProphetX +102 ($96) — win+push at 220 and 221 — push +$97.92 / +$88.89, miss -6.08 / -7.11 on ~$200 balanced
+NBA TOR Raptors HOU Rockets Today 8:45 PM — Total — Over 215.5 Bally Bet -113 ($104) / Under 216 Fanatics-NJ +105 ($96) — win+push at 216 — push +$92.04, miss -3.20 / -3.96 on ~$200 balanced
+NBA UTA Jazz GS Warriors Today 10:15 PM — Total — Over 217 Bet365 +103 ($97) / Under 217.5 ProphetX -111 ($103) — win+push at 217 — push +$92.79, miss -4.21 / -3.09 on ~$200 balanced
+NCAAB Brown Rhode Island Today 7:00 PM — Total — Over 142 Bet365 +100 ($98) / Under 142.5 theScore -110 ($102) — win+push at 142 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Pepperdine Abilene Christian Today 8:00 PM — Total — Over 152 ProphetX -101 ($98) / Under 152.5 Bally Bet -108 ($102) — win+push at 152 — push +$94.44, miss -3.56 / -4.97 on ~$200 balanced
+NCAAB Portland UC Davis Today 9:00 PM — Total — Over 146.5 theScore -110 ($102) / Under 147 Bet365 +100 ($98) — win+push at 147 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+NCAAB Rutgers 19 Indiana Today 8:00 PM — Total — Over 157 Bet365 +105 ($96) / Under 157.5 Bally Bet -112 ($104) — win+push at 157 — push +$92.86, miss -3.14 / -3.20 on ~$200 balanced
+NCAAB Syracuse Oklahoma Today 9:00 PM — Total — Over 147.5 BetRivers -108 ($101) / Under 148 Bet365 -105 ($99) — win+push at 148 — push +$93.52, miss -6.71 / -5.48 on ~$200 balanced
+NCAAB UT Arlington Colorado St. Today 9:00 PM — Total — Over 153 Bet365 +100 ($98) / Under 153.5 theScore -110 ($102) — win+push at 153 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NFL KC Chiefs LA Rams Dec-03 8:15 PM — Total — Over 43 HardRock -115 ($103) / Under 44 ProphetX -103 ($97) — win+push at 43 and 44 — push +$94.17 / +$89.57, miss -8.83 / -7.43 on ~$200 balanced
+NBA MEM Grizzlies PHI 76ers Today 7:15 PM — Total — Over 226 Fanatics-NJ -115 ($103) / Under 227 Bet365 +100 ($97) — win+push at 226 and 227 — push +$97.00 / +$89.57, miss -6.00 / -7.43 on ~$200 balanced
+NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 222 Bet365 +102 ($96) / Under 223 ProphetX -117 ($104) — win+push at 222 and 223 — push +$88.89 / +$97.92, miss -7.11 / -6.08 on ~$200 balanced
