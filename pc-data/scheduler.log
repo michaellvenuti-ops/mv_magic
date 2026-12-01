@@ -14730,3 +14730,57 @@
 [2026-12-01 09:56:14 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 63 events (10 with odds), db total 340292 snapshots / 2191 events, feeds ok 6 fail 0
 [2026-12-01 09:56:15 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA NY Knicks CHI Bulls Today 8:15 PM — Total — Over 222.5 theScore +100 ($98) / Under 223 ProphetX -109 ($102) — win+push at 223 — push +$98.00, mis
 [2026-12-01 09:56:15 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-01 10:26:15 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 10:27:22 ET] dh_game_middles.py: OK in 67s — GAME MIDDLE: NCAAB Mississippi Valley St. Michigan Today 8:00 PM / Today 8:00 PM / table / 1st Half Spread Mississippi Valley St. +23.5 / 1st Half Spread Michig
+[2026-12-01 10:28:05 ET] dh_nhl_totals_middles.py: OK in 43s — NHL TOTAL MIDDLE: NHL COL Avalanche BOS Bruins Today 8:00 PM / Today 8:00 PM / table / Total Over 5.5 / Total Under 6 / table | HardRock | BetMGM — window 0.5 p
+[2026-12-01 10:30:36 ET] dh_key_number_middles.py: OK in 151s — key-number-middles: 1289 basketball rows excluded (football-only rule).
+[2026-12-01 10:33:13 ET] dh_basketball_key_middles.py: OK in 156s — basketball-key-middles: no new basketball middles.
+[2026-12-01 10:33:16 ET] steam_side.py: OK in 3s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 10:34:15 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NBA TOR Raptors HOU Rockets Today 8:45 PM / Today 8:45 PM / table / Points A. Sengun Under 21.5 / Alt Points A. Sengun 21+ / table | Bet365 
+[2026-12-01 10:35:45 ET] dh_sog_middles.py: OK in 90s — - 0 deliverables this run
+[2026-12-01 10:35:46 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Cincinnati 20.5/24.5 sits at -4.6c vs +E
+[2026-12-01 10:35:47 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 10:35:48 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 10:35:48 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 10:35:50 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 2 unverified, 1446 total tallied.
+[2026-12-01 10:35:51 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 10:35:51 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 10:35:52 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-01 10:35:53 ET] nba_overs_grade_run.py: OK in 1s — }
+[2026-12-01 10:35:54 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 6-10-0, $-360.71 (inverse money only where an opposite price was recorded)
+[2026-12-01 10:35:55 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-01 10:35:56 ET] half_percent.py: OK in 1s — half-percent recheck: 10:35 ET is outside the 09:28-09:35 ET validity window — no-op, nothing touched.
+[2026-12-01 10:35:59 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
+[2026-12-01 10:36:57 ET] promo_watch.py: OK in 59s — promo-watch: 12 listed, 0 new, 0 converter attempt(s).
+[2026-12-01 10:36:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 11:06:58 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 11:08:39 ET] odds_recorder.py: OK in 72s — SUMMARY: recorded 67 events (36 with odds), db total 340359 snapshots / 2208 events, feeds ok 6 fail 0
+[2026-12-01 11:09:21 ET] dh_arbitrage.py: OK in 42s — ARBITRAGE: NCAAF North Dakota Mercer Dec-05 12:00 PM / Dec-05 12:00 PM / table / Spread Mercer +9.5 / Spread North Dakota -9.5 / table | Fanatics-NJ | Bet365
+[2026-12-01 11:09:39 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 11:09:41 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA UTA Jazz GS Warriors Today 10:15 PM — Total — Over 214 ProphetX -116 ($105) / Under 214.5 HardRock +105 ($95) — win+push at 214 — push +$99.75, m
+[2026-12-01 11:09:41 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-01 11:39:41 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 11:40:02 ET] dh_low_holds.py: OK in 20s — LOW-HOLDS: Challenger Temuco 295 I. Marcondes T. Fancutt Today 1:00 PM / Today 1:00 PM / table / 1st Set Total Match Games Under 9.5 / 1st Set Alt Total Match G
+[2026-12-01 11:41:09 ET] dh_game_middles.py: OK in 67s — GAME MIDDLE: NBA TOR Raptors HOU Rockets Today 8:45 PM / Today 8:45 PM / table / Alt Total Under 214.5 / Total Over 214 / table bar_chart | HardRock | ProphetX 
+[2026-12-01 11:41:58 ET] dh_nhl_totals_middles.py: OK in 49s — NHL TOTAL MIDDLE: NHL COL Avalanche BOS Bruins Today 8:00 PM / Today 8:00 PM / table / Total Over 5.5 / Total Under 6 / table | DraftKings | Caesars — window 0.
+[2026-12-01 11:44:32 ET] dh_key_number_middles.py: OK in 154s — key-number-middles: 1178 basketball rows excluded (football-only rule).
+[2026-12-01 11:47:09 ET] dh_basketball_key_middles.py: OK in 158s — basketball-key-middles: no new basketball middles.
+[2026-12-01 11:47:40 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 11:47:44 ET] rlm.py: OK in 4s
+[2026-12-01 11:47:47 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-01 11:47:48 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 11:48:50 ET] dh_prop_middles.py: OK in 62s — PROP MIDDLE CLEAN : NFL CIN Bengals CLE Browns Dec-06 1:00 PM / Dec-06 1:00 PM / table / Passing Yards J. Burrow Under 276.5 / Alt Pass Yards J. Burrow 275+ / t
+[2026-12-01 11:50:21 ET] dh_sog_middles.py: OK in 91s — - 0 deliverables this run
+[2026-12-01 11:50:22 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles R 21.5/24.5 sits at -3.3c vs
+[2026-12-01 11:50:23 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 11:50:24 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 11:50:25 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 11:50:27 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 1446 total tallied.
+[2026-12-01 11:50:28 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 11:50:28 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 11:50:29 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-01 11:56:49 ET] costco_gold.py: OK in 380s — SUMMARY: 8 items, prices 1/8, in-stock flags: 0, rate_limited: ['2095085', '2053301', '1768080'], errors: 1
+[2026-12-01 11:56:51 ET] totals_scan.py: OK in 3s — totals: no new flags (silent).
+[2026-12-01 11:56:55 ET] correlated_parlay.py: OK in 4s — correlated-parlay: 12 candidates banked; no priced flags (SGP pricing unavailable or below fair).
+[2026-12-01 11:58:09 ET] dh_derivative_ev.py: FAILED (exit 2) in 74s — derivative-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-derivative-ev-2026-12-01.txt. No prices i
+[2026-12-01 11:58:09 ET] syncing to GitHub (regular 10-minute sync)
