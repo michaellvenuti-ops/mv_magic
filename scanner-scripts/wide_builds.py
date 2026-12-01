@@ -22,7 +22,12 @@ Qualifying bar (Michael's, set 2026-11-10/11; 2-number shapes added
     whole-number push pair (favorite -2 / dog +3). Props keep the
     3-5 bar (the grader cannot settle an empty-window prop),
   - balanced stakes scaled to ~$200 total (equal leg payouts),
-  - miss cost at most ~10% of the ~$200 staked,
+  - worst miss at most $10 on the ~$200 balanced stakes (audit
+    2026-11-30, item 10 miss cap; was ~$20.50, ~10% of $200).
+    Re-grade: 1,098 builds, +$1,183.48 -> n=584, +$2,670.63
+    (in-sample/optimistic; survives ex-freeroll and ex-GS/POR).
+    No width bar is adopted (basketball w>=3 + football w>=5 fails
+    ex-cluster) and NFL/NHL builds are NOT dropped.
   - both legs at standard books with American odds (exchange legs in
     cents are skipped in v1), no BroThrow / Fliff legs,
   - whole-number legs allowed since 2026-11-14 (Michael's tap): the
@@ -53,7 +58,11 @@ ET = ZoneInfo("America/New_York")
 SCAN = "wide-builds"
 SOURCES = ["arbitrage", "kalshi-poly-arb"]
 TOTAL_STAKE = 200.0
-MAX_MISS = 20.50  # ~10% of $200
+# Audit 2026-11-30 (item 10): worst-miss cap. Only builds whose worst
+# miss (min of miss_pl high/low on the ~$200 balanced stakes) is
+# >= -$10 are taken. Was 20.50 (~10% of $200). Re-grade: 1,098
+# builds, +$1,183.48 -> n=584, +$2,670.63 (in-sample/optimistic).
+MAX_MISS = 10.00  # worst miss >= -$10
 EXCLUDED_BOOKS = {"BroThrow", "Fliff"}
 
 TOTAL_RE = re.compile(r"(?:Alt )?Total (Over|Under) (\d+(?:\.\d+)?)\s*$")
@@ -299,7 +308,9 @@ def collect_legs(now):
 
 def balanced(leg_a, leg_b):
     """Balanced ~$200 stakes; returns dict or None when the miss is
-    too expensive / the land is not profitable."""
+    too expensive / the land is not profitable. The miss bar is the
+    audit 2026-11-30 item-10 cap: worst miss (min of miss_a/miss_b)
+    must be >= -$10 (MAX_MISS)."""
     d1, d2 = dec(leg_a["price"]), dec(leg_b["price"])
     payout = TOTAL_STAKE / (1.0 / d1 + 1.0 / d2)
     s1 = round(payout / d1)
