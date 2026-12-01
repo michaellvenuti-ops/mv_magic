@@ -14406,3 +14406,9 @@
 [2026-11-30 18:56:38 ET] pace_board.py: OK in 0s — pace: already built for 2026-11-30; skipping.
 [2026-11-30 18:56:39 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 6 game(s) refreshed, 0 deliverable change(s).
 [2026-11-30 18:56:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-11-30 19:26:40 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-11-30 19:27:37 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 63 events (26 with odds), db total 339473 snapshots / 2191 events, feeds ok 6 fail 0
+[2026-11-30 19:28:05 ET] dh_arbitrage.py: OK in 28s — ARBITRAGE: NFL CAR Panthers TB Buccaneers Today 8:15 PM / Today 8:15 PM / table / Passing TDs B. Mayfield Under 1.5 / Passing TDs B. Mayfield Over 1.5 / table |
+[2026-11-30 19:28:21 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-11-30 19:28:23 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Auburn Clemson Dec-01 7:00 PM — Total — Over 148 Bet365 +100 ($98) / Under 148.5 FanDuel -110 ($102) — win+push at 148 — push +$92.73, miss -5.
+[2026-11-30 19:28:23 ET] syncing to GitHub (wide-builds banked new builds)
