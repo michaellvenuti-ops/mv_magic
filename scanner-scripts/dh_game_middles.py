@@ -5,6 +5,10 @@ Rules (identical to Chet's hourly scan): Middles finder on GAME lines
 (spreads/totals, not player props), width >= 3, every delivered leg
 carries book + price, both legs -170-or-better cap applied manually
 (the tool's Hedge Bet Odds max is disabled under Any Book target).
+Worst-miss cap (audit 2026-11-30, item 9): at $100/leg stakes only
+pairs whose worst miss (min(win1, win2) - $100) is >= -$15 are
+delivered/banked — both legs must pay >= $85 on a win (no leg worse
+than ~-118). 1Q/1H/moneyline-mixed markets are NOT dropped.
 Compact reporting; Smaller Bets pass (see dh_middles.py).
 State shape matches live game-middles-state.json ({"entries", "meta"}).
 Banked: data/game-middles-<date>.md. Alert-only.
@@ -21,13 +25,44 @@ from state import load_state, save_state
 SCAN = "game-middles"
 MIN_WINDOW = 3.0
 CAP = -170
+# Audit 2026-11-30 (item 9): worst-case miss cap. At $100/leg stakes
+# a leg's win is its American-odds profit on $100; the worst miss is
+# min(win1, win2) - $100. Only pairs with worst miss >= -$15 (both
+# legs pay >= $85 on a win, i.e. no leg worse than ~-118) are
+# delivered/banked. Re-grade: 2,784 entries, -$2,473.79 -> n=1,278,
+# +$2,962.54 (in-sample/optimistic). 1Q/1H/moneyline-mixed markets
+# are NOT dropped by this change.
+MISS_CAP = -15.0
+
+
+def leg_win(price):
+    """Profit on a $100 stake if this leg wins alone, or None."""
+    try:
+        p = int(price)
+    except (TypeError, ValueError):
+        return None
+    if p == 0:
+        return None
+    return float(p) if p > 0 else 10000.0 / abs(p)
+
+
+def worst_miss(mid):
+    """Worst-case miss at $100/leg stakes, or None if unpriceable."""
+    w1 = leg_win(mid["leg1"]["price"])
+    w2 = leg_win(mid["leg2"]["price"])
+    if w1 is None or w2 is None:
+        return None
+    return min(w1, w2) - 100.0
 
 
 def qualifies(mid):
     if mid["window"] < MIN_WINDOW:
         return False
-    return (price_in(mid["leg1"]["price"], CAP, 100000)
-            and price_in(mid["leg2"]["price"], CAP, 100000))
+    if not (price_in(mid["leg1"]["price"], CAP, 100000)
+            and price_in(mid["leg2"]["price"], CAP, 100000)):
+        return False
+    wm = worst_miss(mid)
+    return wm is not None and wm >= MISS_CAP
 
 
 def middle_key(mid):
