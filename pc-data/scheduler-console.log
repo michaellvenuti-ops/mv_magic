@@ -14851,3 +14851,30 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 13:09:58 ET] public_fade.py: OK in 2s
 [2026-12-01 13:11:14 ET] dh_positive_ev.py: FAILED (exit 2) in 76s — positive-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-positive-ev-2026-12-01.txt. No prices inven
 [2026-12-01 13:11:14 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 13:41:14 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 13:41:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 118 events (87 with odds), db total 340595 snapshots / 2274 events, feeds ok 6 fail 0
+[2026-12-01 13:42:03 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NFL HOU Texans PIT Steelers Dec-06 8:20 PM / Dec-06 8:20 PM / table / Passing TDs C. Stroud Under 1.5 / Alt Passing TDs C. Stroud 2+ / table | Caesar
+[2026-12-01 13:42:19 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 13:42:20 ET] wide_builds.py: OK in 1s — wide_builds: 17 qualifying builds, 0 NEW (banked wide-builds-2026-12-01.md)
+[2026-12-01 13:42:37 ET] dh_low_holds.py: OK in 17s — LOW-HOLDS: NBA UTA Jazz GS Warriors Today 10:15 PM / Today 10:15 PM / table / Points B. Sensabaugh Over 11.5 / Points B. Sensabaugh Under 11.5 / table | Bet365 
+[2026-12-01 13:43:44 ET] dh_game_middles.py: OK in 67s — GAME MIDDLE: NCAAB 5 Texas 7 Louisville Today 9:00 PM / Today 9:00 PM / table / Total Under 160.5 / Alt Total Over 160 / table bar_chart | FanDuel | ProphetX — 
+[2026-12-01 13:44:32 ET] dh_nhl_totals_middles.py: OK in 47s — NHL TOTAL MIDDLE: NHL WPG Jets Utah Mammoth Dec-02 9:30 PM / Dec-02 9:30 PM / table / Total Over 6 / Total Under 6.5 / table | BetMGM | DraftKings — window 0.5 
+[2026-12-01 13:47:07 ET] dh_key_number_middles.py: OK in 155s — key-number-middles: 1174 basketball rows excluded (football-only rule).
+[2026-12-01 13:49:41 ET] dh_basketball_key_middles.py: OK in 154s — basketball-key-middles: no new basketball middles.
+[2026-12-01 13:50:13 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 13:50:19 ET] rlm.py: OK in 6s
+[2026-12-01 13:50:22 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-01 13:50:24 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 13:51:27 ET] dh_prop_middles.py: OK in 63s — PROP MIDDLE CLEAN : NBA UTA Jazz GS Warriors Today 10:15 PM / Today 10:15 PM / table / Points B. Sensabaugh Under 12.5 / Points B. Sensabaugh Over 11.5 / table 
+[2026-12-01 13:52:56 ET] dh_sog_middles.py: OK in 89s — - 0 deliverables this run
+[2026-12-01 13:52:57 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles R 21.5/24.5 sits at -3.3c vs
+[2026-12-01 13:52:58 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 13:52:59 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 290 total tallied.
+[2026-12-01 13:53:00 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 427 total tallied.
+[2026-12-01 13:53:03 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 2 unverified, 1448 total tallied.
+[2026-12-01 13:53:04 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 13:53:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 13:53:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-01 13:53:08 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=7 queued_total=94
+[2026-12-01 13:53:08 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=94, limit=1)
+[2026-12-01 13:53:08 ET] syncing to GitHub (regular 10-minute sync)
