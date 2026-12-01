@@ -420,12 +420,15 @@
   "401911819": {
    "matchup": "UNC Greensboro at VMI",
    "date": "2026-12-01",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 2.5,
    "fav_team": "VMI",
    "dog_team": "UNC Greensboro",
-   "pregame_total": 147.5
+   "pregame_total": 147.5,
+   "alerted_at": "2026-12-01T18:49:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 149.5 -115 \u2014 UNC Greensboro at VMI (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 18:49:02 ET"
   },
   "401920683": {
    "matchup": "Columbia at St John's",
@@ -692,7 +695,7 @@
    "date": "2026-12-02",
    "alerted": false,
    "fav": "away",
-   "spread": 3.5,
+   "spread": 2.5,
    "fav_team": "Tennessee Tech",
    "dog_team": "MTSU",
    "pregame_total": 166.5
