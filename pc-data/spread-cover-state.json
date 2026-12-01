@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "ScoresAndOdds odds boards + consensus-picks (PC fetch, public sources only)",
-  "last_scan": "2026-11-29",
+  "last_scan": "2026-11-30",
   "method": "Frank Civittolo spread-cover: line movement toward a team + money% vs bet% divergence (NBA adds last-10 ATS context). Frank states no thresholds and no win-rate claim.",
   "flag_rule_chets_display_choice": "Flag when the spread moved >=1.0 pt toward a side vs its stored opener AND money% - bet% >= 10 pts on that side. NBA '3-signal' tag at >=7 ATS wins in the last 10.",
   "splits_source": "ScoresAndOdds public consensus pages (nba/consensus-picks, ncaab/consensus-picks) \u2014 % of Bets and % of Money, verified 2026-11-03 (NCAAB live; NBA same product, no games Nov 3)."
@@ -6111,6 +6111,91 @@
    "open_home_spread": -32.5,
    "open_source": "first stored sighting",
    "first_seen": "2026-11-29"
+  },
+  "NBA|2026-11-30|Wizards|Hornets": {
+   "open_home_spread": -3.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Nuggets|Pistons": {
+   "open_home_spread": -2.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Thunder|Nets": {
+   "open_home_spread": 8.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Lakers|Rockets": {
+   "open_home_spread": -7.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Celtics|Mavericks": {
+   "open_home_spread": 2.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Spurs|Bucks": {
+   "open_home_spread": 13.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NBA|2026-11-30|Pelicans|Kings": {
+   "open_home_spread": 2.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Rider|UConn": {
+   "open_home_spread": -44.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Florida A&M|Kennesaw State": {
+   "open_home_spread": -25.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Binghamton|FDU": {
+   "open_home_spread": -3.0,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Southeast Missouri State|Wichita State": {
+   "open_home_spread": -20.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Montana State|South Dakota": {
+   "open_home_spread": 4.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Washington State|Murray State": {
+   "open_home_spread": -10.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Lindenwood|Missouri State": {
+   "open_home_spread": -7.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Chicago State|Evansville": {
+   "open_home_spread": -8.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Western Illinois|Houston Christian": {
+   "open_home_spread": -13.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
+  },
+  "NCAAB|2026-11-30|Montana|Arizona State": {
+   "open_home_spread": -22.5,
+   "open_source": "first stored sighting",
+   "first_seen": "2026-11-30"
   }
  },
  "days": {
@@ -27364,6 +27449,307 @@
       "home_bet_pct": null,
       "home_money_pct": null,
       "splits_source": "",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     }
+    ],
+    "flags": []
+   }
+  },
+  "2026-11-30": {
+   "NBA": {
+    "games": [
+     {
+      "away": "Wizards",
+      "home": "Hornets",
+      "tipoff_et": "",
+      "open_home_spread": -3.5,
+      "current_home_spread": -3.5,
+      "away_spread_juice": -109,
+      "home_spread_juice": -111,
+      "away_bet_pct": 61,
+      "away_money_pct": 56,
+      "home_bet_pct": 39,
+      "home_money_pct": 44,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Nuggets",
+      "home": "Pistons",
+      "tipoff_et": "",
+      "open_home_spread": -2.5,
+      "current_home_spread": -2.5,
+      "away_spread_juice": -116,
+      "home_spread_juice": -104,
+      "away_bet_pct": 58,
+      "away_money_pct": 55,
+      "home_bet_pct": 42,
+      "home_money_pct": 45,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Thunder",
+      "home": "Nets",
+      "tipoff_et": "",
+      "open_home_spread": 8.5,
+      "current_home_spread": 8.5,
+      "away_spread_juice": -114,
+      "home_spread_juice": -106,
+      "away_bet_pct": 45,
+      "away_money_pct": 43,
+      "home_bet_pct": 55,
+      "home_money_pct": 57,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Lakers",
+      "home": "Rockets",
+      "tipoff_et": "",
+      "open_home_spread": -7.5,
+      "current_home_spread": -7.5,
+      "away_spread_juice": -115,
+      "home_spread_juice": -105,
+      "away_bet_pct": 69,
+      "away_money_pct": 66,
+      "home_bet_pct": 31,
+      "home_money_pct": 34,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Celtics",
+      "home": "Mavericks",
+      "tipoff_et": "",
+      "open_home_spread": 2.5,
+      "current_home_spread": 2.5,
+      "away_spread_juice": -113,
+      "home_spread_juice": -107,
+      "away_bet_pct": 52,
+      "away_money_pct": 48,
+      "home_bet_pct": 48,
+      "home_money_pct": 52,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Spurs",
+      "home": "Bucks",
+      "tipoff_et": "",
+      "open_home_spread": 13.5,
+      "current_home_spread": 13.5,
+      "away_spread_juice": -106,
+      "home_spread_juice": -114,
+      "away_bet_pct": 67,
+      "away_money_pct": 65,
+      "home_bet_pct": 33,
+      "home_money_pct": 35,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Pelicans",
+      "home": "Kings",
+      "tipoff_et": "",
+      "open_home_spread": 2.5,
+      "current_home_spread": 2.5,
+      "away_spread_juice": -113,
+      "home_spread_juice": -107,
+      "away_bet_pct": 76,
+      "away_money_pct": 69,
+      "home_bet_pct": 24,
+      "home_money_pct": 31,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     }
+    ],
+    "flags": []
+   },
+   "NCAAB": {
+    "games": [
+     {
+      "away": "Rider",
+      "home": "UConn",
+      "tipoff_et": "",
+      "open_home_spread": -44.5,
+      "current_home_spread": -44.5,
+      "away_spread_juice": -108,
+      "home_spread_juice": -112,
+      "away_bet_pct": 57,
+      "away_money_pct": 61,
+      "home_bet_pct": 43,
+      "home_money_pct": 39,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Florida A&M",
+      "home": "Kennesaw State",
+      "tipoff_et": "",
+      "open_home_spread": -25.5,
+      "current_home_spread": -25.5,
+      "away_spread_juice": -118,
+      "home_spread_juice": -102,
+      "away_bet_pct": 56,
+      "away_money_pct": 46,
+      "home_bet_pct": 44,
+      "home_money_pct": 54,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Binghamton",
+      "home": "FDU",
+      "tipoff_et": "",
+      "open_home_spread": -3.0,
+      "current_home_spread": -3.0,
+      "away_spread_juice": -105,
+      "home_spread_juice": -115,
+      "away_bet_pct": 41,
+      "away_money_pct": 26,
+      "home_bet_pct": 59,
+      "home_money_pct": 74,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Southeast Missouri State",
+      "home": "Wichita State",
+      "tipoff_et": "",
+      "open_home_spread": -20.5,
+      "current_home_spread": -20.5,
+      "away_spread_juice": -115,
+      "home_spread_juice": -105,
+      "away_bet_pct": 40,
+      "away_money_pct": 35,
+      "home_bet_pct": 60,
+      "home_money_pct": 65,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Montana State",
+      "home": "South Dakota",
+      "tipoff_et": "",
+      "open_home_spread": 4.5,
+      "current_home_spread": 4.5,
+      "away_spread_juice": -113,
+      "home_spread_juice": -107,
+      "away_bet_pct": 39,
+      "away_money_pct": 55,
+      "home_bet_pct": 61,
+      "home_money_pct": 45,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Washington State",
+      "home": "Murray State",
+      "tipoff_et": "",
+      "open_home_spread": -10.5,
+      "current_home_spread": -10.5,
+      "away_spread_juice": -110,
+      "home_spread_juice": -110,
+      "away_bet_pct": 52,
+      "away_money_pct": 43,
+      "home_bet_pct": 48,
+      "home_money_pct": 57,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Lindenwood",
+      "home": "Missouri State",
+      "tipoff_et": "",
+      "open_home_spread": -7.5,
+      "current_home_spread": -7.5,
+      "away_spread_juice": -106,
+      "home_spread_juice": -114,
+      "away_bet_pct": 40,
+      "away_money_pct": 35,
+      "home_bet_pct": 60,
+      "home_money_pct": 65,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Chicago State",
+      "home": "Evansville",
+      "tipoff_et": "",
+      "open_home_spread": -8.5,
+      "current_home_spread": -8.5,
+      "away_spread_juice": -115,
+      "home_spread_juice": -105,
+      "away_bet_pct": 41,
+      "away_money_pct": 14,
+      "home_bet_pct": 59,
+      "home_money_pct": 86,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Western Illinois",
+      "home": "Houston Christian",
+      "tipoff_et": "",
+      "open_home_spread": -13.5,
+      "current_home_spread": -13.5,
+      "away_spread_juice": -110,
+      "home_spread_juice": -110,
+      "away_bet_pct": 42,
+      "away_money_pct": 37,
+      "home_bet_pct": 58,
+      "home_money_pct": 63,
+      "splits_source": "ScoresAndOdds consensus-picks",
+      "ats_away_last10": null,
+      "ats_home_last10": null,
+      "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
+     },
+     {
+      "away": "Montana",
+      "home": "Arizona State",
+      "tipoff_et": "",
+      "open_home_spread": -22.5,
+      "current_home_spread": -22.5,
+      "away_spread_juice": -113,
+      "home_spread_juice": -107,
+      "away_bet_pct": 49,
+      "away_money_pct": 50,
+      "home_bet_pct": 51,
+      "home_money_pct": 50,
+      "splits_source": "ScoresAndOdds consensus-picks",
       "ats_away_last10": null,
       "ats_home_last10": null,
       "notes": "PC fetch v1: ATS last-10 not fetched (null, never computed); splits matched from consensus text blocks by line/order."
