@@ -30,11 +30,23 @@ hr{border:none;border-top:1px solid #30363d;margin:28px 0}
 <main>
 <p class="back"><a href="podcast-edges.html">&larr; Back to Podcast Edges</a></p>
 <h1>Circles Off — Edges (Rob Pizzola)</h1>
-<p class="stamp">Updated Nov 30, 2026 by Chet</p>
+<p class="stamp">Updated Dec 1, 2026 by Chet</p>
 <p class="note">Every edge mined from Rob Pizzola&rsquo;s <strong>Circles Off</strong> (The Hammer Betting Network) — <strong>methods, not picks</strong>. Nothing here is a live bet.</p>
 <p class="note">Listen to the show on Spotify: <a href="https://open.spotify.com/show/4DxhjavM1fAdYkVw2iJI9f">Circles Off</a></p>
 <hr>
-<div class="card">
+<!-- ASK-THIS-SHOW-START -->
+<div class="show-search" id="show-search">
+<label for="show-search-input">Ask this show</label>
+<div class="show-search-row">
+<input id="show-search-input" type="search" placeholder="Type a word or phrase &mdash; e.g. Kalshi" autocomplete="off">
+<button id="show-search-clear" type="button" aria-label="Clear search">&#10005;</button>
+</div>
+<p class="show-search-hint">Searches episode titles, headlines and edges on this page &mdash; plus the full episode reports. Press Esc to clear.</p>
+<p class="show-search-count" id="show-search-count" aria-live="polite"></p>
+<div id="show-search-results"></div>
+</div>
+<!-- ASK-THIS-SHOW-END -->
+<div class="card" id="ep-1">
 <h2><span class="tag sim">SIM</span> &ldquo;How To Actually Build An NFL Game Simulator In Excel (And Claude)&rdquo;</h2>
 <p class="stamp">Rob Pizzola &bull; Nov 25, 2026 &bull; ~33 min &bull; <a href="nfl-sim.html">Try the web sim &rarr;</a></p>
 <p><strong>The headline, in his own words:</strong> the sim is not an edge. &ldquo;The sim turns your assumptions into probabilities consistently.&rdquo; The value is in building it, validating it against 5,199 real NFL games, and seeing where it breaks.</p>
@@ -47,5 +59,142 @@ hr{border:none;border-top:1px solid #30363d;margin:28px 0}
 <p class="note">Only the NFL sim episode (Nov 25) has been mined so far. Other Circles Off episodes are not yet transcribed or mined — they will be added here as they are done.</p>
 <p class="foot">Sources: Circles Off (Rob Pizzola, The Hammer Betting Network). Nothing on this page is a live pick or a bet to place.</p>
 </main>
+<!-- ASK-THIS-SHOW-JS-START -->
+<script>
+(function(){
+var INDEX_URL = "podcast-search/circles-off-search.json";
+var input = document.getElementById('show-search-input');
+var clearBtn = document.getElementById('show-search-clear');
+var countEl = document.getElementById('show-search-count');
+var resultsEl = document.getElementById('show-search-results');
+var indexPromise = null, domEpisodes = null, indexFailed = false;
+function norm(s){ return (s || '').toLowerCase(); }
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function escRe(s){ return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
+function highlight(text, terms){
+  var out = esc(text);
+  terms.forEach(function(t){ if(!t) return;
+    out = out.replace(new RegExp('(' + escRe(t) + ')','gi'), '<mark>$1</mark>'); });
+  return out;
+}
+function loadIndex(){
+  if(!indexPromise){
+    indexPromise = fetch(INDEX_URL).then(function(r){
+      if(!r.ok) throw new Error('index HTTP ' + r.status);
+      return r.json();
+    }).then(function(d){ return d.episodes || []; }).catch(function(){
+      indexFailed = true; return null; });
+  }
+  return indexPromise;
+}
+function domIndex(){
+  if(domEpisodes) return domEpisodes;
+  domEpisodes = [];
+  var cards = document.querySelectorAll('div.card');
+  cards.forEach(function(card, i){
+    var h2 = card.querySelector('h2');
+    var stamp = card.querySelector('p.stamp');
+    var lis = card.querySelectorAll('li');
+    var edges = [];
+    lis.forEach(function(li){ edges.push(li.textContent.trim()); });
+    var headline = '';
+    card.querySelectorAll('p').forEach(function(p){
+      if(p.textContent.indexOf('The headline') !== -1) headline = p.textContent.trim(); });
+    var report = null;
+    card.querySelectorAll('a').forEach(function(a){
+      if(/Full (edges )?report/.test(a.textContent)) report = a.getAttribute('href'); });
+    domEpisodes.push({id: card.id || ('ep-' + (i+1)),
+      title: h2 ? h2.textContent.trim() : ('Episode ' + (i+1)),
+      stamp: stamp ? stamp.textContent.trim() : '',
+      headline: headline, edges: edges, report: report, full: ''});
+  });
+  return domEpisodes;
+}
+function search(episodes, query){
+  var terms = norm(query).split(/\s+/).filter(function(t){ return t.length > 0; });
+  if(!terms.length) return [];
+  var out = [];
+  episodes.forEach(function(ep, order){
+    var title = norm(ep.title), head = norm(ep.headline);
+    var edgeText = norm((ep.edges || []).join(' '));
+    var full = norm(ep.full || '');
+    var blob = title + ' ' + head + ' ' + edgeText + ' ' + full;
+    var score = 0, ok = true;
+    terms.forEach(function(t){
+      if(blob.indexOf(t) === -1){ ok = false; return; }
+      if(title.indexOf(t) !== -1) score += 3;
+      else if(head.indexOf(t) !== -1) score += 2;
+      else if(edgeText.indexOf(t) !== -1) score += 1;
+      else score += 1;
+    });
+    if(!ok) return;
+    var lines = [], fullOnly = true;
+    if(head){ terms.forEach(function(t){ if(head.indexOf(t) !== -1) fullOnly = false; }); }
+    (ep.edges || []).forEach(function(e){
+      var ne = norm(e);
+      if(terms.some(function(t){ return ne.indexOf(t) !== -1; })){
+        if(lines.length < 3) lines.push(e);
+        fullOnly = false;
+      }
+    });
+    if(!lines.length && head && terms.some(function(t){ return head.indexOf(t) !== -1; }))
+      lines.push(ep.headline);
+    var snippet = '';
+    if(fullOnly && full){
+      var pos = -1;
+      terms.forEach(function(t){ var p = full.indexOf(t); if(p !== -1 && (pos === -1 || p < pos)) pos = p; });
+      if(pos !== -1){
+        var start = Math.max(0, pos - 120);
+        snippet = (ep.full || '').substring(start, pos + 180);
+        if(start > 0) snippet = '…' + snippet;
+        snippet += '…';
+      }
+    }
+    out.push({ep: ep, score: score, order: order, lines: lines,
+              fullOnly: fullOnly, snippet: snippet});
+  });
+  out.sort(function(a,b){ return (b.score - a.score) || (a.order - b.order); });
+  return out;
+}
+function render(query){
+  var q = (query || '').trim();
+  if(!q){ countEl.textContent = ''; resultsEl.innerHTML = ''; return; }
+  loadIndex().then(function(eps){
+    var fromDom = false;
+    if(!eps){ eps = domIndex(); fromDom = true; }
+    var terms = norm(q).split(/\s+/).filter(function(t){ return t.length > 0; });
+    var hits = search(eps, q);
+    countEl.textContent = hits.length + (hits.length === 1 ? ' episode matches ' : ' episodes match ') +
+      '\u201c' + q + '\u201d' + (fromDom ? ' (page only — full-report index did not load)' : '');
+    if(!hits.length){
+      resultsEl.innerHTML = '<p class="noresults">No matches in this show. Try a shorter word, or another spelling.</p>';
+      return;
+    }
+    var h = '';
+    hits.forEach(function(hit){
+      var ep = hit.ep;
+      h += '<div class="result"><h3><a href="#' + esc(ep.id) + '">' + highlight(ep.title, terms) + '</a></h3>';
+      if(ep.stamp) h += '<p class="match">' + esc(ep.stamp) + '</p>';
+      hit.lines.forEach(function(ln){ h += '<p class="match">&bull; ' + highlight(ln, terms) + '</p>'; });
+      if(hit.fullOnly && hit.snippet)
+        h += '<p class="fullonly">Matched in the full report: &ldquo;' + highlight(hit.snippet, terms) + '&rdquo;</p>';
+      if(ep.report) h += '<p><a href="' + esc(ep.report) + '">Full report &rarr;</a></p>';
+      h += '</div>';
+    });
+    resultsEl.innerHTML = h;
+  });
+}
+var timer = null;
+input.addEventListener('input', function(){
+  clearTimeout(timer);
+  timer = setTimeout(function(){ render(input.value); }, 150);
+});
+input.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){ input.value = ''; render(''); input.blur(); }
+});
+clearBtn.addEventListener('click', function(){ input.value = ''; render(''); input.focus(); });
+})();
+</script>
+<!-- ASK-THIS-SHOW-JS-END -->
 </body>
 </html>
