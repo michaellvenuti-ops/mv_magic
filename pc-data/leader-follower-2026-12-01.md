@@ -5,3 +5,5 @@
 ## 2026-12-01T07:32:16-05:00 — 24 games, 0 leads credited
 ## 2026-12-01T09:18:53-05:00 — no-follow: Kalshi Chargers @ Buccaneers | 2026-12-01 spread (only 0 followed)
 ## 2026-12-01T09:18:54-05:00 — 24 games, 0 leads credited
+## 2026-12-01T11:47:46-05:00 — no-follow: Kalshi Dolphins @ Broncos | 2026-12-01 spread (only 2 followed)
+## 2026-12-01T11:47:47-05:00 — 24 games, 0 leads credited
