@@ -266,7 +266,8 @@
    "spread": 42.5,
    "fav_team": "UConn",
    "dog_team": "Rider",
-   "pregame_total": 138.5
+   "pregame_total": 138.5,
+   "final": true
   },
   "401926789": {
    "matchup": "Florida A&M at Kennesaw St",
@@ -284,12 +285,14 @@
   "401925633": {
    "matchup": "Central Penn at Coppin St",
    "date": "2026-12-01",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921267": {
    "matchup": "Hartwick at Loyola MD",
    "date": "2026-12-01",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401911280": {
    "matchup": "Binghamton at FDU",
@@ -342,12 +345,15 @@
   "401925881": {
    "matchup": "Montana St at South Dakota",
    "date": "2026-12-01",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 4.5,
    "fav_team": "Montana St",
    "dog_team": "South Dakota",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-11-30T20:47:19",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 146.5 -115 \u2014 Montana St at South Dakota (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 146.5 (gap -12.5, bar 5) | H1 67 | as of 20:47:03 ET"
   },
   "401924954": {
    "matchup": "W Illinois at Hou Christian",
