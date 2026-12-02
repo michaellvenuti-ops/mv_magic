@@ -59,3 +59,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -110 — Alcorn St at Iowa State (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Over 153.5 -120 — Pepperdine at Abilene Chrstn (TRAILING FAVE) | pregame favorite Pepperdine trails at half (Abilene Chrstn leads); pace is slow (proj 148.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 20:52:02 ET
 ## 2026-12-01 20:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 161.5 — SF Austin at SMU (2ND BITE) | 1H total 85 cleared implied 1H line 74.75 by +10.2; pace proj 170.0 vs live total 161.5 -- take the Over again at the half | H1 85 | as of 20:56:02 ET
+## 2026-12-01 20:57:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 160.5 — North Alabama at DePaul (2ND BITE) | 1H total 85 cleared implied 1H line 67.75 by +17.2; pace proj 170.0 vs live total 160.5 -- take the Over again at the half | H1 85 | as of 20:57:02 ET
