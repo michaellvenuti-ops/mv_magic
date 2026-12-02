@@ -20246,6 +20246,20 @@
    "winner": "Houston Christian Huskies"
   },
   {
+   "date": "2026-12-01",
+   "away": "Boston College Eagles",
+   "home": "Georgia Bulldogs",
+   "first": "Boston College Eagles",
+   "first_side": "away",
+   "first_kind": "2PT",
+   "first_elapsed_sec": 38,
+   "winner": "Georgia Bulldogs",
+   "seq": "2-0>2-2>2-5>4-5>6-5>6-7>6-8>6-9>9-9>9-11>9-13>12-13>14-13>16-13>16-16>19-16>21-16>21-18>23-18>25-18>25-19>27-19>27-22>27-24>27-26>29-26>31-26>31-28>34-28>35-28>35-31>35-33>35-35>35-38>37-38>37-40>39-40>39-42>40-42>41-42>41-43>41-44>42-44>43-44>43-46>43-48>44-48>45-48>45-50>47-50>47-52>50-52>50-54>53-54>55-54>57-54>57-55>57-56>58-56>58-58>61-58>61-60>61-61>61-62>61-65>61-66>61-67>61-68",
+   "lead_changes": 7,
+   "ties": 6,
+   "final": "61-68"
+  },
+  {
    "away": "Champion Christian Tigers",
    "date": "2026-12-01",
    "final": "57-109",
@@ -20275,17 +20289,31 @@
   },
   {
    "date": "2026-12-01",
-   "away": "Washington Adventist Shock",
-   "home": "North Carolina A&T Aggies",
-   "first": "Washington Adventist Shock",
+   "away": "Vassar Brewers",
+   "home": "Bryant Bulldogs",
+   "first": "Vassar Brewers",
    "first_side": "away",
-   "first_kind": "FT",
+   "first_kind": "3PT",
+   "first_elapsed_sec": 174,
+   "winner": "Bryant Bulldogs",
+   "seq": "3-0>5-0>5-2>5-5>7-5>7-8>7-9>7-10>9-10>9-13>11-13>11-16>11-19>13-19>16-19>16-21>18-21>18-22>18-23>18-26>21-26>24-26>24-27>24-28>24-30>24-32>27-32>27-34>27-36>27-39>27-42>29-42>31-42>33-42>33-44>33-46>33-48>34-48>36-48>36-50>36-53>38-53>38-56>38-59>38-62>40-62>40-65>43-65>43-66>43-69>43-71>43-73>45-73>45-75>48-75>51-75>51-78>53-78>53-81>53-83>55-83>55-85>55-88",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "55-88"
+  },
+  {
+   "away": "Washington Adventist Shock",
+   "date": "2026-12-01",
+   "final": "67-90",
+   "first": "Washington Adventist Shock",
    "first_elapsed_sec": 49,
-   "winner": "North Carolina A&T Aggies",
-   "seq": "1-0>3-0>5-0>5-1>5-2>7-2>7-4>7-6>7-8>10-8>12-8>12-10>15-10>15-12>17-12>17-13>18-13>19-13>19-14>21-14>21-16>21-19>21-21>23-21>25-21>25-24>27-24>27-27>28-27>29-27>29-29>29-30>29-32>29-33>29-34>31-34>31-37>31-38>31-39>33-39>33-41>33-43>35-43>35-45>35-47>37-47>38-47>38-50>38-52>38-54>41-54>41-56>43-56>43-58>43-61>45-61>45-63>45-64>47-64>48-64>48-66>50-66>50-69>50-71>50-73>51-73>52-73>54-73>55-73>56-73>56-75>56-77>58-77>58-80>58-82>58-84>58-86>58-88>59-88>60-88>60-90>62-90>64-90>65-90>67-90",
+   "first_kind": "FT",
+   "first_side": "away",
+   "home": "North Carolina A&T Aggies",
    "lead_changes": 3,
+   "seq": "1-0>3-0>5-0>5-1>5-2>7-2>7-4>7-6>7-8>10-8>12-8>12-10>15-10>15-12>17-12>17-13>18-13>19-13>19-14>21-14>21-16>21-19>21-21>23-21>25-21>25-24>27-24>27-27>28-27>29-27>29-29>29-30>29-32>29-33>29-34>31-34>31-37>31-38>31-39>33-39>33-41>33-43>35-43>35-45>35-47>37-47>38-47>38-50>38-52>38-54>41-54>41-56>43-56>43-58>43-61>45-61>45-63>45-64>47-64>48-64>48-66>50-66>50-69>50-71>50-73>51-73>52-73>54-73>55-73>56-73>56-75>56-77>58-77>58-80>58-82>58-84>58-86>58-88>59-88>60-88>60-90>62-90>64-90>65-90>67-90",
    "ties": 3,
-   "final": "67-90"
+   "winner": "North Carolina A&T Aggies"
   }
  ],
  "tally": {
@@ -21106,18 +21134,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Boston College Eagles": {
-   "gp": 8,
-   "scored_first": 4,
+   "gp": 9,
+   "scored_first": 5,
    "kinds": {
     "3PT": 1,
-    "2PT": 1,
+    "2PT": 2,
     "FT": 2
    },
    "won_when_first": 4,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 50.0,
-   "win_pct_when_first": 100.0,
+   "scored_first_pct": 55.6,
+   "win_pct_when_first": 80.0,
    "win_pct_when_not_first": 75.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -22146,7 +22174,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Bryant Bulldogs": {
-   "gp": 8,
+   "gp": 9,
    "scored_first": 2,
    "kinds": {
     "3PT": 1,
@@ -22154,11 +22182,11 @@
     "FT": 0
    },
    "won_when_first": 1,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 25.0,
+   "scored_first_pct": 22.2,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 33.3,
+   "win_pct_when_not_first": 42.9,
    "won_by_one_when_first_pct": 0.0
   },
   "Quinnipiac Bobcats": {
@@ -25106,7 +25134,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Georgia Bulldogs": {
-   "gp": 7,
+   "gp": 8,
    "scored_first": 6,
    "kinds": {
     "3PT": 2,
@@ -25114,9 +25142,9 @@
     "FT": 2
    },
    "won_when_first": 4,
-   "won_when_not_first": 1,
+   "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 85.7,
+   "scored_first_pct": 75.0,
    "win_pct_when_first": 66.7,
    "win_pct_when_not_first": 100.0,
    "won_by_one_when_first_pct": 0.0
@@ -29569,6 +29597,22 @@
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": null
   },
+  "Vassar Brewers": {
+   "gp": 1,
+   "scored_first": 1,
+   "kinds": {
+    "3PT": 1,
+    "2PT": 0,
+    "FT": 0
+   },
+   "won_when_first": 0,
+   "won_when_not_first": 0,
+   "won_by_one_when_first": 0,
+   "scored_first_pct": 100.0,
+   "win_pct_when_first": 0.0,
+   "win_pct_when_not_first": null,
+   "won_by_one_when_first_pct": 0.0
+  },
   "Washington Adventist Shock": {
    "gp": 1,
    "scored_first": 1,
@@ -29587,20 +29631,20 @@
   }
  },
  "league": {
-  "games": 1449,
+  "games": 1451,
   "home_scored_first": 860,
   "first_team_won": 920,
   "first_team_won_by_one": 13,
   "first_team_won_by_one_pct": 0.9,
   "kinds": {
-   "3PT": 436,
-   "2PT": 866,
+   "3PT": 437,
+   "2PT": 867,
    "FT": 147
   },
   "avg_lead_changes": 3.74,
-  "median_first_score_sec": 32,
-  "home_scored_first_pct": 59.4,
-  "first_team_win_pct": 63.5
+  "median_first_score_sec": 33,
+  "home_scored_first_pct": 59.3,
+  "first_team_win_pct": 63.4
  },
  "lead_change_team_avgs": {
   "Alabama State Hornets": {
@@ -29859,9 +29903,9 @@
    "avg_per_game": 0.57
   },
   "Boston College Eagles": {
-   "games": 8,
-   "lead_changes": 25,
-   "avg_per_game": 3.12
+   "games": 9,
+   "lead_changes": 32,
+   "avg_per_game": 3.56
   },
   "Western New Mexico Mustangs": {
    "games": 1,
@@ -30184,9 +30228,9 @@
    "avg_per_game": 4.0
   },
   "Bryant Bulldogs": {
-   "games": 8,
-   "lead_changes": 53,
-   "avg_per_game": 6.62
+   "games": 9,
+   "lead_changes": 54,
+   "avg_per_game": 6.0
   },
   "Quinnipiac Bobcats": {
    "games": 7,
@@ -31109,9 +31153,9 @@
    "avg_per_game": 0.33
   },
   "Georgia Bulldogs": {
-   "games": 7,
-   "lead_changes": 23,
-   "avg_per_game": 3.29
+   "games": 8,
+   "lead_changes": 30,
+   "avg_per_game": 3.75
   },
   "Oklahoma State Cowboys": {
    "games": 7,
@@ -32502,6 +32546,11 @@
    "games": 1,
    "lead_changes": 0,
    "avg_per_game": 0.0
+  },
+  "Vassar Brewers": {
+   "games": 1,
+   "lead_changes": 1,
+   "avg_per_game": 1.0
   },
   "Washington Adventist Shock": {
    "games": 1,
