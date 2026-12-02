@@ -1,0 +1,83 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futures Pairs (Arb Watch) (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:20px;margin:28px 0 6px} h3{font-size:16px;margin:18px 0 2px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+.note{color:#d29922;font-size:13px;margin:6px 0}
+.warn{color:#f85149;font-size:13px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;min-width:560px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+ul,ol{padding-left:22px} li{margin:2px 0}
+a{color:#58a6ff}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.card{border:1px solid #30363d;border-radius:10px;padding:14px 16px;margin:12px 0;background:#121821}
+.card h2{margin-top:0}
+.play{border:1px solid #30363d;border-left:6px solid #58a6ff;border-radius:10px;padding:14px 16px;margin:12px 0;background:#141c2a}
+.play .pick{font-size:20px;font-weight:800;color:#7ee2a0;line-height:1.3}
+.play .legs{font-size:15px;margin-top:4px}
+.play .meta{color:#9da7b3;font-size:13px;margin-top:4px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.badge.win{background:#1f6f3a;color:#fff} .badge.loss{background:#8b1e1e;color:#fff}
+.badge.push{background:#555;color:#fff} .badge.pending{background:#7a5b00;color:#fff}
+.badge.clean{background:#1f6f3a;color:#fff} .badge.risk{background:#7a3b00;color:#fff}
+details{border:1px solid #30363d;border-radius:10px;padding:10px 14px;margin-top:20px}
+details summary{cursor:pointer;font-weight:700;font-size:16px}
+</style></head><body>
+<div class='note'>Snapshot of this board at end of day 2026-12-02 (archived daily; live version is the un-dated board page).</div>
+<h1>Futures Pairs (Arb Watch) (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 1, 2026 by Chet</p>
+<div class="sub">Latest scan list: futures-pairs-2026-12-01.md · page built 2026-12-01 23:44 ET</div>
+
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — 2026-12-01 (09:24 ET run; No prices read 09:26–09:27 ET)</h2>
+<h3>Read times and sources</h3>
+<ul>
+<li>Book prices: FRESH — <code>futures-board-2026-12-01.json</code> (pulled ~09:10 ET). Stale cells EXCLUDED from all pairing math (Super Bowl: Patriots BetMGM +20,000; NFL MVP: Mahomes Caesars +2,500, Prescott BetMGM +25,000, Love BetMGM +50,000, Cousins BetMGM +50,000; NBA: Thunder/Timberwolves/Raptors/Nuggets/Heat/Cavaliers Caesars; Stanley Cup: Lightning DraftKings +750 / Caesars +700 / Hard Rock +750, Avalanche Caesars +1,200, Golden Knights Caesars +1,200, Mammoth Caesars +2,500, Canadiens Caesars +2,500, Senators Caesars +5,000; Heisman: Smith Bet365 −5,000, Toney/Chambliss/Leavitt/Maiava/Hoover/Mateer/Reed/Dampier +7,200/Gio Lopez DraftKings).</li>
+<li>Exchange No prices: live browser reads Dec 1, 2026, 09:26–09:27 ET (1 browser task, no sign-in, quoted No-button prices only, none derived).</li>
+</ul>
+<p>  - Kalshi NFL MVP — kalshi.com/markets/kxnflmvp/ap-pro-football-regular-season-mvp: Jaxon Smith-Njigba No 97¢ (Yes 4¢); Brock Purdy No 75¢ (Yes 26¢).</p>
+<p>  - Polymarket US NFL MVP — polymarket.us/event/nfl-mvp-2027-02-11-w: Jaxon Smith-Njigba No 98% (Yes 3%).</p>
+<p>  - Kalshi Stanley Cup — kalshi.com/markets/kxnhl/stanley-cup/kxnhl-27: Wild No 90¢ (Yes 11¢); Hurricanes No 83¢ (Yes 18¢). Re-checked 09:27, unchanged.</p>
+<p>  - Polymarket US Stanley Cup — polymarket.us/event/nhl-champ-2027-06-18-w: Wild No 89% (Yes 12%); Hurricanes No 83% (Yes 18%). Re-checked 09:27, unchanged.</p>
+<ul>
+<li>Scope note: screened all 5 markets by board Yes% with the zero-spread bound (arb impossible when best book implied% + (100 − Yes%) ≥ 97). Only 5 pairs were within reach of the bar and got live No reads (below). No other team was within 2pts of the bar. Gap flags use board Yes% and need no No read.</li>
+<li>Dedupe: <code>arbitrage-state.json</code> (62 entries) and <code>kalshi-poly-arb-state.json</code> (13 entries) contain no futures-outright overlap for today&#x27;s candidate teams (76ers entries in kalshi-poly-arb-state are single-game Nov 6 alt-spread entries, not the NBA Championship futures outright). No pair skipped on that ground.</li>
+</ul>
+<h3>DELIVERABLES — 0 new arb pairs; 3 price-gap flags</h3>
+<h4>Arb pairs</h4>
+<p>None qualify today. Closest: Jaxon Smith-Njigba / BetMGM / Kalshi at 97.79% combined (No 97¢, 1¢ dearer than the 96¢ that would have cleared the bar — $2,780 / 2.26%); Wild / Polymarket US died on a 1-point No tick, 88% → 89%.</p>
+<h4>Price gaps — not locks</h4>
+<ul>
+<li>NFL MVP 2026 — <b>Joe Burrow — FanDuel −125 (55.56%) vs Kalshi Yes 49% — gap +6.56</b> (CHANGED: was +4.56 yesterday at Yes 51%; FanDuel −125 unchanged, exchange Yes eased 51% → 49%).</li>
+<li>NFL MVP 2026 — <b>Joe Burrow — FanDuel −125 (55.56%) vs Polymarket US Yes 49% — gap +6.56</b> (CHANGED, same move).</li>
+<li>NFL MVP 2026 — <b>Josh Allen — FanDuel +800 (11.11%) vs Polymarket US Yes 6% — gap +5.11</b> (NEW pair key; Allen collapsed on the exchanges, books still +750–+800).</li>
+<li>Allen vs Kalshi Yes 7% is +4.11 — under the bar, not flagged.</li>
+</ul>
+<h3>Near-bar arb table (live No prices, book leg $1,000)</h3>
+<p>Best non-stale book price per team; profit = guaranteed $ on $1,000 book leg + No stake at the live No price; profit% = profit / total staked. Bar: combined (book implied% + No cost%) &lt; 97%.</p>
+<div class='wrap'><table><tr><th>Team</th><th>Market</th><th>Best book</th><th>imp%</th><th>Exchange</th><th>No</th><th>combined</th><th>No stake</th><th>profit $</th><th>profit%</th></tr>
+<tr><td>Jaxon Smith-Njigba</td><td>NFL MVP 2026</td><td>BetMGM +12,500</td><td>0.79</td><td>Kalshi</td><td>97¢</td><td>97.79</td><td>$122,220.00</td><td>+$2,780.00</td><td>2.26%</td></tr>
+<tr><td>Jaxon Smith-Njigba</td><td>NFL MVP 2026</td><td>BetMGM +12,500</td><td>0.79</td><td>Polymarket US</td><td>98%</td><td>98.79</td><td>$123,480.00</td><td>+$1,520.00</td><td>1.22%</td></tr>
+<tr><td>Brock Purdy</td><td>NFL MVP 2026</td><td>BetMGM +325</td><td>23.53</td><td>Kalshi</td><td>75¢</td><td>98.53</td><td>$3,187.50</td><td>+$62.50</td><td>1.49%</td></tr>
+<tr><td>Wild</td><td>Stanley Cup 2026-27</td><td>Caesars +1,000</td><td>9.09</td><td>Kalshi</td><td>90¢</td><td>99.09</td><td>$9,900.00</td><td>+$100.00</td><td>0.92%</td></tr>
+<tr><td>Wild</td><td>Stanley Cup 2026-27</td><td>Caesars +1,000</td><td>9.09</td><td>Polymarket US</td><td>89%</td><td>98.09</td><td>$9,790.00</td><td>+$210.00</td><td>1.95%</td></tr>
+<tr><td>Hurricanes</td><td>Stanley Cup 2026-27</td><td>Caesars +550</td><td>15.38</td><td>Kalshi</td><td>83¢</td><td>98.38</td><td>$5,395.00</td><td>+$105.00</td><td>1.64%</td></tr>
+<tr><td>Hurricanes</td><td>Stanley Cup 2026-27</td><td>Caesars +550</td><td>15.38</td><td>Polymarket US</td><td>83%</td><td>98.38</td><td>$5,395.00</td><td>+$105.00</td><td>1.64%</td></tr>
+</table></div>
+<p>Screened out by bound (no live No read — would need a negative spread to qualify): 49ers / Polymarket US 98.00%, 76ers / Kalshi 98.00%, Heat 98.44% both exchanges, Trail Blazers 98.78% both exchanges, Canadiens 98.76% both exchanges, Dampier 98.76% both exchanges. All other teams ≥ 99%.</p>
+<h3>Pairs that NO LONGER QUALIFY (kept in state, last_seen unchanged, not delivered)</h3>
+<ul>
+<li>Stanley Cup 2026-27 — Wild — Caesars / Polymarket US arb: DEAD — Poly No ticked 88% → 89% (live Yes 12%). Combined 98.09%, profit $210, 1.95%. Was NEW Nov 28 at $430, 4.07%.</li>
+<li>Stanley Cup 2026-27 — Wild — Caesars / Kalshi arb: not in state (never qualified); live No 90¢ → 99.09%, $100 / 0.92%.</li>
+<li>Stanley Cup 2026-27 — Hurricanes — Caesars / Kalshi and Caesars / Polymarket US: not in state; live No 83¢ / 83% → 98.38%, $105 / 1.64% both.</li>
+<li>NFL MVP 2026 — Jaxon Smith-Njigba — BetMGM / Kalshi and BetMGM / Polymarket US: NEW candidate, never qualified — No 97¢ / 98% → 97.79% / 98.79%. The Kalshi leg misses the bar by 0.79pt (a No tick to 96¢ re-opens it at ~3.21%).</li>
+<li>NFL MVP 2026 — Brock Purdy — BetMGM / Kalshi: NEW candidate, never qualified — No 75¢ → 98.53%, $62.50 / 1.49%.</li>
+<li>NFL MVP 2026 — Jahmyr Gibbs — DraftKings / Kalshi arb: DEAD by screen — DraftKings +1,300 (7.14%) + No ≈92¢ = ~99.1% even at zero spread. Was NEW Nov 28 at $1,030, 3.68%.</li>
+<li>NFL MVP 2026 — Patrick Mahomes — DraftKings / Kalshi arb: DEAD by screen — DraftKings +1,600 (5.88%, was +2,800) + No ≈91–94¢ = ~97–100%. Was 3.22% Nov 26.</li>
+<li>All other state pairs: screened below bar via board Yes% (zero-spread bound ≥ 98.00% for the closest). No state pair improved by ≥ 1pt today.</li>
+</ul>
+<h3>State</h3>
+<p><code>futures-pairs-state.json</code> updated: 61 pairs (was 60). Burrow FanDuel gap pairs (Kalshi + Polymarket US) updated to book −125 / 55.56%, last_seen 2026-12-01; NEW gap pair Josh Allen FanDuel / Polymarket US added (first_reported + last_seen 2026-12-01). Backup: <code>futures-pairs-state.json.bak-1201</code>. Non-qualifying arb candidates are recorded here only, not added to state (per prior practice).</p></details>
+<div class="foot">You place every bet yourself; nothing here places a bet. Lines and prices are snapshots from the scan's last run — verify in the book app before placing, since lines move. Never bet a leg whose book or price is missing.</div>
+</body></html>
