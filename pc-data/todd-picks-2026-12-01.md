@@ -15,3 +15,5 @@ NEW TODD PLAY: Total 149.5 -102 :: raw: "@everyone un149.5 -102 vmi" :: msg 1577
 NEW TODD PLAY: Moneyline -113 :: raw: "@everyone Chattanooga -113 ml cbb" :: msg 1577488853738987671 :: posted 2026-12-02T00:57:31.057Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 20:07:36 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 76.5 -130 :: raw: "@everyone ov76.5 -130 wvu team tot ..risk 1 for .77" :: msg 1577491339417751583 :: posted 2026-12-02T01:07:23.689Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 20:16:35 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 79.5 -128 :: raw: "@everyone un79.5 -128 team tot Fla st .risk 1.1 for .86" :: msg 1577493616861909143 :: posted 2026-12-02T01:16:26.674Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
