@@ -20,3 +20,4 @@ KEY 6: NCAAF 5 Texas 1 Georgia Dec-05 4:00 PM / Dec-05 4:00 PM / table / 1st Hal
 KEY 6: NCAAF 5 Texas 1 Georgia Dec-05 4:00 PM / Dec-05 4:00 PM / table / 1st Half Spread Georgia -5.5 / 1st Half Spread Texas +6.5 / table | Bet365 | Bally Bet margins [6] :: -107 $1,000 Bet365, Bet365, -107 / -105 $991 Bally Bet, Bally Bet, -105
 KEY 6: NCAAF 5 Texas 1 Georgia Dec-05 4:00 PM / Dec-05 4:00 PM / table / 1st Half Spread Georgia -5.5 / 1st Half Spread Texas +6.5 / table | Bet365 | Bally Bet margins [6] :: -107 $1,000 Bet365, Bet365, -107 / -105 $991 Bally Bet, Bally Bet, -105
 ## 2026-12-02T03:59:52-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1993 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-02T05:12:30-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1934 + 0 rows parsed, qualifying only below — 0 NEW middles
