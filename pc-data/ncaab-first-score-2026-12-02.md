@@ -12,3 +12,6 @@
 - 2026-12-01: Hawai'i Rainbow Warriors @ San Diego Toreros — first: Hawai'i Rainbow Warriors (2PT, 1:07 in); lead changes 15; final 68-69
 - 2026-12-01: Hofstra Pride @ Saint Mary's Gaels — first: Hofstra Pride (2PT, 0:20 in); lead changes 3; final 71-81
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T01:19:48-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1511 games through 2026-12-01
+- 2026-12-01: Oregon Ducks @ UCLA Bruins — first: Oregon Ducks (3PT, 0:11 in); lead changes 1; final 73-88
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
