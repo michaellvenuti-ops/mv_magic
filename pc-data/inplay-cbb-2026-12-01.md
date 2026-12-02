@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Over 161.5 — Arkansas at North Carolina (TRAILING FAVE)
 NEW IN-PLAY CBB: PLAY: Under 162.5 — Tennessee Tech at MTSU (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 162.5 (gap -18.5, bar 5) | H1 72 | as of 20:29:01 ET
 ## 2026-12-01 20:46:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -110 — Rutgers at Indiana (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 20:46:02 ET
+## 2026-12-01 20:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 142.5 -110 — Alcorn St at Iowa State (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 142.5 (gap -16.5, bar 5) | H1 63 | as of 20:51:02 ET
