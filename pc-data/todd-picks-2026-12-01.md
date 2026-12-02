@@ -43,3 +43,7 @@ NEW TODD PLAY: Total 149.5 -118 :: raw: "@everyone ov149.5 -118 wisc cbb (at the
 NEW TODD PLAY: Total 71.5 -125 :: raw: "@everyone ov71.5 -125 team tot San Diego cbb (at the half" :: msg 1577526014467117097 :: posted 2026-12-02T03:25:10.865Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 22:31:12 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 69.5 -120 :: raw: "@everyone un69.5 -120 Duke team total" :: msg 1577527504866906165 :: posted 2026-12-02T03:31:06.204Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 22:37:32 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 45.5 -130 :: raw: "@everyone ov45.5 -130 ucla tt 1h ..risk 1 for .77" :: msg 1577529025906221127 :: posted 2026-12-02T03:37:08.848Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 22:54:20 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 158.5 -102 :: raw: "@everyone un158.5 -102 lsu" :: msg 1577533300476608673 :: posted 2026-12-02T03:54:07.985Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
