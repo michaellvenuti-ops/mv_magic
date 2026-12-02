@@ -3,3 +3,5 @@
 - 2026-12-01: LA Clippers @ Phoenix Suns — first: Phoenix Suns (2PT, 0:20 in); lead changes 1; final 104-94
 ## 2026-12-02T01:19:45-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 297 games through 2026-12-01
 - 2026-12-01: Utah Jazz @ Golden State Warriors — first: Utah Jazz (3PT, 0:27 in); lead changes 2; final 114-110
+## 2026-12-02T02:30:55-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 298 games through 2026-12-01
+- 2026-12-01: Minnesota Timberwolves @ Portland Trail Blazers — first: Minnesota Timberwolves (2PT, 0:16 in); lead changes 12; final 113-104
