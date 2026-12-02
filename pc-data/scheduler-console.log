@@ -15026,3 +15026,24 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 21:01:51 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
 [2026-12-01 21:01:53 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-01 21:01:53 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 21:31:53 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 21:32:49 ET] odds_recorder.py: OK in 26s — SUMMARY: recorded 118 events (28 with odds), db total 341421 snapshots / 2274 events, feeds ok 6 fail 0
+[2026-12-01 21:33:12 ET] dh_arbitrage.py: OK in 23s — ARBITRAGE: NFL GB Packers NO Saints Dec-06 1:00 PM / Dec-06 1:00 PM / table / Receptions C. Olave Under 5.5 / Alt Receptions C. Olave 6+ / table | FanDuel | Bet
+[2026-12-01 21:33:27 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 21:33:29 ET] wide_builds.py: OK in 2s — wide_builds: 11 qualifying builds, 0 NEW (banked wide-builds-2026-12-01.md)
+[2026-12-01 21:34:37 ET] dh_game_middles.py: OK in 68s — GAME MIDDLE: NFL CAR Panthers MIN Vikings Dec-06 4:25 PM / Dec-06 4:25 PM / table / Rush Yards C. Hubbard Under 72.5 / Alt Rush Yards C. Hubbard 70+ / table | C
+[2026-12-01 21:35:23 ET] dh_nhl_totals_middles.py: OK in 46s — NHL TOTAL MIDDLE: NHL VGS Golden Knights LA Kings Today 10:00 PM / Today 10:00 PM / table / 2nd Period Total Over 1.5 / 2nd Period Total Under 2 / table | Fanat
+[2026-12-01 21:37:52 ET] dh_key_number_middles.py: OK in 149s — key-number-middles: 343 basketball rows excluded (football-only rule).
+[2026-12-01 21:40:29 ET] dh_basketball_key_middles.py: OK in 158s — BASKETBALL MIDDLE (NCAAB total, SPANKY baseline): NCAAB Bowling Green Kent St. Golden Dec-02 7:00 PM / Dec-02 7:00 PM / table / Total Over 145.5 / Alt Total Und
+[2026-12-01 21:40:32 ET] steam_side.py: OK in 3s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 21:41:31 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NBA MIN Timberwolves POR Trail Blazers Today 11:15 PM / Today 11:15 PM / table bar_chart / Points J. Beringer Over 4.5 YES / Points J. Berin
+[2026-12-01 21:43:04 ET] dh_sog_middles.py: OK in 92s — - 0 deliverables this run
+[2026-12-01 21:43:05 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 22.5/24.5 sits at -3.0c vs +EV.
+[2026-12-01 21:43:06 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 21:43:07 ET] nba_first_score.py: OK in 2s — nba-first-score: 2 new, 0 unverified, 292 total tallied.
+[2026-12-01 21:43:09 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 3 new, 0 unverified, 430 total tallied.
+[2026-12-01 21:43:14 ET] ncaab_first_score.py: OK in 5s — ncaab-first-score: 14 new, 2 unverified, 1484 total tallied.
+[2026-12-01 21:43:15 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 21:43:16 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 21:43:17 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 2 game(s) refreshed, 0 deliverable change(s).
+[2026-12-01 21:43:18 ET] syncing to GitHub (regular 10-minute sync)
