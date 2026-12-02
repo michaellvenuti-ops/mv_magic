@@ -47,3 +47,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 — Florida St at Tennessee (2ND BITE) | 1H to
 NEW IN-PLAY CBB: PLAY: Under 123.5 -110 — New Haven at Delaware St (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 123.5 (gap -7.5, bar 5) | H1 58 | as of 20:19:02 ET
 ## 2026-12-01 20:22:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 141.5 -120 — Belmont at Western KY (TRAILING FAVE) | pregame favorite Western KY trails at half (Belmont leads); pace is slow (proj 128.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 20:22:01 ET
+## 2026-12-01 20:26:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 161.5 — Arkansas at North Carolina (TRAILING FAVE) | pregame favorite Arkansas trails at half (North Carolina leads); pace agrees (proj 170.0 vs live 161.5) — comeback-fave Over | H1 85 | as of 20:26:02 ET
