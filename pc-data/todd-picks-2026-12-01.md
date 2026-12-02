@@ -35,3 +35,5 @@ NEW TODD PLAY: 1st Half Total 43.5 -132 :: raw: "@everyone ov43.5 tt 1h col st-1
 NEW TODD PLAY: 1st Half Total 39.5 -135 :: raw: "@everyone ov39.5 -135 1h tt lsu risk 1 for .74" :: msg 1577514350527385692 :: posted 2026-12-02T02:38:49.965Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 21:43:44 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 84.5 -125 :: raw: "@everyone ov84.5 -125 Texas 1h" :: msg 1577515460528709643 :: posted 2026-12-02T02:43:14.610Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 21:53:15 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 134.5 -104 :: raw: "@everyone Un134.5 -104 Pepperdine" :: msg 1577517919347286138 :: posted 2026-12-02T02:53:00.838Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
