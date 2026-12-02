@@ -9,3 +9,5 @@ NEW TODD PLAY: 1st Half Total 47.5 100 :: raw: "@everyone ov47.5 even 1h tt stjo
 NEW TODD PLAY: 1st Half Total 70.5 -125 :: raw: "@everyone ov70.5 -125 1h Penn state risking 1.5 for 1.2 cause I got a great number" :: msg 1577480099253456919 :: posted 2026-12-02T00:22:43.825Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 19:36:10 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 61.5 -120 :: raw: "@everyone ov61.5 1h -120 brown cbb" :: msg 1577483382449901700 :: posted 2026-12-02T00:35:46.600Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 19:38:51 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 149.5 -102 :: raw: "@everyone un149.5 -102 vmi" :: msg 1577484080386146375 :: posted 2026-12-02T00:38:33.001Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
