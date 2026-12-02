@@ -860,7 +860,8 @@
    "pregame_total": 157.5,
    "alerted_at": "2026-12-01T20:46:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 144.5 -110 \u2014 Rutgers at Indiana (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 20:46:02 ET"
+   "alert_detail": "PLAY: Under 144.5 -110 \u2014 Rutgers at Indiana (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 20:46:02 ET",
+   "final": true
   },
   "401929412": {
    "matchup": "Waldorf at North Dakota",
@@ -946,12 +947,15 @@
   "401906870": {
    "matchup": "Texas at Louisville",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 5.5,
    "fav_team": "Louisville",
    "dog_team": "Texas",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "alerted_at": "2026-12-01T22:03:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 159.5 \u2014 Texas at Louisville (TRAILING FAVE) | pregame favorite Louisville trails at half (Texas leads); pace is slow (proj 144.0 vs live 159.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 22:03:01 ET"
   },
   "401909744": {
    "matchup": "LSU N Orleans at Arizona",
