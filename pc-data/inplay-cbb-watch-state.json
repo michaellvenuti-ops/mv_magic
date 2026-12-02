@@ -449,7 +449,8 @@
   "401929440": {
    "matchup": "Carolina U at App State",
    "date": "2026-12-01",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401925081": {
    "matchup": "Ecclesia at N'Western St",
@@ -743,12 +744,15 @@
   "401927343": {
    "matchup": "New Haven at Delaware St",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "New Haven",
    "dog_team": "Delaware St",
-   "pregame_total": 130.5
+   "pregame_total": 130.5,
+   "alerted_at": "2026-12-01T20:19:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 123.5 -110 \u2014 New Haven at Delaware St (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 123.5 (gap -7.5, bar 5) | H1 58 | as of 20:19:02 ET"
   },
   "401926219": {
    "matchup": "Tennessee Tech at MTSU",
