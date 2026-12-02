@@ -15300,3 +15300,9 @@
 [2026-12-02 11:40:25 ET] correlated_parlay.py: OK in 3s — correlated-parlay: 10 candidates banked; no priced flags (SGP pricing unavailable or below fair).
 [2026-12-02 11:41:38 ET] dh_derivative_ev.py: FAILED (exit 2) in 73s — derivative-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-derivative-ev-2026-12-02.txt. No prices i
 [2026-12-02 11:41:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 12:11:38 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 12:12:35 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 118 events (108 with odds), db total 342819 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-02 12:13:51 ET] dh_arbitrage.py: OK in 76s — ARBITRAGE: UFC S. Magomedov I. Adesanya Dec-05 2:00 PM / Dec-05 2:00 PM / table bar_chart / Method of Victory I. Adesanya KO/TKO/DQ [No] / Method of Victory I. 
+[2026-12-02 12:14:45 ET] dh_kalshi_poly_arb.py: OK in 54s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 12:14:48 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL HOU Texans PIT Steelers Dec-06 8:20 PM — Total — Over 39 ProphetX +101 ($97) / Under 39.5 Bally Bet -110 ($103) — win+push at 39 — push +$93.64, 
+[2026-12-02 12:14:48 ET] syncing to GitHub (wide-builds banked new builds)
