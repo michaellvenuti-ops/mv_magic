@@ -35,3 +35,5 @@ NEW IN-PLAY CBB: PLAY: Over 130.5 — Drexel at Old Dominion (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Under 142.5 — Little Rock at Jax State (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 142.5 (gap -8.5, bar 5) | H1 67 | as of 19:54:03 ET
 ## 2026-12-01 19:55:00 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — Boston U at Fordham (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 135.5 (gap -13.5, bar 5) | H1 61 | as of 19:54:03 ET
+## 2026-12-01 19:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 143.5 -120 — Stonehill at Providence (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 143.5 (gap -5.5, bar 5) | H1 69 | as of 19:56:03 ET
