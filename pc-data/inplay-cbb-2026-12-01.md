@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Over 149.5 — Furman at Troy (TRAILING FAVE) | pregame f
 NEW IN-PLAY CBB: PLAY: Over 164.5 — Richmond at East Carolina (2ND BITE) | 1H total 86 cleared implied 1H line 74.25 by +11.8; pace proj 172.0 vs live total 164.5 -- take the Over again at the half | H1 86 | as of 19:47:02 ET
 ## 2026-12-01 19:48:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 157.5 -110 — Mercer at Georgia St (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 19:48:02 ET
+## 2026-12-01 19:48:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 161.5 -120 — Wofford at La Salle (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 161.5 (gap -5.5, bar 5) | H1 78 | as of 19:48:02 ET
