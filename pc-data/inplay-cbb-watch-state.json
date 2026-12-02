@@ -497,7 +497,8 @@
    "pregame_total": 148.5,
    "alerted_at": "2026-12-01T19:51:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 149.5 \u2014 Pitt at Missouri (TRAILING FAVE) | pregame favorite Missouri trails at half (Pitt leads); pace is slow (proj 144.0 vs live 149.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 19:51:01 ET"
+   "alert_detail": "PLAY: Over 149.5 \u2014 Pitt at Missouri (TRAILING FAVE) | pregame favorite Missouri trails at half (Pitt leads); pace is slow (proj 144.0 vs live 149.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 19:51:01 ET",
+   "final": true
   },
   "401929390": {
    "matchup": "Mercer at Georgia St",
@@ -510,7 +511,8 @@
    "pregame_total": 156.5,
    "alerted_at": "2026-12-01T19:48:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 157.5 -110 \u2014 Mercer at Georgia St (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 19:48:02 ET"
+   "alert_detail": "PLAY: Under 157.5 -110 \u2014 Mercer at Georgia St (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 19:48:02 ET",
+   "final": true
   },
   "401926822": {
    "matchup": "Drexel at Old Dominion",
@@ -536,7 +538,8 @@
    "pregame_total": 142.5,
    "alerted_at": "2026-12-01T19:54:40",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 142.5 \u2014 Little Rock at Jax State (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 142.5 (gap -8.5, bar 5) | H1 67 | as of 19:54:03 ET"
+   "alert_detail": "PLAY: Under 142.5 \u2014 Little Rock at Jax State (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 142.5 (gap -8.5, bar 5) | H1 67 | as of 19:54:03 ET",
+   "final": true
   },
   "401926114": {
    "matchup": "Furman at Troy",
@@ -819,12 +822,15 @@
   "401909790": {
    "matchup": "Northern Iowa at Kansas",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 28.5,
    "fav_team": "Kansas",
    "dog_team": "Northern Iowa",
-   "pregame_total": 157.5
+   "pregame_total": 157.5,
+   "alerted_at": "2026-12-01T21:02:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 146.5 -115 \u2014 Northern Iowa at Kansas (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 146.5 (gap -20.5, bar 5) | H1 63 | as of 21:02:02 ET"
   },
   "401921873": {
    "matchup": "Rutgers at Indiana",
@@ -985,7 +991,7 @@
    "spread": 2.5,
    "fav_team": "UC Davis",
    "dog_team": "Portland",
-   "pregame_total": 145.5
+   "pregame_total": 144.5
   },
   "401911339": {
    "matchup": "Denver at Air Force",
