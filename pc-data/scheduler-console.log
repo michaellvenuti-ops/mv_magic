@@ -15122,3 +15122,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-02 01:19:50 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 01:19:51 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 01:19:51 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 01:49:51 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 01:50:48 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 116 events (33 with odds), db total 341889 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 01:51:14 ET] dh_arbitrage.py: OK in 26s — ARBITRAGE: NFL HOU Texans PIT Steelers Dec-06 8:20 PM / Dec-06 8:20 PM / table / Receptions W. Marks Under 2.5 / Alt Receptions W. Marks 3+ / table | BetParx | 
+[2026-12-02 01:51:29 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 01:51:30 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Cornell Long Island University Today 7:00 PM — Total — Over 159 Bet365 +105 ($95) / Under 159.5 Bally Bet -117 ($105) — win+push at 159 — push 
+[2026-12-02 01:51:30 ET] syncing to GitHub (wide-builds banked new builds)
