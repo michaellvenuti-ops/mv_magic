@@ -3,3 +3,5 @@
 NEW TODD PLAY: 1st Half Total 46.5 -110 :: raw: "@everyone rare pregame play Ov46.5 -120 1h tt Memphis risk .60 for .50 and ALSO ov93.5 -110 for the whole game risk .55 for .50" :: msg 1577716572649291917 :: posted 2026-12-02T16:02:23.476Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 11:06:21 ET — 1 NEW Todd play
 NEW TODD PLAY: Total -110 :: raw: "Also got the game total at -105 not -110 just fixed both" :: msg 1577717425393107016 :: posted 2026-12-02T16:05:46.786Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 11:39:01 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 143.5 -115 :: raw: "@everyone ov143.5 -115 army" :: msg 1577725737761247404 :: posted 2026-12-02T16:38:48.609Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
