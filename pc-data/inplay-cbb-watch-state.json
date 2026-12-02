@@ -431,7 +431,8 @@
    "pregame_total": 147.5,
    "alerted_at": "2026-12-01T18:49:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 149.5 -115 \u2014 UNC Greensboro at VMI (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 18:49:02 ET"
+   "alert_detail": "PLAY: Under 149.5 -115 \u2014 UNC Greensboro at VMI (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 18:49:02 ET",
+   "final": true
   },
   "401920683": {
    "matchup": "Columbia at St John's",
@@ -767,12 +768,15 @@
   "401920762": {
    "matchup": "Belmont at Western KY",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Western KY",
    "dog_team": "Belmont",
-   "pregame_total": 148.5
+   "pregame_total": 148.5,
+   "alerted_at": "2026-12-01T20:22:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 141.5 -120 \u2014 Belmont at Western KY (TRAILING FAVE) | pregame favorite Western KY trails at half (Belmont leads); pace is slow (proj 128.0 vs live 141.5) \u2014 the comeback-fave rule bets Over anyway | H1 64 | as of 20:22:01 ET"
   },
   "401912712": {
    "matchup": "Arkansas at North Carolina",
