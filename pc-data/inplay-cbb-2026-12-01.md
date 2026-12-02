@@ -39,3 +39,5 @@ NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — Boston U at Fordham (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 143.5 -120 — Stonehill at Providence (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 143.5 (gap -5.5, bar 5) | H1 69 | as of 19:56:03 ET
 ## 2026-12-01 19:57:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 125.5 -120 — Mercyhurst at West Virginia (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 125.5 (gap -15.5, bar 5) | H1 55 | as of 19:57:02 ET
+## 2026-12-01 19:58:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 -120 — Brown at Rhode Island (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 19:58:02 ET
