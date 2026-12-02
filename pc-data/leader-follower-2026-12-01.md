@@ -19,3 +19,7 @@
 ## 2026-12-01T18:31:05-05:00 — pack move, never credited: Dolphins @ Broncos | 2026-12-01 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, Kalshi, bet365)
 ## 2026-12-01T18:31:05-05:00 — no-follow: FanDuel North Texas @ UTSA | 2026-12-01 spread (only 0 followed)
 ## 2026-12-01T18:31:05-05:00 — 24 games, 0 leads credited
+## 2026-12-01T20:59:09-05:00 — pack move, never credited: Commanders @ Titans | 2026-12-01 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, bet365)
+## 2026-12-01T20:59:09-05:00 — no-follow: DraftKings Jacksonville State @ Liberty | 2026-12-01 spread (only 0 followed)
+## 2026-12-01T20:59:09-05:00 — pack move, never credited: North Texas @ UTSA | 2026-12-01 spread (Kalshi, bet365)
+## 2026-12-01T20:59:09-05:00 — 24 games, 0 leads credited
