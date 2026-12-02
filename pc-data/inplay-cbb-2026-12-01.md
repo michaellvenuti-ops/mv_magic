@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Under 146.5 -125 — Villanova at Temple (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Columbia at St John's (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 19:19:02 ET
 ## 2026-12-01 19:39:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 162.5 -115 — The Citadel at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (The Citadel leads); pace agrees (proj 168.0 vs live 162.5) — comeback-fave Over | H1 84 | as of 19:39:06 ET
+## 2026-12-01 19:46:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 149.5 — Furman at Troy (TRAILING FAVE) | pregame favorite Furman trails at half (Troy leads); pace is slow (proj 142.0 vs live 149.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 19:46:02 ET
