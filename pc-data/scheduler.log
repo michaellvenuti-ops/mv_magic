@@ -15053,3 +15053,9 @@
 [2026-12-02 00:07:17 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-12-02 00:07:18 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 00:07:18 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 00:37:18 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 00:38:15 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 116 events (33 with odds), db total 341773 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 00:38:30 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA CHA Hornets BOS Celtics Today 7:45 PM / Today 7:45 PM / table / Points N. Queta Under 9.5 / Alt Points N. Queta 10+ / table | Bet365 | Caesars
+[2026-12-02 00:38:46 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 00:38:48 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Georgia Southern S. Carolina UpState Today 7:00 PM — Total — Over 160 Bet365 +180 ($70) / Under 160.5 DraftKings -200 ($130) — win+push at 160 
+[2026-12-02 00:38:48 ET] syncing to GitHub (wide-builds banked new builds)
