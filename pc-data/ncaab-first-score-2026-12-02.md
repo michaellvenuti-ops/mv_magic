@@ -18,3 +18,7 @@
 ## 2026-12-02T12:55:36-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1512 games through 2026-12-02
 - 2026-12-02: UMBC Retrievers @ Army Black Knights — first: Army Black Knights (3PT, 0:30 in); lead changes 1; final 72-58
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T14:14:33-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 1514 games through 2026-12-02
+- 2026-12-02: Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (2PT, 1:39 in); lead changes 0; final 68-100
+- 2026-12-02: Jackson State Tigers @ Memphis Tigers — first: Memphis Tigers (2PT, 0:16 in); lead changes 0; final 57-83
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
