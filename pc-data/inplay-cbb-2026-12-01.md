@@ -23,3 +23,7 @@ NEW IN-PLAY CBB: PLAY: Under 161.5 -120 — Wofford at La Salle (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Over 143.5 — Alabama A&M at Chattanooga (TRAILING FAVE) | pregame favorite Chattanooga trails at half (Alabama A&M leads); pace is slow (proj 140.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 70 | as of 19:48:02 ET
 ## 2026-12-01 19:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 139.5 — South Carolina at NC State (TRAILING FAVE) | pregame favorite NC State trails at half (South Carolina leads); pace is slow (proj 122.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 19:48:02 ET
+## 2026-12-01 19:50:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 143.5 -120 — Auburn at Clemson (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 143.5 (gap -13.5, bar 5) | H1 65 | as of 19:50:02 ET
+## 2026-12-01 19:51:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 149.5 — Pitt at Missouri (TRAILING FAVE) | pregame favorite Missouri trails at half (Pitt leads); pace is slow (proj 144.0 vs live 149.5) — the comeback-fave rule bets Over anyway | H1 72 | as of 19:51:01 ET
