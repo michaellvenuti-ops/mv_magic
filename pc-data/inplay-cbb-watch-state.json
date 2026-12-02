@@ -445,7 +445,8 @@
    "pregame_total": 155.5,
    "alerted_at": "2026-12-01T19:19:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 148.5 -120 \u2014 Columbia at St John's (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 19:19:02 ET"
+   "alert_detail": "PLAY: Under 148.5 -120 \u2014 Columbia at St John's (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 19:19:02 ET",
+   "final": true
   },
   "401929440": {
    "matchup": "Carolina U at App State",
@@ -781,12 +782,15 @@
   "401912712": {
    "matchup": "Arkansas at North Carolina",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Arkansas",
    "dog_team": "North Carolina",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "alerted_at": "2026-12-01T20:26:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 161.5 \u2014 Arkansas at North Carolina (TRAILING FAVE) | pregame favorite Arkansas trails at half (North Carolina leads); pace agrees (proj 170.0 vs live 161.5) \u2014 comeback-fave Over | H1 85 | as of 20:26:02 ET"
   },
   "401909528": {
    "matchup": "Wagner at Marquette",
