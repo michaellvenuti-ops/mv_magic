@@ -15051,3 +15051,24 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-01 22:14:17 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 118 events (20 with odds), db total 341539 snapshots / 2274 events, feeds ok 6 fail 0
 [2026-12-01 22:14:18 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA UTA Jazz GS Warriors Today 10:15 PM — Total — Over 217.5 ProphetX +105 ($96) / Under 218 ProphetX -113 ($104) — win+push at 218 — push +$100.80, 
 [2026-12-01 22:14:18 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-01 22:44:18 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 22:44:45 ET] dh_low_holds.py: OK in 27s — LOW-HOLDS: UEFA-CL Sabah FK Villarreal Dec-08 12:45 PM / Dec-08 12:45 PM / table / Both Teams to Score Yes / Both Teams to Score No / table | FanDuel | Bally Be
+[2026-12-01 22:45:55 ET] dh_game_middles.py: OK in 70s — GAME MIDDLE: NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM / Dec-05 12:00 PM / table bar_chart / Alt Total Over 56 / Alt Total Under 56.5 / table | ProphetX 
+[2026-12-01 22:46:35 ET] dh_nhl_totals_middles.py: OK in 40s — nhl-totals-middles: no new qualifying middles.
+[2026-12-01 22:49:05 ET] dh_key_number_middles.py: OK in 150s — key-number-middles: 275 basketball rows excluded (football-only rule).
+[2026-12-01 22:51:35 ET] dh_basketball_key_middles.py: OK in 150s — basketball-key-middles: no new basketball middles.
+[2026-12-01 22:52:08 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-12-01 22:52:11 ET] rlm.py: OK in 3s
+[2026-12-01 22:52:14 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-01 22:52:15 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-01 22:53:16 ET] dh_prop_middles.py: OK in 60s — PROP MIDDLE CLEAN : NFL JAX Jaguars CHI Bears Dec-06 1:00 PM / Dec-06 1:00 PM / table / Passing Yards T. Lawrence Under 252.5 / Alt Pass Yards T. Lawrence 250+ 
+[2026-12-01 22:55:00 ET] dh_sog_middles.py: OK in 104s — - 0 deliverables this run
+[2026-12-01 22:55:04 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 22.5/24.5 sits at -3.0c vs +EV.
+[2026-12-01 22:55:05 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-01 22:55:06 ET] nba_first_score.py: OK in 1s — nba-first-score: 2 new, 0 unverified, 294 total tallied.
+[2026-12-01 22:55:08 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 3 new, 0 unverified, 433 total tallied.
+[2026-12-01 22:55:11 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 14 new, 2 unverified, 1498 total tallied.
+[2026-12-01 22:55:12 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-01 22:55:13 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
+[2026-12-01 22:55:14 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-01 22:55:15 ET] syncing to GitHub (regular 10-minute sync)
