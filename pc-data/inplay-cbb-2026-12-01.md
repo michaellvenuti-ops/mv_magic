@@ -21,3 +21,5 @@ NEW IN-PLAY CBB: PLAY: Under 157.5 -110 — Mercer at Georgia St (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 161.5 -120 — Wofford at La Salle (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 161.5 (gap -5.5, bar 5) | H1 78 | as of 19:48:02 ET
 ## 2026-12-01 19:48:27 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 143.5 — Alabama A&M at Chattanooga (TRAILING FAVE) | pregame favorite Chattanooga trails at half (Alabama A&M leads); pace is slow (proj 140.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 70 | as of 19:48:02 ET
+## 2026-12-01 19:49:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 139.5 — South Carolina at NC State (TRAILING FAVE) | pregame favorite NC State trails at half (South Carolina leads); pace is slow (proj 122.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 19:48:02 ET
