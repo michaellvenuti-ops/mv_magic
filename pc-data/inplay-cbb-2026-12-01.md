@@ -55,3 +55,5 @@ NEW IN-PLAY CBB: PLAY: Under 162.5 — Tennessee Tech at MTSU (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Under 144.5 -110 — Rutgers at Indiana (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 20:46:02 ET
 ## 2026-12-01 20:51:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 -110 — Alcorn St at Iowa State (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 142.5 (gap -16.5, bar 5) | H1 63 | as of 20:51:02 ET
+## 2026-12-01 20:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 153.5 -120 — Pepperdine at Abilene Chrstn (TRAILING FAVE) | pregame favorite Pepperdine trails at half (Abilene Chrstn leads); pace is slow (proj 148.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 20:52:02 ET
