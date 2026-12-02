@@ -15205,3 +15205,9 @@
 [2026-12-02 07:42:08 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 07:42:09 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 07:42:09 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 08:12:09 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 08:13:07 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 116 events (33 with odds), db total 342469 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 08:13:33 ET] dh_arbitrage.py: OK in 26s — ARBITRAGE: NBA DEN Nuggets PHI 76ers Today 7:15 PM / Today 7:15 PM / table / Steals N. Jokic Under 1.5 / Steals N. Jokic 2+ / table | FanDuel | Bet365
+[2026-12-02 08:13:50 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 08:13:57 ET] wide_builds.py: OK in 4s — NEW BUILD: NBA NY Knicks MIL Bucks Today 8:15 PM — Total — Over 221.5 FanDuel +108 ($94) / Under 222 ProphetX -117 ($106) — win+push at 222 — push +$101.52, mis
+[2026-12-02 08:13:58 ET] syncing to GitHub (wide-builds banked new builds)
