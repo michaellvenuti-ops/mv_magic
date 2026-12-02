@@ -79,3 +79,5 @@ NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Wake Forest at LSU (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 138.5 — Portland at UC Davis (TRAILING FAVE) | pregame favorite UC Davis trails at half (Portland leads); pace is slow (proj 120.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 21:59:01 ET
 ## 2026-12-01 22:03:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 159.5 — Texas at Louisville (TRAILING FAVE) | pregame favorite Louisville trails at half (Texas leads); pace is slow (proj 144.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 72 | as of 22:03:01 ET
+## 2026-12-01 22:21:09 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Hawai'i at San Diego (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 22:21:08 ET
