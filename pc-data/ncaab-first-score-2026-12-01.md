@@ -48,3 +48,19 @@
 - 2026-12-01: Belmont Bruins @ Western Kentucky Hilltoppers — first: Belmont Bruins (2PT, 1:21 in); lead changes 7; final 62-74
 - 2026-12-01: Wagner Seahawks @ Marquette Golden Eagles — first: Marquette Golden Eagles (FT, 1:10 in); lead changes 0; final 47-73
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-01T22:55:11-05:00 -- NCAAB FIRST SCORE (PC): 14 new final(s) tallied; season 1498 games through 2026-12-01
+- 2026-12-01: Wisconsin Badgers @ Northwestern Wildcats — first: Wisconsin Badgers (2PT, 0:53 in); lead changes 0; final 82-73
+- 2026-12-01: Northern Iowa Panthers @ Kansas Jayhawks — first: Kansas Jayhawks (2PT, 1:19 in); lead changes 2; final 57-80
+- 2026-12-01: Rutgers Scarlet Knights @ Indiana Hoosiers — first: Indiana Hoosiers (2PT, 0:44 in); lead changes 0; final 61-77
+- 2026-12-01: New Haven Chargers @ Delaware State Hornets — first: New Haven Chargers (2PT, 0:21 in); lead changes 17; final 68-72
+- 2026-12-01: Tennessee Tech Golden Eagles @ Middle Tennessee Blue Raiders — first: Tennessee Tech Golden Eagles (3PT, 0:44 in); lead changes 0; final 81-73
+- 2026-12-01: Arkansas Razorbacks @ North Carolina Tar Heels — first: Arkansas Razorbacks (2PT, 0:18 in); lead changes 22; final 83-82
+- 2026-12-01: Waldorf Warriors @ North Dakota Fighting Hawks — first: North Dakota Fighting Hawks (2PT, 0:16 in); lead changes 0; final 73-106
+- 2026-12-01: Mount Marty Lancers @ Omaha Mavericks — first: Mount Marty Lancers (3PT, 0:14 in); lead changes 1; final 50-87
+- 2026-12-01: Loras Duhawks @ Bradley Braves — first: Bradley Braves (3PT, 1:10 in); lead changes 0; final 40-90
+- 2026-12-01: Alcorn State Braves @ Iowa State Cyclones — first: Alcorn State Braves (2PT, 0:14 in); lead changes 1; final 50-96
+- 2026-12-01: Stephen F. Austin Lumberjacks @ SMU Mustangs — first: SMU Mustangs (2PT, 0:17 in); lead changes 12; final 92-98
+- 2026-12-01: Pepperdine Waves @ Abilene Christian Wildcats — first: Pepperdine Waves (2PT, 0:26 in); lead changes 3; final 62-71
+- 2026-12-01: North Alabama Lions @ DePaul Blue Demons — first: North Alabama Lions (2PT, 0:44 in); lead changes 1; final 75-102
+- 2026-12-01: UTEP Miners @ Colorado Buffaloes — first: Colorado Buffaloes (3PT, 0:57 in); lead changes 2; final 56-88
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
