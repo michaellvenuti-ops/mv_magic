@@ -470,7 +470,8 @@
    "pregame_total": 146.5,
    "alerted_at": "2026-12-01T19:14:10",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 146.5 -125 \u2014 Villanova at Temple (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 146.5 (gap -6.5, bar 5) | H1 70 | as of 19:14:08 ET"
+   "alert_detail": "PLAY: Under 146.5 -125 \u2014 Villanova at Temple (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 146.5 (gap -6.5, bar 5) | H1 70 | as of 19:14:08 ET",
+   "final": true
   },
   "401906854": {
    "matchup": "Florida St at Tennessee",
@@ -674,7 +675,8 @@
    "pregame_total": 150.5,
    "alerted_at": "2026-12-01T19:39:07",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 162.5 -115 \u2014 The Citadel at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (The Citadel leads); pace agrees (proj 168.0 vs live 162.5) \u2014 comeback-fave Over | H1 84 | as of 19:39:06 ET"
+   "alert_detail": "PLAY: Over 162.5 -115 \u2014 The Citadel at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (The Citadel leads); pace agrees (proj 168.0 vs live 162.5) \u2014 comeback-fave Over | H1 84 | as of 19:39:06 ET",
+   "final": true
   },
   "401911313": {
    "matchup": "Brown at Rhode Island",
@@ -818,12 +820,15 @@
   "401921873": {
    "matchup": "Rutgers at Indiana",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 11.5,
    "fav_team": "Indiana",
    "dog_team": "Rutgers",
-   "pregame_total": 157.5
+   "pregame_total": 157.5,
+   "alerted_at": "2026-12-01T20:46:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 144.5 -110 \u2014 Rutgers at Indiana (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 144.5 (gap -16.5, bar 5) | H1 64 | as of 20:46:02 ET"
   },
   "401929412": {
    "matchup": "Waldorf at North Dakota",
@@ -908,7 +913,7 @@
    "spread": 37.5,
    "fav_team": "Arizona",
    "dog_team": "LSU N Orleans",
-   "pregame_total": 159.5
+   "pregame_total": 158.5
   },
   "401909731": {
    "matchup": "Wake Forest at LSU",
@@ -985,10 +990,10 @@
    "date": "2026-12-02",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "Oklahoma",
    "dog_team": "Syracuse",
-   "pregame_total": 144.5
+   "pregame_total": 145.5
   },
   "401906775": {
    "matchup": "Duke at Florida",
