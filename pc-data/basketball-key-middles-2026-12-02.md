@@ -3,3 +3,4 @@ NEW MIDDLE: NCAAB TOTAL SPANKY baseline: NCAAB Stanford Texas A&M Today 9:15 PM 
 (end of new middles — full qualifying list below)
 NCAAB TOTAL [SPANKY] ~4.4%: NCAAB Stanford Texas A&M Today 9:15 PM / Today 9:15 PM / table / Total Under 157.5 / Alt Total Over 155 / table | theScore | Bet365 window [156, 157, 155] :: -115 $1,000 theScore, theScore, -115 / +105 $912 Bet365, Bet365, +105
 ## 2026-12-02T01:16:32-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 1992 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-02T02:28:21-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 1992 + 0 rows parsed, qualifying only below — 0 NEW middles
