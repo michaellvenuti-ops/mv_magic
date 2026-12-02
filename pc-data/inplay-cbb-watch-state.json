@@ -780,7 +780,8 @@
    "pregame_total": 130.5,
    "alerted_at": "2026-12-01T20:19:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 123.5 -110 \u2014 New Haven at Delaware St (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 123.5 (gap -7.5, bar 5) | H1 58 | as of 20:19:02 ET"
+   "alert_detail": "PLAY: Under 123.5 -110 \u2014 New Haven at Delaware St (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 123.5 (gap -7.5, bar 5) | H1 58 | as of 20:19:02 ET",
+   "final": true
   },
   "401926219": {
    "matchup": "Tennessee Tech at MTSU",
@@ -1017,12 +1018,15 @@
   "401911339": {
    "matchup": "Denver at Air Force",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Air Force",
    "dog_team": "Denver",
-   "pregame_total": 160.5
+   "pregame_total": 160.5,
+   "alerted_at": "2026-12-01T21:52:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 166.5 \u2014 Denver at Air Force (TRAILING FAVE) | pregame favorite Air Force trails at half (Denver leads); pace is slow (proj 160.0 vs live 166.5) \u2014 the comeback-fave rule bets Over anyway | H1 80 | as of 21:52:02 ET"
   },
   "401909764": {
    "matchup": "UTEP at Colorado",
