@@ -22,3 +22,4 @@ KEY 6: NCAAF 5 Texas 1 Georgia Dec-05 4:00 PM / Dec-05 4:00 PM / table / 1st Hal
 ## 2026-12-02T03:59:52-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1993 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-02T05:12:30-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1934 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-02T06:24:27-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1903 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-02T07:36:50-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1997 + 0 rows parsed, qualifying only below — 0 NEW middles
