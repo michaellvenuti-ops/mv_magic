@@ -15155,3 +15155,9 @@
 [2026-12-02 05:18:03 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 05:18:05 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 05:18:05 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 05:48:05 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 05:49:02 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 116 events (33 with odds), db total 342237 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 05:49:22 ET] dh_arbitrage.py: OK in 20s — ARBITRAGE: NHL TB Lightning MTL Canadiens Today 7:30 PM / Today 7:30 PM / table / Points N. Suzuki Under 1.5 / Points N. Suzuki 2+ / table | Bally Bet | BetMGM
+[2026-12-02 05:49:39 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 05:49:42 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Cornell Long Island University Today 7:00 PM — Total — Over 157.5 FanDuel -110 ($102) / Under 158 Bet365 +100 ($98) — win+push at 158 — push +$
+[2026-12-02 05:49:42 ET] syncing to GitHub (wide-builds banked new builds)
