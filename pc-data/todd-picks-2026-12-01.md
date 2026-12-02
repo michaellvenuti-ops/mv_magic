@@ -31,3 +31,5 @@ NEW TODD PLAY: Moneyline -128 :: raw: "@everyone w Kentucky ml -128" :: msg 1577
 NEW TODD PLAY: Total 163.5 -110 :: raw: "@everyone un163.5 -110 ark cbb" :: msg 1577508987685834923 :: posted 2026-12-02T02:17:31.364Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 21:28:04 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 43.5 -132 :: raw: "@everyone ov43.5 tt 1h col st-132" :: msg 1577511555925286964 :: posted 2026-12-02T02:27:43.680Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 21:38:57 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 39.5 -135 :: raw: "@everyone ov39.5 -135 1h tt lsu risk 1 for .74" :: msg 1577514350527385692 :: posted 2026-12-02T02:38:49.965Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
