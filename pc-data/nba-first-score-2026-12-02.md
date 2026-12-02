@@ -1,3 +1,5 @@
 ## 2026-12-02T00:07:10-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 296 games through 2026-12-01
 - 2026-12-01: Toronto Raptors @ Houston Rockets — first: Toronto Raptors (3PT, 0:58 in); lead changes 13; final 114-119
 - 2026-12-01: LA Clippers @ Phoenix Suns — first: Phoenix Suns (2PT, 0:20 in); lead changes 1; final 104-94
+## 2026-12-02T01:19:45-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 297 games through 2026-12-01
+- 2026-12-01: Utah Jazz @ Golden State Warriors — first: Utah Jazz (3PT, 0:27 in); lead changes 2; final 114-110
