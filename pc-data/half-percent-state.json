@@ -330,7 +330,14 @@
    }
   },
   "2026-12-01": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 149.52000427246094,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 149.58,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for today (2026-12-01, after hours) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -343,6 +350,21 @@
     "ticker": "MRVL",
     "vol": 2601964
    }
+  },
+  "2026-12-02": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-01, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "Box, Inc. Class A Common Stock",
+    "entry": 49.02,
+    "mcap": 6725924352,
+    "pct": 7.34,
+    "stop": 48.77,
+    "target": 49.27,
+    "ticker": "BOX",
+    "vol": 1724880
+   }
   }
  },
  "meta": {
@@ -350,7 +372,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 11,
+   "no_trades": 12,
    "time_exits": 0,
    "wins": 2
   }
