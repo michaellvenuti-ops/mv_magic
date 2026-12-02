@@ -29,3 +29,7 @@ NEW IN-PLAY CBB: PLAY: Under 143.5 -120 — Auburn at Clemson (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Over 149.5 — Pitt at Missouri (TRAILING FAVE) | pregame favorite Missouri trails at half (Pitt leads); pace is slow (proj 144.0 vs live 149.5) — the comeback-fave rule bets Over anyway | H1 72 | as of 19:51:01 ET
 ## 2026-12-01 19:53:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 169.5 — UAlbany at Penn State (2ND BITE) | 1H total 86 cleared implied 1H line 78.25 by +7.8; pace proj 172.0 vs live total 169.5 -- take the Over again at the half | H1 86 | as of 19:53:02 ET
+## 2026-12-01 19:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 130.5 — Drexel at Old Dominion (TRAILING FAVE) | pregame favorite Old Dominion trails at half (Drexel leads); pace is slow (proj 122.0 vs live 130.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 19:54:03 ET
+## 2026-12-01 19:54:40 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 142.5 — Little Rock at Jax State (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 142.5 (gap -8.5, bar 5) | H1 67 | as of 19:54:03 ET
