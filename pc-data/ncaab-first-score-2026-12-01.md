@@ -32,3 +32,19 @@
 - 2026-12-01: Auburn Tigers @ Clemson Tigers — first: Auburn Tigers (3PT, 0:16 in); lead changes 0; final 76-51
 - 2026-12-01: The Citadel Bulldogs @ Charleston Southern Buccaneers — first: The Citadel Bulldogs (3PT, 0:39 in); lead changes 3; final 75-83
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-01T21:43:14-05:00 -- NCAAB FIRST SCORE (PC): 14 new final(s) tallied; season 1484 games through 2026-12-01
+- 2026-12-01: Florida State Seminoles @ Tennessee Volunteers — first: Florida State Seminoles (2PT, 1:06 in); lead changes 3; final 75-87
+- 2026-12-01: Drexel Dragons @ Old Dominion Monarchs — first: Drexel Dragons (2PT, 1:46 in); lead changes 13; final 55-65
+- 2026-12-01: Furman Paladins @ Troy Trojans — first: Troy Trojans (3PT, 1:12 in); lead changes 0; final 70-76
+- 2026-12-01: Wofford Terriers @ La Salle Explorers — first: La Salle Explorers (2PT, 0:21 in); lead changes 6; final 86-93
+- 2026-12-01: Mercyhurst Lakers @ West Virginia Mountaineers — first: West Virginia Mountaineers (3PT, 0:18 in); lead changes 0; final 46-87
+- 2026-12-01: South Carolina Gamecocks @ NC State Wolfpack — first: NC State Wolfpack (3PT, 0:20 in); lead changes 5; final 72-68
+- 2026-12-01: UAlbany Great Danes @ Penn State Nittany Lions — first: Penn State Nittany Lions (2PT, 0:22 in); lead changes 2; final 64-97
+- 2026-12-01: Brown Bears @ Rhode Island Rams — first: Rhode Island Rams (2PT, 0:22 in); lead changes 6; final 63-78
+- 2026-12-01: Boston University Terriers @ Fordham Rams — first: Fordham Rams (2PT, 1:01 in); lead changes 2; final 55-65
+- 2026-12-01: Stonehill Skyhawks @ Providence Friars — first: Providence Friars (2PT, 0:24 in); lead changes 6; final 52-61
+- 2026-12-01: Toccoa Falls Eagles @ North Carolina Central Eagles — first: North Carolina Central Eagles (2PT, 1:26 in); lead changes 0; final 39-85
+- 2026-12-01: Ecclesia Royals @ Northwestern State Demons — first: Ecclesia Royals (3PT, 0:11 in); lead changes 1; final 54-126
+- 2026-12-01: Belmont Bruins @ Western Kentucky Hilltoppers — first: Belmont Bruins (2PT, 1:21 in); lead changes 7; final 62-74
+- 2026-12-01: Wagner Seahawks @ Marquette Golden Eagles — first: Marquette Golden Eagles (FT, 1:10 in); lead changes 0; final 47-73
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
