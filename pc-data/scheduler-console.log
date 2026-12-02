@@ -15224,3 +15224,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-02 06:30:37 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 06:30:38 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 06:30:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 07:00:38 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 07:01:36 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 116 events (33 with odds), db total 342353 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 07:02:02 ET] dh_arbitrage.py: OK in 26s — ARBITRAGE: NBA BKN Nets OKC Thunder Today 8:15 PM / Today 8:15 PM / table / Blocks A. Mara Under 1.5 / Blocks A. Mara 2+ / table | FanDuel | Bet365
+[2026-12-02 07:02:18 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 07:02:21 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Central Arkansas 1 Houston Today 8:00 PM — Total — Over 140.5 FanDuel -115 ($105) / Under 141 Bet365 +105 ($95) — win+push at 141 — push +$91.3
+[2026-12-02 07:02:21 ET] syncing to GitHub (wide-builds banked new builds)
