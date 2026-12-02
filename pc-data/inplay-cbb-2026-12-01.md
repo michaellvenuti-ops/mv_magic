@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 — UAlbany at Penn State (2ND BITE) | 1H tota
 NEW IN-PLAY CBB: PLAY: Over 130.5 — Drexel at Old Dominion (TRAILING FAVE) | pregame favorite Old Dominion trails at half (Drexel leads); pace is slow (proj 122.0 vs live 130.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 19:54:03 ET
 ## 2026-12-01 19:54:40 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 — Little Rock at Jax State (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 142.5 (gap -8.5, bar 5) | H1 67 | as of 19:54:03 ET
+## 2026-12-01 19:55:00 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — Boston U at Fordham (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 135.5 (gap -13.5, bar 5) | H1 61 | as of 19:54:03 ET
