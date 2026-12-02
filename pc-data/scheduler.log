@@ -14934,3 +14934,9 @@
 [2026-12-01 18:33:45 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-01; skipping.
 [2026-12-01 18:33:47 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 4 game(s) refreshed, 0 deliverable change(s).
 [2026-12-01 18:33:47 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-01 19:03:47 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-01 19:04:44 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 118 events (64 with odds), db total 341185 snapshots / 2274 events, feeds ok 6 fail 0
+[2026-12-01 19:05:02 ET] dh_arbitrage.py: OK in 18s — ARBITRAGE: NFL CAR Panthers MIN Vikings Dec-06 4:25 PM / Dec-06 4:25 PM / table / Alt Receptions C. Hubbard 3+ / Receptions C. Hubbard Under 2.5 / table | Bet36
+[2026-12-01 19:05:20 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-01 19:05:22 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Stanford Texas A&M Dec-02 9:15 PM — Total — Over 154.5 Bet365 +100 ($98) / Under 155 Caesars -110 ($102) — win+push at 155 — push +$98.00, miss
+[2026-12-01 19:05:22 ET] syncing to GitHub (wide-builds banked new builds)
