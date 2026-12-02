@@ -71,3 +71,7 @@ NEW IN-PLAY CBB: PLAY: Over 171.5 — LSU N Orleans at Arizona (2ND BITE) | 1H t
 NEW IN-PLAY CBB: PLAY: Over 166.5 — Denver at Air Force (TRAILING FAVE) | pregame favorite Air Force trails at half (Denver leads); pace is slow (proj 160.0 vs live 166.5) — the comeback-fave rule bets Over anyway | H1 80 | as of 21:52:02 ET
 ## 2026-12-01 21:55:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -120 — Syracuse at Oklahoma (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 21:55:02 ET
+## 2026-12-01 21:58:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — Ole Miss at Virginia Tech (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 140.5 (gap -12.5, bar 5) | H1 64 | as of 21:58:02 ET
+## 2026-12-01 21:59:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Wake Forest at LSU (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 21:59:01 ET
