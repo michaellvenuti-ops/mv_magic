@@ -87,3 +87,5 @@ NEW IN-PLAY CBB: PLAY: Over 152.5 — Hofstra at Saint Mary's (2ND BITE) | 1H to
 NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — Duke at Florida (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 140.5 (gap -16.5, bar 5) | H1 62 | as of 22:26:02 ET
 ## 2026-12-01 22:48:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 — Norfolk St at Seattle U (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 129.5 (gap -25.5, bar 5) | H1 52 | as of 22:48:02 ET
+## 2026-12-01 22:55:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 158.5 — Oregon at UCLA (2ND BITE) | 1H total 80 cleared implied 1H line 72.75 by +7.2; pace proj 160.0 vs live total 158.5 -- take the Over again at the half | H1 80 | as of 22:55:02 ET
