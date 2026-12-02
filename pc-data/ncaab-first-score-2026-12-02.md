@@ -15,3 +15,6 @@
 ## 2026-12-02T01:19:48-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1511 games through 2026-12-01
 - 2026-12-01: Oregon Ducks @ UCLA Bruins — first: Oregon Ducks (3PT, 0:11 in); lead changes 1; final 73-88
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T12:55:36-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1512 games through 2026-12-02
+- 2026-12-02: UMBC Retrievers @ Army Black Knights — first: Army Black Knights (3PT, 0:30 in); lead changes 1; final 72-58
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
