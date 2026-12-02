@@ -81,3 +81,7 @@ NEW IN-PLAY CBB: PLAY: Over 138.5 — Portland at UC Davis (TRAILING FAVE) | pre
 NEW IN-PLAY CBB: PLAY: Over 159.5 — Texas at Louisville (TRAILING FAVE) | pregame favorite Louisville trails at half (Texas leads); pace is slow (proj 144.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 72 | as of 22:03:01 ET
 ## 2026-12-01 22:21:09 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Hawai'i at San Diego (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 22:21:08 ET
+## 2026-12-01 22:23:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 152.5 — Hofstra at Saint Mary's (2ND BITE) | 1H total 82 cleared implied 1H line 70.25 by +11.8; pace proj 164.0 vs live total 152.5 -- take the Over again at the half | H1 82 | as of 22:23:01 ET
+## 2026-12-01 22:26:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — Duke at Florida (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 140.5 (gap -16.5, bar 5) | H1 62 | as of 22:26:02 ET
