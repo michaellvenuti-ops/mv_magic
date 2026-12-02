@@ -871,7 +871,8 @@
   "401929396": {
    "matchup": "Mount Marty at Omaha",
    "date": "2026-12-02",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401927358": {
    "matchup": "Loras at Bradley",
@@ -978,12 +979,15 @@
   "401920383": {
    "matchup": "Ole Miss at Virginia Tech",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Virginia Tech",
    "dog_team": "Ole Miss",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-01T21:58:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 140.5 -115 \u2014 Ole Miss at Virginia Tech (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 140.5 (gap -12.5, bar 5) | H1 64 | as of 21:58:02 ET"
   },
   "401929177": {
    "matchup": "UT Arlington at Colorado St",
@@ -1044,12 +1048,15 @@
   "401906808": {
    "matchup": "Syracuse at Oklahoma",
    "date": "2026-12-02",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Oklahoma",
    "dog_team": "Syracuse",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-01T21:55:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 139.5 -120 \u2014 Syracuse at Oklahoma (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 21:55:02 ET"
   },
   "401906775": {
    "matchup": "Duke at Florida",
@@ -1089,17 +1096,17 @@
    "spread": 11.5,
    "fav_team": "UCLA",
    "dog_team": "Oregon",
-   "pregame_total": 146.5
+   "pregame_total": 145.5
   },
   "401917553": {
    "matchup": "Norfolk St at Seattle U",
    "date": "2026-12-02",
    "alerted": false,
    "fav": "home",
-   "spread": 21.5,
+   "spread": 20.5,
    "fav_team": "Seattle U",
    "dog_team": "Norfolk St",
-   "pregame_total": 138.5
+   "pregame_total": 139.5
   },
   "401909496": {
    "matchup": "Oral Roberts at Creighton",
