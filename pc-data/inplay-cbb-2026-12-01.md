@@ -63,3 +63,5 @@ NEW IN-PLAY CBB: PLAY: Over 161.5 — SF Austin at SMU (2ND BITE) | 1H total 85 
 NEW IN-PLAY CBB: PLAY: Over 160.5 — North Alabama at DePaul (2ND BITE) | 1H total 85 cleared implied 1H line 67.75 by +17.2; pace proj 170.0 vs live total 160.5 -- take the Over again at the half | H1 85 | as of 20:57:02 ET
 ## 2026-12-01 21:02:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 146.5 -115 — Northern Iowa at Kansas (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 146.5 (gap -20.5, bar 5) | H1 63 | as of 21:02:02 ET
+## 2026-12-01 21:49:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 152.5 — UTEP at Colorado (2ND BITE) | 1H total 78 cleared implied 1H line 70.75 by +7.2; pace proj 156.0 vs live total 152.5 -- take the Over again at the half | H1 78 | as of 21:49:01 ET
