@@ -15470,3 +15470,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-02 17:51:05 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 17:51:07 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 2 game(s) refreshed, 0 deliverable change(s).
 [2026-12-02 17:51:07 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 18:21:07 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 18:21:39 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 118 events (107 with odds), db total 343409 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-02 18:21:56 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA MEM Grizzlies DET Pistons Today 7:15 PM / Today 7:15 PM / table / Pts+Ast I. Stewart Under 9.5 / Pts+Ast I. Stewart 10+ / table | DraftKings | Be
+[2026-12-02 18:22:12 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 18:22:13 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Kentucky 2 Virginia Today 7:15 PM — Total — Over 156 Bet365 +100 ($98) / Under 156.5 FanDuel -110 ($102) — win+push at 156 — push +$92.73, miss
+[2026-12-02 18:22:13 ET] syncing to GitHub (wide-builds banked new builds)
