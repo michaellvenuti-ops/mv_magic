@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Columbia at St John's (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Over 162.5 -115 — The Citadel at Charleston So (TRAILING FAVE) | pregame favorite Charleston So trails at half (The Citadel leads); pace agrees (proj 168.0 vs live 162.5) — comeback-fave Over | H1 84 | as of 19:39:06 ET
 ## 2026-12-01 19:46:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 149.5 — Furman at Troy (TRAILING FAVE) | pregame favorite Furman trails at half (Troy leads); pace is slow (proj 142.0 vs live 149.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 19:46:02 ET
+## 2026-12-01 19:47:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 164.5 — Richmond at East Carolina (2ND BITE) | 1H total 86 cleared implied 1H line 74.25 by +11.8; pace proj 172.0 vs live total 164.5 -- take the Over again at the half | H1 86 | as of 19:47:02 ET
