@@ -15275,3 +15275,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-02 08:54:44 ET] fetch_nba_snapshot.py: OK in 1s — snapshot: 30 teams, 11 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-02.json
 [2026-12-02 08:54:46 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-02 08:54:46 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 09:24:46 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 09:25:43 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 116 events (33 with odds), db total 342585 snapshots / 2288 events, feeds ok 6 fail 0
+[2026-12-02 09:25:59 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA IND Pacers ATL Hawks Today 8:15 PM / Today 8:15 PM / table / Pts+Ast+Rebs J. Johnson Under 40.5 / Pts+Ast+Rebs J. Johnson 41+ / table | Bet365 | 
+[2026-12-02 09:26:16 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 09:26:18 ET] wide_builds.py: OK in 1s — NEW BUILD: NHL WPG Jets Utah Mammoth Today 9:30 PM — Total — Over 6 ProphetX -120 ($105) / Under 6 Caesars +101 ($95) — win+push at 6 — push +$0.00, miss -9.05 
+[2026-12-02 09:26:18 ET] syncing to GitHub (wide-builds banked new builds)
