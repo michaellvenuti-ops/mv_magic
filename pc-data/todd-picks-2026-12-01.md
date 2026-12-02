@@ -23,3 +23,5 @@ NEW TODD PLAY: Moneyline -115 :: raw: "@everyone Missouri -115 ml" :: msg 157749
 NEW TODD PLAY: 1st Half Total 43.5 -110 :: raw: "@everyone ov43.5 -110 DePaul team total 1h" :: msg 1577496974071046205 :: posted 2026-12-02T01:29:47.095Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-01 20:33:03 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 78.5 -125 :: raw: "@everyone ov78.5 -125 1h Pepperdine" :: msg 1577497763179012109 :: posted 2026-12-02T01:32:55.233Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-01 20:44:39 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 173.5 -114 :: raw: "@everyone ov173.5 -114 geo state" :: msg 1577500599933472769 :: posted 2026-12-02T01:44:11.568Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
