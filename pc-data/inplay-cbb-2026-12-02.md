@@ -155,3 +155,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 — Illinois St at E Illinois (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 146.5 -120 — Louisiana Tech at Texas St (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 146.5 (gap -10.5, bar 5) | H1 68 | as of 20:49:02 ET
 ## 2026-12-02 20:51:10 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 134.5 -115 — C Arkansas at Houston (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 134.5 (gap -20.5, bar 5) | H1 57 | as of 20:51:08 ET
+## 2026-12-02 20:53:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Charleston at Charlotte (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 145.5 (gap -27.5, bar 5) | H1 59 | as of 20:53:01 ET
