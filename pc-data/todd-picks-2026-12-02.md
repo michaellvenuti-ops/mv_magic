@@ -9,3 +9,7 @@ NEW TODD PLAY: Total 143.5 -115 :: raw: "@everyone ov143.5 -115 army" :: msg 157
 NEW TODD PLAY: 1st Half Total 67 -130 :: raw: "@everyone Ov67-130 Minn 1h risk 1 for .77" :: msg 1577839057042546879 :: posted 2026-12-03T00:09:06.031Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 19:13:39 ET — 1 NEW Todd play
 NEW TODD PLAY: took half vs each it was actually- — Total 66.5 -129 :: raw: "Had access to ov66.5 -143 and ov67.5 -114 took half at each it was actually-129" :: msg 1577840179073253469 :: posted 2026-12-03T00:13:33.544Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 19:25:15 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 125.5 -110 :: raw: "@everyone ov125.5 e Mich -110 (at the half" :: msg 1577843038674223105 :: posted 2026-12-03T00:24:55.326Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 19:32:55 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 75.5 -105 :: raw: "@everyone ov75.5 -105 1h fau" :: msg 1577845005655998546 :: posted 2026-12-03T00:32:44.291Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
