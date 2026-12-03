@@ -141,3 +141,5 @@ NEW IN-PLAY CBB: PLAY: Under 153.5 -115 — Toledo at Ohio (PACE) | pace proj 14
 NEW IN-PLAY CBB: PLAY: Under 127.5 — Buffalo at W Michigan (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 20:05:03 ET
 ## 2026-12-02 20:06:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 -115 — Bowling Green at Kent State (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 142.5 (gap -10.5, bar 5) | H1 66 | as of 20:05:03 ET
+## 2026-12-02 20:06:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 -110 — Texas Southern at Xavier (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 20:05:03 ET
