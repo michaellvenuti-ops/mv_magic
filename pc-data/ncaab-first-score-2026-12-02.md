@@ -26,3 +26,46 @@
 - 2026-12-02: Piedmont Lions @ Western Carolina Catamounts — first: Western Carolina Catamounts (2PT, 0:27 in); lead changes 0; final 49-117
 - 2026-12-02: Harvard Crimson @ New Hampshire Wildcats — first: Harvard Crimson (2PT, 0:19 in); lead changes 3; final 48-55
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T21:29:11-05:00 -- NCAAB FIRST SCORE (PC): 41 new final(s) tallied; season 1557 games through 2026-12-02
+- 2026-12-02: Kentucky Wildcats @ Virginia Cavaliers — first: Virginia Cavaliers (3PT, 0:19 in); lead changes 5; final 76-73
+- 2026-12-02: Campbell Fighting Camels @ Longwood Lancers — first: Campbell Fighting Camels (FT, 0:23 in); lead changes 3; final 76-79
+- 2026-12-02: Youngstown State Penguins @ Cleveland State Vikings — first: Youngstown State Penguins (3PT, 0:42 in); lead changes 0; final 87-77
+- 2026-12-02: Minnesota Golden Gophers @ Michigan State Spartans — first: Michigan State Spartans (2PT, 0:18 in); lead changes 4; final 67-81
+- 2026-12-02: Vanderbilt Commodores @ Notre Dame Fighting Irish — first: Notre Dame Fighting Irish (3PT, 0:31 in); lead changes 3; final 82-67
+- 2026-12-02: Maryland Eastern Shore Hawks @ Stony Brook Seawolves — first: Stony Brook Seawolves (2PT, 0:19 in); lead changes 4; final 47-62
+- 2026-12-02: Massachusetts Minutemen @ Eastern Michigan Eagles — first: Massachusetts Minutemen (2PT, 0:26 in); lead changes 5; final 64-68
+- 2026-12-02: UMass Lowell River Hawks @ Georgetown Hoyas — first: UMass Lowell River Hawks (3PT, 1:00 in); lead changes 7; final 82-93
+- 2026-12-02: Penn State York Nittany Lions @ Towson Tigers — first: Towson Tigers (2PT, 0:27 in); lead changes 0; final 65-93
+- 2026-12-02: Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks — first: Lehigh Mountain Hawks (2PT, 0:15 in); lead changes 0; final 51-128
+- 2026-12-02: UT Martin Skyhawks @ Eastern Kentucky Colonels — first: UT Martin Skyhawks (FT, 0:37 in); lead changes 14; final 72-67
+- 2026-12-02: SIU Edwardsville Cougars @ Indiana State Sycamores — first: Indiana State Sycamores (2PT, 0:23 in); lead changes 6; final 55-69
+- 2026-12-02: Winthrop Eagles @ South Carolina State Bulldogs — first: South Carolina State Bulldogs (2PT, 0:26 in); lead changes 9; final 81-80
+- 2026-12-02: Saint Peter's Peacocks @ Manhattan Jaspers — first: Manhattan Jaspers (FT, 0:27 in); lead changes 11; final 79-72
+- 2026-12-02: Florida Atlantic Owls @ Florida International Panthers — first: Florida Atlantic Owls (2PT, 0:35 in); lead changes 2; final 97-83
+- 2026-12-02: Valparaiso Beacons @ UIC Flames — first: UIC Flames (2PT, 0:17 in); lead changes 2; final 70-79
+- 2026-12-02: Trinity College of Jacksonville Eagles @ Stetson Hatters — first: Stetson Hatters (FT, 1:45 in); lead changes 0; final 53-105
+- 2026-12-02: Coastal Carolina Chanticleers @ Queens University Royals — first: Coastal Carolina Chanticleers (2PT, 0:29 in); lead changes 1; final 62-86
+- 2026-12-02: Monmouth Hawks @ Cincinnati Bearcats — first: Cincinnati Bearcats (2PT, 0:16 in); lead changes 4; final 53-75
+- 2026-12-02: Loyola Maryland Greyhounds @ Dayton Flyers — first: Dayton Flyers (FT, 3:44 in); lead changes 0; final 43-87
+- 2026-12-02: Georgia Southern Eagles @ South Carolina Upstate Spartans — first: Georgia Southern Eagles (3PT, 0:21 in); lead changes 5; final 81-88
+- 2026-12-02: Bucknell Bison @ Delaware Blue Hens — first: Delaware Blue Hens (2PT, 0:36 in); lead changes 2; final 54-79
+- 2026-12-02: Navy Midshipmen @ NJIT Highlanders — first: Navy Midshipmen (2PT, 1:17 in); lead changes 5; final 58-74
+- 2026-12-02: UNC Wilmington Seahawks @ Marshall Thundering Herd — first: UNC Wilmington Seahawks (3PT, 1:03 in); lead changes 0; final 86-75
+- 2026-12-02: Holy Cross Crusaders @ Northeastern Huskies — first: Northeastern Huskies (3PT, 1:47 in); lead changes 0; final 54-89
+- 2026-12-02: Dartmouth Big Green @ Davidson Wildcats — first: Dartmouth Big Green (2PT, 0:48 in); lead changes 3; final 59-74
+- 2026-12-02: George Mason Patriots @ High Point Panthers — first: George Mason Patriots (2PT, 0:03 in); lead changes 5; final 49-72
+- 2026-12-02: Cornell Big Red @ Long Island University Sharks — first: Long Island University Sharks (2PT, 0:27 in); lead changes 3; final 92-81
+- 2026-12-02: Detroit Mercy Titans @ Purdue Fort Wayne Mastodons — first: Detroit Mercy Titans (2PT, 0:17 in); lead changes 6; final 65-58
+- 2026-12-02: Northern Kentucky Norse @ Oakland Golden Grizzlies — first: Northern Kentucky Norse (2PT, 0:19 in); lead changes 6; final 84-75
+- 2026-12-02: West Florida Argonauts @ South Florida Bulls — first: South Florida Bulls (FT, 0:19 in); lead changes 2; final 60-94
+- 2026-12-02: UL Monroe Warhawks @ Lamar Cardinals — first: Lamar Cardinals (2PT, 0:56 in); lead changes 2; final 78-95
+- 2026-12-02: American University Eagles @ Maryland Terrapins — first: Maryland Terrapins (2PT, 0:24 in); lead changes 0; final 81-89
+- 2026-12-02: Toledo Rockets @ Ohio Bobcats — first: Toledo Rockets (2PT, 0:14 in); lead changes 18; final 85-82
+- 2026-12-02: Buffalo Bulls @ Western Michigan Broncos — first: Western Michigan Broncos (2PT, 1:19 in); lead changes 0; final 64-75
+- 2026-12-02: Bowling Green Falcons @ Kent State Golden Flashes — first: Bowling Green Falcons (2PT, 0:24 in); lead changes 7; final 74-82
+- 2026-12-02: Central Michigan Chippewas @ Miami (OH) RedHawks — first: Miami (OH) RedHawks (2PT, 1:13 in); lead changes 2; final 83-93
+- 2026-12-02: Ball State Cardinals @ Akron Zips — first: Akron Zips (3PT, 0:23 in); lead changes 2; final 53-71
+- 2026-12-02: Texas Southern Tigers @ Xavier Musketeers — first: Texas Southern Tigers (2PT, 0:42 in); lead changes 1; final 68-96
+- 2026-12-02: Presbyterian Blue Hose @ Butler Bulldogs — first: Presbyterian Blue Hose (2PT, 0:50 in); lead changes 5; final 70-74
+- 2026-12-02: Samford Bulldogs @ UAB Blazers — first: UAB Blazers (2PT, 1:35 in); lead changes 11; final 85-83
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
