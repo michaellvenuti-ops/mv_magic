@@ -9114,7 +9114,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Pistons",
-   "dog_team": "Grizzlies"
+   "dog_team": "Grizzlies",
+   "final": true
   },
   "401910077": {
    "sport": "NBA",
@@ -9124,7 +9125,8 @@
    "fav": "away",
    "spread": 8.5,
    "fav_team": "Nuggets",
-   "dog_team": "76ers"
+   "dog_team": "76ers",
+   "final": true
   },
   "401910078": {
    "sport": "NBA",
@@ -9202,13 +9204,21 @@
    "sport": "NBA",
    "matchup": "Raptors at Spurs",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 16.5,
    "fav_team": "Spurs",
    "dog_team": "Raptors",
-   "live_ml": -1400,
-   "ml_bucket": "strong"
+   "live_ml": -195,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-02T21:48:03",
+   "board_read_at": "2026-12-02T21:48:02",
+   "alert_expires_at": "2026-12-02T21:51:03",
+   "alert_detail": "3:45 - 3rd Quarter",
+   "alert_fav_score": 73,
+   "alert_dog_score": 77,
+   "alert_ml": -195,
+   "ml_read_at": "2026-12-02T21:48:03"
   },
   "401910083": {
    "sport": "NBA",
@@ -9226,7 +9236,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "away",
-   "spread": 4.5,
+   "spread": 3.5,
    "fav_team": "Timberwolves",
    "dog_team": "Clippers"
   },
@@ -9387,7 +9397,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Manhattan",
-   "dog_team": "Saint Peter's"
+   "dog_team": "Saint Peter's",
+   "final": true
   },
   "401923264": {
    "sport": "NCAAB",
@@ -9397,7 +9408,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "FIU",
-   "dog_team": "FAU"
+   "dog_team": "FAU",
+   "final": true
   },
   "401922510": {
    "sport": "NCAAB",
@@ -9460,7 +9472,8 @@
    "fav": "away",
    "spread": 3.5,
    "fav_team": "GA Southern",
-   "dog_team": "SC Upstate"
+   "dog_team": "SC Upstate",
+   "final": true
   },
   "401920907": {
    "sport": "NCAAB",
@@ -9514,7 +9527,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Longwood",
-   "dog_team": "Campbell"
+   "dog_team": "Campbell",
+   "final": true
   },
   "401920239": {
    "sport": "NCAAB",
@@ -9559,7 +9573,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Cleveland St",
-   "dog_team": "Youngstown St"
+   "dog_team": "Youngstown St",
+   "final": true
   },
   "401919203": {
    "sport": "NCAAB",
@@ -9591,7 +9606,8 @@
    "fav": "home",
    "spread": 17.5,
    "fav_team": "South Florida",
-   "dog_team": "West Florida"
+   "dog_team": "West Florida",
+   "final": true
   },
   "401917985": {
    "sport": "NCAAB",
@@ -9612,7 +9628,8 @@
    "fav": "home",
    "spread": 18.5,
    "fav_team": "Maryland",
-   "dog_team": "American"
+   "dog_team": "American",
+   "final": true
   },
   "401911038": {
    "sport": "NCAAB",
@@ -9644,7 +9661,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Kent State",
-   "dog_team": "Bowling Green"
+   "dog_team": "Bowling Green",
+   "final": true
   },
   "401911034": {
    "sport": "NCAAB",
@@ -9689,7 +9707,8 @@
    "fav_team": "Butler",
    "dog_team": "Presbyterian",
    "live_ml": -720,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401920430": {
    "sport": "NCAAB",
@@ -9709,7 +9728,8 @@
    "alert_fav_score": 61,
    "alert_dog_score": 64,
    "alert_ml": -110,
-   "ml_read_at": "2026-12-02T21:08:03"
+   "ml_read_at": "2026-12-02T21:08:03",
+   "final": true
   },
   "401921647": {
    "sport": "NCAAB",
@@ -9719,7 +9739,8 @@
    "fav": "away",
    "spread": 5.5,
    "fav_team": "Vanderbilt",
-   "dog_team": "Notre Dame"
+   "dog_team": "Notre Dame",
+   "final": true
   },
   "401919022": {
    "sport": "NCAAB",
@@ -9729,7 +9750,8 @@
    "fav": "home",
    "spread": 5.5,
    "fav_team": "UAB",
-   "dog_team": "Samford"
+   "dog_team": "Samford",
+   "final": true
   },
   "401920966": {
    "sport": "NCAAB",
@@ -9739,7 +9761,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Bellarmine",
-   "dog_team": "Morehead St"
+   "dog_team": "Morehead St",
+   "final": true
   },
   "401917921": {
    "sport": "NCAAB",
@@ -9755,7 +9778,8 @@
    "sport": "NCAAB",
    "matchup": "Randall at Tarleton St",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401928469": {
    "sport": "NCAAB",
@@ -9783,7 +9807,8 @@
    "sport": "NCAAB",
    "matchup": "Haskell at Tulsa",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401925822": {
    "sport": "NCAAB",
@@ -9905,7 +9930,9 @@
    "fav": "home",
    "spread": 11.5,
    "fav_team": "Texas A&M",
-   "dog_team": "Stanford"
+   "dog_team": "Stanford",
+   "live_ml": -450,
+   "ml_bucket": "strong"
   },
   "401906795": {
    "sport": "NCAAB",
@@ -9915,7 +9942,9 @@
    "fav": "home",
    "spread": 14.5,
    "fav_team": "Mississippi St",
-   "dog_team": "Georgia Tech"
+   "dog_team": "Georgia Tech",
+   "live_ml": -900,
+   "ml_bucket": "strong"
   },
   "401929187": {
    "sport": "NCAAB",
@@ -9949,7 +9978,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "home",
-   "spread": 11.5,
+   "spread": 12.5,
    "fav_team": "Nevada",
    "dog_team": "Pacific"
   },
@@ -9959,7 +9988,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "home",
-   "spread": 13.5,
+   "spread": 14.5,
    "fav_team": "USC",
    "dog_team": "Washington"
   }
