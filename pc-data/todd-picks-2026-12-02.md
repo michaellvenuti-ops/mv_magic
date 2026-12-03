@@ -35,3 +35,5 @@ NEW TODD PLAY: Total 50.5 :: raw: "Liked Maryland eastern shore when they had 30
 NEW TODD PLAY: Total 142.5 -125 :: raw: "@everyone un142.5 -125 Purdue Fort Wayne" :: msg 1577860280803795075 :: posted 2026-12-03T01:33:26.170Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 20:44:56 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 95.5 -115 :: raw: "@everyone ov95.5 -115 Murray st team tot" :: msg 1577863149254737971 :: posted 2026-12-03T01:44:50.062Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 20:59:12 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 58.5 -115 :: raw: "@everyone un58.5 -115 team tot eastern Illinois (at the half" :: msg 1577866644921909371 :: posted 2026-12-03T01:58:43.494Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
