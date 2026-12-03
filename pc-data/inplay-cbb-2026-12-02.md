@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Over 139.5 — UMBC at Army (TRAILING FAVE) | pregame fav
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Jackson St at Memphis (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 140.5 (gap -26.5, bar 5) | H1 57 | as of 12:52:28 ET
 ## 2026-12-02 18:48:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 119.5 — Harvard at New Hampshire (TRAILING FAVE) | pregame favorite Harvard trails at half (New Hampshire leads); pace is slow (proj 102.0 vs live 119.5) — the comeback-fave rule bets Over anyway | H1 51 | as of 18:48:02 ET
+## 2026-12-02 19:15:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 161.5 — UMass Lowell at Georgetown (2ND BITE) | 1H total 83 cleared implied 1H line 74.25 by +8.8; pace proj 166.0 vs live total 161.5 -- take the Over again at the half | H1 83 | as of 19:15:02 ET
