@@ -13,3 +13,4 @@
 ## 2026-12-02T18:59:53-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-02 spread (DraftKings, bet365)
 ## 2026-12-02T18:59:53-05:00 — pack move, never credited: Texas @ Georgia | 2026-12-02 spread (BetMGM, DraftKings, bet365)
 ## 2026-12-02T18:59:53-05:00 — 24 games, 0 leads credited
+## 2026-12-02T21:26:02-05:00 — 24 games, 0 leads credited
