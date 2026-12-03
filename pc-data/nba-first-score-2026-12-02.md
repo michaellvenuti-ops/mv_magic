@@ -17,3 +17,5 @@
 - 2026-12-02: Brooklyn Nets @ Oklahoma City Thunder — first: Brooklyn Nets (2PT, 0:16 in); lead changes 6; final 119-111
 - 2026-12-02: Indiana Pacers @ Atlanta Hawks — first: Indiana Pacers (2PT, 0:48 in); lead changes 8; final 127-119
 - 2026-12-02: Toronto Raptors @ San Antonio Spurs — first: San Antonio Spurs (2PT, 0:44 in); lead changes 14; final 109-120
+## 2026-12-02T23:36:25-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 308 games through 2026-12-02
+- 2026-12-02: Sacramento Kings @ Phoenix Suns — first: Phoenix Suns (FT, 0:20 in); lead changes 6; final 101-116
