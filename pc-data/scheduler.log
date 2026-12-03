@@ -15670,3 +15670,9 @@
 [2026-12-03 03:35:44 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 03:35:45 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-03 03:35:45 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 04:05:45 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 04:06:49 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 118 events (33 with odds), db total 344707 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-03 04:07:28 ET] dh_arbitrage.py: OK in 39s — ARBITRAGE: NBA PHI 76ers ATL Hawks Dec-04 7:15 PM / Dec-04 7:15 PM / table / Pts+Rebs D. Daniels Under 19.5 / Pts+Rebs D. Daniels 20+ / table | FanDuel | Bet365
+[2026-12-03 04:07:44 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 04:07:46 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA CLE Cavaliers CHI Bulls Today 8:15 PM — Total — Over 236 ProphetX -115 ($105) / Under 236.5 HardRock +105 ($95) — win+push at 236 — push +$99.75,
+[2026-12-03 04:07:46 ET] syncing to GitHub (wide-builds banked new builds)
