@@ -15455,3 +15455,9 @@
 [2026-12-02 19:02:34 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-02; skipping.
 [2026-12-02 19:02:35 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 7 game(s) refreshed, 0 deliverable change(s).
 [2026-12-02 19:02:35 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-02 19:32:35 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-02 19:33:08 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 118 events (67 with odds), db total 343527 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-02 19:33:25 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA NY Knicks MIL Bucks Today 8:15 PM / Today 8:15 PM / table / Rebounds T. Herro Under 4.5 / Alt Rebounds T. Herro Over 4.5 / table | BetMGM | FanDu
+[2026-12-02 19:33:40 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-02 19:33:41 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA NY Knicks MIL Bucks Today 8:15 PM — Total — Over 222 ProphetX -108 ($99) / Under 224.5 BetMGM -112 ($101) — both win 223, 224 — push at 222 — lan
+[2026-12-02 19:33:41 ET] syncing to GitHub (wide-builds banked new builds)
