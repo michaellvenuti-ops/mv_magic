@@ -969,7 +969,8 @@
    "spread": 7.5,
    "fav_team": "Michigan St",
    "dog_team": "Minnesota",
-   "pregame_total": 137.5
+   "pregame_total": 137.5,
+   "final": true
   },
   "401925842": {
    "matchup": "MD Eastern at Stony Brook",
@@ -982,7 +983,8 @@
    "pregame_total": 130.5,
    "alerted_at": "2026-12-02T19:18:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 122.5 -120 \u2014 MD Eastern at Stony Brook (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 122.5 (gap -22.5, bar 5) | H1 50 | as of 19:18:02 ET"
+   "alert_detail": "PLAY: Under 122.5 -120 \u2014 MD Eastern at Stony Brook (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 122.5 (gap -22.5, bar 5) | H1 50 | as of 19:18:02 ET",
+   "final": true
   },
   "401919205": {
    "matchup": "Robert Morris at IU Indy",
@@ -995,7 +997,8 @@
    "pregame_total": 151.5,
    "alerted_at": "2026-12-02T19:20:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 147.5 \u2014 Robert Morris at IU Indy (TRAILING FAVE) | pregame favorite IU Indy trails at half (Robert Morris leads); pace is slow (proj 132.0 vs live 147.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 19:20:02 ET"
+   "alert_detail": "PLAY: Over 147.5 \u2014 Robert Morris at IU Indy (TRAILING FAVE) | pregame favorite IU Indy trails at half (Robert Morris leads); pace is slow (proj 132.0 vs live 147.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 19:20:02 ET",
+   "final": true
   },
   "401911037": {
    "matchup": "UMass at E Michigan",
@@ -1008,7 +1011,8 @@
    "pregame_total": 134.5,
    "alerted_at": "2026-12-02T19:21:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 126.5 -115 \u2014 UMass at E Michigan (TRAILING FAVE) | pregame favorite E Michigan trails at half (UMass leads); pace is slow (proj 108.0 vs live 126.5) \u2014 the comeback-fave rule bets Over anyway | H1 54 | as of 19:21:02 ET"
+   "alert_detail": "PLAY: Over 126.5 -115 \u2014 UMass at E Michigan (TRAILING FAVE) | pregame favorite E Michigan trails at half (UMass leads); pace is slow (proj 108.0 vs live 126.5) \u2014 the comeback-fave rule bets Over anyway | H1 54 | as of 19:21:02 ET",
+   "final": true
   },
   "401909518": {
    "matchup": "UMass Lowell at Georgetown",
@@ -1032,7 +1036,8 @@
   "401926758": {
    "matchup": "PSU Scranton at Lehigh",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401926735": {
    "matchup": "UT Martin at E Kentucky",
@@ -1168,7 +1173,8 @@
    "pregame_total": 139.5,
    "alerted_at": "2026-12-02T19:42:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 129.5 -110 \u2014 Bucknell at Delaware (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:42:02 ET"
+   "alert_detail": "PLAY: Under 129.5 -110 \u2014 Bucknell at Delaware (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:42:02 ET",
+   "final": true
   },
   "401920870": {
    "matchup": "Navy at NJIT",
@@ -1457,12 +1463,15 @@
   "401920966": {
    "matchup": "Bellarmine at Morehead St",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Bellarmine",
    "dog_team": "Morehead St",
-   "pregame_total": 142.5
+   "pregame_total": 142.5,
+   "alerted_at": "2026-12-02T20:28:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 119.5 -120 \u2014 Bellarmine at Morehead St (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 119.5 (gap -37.5, bar 5) | H1 41 | as of 20:28:02 ET"
   },
   "401917921": {
    "matchup": "C Arkansas at Houston",
@@ -1492,12 +1501,15 @@
   "401926070": {
    "matchup": "Illinois St at E Illinois",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 18.5,
    "fav_team": "Illinois St",
    "dog_team": "E Illinois",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-02T20:46:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 142.5 \u2014 Illinois St at E Illinois (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 142.5 (gap -16.5, bar 5) | H1 63 | as of 20:46:03 ET"
   },
   "401925867": {
    "matchup": "Haskell at Tulsa",
@@ -1569,7 +1581,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 6.5,
    "fav_team": "Nebraska",
    "dog_team": "Ohio State",
    "pregame_total": 151.5
@@ -1622,7 +1634,7 @@
    "spread": 11.5,
    "fav_team": "Texas A&M",
    "dog_team": "Stanford",
-   "pregame_total": 156.5
+   "pregame_total": 154.5
   },
   "401906795": {
    "matchup": "Georgia Tech at Mississippi St",
