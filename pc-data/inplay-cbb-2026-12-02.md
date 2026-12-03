@@ -177,3 +177,5 @@ NEW IN-PLAY CBB: PLAY: Under 136.5 -115 — UNLV at San Francisco (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Over 171.5 — Fresno St at Santa Clara (2ND BITE) | 1H total 86 cleared implied 1H line 80.75 by +5.2; pace proj 172.0 vs live total 171.5 -- take the Over again at the half | H1 86 | as of 22:52:02 ET
 ## 2026-12-02 22:52:10 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -120 — Pacific at Nevada (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 22:52:02 ET
+## 2026-12-02 23:33:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -125 — Washington at USC (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 137.5 (gap -19.5, bar 5) | H1 59 | as of 23:33:01 ET
