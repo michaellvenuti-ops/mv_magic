@@ -1031,7 +1031,8 @@
   "401926839": {
    "matchup": "PSU York at Towson",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401926758": {
    "matchup": "PSU Scranton at Lehigh",
@@ -1150,7 +1151,8 @@
    "pregame_total": 138.5,
    "alerted_at": "2026-12-02T19:47:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 127.5 -115 \u2014 Loyola MD at Dayton (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 127.5 (gap -13.5, bar 5) | H1 57 | as of 19:47:01 ET"
+   "alert_detail": "PLAY: Under 127.5 -115 \u2014 Loyola MD at Dayton (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 127.5 (gap -13.5, bar 5) | H1 57 | as of 19:47:01 ET",
+   "final": true
   },
   "401921032": {
    "matchup": "GA Southern at SC Upstate",
@@ -1478,12 +1480,15 @@
   "401917921": {
    "matchup": "C Arkansas at Houston",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 32.5,
    "fav_team": "Houston",
    "dog_team": "C Arkansas",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-02T20:51:10",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 134.5 -115 \u2014 C Arkansas at Houston (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 134.5 (gap -20.5, bar 5) | H1 57 | as of 20:51:08 ET"
   },
   "401929367": {
    "matchup": "Randall at Tarleton St",
