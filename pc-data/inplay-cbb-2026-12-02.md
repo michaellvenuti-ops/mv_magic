@@ -131,3 +131,5 @@ NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — UNC Wilmington at Marshall (PACE) | 
 NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Dartmouth at Davidson (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 134.5 (gap -12.5, bar 5) | H1 61 | as of 20:05:03 ET
 ## 2026-12-02 20:05:45 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 161.5 -115 — Cornell at Long Island (TRAILING FAVE) | pregame favorite Long Island trails at half (Cornell leads); pace is slow (proj 152.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:05:03 ET
+## 2026-12-02 20:05:50 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 169.5 — Youngstown St at Cleveland St (TRAILING FAVE) | pregame favorite Cleveland St trails at half (Youngstown St leads); pace agrees (proj 182.0 vs live 169.5) — comeback-fave Over | H1 91 | as of 20:05:03 ET
