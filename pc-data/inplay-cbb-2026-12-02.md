@@ -161,3 +161,5 @@ NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Charleston at Charlotte (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Grand Canyon at Oklahoma St (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 148.5 (gap -24.5, bar 5) | H1 62 | as of 20:53:01 ET
 ## 2026-12-02 20:55:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 -110 — UNC Asheville at Lipscomb (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 151.5 (gap -11.5, bar 5) | H1 70 | as of 20:55:01 ET
+## 2026-12-02 20:58:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 131.5 — Hou Christian at Louisiana (TRAILING FAVE) | pregame favorite Louisiana trails at half (Hou Christian leads); pace is slow (proj 126.0 vs live 131.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 20:58:02 ET
