@@ -1525,7 +1525,8 @@
   "401929367": {
    "matchup": "Randall at Tarleton St",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401928469": {
    "matchup": "Louisiana Tech at Texas St",
@@ -1556,7 +1557,8 @@
   "401925867": {
    "matchup": "Haskell at Tulsa",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401925822": {
    "matchup": "Charleston at Charlotte",
@@ -1659,12 +1661,15 @@
   "401918058": {
    "matchup": "California at Utah",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "California",
    "dog_team": "Utah",
-   "pregame_total": 139.5
+   "pregame_total": 139.5,
+   "alerted_at": "2026-12-02T21:47:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 148.5 \u2014 California at Utah (TRAILING FAVE) | pregame favorite California trails at half (Utah leads); pace is slow (proj 144.0 vs live 148.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 21:47:02 ET"
   },
   "401917955": {
    "matchup": "Austin Peay at Wyoming",
