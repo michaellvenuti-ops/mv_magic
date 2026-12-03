@@ -1666,7 +1666,8 @@
    "pregame_total": 148.5,
    "alerted_at": "2026-12-02T21:26:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 156.5 \u2014 Tulane at Southern Miss (TRAILING FAVE) | pregame favorite Southern Miss trails at half (Tulane leads); pace is slow (proj 150.0 vs live 156.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 21:26:03 ET"
+   "alert_detail": "PLAY: Over 156.5 \u2014 Tulane at Southern Miss (TRAILING FAVE) | pregame favorite Southern Miss trails at half (Tulane leads); pace is slow (proj 150.0 vs live 156.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 21:26:03 ET",
+   "final": true
   },
   "401918058": {
    "matchup": "California at Utah",
@@ -1732,32 +1733,41 @@
   "401921066": {
    "matchup": "UNLV at San Francisco",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "UNLV",
    "dog_team": "San Francisco",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "alerted_at": "2026-12-02T22:52:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 136.5 -115 \u2014 UNLV at San Francisco (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 22:52:02 ET"
   },
   "401917556": {
    "matchup": "Fresno St at Santa Clara",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Santa Clara",
    "dog_team": "Fresno St",
-   "pregame_total": 161.5
+   "pregame_total": 161.5,
+   "alerted_at": "2026-12-02T22:52:07",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 171.5 \u2014 Fresno St at Santa Clara (2ND BITE) | 1H total 86 cleared implied 1H line 80.75 by +5.2; pace proj 172.0 vs live total 171.5 -- take the Over again at the half | H1 86 | as of 22:52:02 ET"
   },
   "401911460": {
    "matchup": "Pacific at Nevada",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Nevada",
    "dog_team": "Pacific",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-02T22:52:10",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 139.5 -120 \u2014 Pacific at Nevada (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 22:52:02 ET"
   },
   "401921879": {
    "matchup": "Washington at USC",
