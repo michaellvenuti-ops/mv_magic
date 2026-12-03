@@ -64,3 +64,4 @@ KEY 7: NCAAF 15 UCLA 10 Indiana Dec-05 8:00 PM / Dec-05 8:00 PM / table / 1st Ha
 KEY 7: NCAAF 15 UCLA 10 Indiana Dec-05 8:00 PM / Dec-05 8:00 PM / table / 1st Half Spread Indiana +7.5 / 1st Half Spread UCLA +6.5 / table | DraftKings | Fanatics-NJ margins [7] :: -120 $1,000 DraftKings, DraftKings, -120 / +110 $873 Fanatics-NJ, Fanatics-NJ, +110
 ## 2026-12-02T16:33:15-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1948 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-02T17:45:50-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1452 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-02T18:56:56-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1872 + 0 rows parsed, qualifying only below — 0 NEW middles
