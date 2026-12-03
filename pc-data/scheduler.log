@@ -15720,3 +15720,9 @@
 [2026-12-03 06:00:27 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 06:00:28 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-03 06:00:28 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 06:30:28 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 06:31:26 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 118 events (33 with odds), db total 344943 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-03 06:31:46 ET] dh_arbitrage.py: OK in 20s — ARBITRAGE: NHL NJ Devils OTT Senators Today 7:00 PM / Today 7:00 PM / table / Shots L. Evangelista Under 2.5 / Shots L. Evangelista 3+ / table | BetMGM | Bet365
+[2026-12-03 06:32:05 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 06:32:07 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Western Illinois 19 Indiana Today 6:00 PM — Total — Over 143 Caesars -110 ($102) / Under 143.5 HardRock +100 ($98) — win+push at 143 — push +$9
+[2026-12-03 06:32:07 ET] syncing to GitHub (wide-builds banked new builds)
