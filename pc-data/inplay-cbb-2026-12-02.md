@@ -113,3 +113,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 — Youngstown St at Cleveland St (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — UL Monroe at Lamar (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 20:03:01 ET
 ## 2026-12-02 20:04:43 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 153.5 -115 — Toledo at Ohio (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 153.5 (gap -13.5, bar 5) | H1 70 | as of 20:03:01 ET
+## 2026-12-02 20:04:46 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 127.5 — Buffalo at W Michigan (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 20:03:01 ET
