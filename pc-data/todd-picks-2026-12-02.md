@@ -5,3 +5,5 @@ NEW TODD PLAY: 1st Half Total 46.5 -110 :: raw: "@everyone rare pregame play Ov4
 NEW TODD PLAY: Total -110 :: raw: "Also got the game total at -105 not -110 just fixed both" :: msg 1577717425393107016 :: posted 2026-12-02T16:05:46.786Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 11:39:01 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 143.5 -115 :: raw: "@everyone ov143.5 -115 army" :: msg 1577725737761247404 :: posted 2026-12-02T16:38:48.609Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 19:09:25 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 67 -130 :: raw: "@everyone Ov67-130 Minn 1h risk 1 for .77" :: msg 1577839057042546879 :: posted 2026-12-03T00:09:06.031Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
