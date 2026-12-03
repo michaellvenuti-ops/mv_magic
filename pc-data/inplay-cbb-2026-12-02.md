@@ -79,3 +79,9 @@ NEW IN-PLAY CBB: PLAY: Over 139.5 — Valparaiso at UIC (TRAILING FAVE) | pregam
 NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Monmouth at Cincinnati (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 125.5 (gap -25.5, bar 5) | H1 50 | as of 19:59:02 ET
 ## 2026-12-02 20:00:20 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — UNC Wilmington at Marshall (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 152.5 (gap -14.5, bar 5) | H1 69 | as of 19:59:02 ET
+## 2026-12-02 20:00:40 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Dartmouth at Davidson (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 134.5 (gap -12.5, bar 5) | H1 61 | as of 19:59:02 ET
+## 2026-12-02 20:01:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 141.5 — Saint Peter's at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Saint Peter's leads); pace agrees (proj 142.0 vs live 141.5) — comeback-fave Over | H1 71 | as of 20:01:01 ET
+## 2026-12-02 20:01:39 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 139.5 — Valparaiso at UIC (TRAILING FAVE) | pregame favorite UIC trails at half (Valparaiso leads); pace is slow (proj 130.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 20:01:01 ET
