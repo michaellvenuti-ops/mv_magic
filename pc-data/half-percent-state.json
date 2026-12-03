@@ -352,7 +352,14 @@
    }
   },
   "2026-12-02": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 48.5,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 48.77,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-01, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -365,6 +372,21 @@
     "ticker": "BOX",
     "vol": 1724880
    }
+  },
+  "2026-12-03": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-02, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "Five Below, Inc. Common Stock",
+    "entry": 225.25,
+    "mcap": 12400921600,
+    "pct": 8.68,
+    "stop": 224.12,
+    "target": 226.38,
+    "ticker": "FIVE",
+    "vol": 1041781
+   }
   }
  },
  "meta": {
@@ -372,7 +394,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 12,
+   "no_trades": 13,
    "time_exits": 0,
    "wins": 2
   }
