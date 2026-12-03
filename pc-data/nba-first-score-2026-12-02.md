@@ -7,3 +7,6 @@
 - 2026-12-01: Minnesota Timberwolves @ Portland Trail Blazers — first: Minnesota Timberwolves (2PT, 0:16 in); lead changes 12; final 113-104
 ## 2026-12-02T21:28:56-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 299 games through 2026-12-02
 - 2026-12-02: Denver Nuggets @ Philadelphia 76ers — first: Philadelphia 76ers (2PT, 0:31 in); lead changes 2; final 103-119
+## 2026-12-02T22:13:08-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 301 games through 2026-12-02
+- 2026-12-02: Memphis Grizzlies @ Detroit Pistons — first: Memphis Grizzlies (2PT, 0:19 in); lead changes 13; final 89-97
+- 2026-12-02: Charlotte Hornets @ Boston Celtics — first: Charlotte Hornets (3PT, 0:37 in); lead changes 9; final 99-105
