@@ -173,3 +173,5 @@ NEW IN-PLAY CBB: PLAY: Over 148.5 — California at Utah (TRAILING FAVE) | prega
 NEW IN-PLAY CBB: PLAY: Under 144.5 -115 — Stanford at Texas A&M (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 22:16:02 ET
 ## 2026-12-02 22:52:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 136.5 -115 — UNLV at San Francisco (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 22:52:02 ET
+## 2026-12-02 22:52:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 171.5 — Fresno St at Santa Clara (2ND BITE) | 1H total 86 cleared implied 1H line 80.75 by +5.2; pace proj 172.0 vs live total 171.5 -- take the Over again at the half | H1 86 | as of 22:52:02 ET
