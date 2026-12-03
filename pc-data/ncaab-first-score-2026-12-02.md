@@ -88,3 +88,9 @@
 - 2026-12-02: Chicago State Cougars @ Murray State Racers — first: Murray State Racers (3PT, 0:25 in); lead changes 0; final 53-89
 - 2026-12-02: Tulane Green Wave @ Southern Miss Golden Eagles — first: Tulane Green Wave (2PT, 0:22 in); lead changes 2; final 94-84
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T23:36:28-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 1576 games through 2026-12-02
+- 2026-12-02: Alabama Crimson Tide @ Miami Hurricanes — first: Alabama Crimson Tide (2PT, 0:22 in); lead changes 1; final 68-101
+- 2026-12-02: California Golden Bears @ Utah Utes — first: California Golden Bears (2PT, 1:14 in); lead changes 8; final 78-74
+- 2026-12-02: Austin Peay Governors @ Wyoming Cowboys — first: Austin Peay Governors (FT, 0:14 in); lead changes 1; final 67-93
+- 2026-12-02: Georgia Tech Yellow Jackets @ Mississippi State Bulldogs — first: Georgia Tech Yellow Jackets (3PT, 0:25 in); lead changes 5; final 80-90
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
