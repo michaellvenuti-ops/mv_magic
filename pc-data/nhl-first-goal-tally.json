@@ -6978,36 +6978,52 @@
    "winner": "Los Angeles Kings"
   },
   {
-   "date": "2026-12-02",
    "away": "Pittsburgh Penguins",
-   "home": "St. Louis Blues",
+   "date": "2026-12-02",
+   "final": "3-2",
    "first": "St. Louis Blues",
+   "first_elapsed_sec": 384,
+   "first_scorer": "Colton Parayko",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Colton Parayko",
-   "first_elapsed_sec": 384,
-   "winner": "Pittsburgh Penguins",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>3-2",
+   "home": "St. Louis Blues",
    "lead_changes": 1,
+   "seq": "0-1>1-1>2-1>2-2>3-2",
+   "shootout": false,
    "ties": 2,
-   "final": "3-2"
+   "winner": "Pittsburgh Penguins"
+  },
+  {
+   "away": "Tampa Bay Lightning",
+   "date": "2026-12-02",
+   "final": "2-1",
+   "first": "Tampa Bay Lightning",
+   "first_elapsed_sec": 1485,
+   "first_scorer": "Lucas Mercuri",
+   "first_side": "away",
+   "first_strength": "EV",
+   "home": "Montreal Canadiens",
+   "lead_changes": 0,
+   "seq": "1-0>1-1>2-1",
+   "shootout": false,
+   "ties": 1,
+   "winner": "Tampa Bay Lightning"
   },
   {
    "date": "2026-12-02",
-   "away": "Tampa Bay Lightning",
-   "home": "Montreal Canadiens",
-   "first": "Tampa Bay Lightning",
+   "away": "Winnipeg Jets",
+   "home": "Utah Mammoth",
+   "first": "Winnipeg Jets",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Lucas Mercuri",
-   "first_elapsed_sec": 1485,
-   "winner": "Tampa Bay Lightning",
-   "shootout": false,
-   "seq": "1-0>1-1>2-1",
-   "lead_changes": 0,
-   "ties": 1,
-   "final": "2-1"
+   "first_scorer": "Adam Lowry",
+   "first_elapsed_sec": 955,
+   "winner": "Utah Mammoth",
+   "shootout": true,
+   "seq": "1-0>1-1>1-2>2-2>3-2>3-3>3-4>4-4>5-4>5-5",
+   "lead_changes": 4,
+   "ties": 5,
+   "final": "5-6"
   }
  ],
  "tally": {
@@ -7060,7 +7076,7 @@
    "won_by_one_when_first_pct": 23.1
   },
   "Utah Mammoth": {
-   "gp": 29,
+   "gp": 30,
    "scored_first": 12,
    "strengths": {
     "EV": 7,
@@ -7068,11 +7084,11 @@
     "SH": 0
    },
    "won_when_first": 10,
-   "won_when_not_first": 5,
+   "won_when_not_first": 6,
    "won_by_one_when_first": 5,
-   "scored_first_pct": 41.4,
+   "scored_first_pct": 40.0,
    "win_pct_when_first": 83.3,
-   "win_pct_when_not_first": 29.4,
+   "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 41.7
   },
   "Edmonton Oilers": {
@@ -7316,20 +7332,20 @@
    "won_by_one_when_first_pct": 15.4
   },
   "Winnipeg Jets": {
-   "gp": 29,
-   "scored_first": 12,
+   "gp": 30,
+   "scored_first": 13,
    "strengths": {
-    "EV": 9,
+    "EV": 10,
     "PP": 3,
     "SH": 0
    },
    "won_when_first": 8,
    "won_when_not_first": 6,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 41.4,
-   "win_pct_when_first": 66.7,
+   "scored_first_pct": 43.3,
+   "win_pct_when_first": 61.5,
    "win_pct_when_not_first": 35.3,
-   "won_by_one_when_first_pct": 16.7
+   "won_by_one_when_first_pct": 15.4
   },
   "Detroit Red Wings": {
    "gp": 27,
@@ -7525,22 +7541,22 @@
   }
  },
  "league": {
-  "games": 438,
-  "games_with_goal": 436,
-  "shootouts": 36,
+  "games": 439,
+  "games_with_goal": 437,
+  "shootouts": 37,
   "home_scored_first": 215,
   "first_team_won": 284,
   "first_team_won_by_one": 89,
   "first_team_won_by_one_pct": 20.4,
   "strengths": {
-   "EV": 340,
+   "EV": 341,
    "PP": 90,
    "SH": 6
   },
-  "avg_lead_changes": 0.48,
-  "median_first_goal_sec": 873,
-  "home_scored_first_pct": 49.3,
-  "first_team_win_pct": 65.1
+  "avg_lead_changes": 0.49,
+  "median_first_goal_sec": 874,
+  "home_scored_first_pct": 49.2,
+  "first_team_win_pct": 65.0
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -7559,9 +7575,9 @@
    "avg_per_game": 0.44
   },
   "Utah Mammoth": {
-   "games": 29,
-   "lead_changes": 12,
-   "avg_per_game": 0.41
+   "games": 30,
+   "lead_changes": 16,
+   "avg_per_game": 0.53
   },
   "Edmonton Oilers": {
    "games": 29,
@@ -7639,9 +7655,9 @@
    "avg_per_game": 0.62
   },
   "Winnipeg Jets": {
-   "games": 29,
-   "lead_changes": 14,
-   "avg_per_game": 0.48
+   "games": 30,
+   "lead_changes": 18,
+   "avg_per_game": 0.6
   },
   "Detroit Red Wings": {
    "games": 27,
