@@ -10,3 +10,10 @@
 ## 2026-12-02T22:13:08-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 301 games through 2026-12-02
 - 2026-12-02: Memphis Grizzlies @ Detroit Pistons — first: Memphis Grizzlies (2PT, 0:19 in); lead changes 13; final 89-97
 - 2026-12-02: Charlotte Hornets @ Boston Celtics — first: Charlotte Hornets (3PT, 0:37 in); lead changes 9; final 99-105
+## 2026-12-02T22:56:07-05:00 -- NBA FIRST SCORE (PC): 6 new final(s) tallied; season 307 games through 2026-12-02
+- 2026-12-02: Orlando Magic @ Dallas Mavericks — first: Orlando Magic (3PT, 1:13 in); lead changes 8; final 104-96
+- 2026-12-02: New York Knicks @ Milwaukee Bucks — first: New York Knicks (2PT, 0:24 in); lead changes 9; final 103-114
+- 2026-12-02: Los Angeles Lakers @ New Orleans Pelicans — first: Los Angeles Lakers (2PT, 1:42 in); lead changes 4; final 129-123
+- 2026-12-02: Brooklyn Nets @ Oklahoma City Thunder — first: Brooklyn Nets (2PT, 0:16 in); lead changes 6; final 119-111
+- 2026-12-02: Indiana Pacers @ Atlanta Hawks — first: Indiana Pacers (2PT, 0:48 in); lead changes 8; final 127-119
+- 2026-12-02: Toronto Raptors @ San Antonio Spurs — first: San Antonio Spurs (2PT, 0:44 in); lead changes 14; final 109-120
