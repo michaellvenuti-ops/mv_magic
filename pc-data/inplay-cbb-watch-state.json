@@ -1443,12 +1443,15 @@
   "401919022": {
    "matchup": "Samford at UAB",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 5.5,
    "fav_team": "UAB",
    "dog_team": "Samford",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "alerted_at": "2026-12-02T20:14:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 151.5 \u2014 Samford at UAB (TRAILING FAVE) | pregame favorite UAB trails at half (Samford leads); pace is slow (proj 142.0 vs live 151.5) \u2014 the comeback-fave rule bets Over anyway | H1 71 | as of 20:14:02 ET"
   },
   "401920966": {
    "matchup": "Bellarmine at Morehead St",
@@ -1625,7 +1628,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "home",
-   "spread": 13.5,
+   "spread": 14.5,
    "fav_team": "Mississippi St",
    "dog_team": "Georgia Tech",
    "pregame_total": 158.5
