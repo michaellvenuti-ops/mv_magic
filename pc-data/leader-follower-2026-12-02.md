@@ -8,3 +8,8 @@
 ## 2026-12-02T16:36:30-05:00 — pack move, never credited: Jaguars @ Bears | 2026-12-02 spread (Kalshi, bet365)
 ## 2026-12-02T16:36:30-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-02 spread (FanDuel, bet365)
 ## 2026-12-02T16:36:31-05:00 — 24 games, 0 leads credited
+## 2026-12-02T18:59:53-05:00 — pack move, never credited: Chiefs @ Rams | 2026-12-02 spread (Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-02T18:59:53-05:00 — pack move, never credited: Commanders @ Titans | 2026-12-02 spread (DraftKings, bet365)
+## 2026-12-02T18:59:53-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-02 spread (DraftKings, bet365)
+## 2026-12-02T18:59:53-05:00 — pack move, never credited: Texas @ Georgia | 2026-12-02 spread (BetMGM, DraftKings, bet365)
+## 2026-12-02T18:59:53-05:00 — 24 games, 0 leads credited
