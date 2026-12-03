@@ -145,3 +145,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -115 — Bowling Green at Kent State (PACE) |
 NEW IN-PLAY CBB: PLAY: Under 154.5 -110 — Texas Southern at Xavier (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 20:05:03 ET
 ## 2026-12-02 20:08:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 154.5 -120 — Kentucky at Virginia (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 154.5 (gap -8.5, bar 5) | H1 73 | as of 20:08:03 ET
+## 2026-12-02 20:14:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 151.5 — Samford at UAB (TRAILING FAVE) | pregame favorite UAB trails at half (Samford leads); pace is slow (proj 142.0 vs live 151.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 20:14:02 ET
