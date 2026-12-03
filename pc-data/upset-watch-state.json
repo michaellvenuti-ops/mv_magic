@@ -9235,7 +9235,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Suns",
-   "dog_team": "Kings"
+   "dog_team": "Kings",
+   "final": true
   },
   "401910084": {
    "sport": "NBA",
@@ -9916,7 +9917,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "California",
-   "dog_team": "Utah"
+   "dog_team": "Utah",
+   "final": true
   },
   "401917955": {
    "sport": "NCAAB",
@@ -9928,7 +9930,8 @@
    "fav_team": "Wyoming",
    "dog_team": "Austin Peay",
    "live_ml": -1400,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401906763": {
    "sport": "NCAAB",
@@ -9938,7 +9941,8 @@
    "fav": "home",
    "spread": 5.5,
    "fav_team": "Miami",
-   "dog_team": "Alabama"
+   "dog_team": "Alabama",
+   "final": true
   },
   "401920811": {
    "sport": "NCAAB",
@@ -9958,7 +9962,8 @@
    "alert_fav_score": 63,
    "alert_dog_score": 64,
    "alert_ml": -190,
-   "ml_read_at": "2026-12-02T23:10:03"
+   "ml_read_at": "2026-12-02T23:10:03",
+   "final": true
   },
   "401906795": {
    "sport": "NCAAB",
@@ -9970,13 +9975,15 @@
    "fav_team": "Mississippi St",
    "dog_team": "Georgia Tech",
    "live_ml": -900,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401929187": {
    "sport": "NCAAB",
    "matchup": "Eastern Oregon at Gonzaga",
    "date": "2026-12-03",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921066": {
    "sport": "NCAAB",
@@ -9996,7 +10003,8 @@
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Santa Clara",
-   "dog_team": "Fresno St"
+   "dog_team": "Fresno St",
+   "final": true
   },
   "401911460": {
    "sport": "NCAAB",
@@ -10006,19 +10014,28 @@
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Nevada",
-   "dog_team": "Pacific"
+   "dog_team": "Pacific",
+   "final": true
   },
   "401921879": {
    "sport": "NCAAB",
    "matchup": "Washington at USC",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 14.5,
    "fav_team": "USC",
    "dog_team": "Washington",
-   "live_ml": -750,
-   "ml_bucket": "strong"
+   "live_ml": -190,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-03T00:06:03",
+   "board_read_at": "2026-12-03T00:06:02",
+   "alert_expires_at": "2026-12-03T00:09:03",
+   "alert_detail": "13:02 - 2nd Half",
+   "alert_fav_score": 40,
+   "alert_dog_score": 42,
+   "alert_ml": -190,
+   "ml_read_at": "2026-12-03T00:06:03"
   }
  }
 }
