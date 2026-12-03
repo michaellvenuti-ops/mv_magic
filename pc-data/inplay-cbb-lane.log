@@ -10869,3 +10869,41 @@
 [2026-12-02 19:46:07 ET] lane run: inplay_cbb_watch exit 0 in 6s -- 1 new alert(s) (Winthrop at SC State)
 [2026-12-02 19:46:08 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at a6d697d23b26351cfe57847e4b059d9b1caebfcb but expected fab5700a5af508de04e1a24ce41ccb4ea9a4d163","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
 [2026-12-02 19:46:13 ET] fast push OK (attempt 2, commit 3d287d984da6) for 1 new alert(s)
+[2026-12-02 19:48:19 ET] lane run: inplay_cbb_watch exit 0 in 78s -- 3 new alert(s) (Loyola MD at Dayton; George Mason at High Point; N Kentucky at Oakland)
+[2026-12-02 19:48:20 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 1b59f41dcd9bb3804a8ed222da7f4b95971023d0 but expected 9995e2ac1e18fa2cc0124a339e1c9761def8e4ba","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-02 19:48:25 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at c3276ec826fb467feb13c156f9f0a183ed085056 but expected 09c0d6ab812dba78f0fb0af63badecc1f99fb6d0","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-02 19:48:25 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-02 19:50:43 ET] lane run: inplay_cbb_watch exit 0 in 103s -- 5 new alert(s) (SIUE at Indiana St; Holy Cross at Northeastern; Detroit Mercy at Purdue FW; Ball State at Akron; Presbyterian at Butler)
+[2026-12-02 19:50:45 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 34fba3d79b5dc6fa0886c7f2ade966c0affe8fc1 but expected 649c8b36365c94c19ae627f5475f62c4534efc5c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-02 19:50:49 ET] fast push OK (attempt 2, commit 92dcbfa34418) for 5 new alert(s)
+[2026-12-02 19:52:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 19:54:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 19:56:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 19:58:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 20:00:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 20:02:51 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 20:04:52 ET] lane run: inplay_cbb_watch TIMEOUT after 110s -- no state diff taken, no push
+[2026-12-02 20:06:10 ET] lane run: inplay_cbb_watch exit 0 in 69s -- 13 new alert(s) (Saint Peter's at Manhattan; Valparaiso at UIC; Monmouth at Cincinnati; Navy at NJIT; UNC Wilmington at Marshall; Dartmouth at Davidson; Cornell at Long Island; Youngstown St at Cleveland St; UL Monroe at Lamar; Toledo at Ohio; Buffalo at W Michigan; Bowling Green at Kent State; Texas Southern at Xavier)
+[2026-12-02 20:06:12 ET] fast push OK (attempt 1, commit db882ae8e3a6) for 13 new alert(s)
+[2026-12-02 20:07:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:08:10 ET] lane run: inplay_cbb_watch exit 0 in 8s -- 1 new alert(s) (Kentucky at Virginia)
+[2026-12-02 20:08:12 ET] fast push OK (attempt 1, commit a05a0bf6e26b) for 1 new alert(s)
+[2026-12-02 20:09:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:10:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:11:07 ET] lane run: inplay_cbb_watch exit 0 in 5s -- 0 new alert(s)
+[2026-12-02 20:12:06 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+[2026-12-02 20:13:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:14:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (Samford at UAB)
+[2026-12-02 20:14:26 ET] fast push OK (attempt 1, commit f16a75ddbf4e) for 1 new alert(s)
+[2026-12-02 20:15:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:16:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:17:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-02 20:18:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:19:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:20:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:21:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:22:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:23:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:24:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:25:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-02 20:26:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
