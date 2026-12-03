@@ -15593,3 +15593,24 @@
 [2026-12-03 00:18:11 ET] pace_board.py: OK in 1s — pace: NBA: kept previous data; NCAAB: kept previous data; NFL: kept previous data; NCAAF: kept previous data
 [2026-12-03 00:18:12 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-03 00:18:12 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 00:48:12 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 00:48:44 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 118 events (33 with odds), db total 344235 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-03 00:48:59 ET] dh_arbitrage.py: OK in 15s — arbitrage: no new qualifying pairs (silent).
+[2026-12-03 00:49:14 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 00:49:15 ET] wide_builds.py: OK in 1s — wide_builds: 8 qualifying builds, 0 NEW (banked wide-builds-2026-12-03.md)
+[2026-12-03 00:50:19 ET] dh_game_middles.py: OK in 64s — GAME MIDDLE: NCAAF 5 Texas 1 Georgia Dec-05 4:00 PM / Dec-05 4:00 PM / table / 1st Quarter Total Under 9.5 / 1st Quarter Total Over 7.5 / table | Caesars | Ball
+[2026-12-03 00:51:10 ET] dh_nhl_totals_middles.py: OK in 51s — NHL TOTAL MIDDLE: NHL DAL Stars SEA Kraken Today 10:00 PM / Today 10:00 PM / table / Total Over 5.5 / Total Under 6 / table | Bet365 | BetMGM — window 0.5 push 
+[2026-12-03 00:53:45 ET] dh_key_number_middles.py: OK in 155s — key-number-middles: 251 basketball rows excluded (football-only rule).
+[2026-12-03 00:56:19 ET] dh_basketball_key_middles.py: OK in 154s — basketball-key-middles: no new basketball middles.
+[2026-12-03 00:56:22 ET] steam_side.py: OK in 3s — steam-side: 10 games, no new flags (silent).
+[2026-12-03 00:57:19 ET] dh_prop_middles.py: OK in 57s — PROP MIDDLE CLEAN : NFL KC Chiefs LA Rams Today 8:15 PM / Today 8:15 PM / table / Rec + Rush Yards K. Williams Over 59.5 / Rec + Rush Yards K. Williams Under 60
+[2026-12-03 00:58:52 ET] dh_sog_middles.py: OK in 93s — - 0 deliverables this run
+[2026-12-03 00:58:53 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles R 21.5/24.5 sits at -3.3c vs
+[2026-12-03 00:58:54 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 178 total tallied.
+[2026-12-03 00:58:54 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 308 total tallied.
+[2026-12-03 00:58:56 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 439 total tallied.
+[2026-12-03 00:58:57 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 0 unverified, 1582 total tallied.
+[2026-12-03 00:58:59 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-03 00:58:59 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-03; skipping.
+[2026-12-03 00:59:00 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-03 00:59:00 ET] syncing to GitHub (regular 10-minute sync)
