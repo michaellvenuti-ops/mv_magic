@@ -5,3 +5,5 @@
 ## 2026-12-03T08:22:14-05:00 — 24 games, 0 leads credited
 ## 2026-12-03T10:52:27-05:00 — pack move, never credited: Bengals @ Browns | 2026-12-03 spread (Kalshi, bet365)
 ## 2026-12-03T10:52:28-05:00 — 24 games, 0 leads credited
+## 2026-12-03T12:55:09-05:00 — pack move, never credited: Bills @ Patriots | 2026-12-03 spread (Caesars, DraftKings, bet365)
+## 2026-12-03T12:55:09-05:00 — 24 games, 0 leads credited
