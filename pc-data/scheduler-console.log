@@ -15843,3 +15843,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-03 09:39:06 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-03.json (5 markets).
 [2026-12-03 09:42:36 ET] yahoo_brief.py: OK in 210s — SUMMARY: signed_in=True, rows=58, matched=11, lanes={'urgent': 1, 'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 4, 'sportsbook': 2}, errors=11
 [2026-12-03 09:42:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 10:12:36 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 10:13:35 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 118 events (33 with odds), db total 345297 snapshots / 2373 events, feeds ok 6 fail 0
+[2026-12-03 10:13:53 ET] dh_arbitrage.py: OK in 18s — ARBITRAGE: NFL HOU Texans PIT Steelers Dec-06 8:20 PM / Dec-06 8:20 PM / table / Receptions P. Freiermuth Under 2.5 / Alt Receptions P. Freiermuth 3+ / table | 
+[2026-12-03 10:14:12 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 10:14:13 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Princeton Vermont Today 6:00 PM — Total — Over 137 Bet365 +100 ($97) / Under 137.5 Bally Bet -112 ($103) — win+push at 137 — push +$91.96, miss
+[2026-12-03 10:14:13 ET] syncing to GitHub (wide-builds banked new builds)
