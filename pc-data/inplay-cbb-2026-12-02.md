@@ -27,3 +27,7 @@ NEW IN-PLAY CBB: PLAY: Over 162.5 — N Kentucky at Oakland (TRAILING FAVE) | pr
 NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — SIUE at Indiana St (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 130.5 (gap -8.5, bar 5) | H1 61 | as of 19:49:01 ET
 ## 2026-12-02 19:49:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 162.5 -120 — Holy Cross at Northeastern (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 162.5 (gap -18.5, bar 5) | H1 72 | as of 19:49:01 ET
+## 2026-12-02 19:49:26 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 143.5 -115 — Detroit Mercy at Purdue FW (TRAILING FAVE) | pregame favorite Purdue FW trails at half (Detroit Mercy leads); pace is slow (proj 126.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 19:49:01 ET
+## 2026-12-02 19:50:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 131.5 -120 — Ball State at Akron (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 131.5 (gap -19.5, bar 5) | H1 56 | as of 19:49:01 ET
