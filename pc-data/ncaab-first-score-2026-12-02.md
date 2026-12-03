@@ -22,3 +22,7 @@
 - 2026-12-02: Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (2PT, 1:39 in); lead changes 0; final 68-100
 - 2026-12-02: Jackson State Tigers @ Memphis Tigers — first: Memphis Tigers (2PT, 0:16 in); lead changes 0; final 57-83
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T20:13:32-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 1516 games through 2026-12-02
+- 2026-12-02: Piedmont Lions @ Western Carolina Catamounts — first: Western Carolina Catamounts (2PT, 0:27 in); lead changes 0; final 49-117
+- 2026-12-02: Harvard Crimson @ New Hampshire Wildcats — first: Harvard Crimson (2PT, 0:19 in); lead changes 3; final 48-55
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
