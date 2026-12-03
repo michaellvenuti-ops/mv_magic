@@ -165,3 +165,5 @@ NEW IN-PLAY CBB: PLAY: Under 151.5 -110 — UNC Asheville at Lipscomb (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 131.5 — Hou Christian at Louisiana (TRAILING FAVE) | pregame favorite Louisiana trails at half (Hou Christian leads); pace is slow (proj 126.0 vs live 131.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 20:58:02 ET
 ## 2026-12-02 21:02:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -120 — Chicago St at Murray St (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 144.5 (gap -10.5, bar 5) | H1 67 | as of 21:02:02 ET
+## 2026-12-02 21:26:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 156.5 — Tulane at Southern Miss (TRAILING FAVE) | pregame favorite Southern Miss trails at half (Tulane leads); pace is slow (proj 150.0 vs live 156.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 21:26:03 ET
