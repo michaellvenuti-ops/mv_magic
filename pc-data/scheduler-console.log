@@ -15983,3 +15983,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-03 15:23:54 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 15:23:55 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-03 15:23:55 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 15:53:55 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 15:54:27 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 77 events (72 with odds), db total 345682 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-03 15:54:42 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NFL PHI Eagles ARI Cardinals Dec-06 4:05 PM / Dec-06 4:05 PM / table / Alt Receptions S. Fehoko 3+ / Receptions S. Fehoko Under 2.5 / table | Bet365 
+[2026-12-03 15:54:57 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 15:54:59 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Eastern Washington Portland St. Today 10:00 PM — Total — Over 154.5 FanDuel -110 ($103) / Under 155 ProphetX +102 ($97) — win+push at 155 — pus
+[2026-12-03 15:54:59 ET] syncing to GitHub (wide-builds banked new builds)
