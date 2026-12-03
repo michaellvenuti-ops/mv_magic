@@ -121,3 +121,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -115 — Bowling Green at Kent State (PACE) |
 NEW IN-PLAY CBB: PLAY: Over 141.5 — Saint Peter's at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Saint Peter's leads); pace agrees (proj 142.0 vs live 141.5) — comeback-fave Over | H1 71 | as of 20:05:03 ET
 ## 2026-12-02 20:05:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 139.5 — Valparaiso at UIC (TRAILING FAVE) | pregame favorite UIC trails at half (Valparaiso leads); pace is slow (proj 130.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 20:05:03 ET
+## 2026-12-02 20:05:28 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Monmouth at Cincinnati (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 125.5 (gap -25.5, bar 5) | H1 50 | as of 20:05:03 ET
