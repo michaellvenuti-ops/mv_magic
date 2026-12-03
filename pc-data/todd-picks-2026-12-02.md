@@ -19,3 +19,5 @@ NEW TODD PLAY: 1st Half Total 68.5 -130 :: raw: "@everyone ov68.5 -130 1h valpo 
 NEW TODD PLAY: Total 89.5 -105 :: raw: "@everyone ov89.5 -105 team tot queens (at the half" :: msg 1577850742323019787 :: posted 2026-12-03T00:55:32.019Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 19:59:21 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 176.5 -114 :: raw: "@everyone ov176.5 fau -114" :: msg 1577851653929828453 :: posted 2026-12-03T00:59:09.363Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 20:04:23 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 134.5 -110 :: raw: "@everyone un134.5 -110 Davidson (at the half" :: msg 1577852858437738639 :: posted 2026-12-03T01:03:56.540Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
