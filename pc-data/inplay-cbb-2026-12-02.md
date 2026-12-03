@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Under 122.5 -120 — MD Eastern at Stony Brook (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 147.5 — Robert Morris at IU Indy (TRAILING FAVE) | pregame favorite IU Indy trails at half (Robert Morris leads); pace is slow (proj 132.0 vs live 147.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 19:20:02 ET
 ## 2026-12-02 19:21:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 126.5 -115 — UMass at E Michigan (TRAILING FAVE) | pregame favorite E Michigan trails at half (UMass leads); pace is slow (proj 108.0 vs live 126.5) — the comeback-fave rule bets Over anyway | H1 54 | as of 19:21:02 ET
+## 2026-12-02 19:42:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 129.5 -110 — Bucknell at Delaware (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:42:02 ET
