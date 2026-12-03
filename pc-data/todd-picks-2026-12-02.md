@@ -45,3 +45,7 @@ NEW TODD PLAY: 1st Half Total 78.5 -125 :: raw: "@everyone ov78.5 1h -125 Wyomin
 NEW TODD PLAY: Spread -3.5 -185 :: raw: "@everyone Texas am -3.5 -185 ..risk 1.2 for .65" :: msg 1577879378887712900 :: posted 2026-12-03T02:49:19.508Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 22:03:36 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 158.5 -114 :: raw: "@everyone un158.5 -114 Nebraska" :: msg 1577882937662251080 :: posted 2026-12-03T03:03:27.986Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 22:26:16 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 76.5 -115 :: raw: "@everyone ov76.5 -115 Texas a and am team tot eastern..risk .60 for .52" :: msg 1577888640908927007 :: posted 2026-12-03T03:26:07.746Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 22:40:46 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 141.5 -118 :: raw: "@everyone un141.5 -118 unlv" :: msg 1577892223905832971 :: posted 2026-12-03T03:40:21.999Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
