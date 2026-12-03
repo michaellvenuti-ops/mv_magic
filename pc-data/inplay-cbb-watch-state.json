@@ -1680,7 +1680,8 @@
    "pregame_total": 139.5,
    "alerted_at": "2026-12-02T21:47:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 148.5 \u2014 California at Utah (TRAILING FAVE) | pregame favorite California trails at half (Utah leads); pace is slow (proj 144.0 vs live 148.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 21:47:02 ET"
+   "alert_detail": "PLAY: Over 148.5 \u2014 California at Utah (TRAILING FAVE) | pregame favorite California trails at half (Utah leads); pace is slow (proj 144.0 vs live 148.5) \u2014 the comeback-fave rule bets Over anyway | H1 72 | as of 21:47:02 ET",
+   "final": true
   },
   "401917955": {
    "matchup": "Austin Peay at Wyoming",
@@ -1690,7 +1691,8 @@
    "spread": 14.5,
    "fav_team": "Wyoming",
    "dog_team": "Austin Peay",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "final": true
   },
   "401906763": {
    "matchup": "Alabama at Miami",
@@ -1700,7 +1702,8 @@
    "spread": 5.5,
    "fav_team": "Miami",
    "dog_team": "Alabama",
-   "pregame_total": 168.5
+   "pregame_total": 168.5,
+   "final": true
   },
   "401920811": {
    "matchup": "Stanford at Texas A&M",
@@ -1723,7 +1726,8 @@
    "spread": 14.5,
    "fav_team": "Mississippi St",
    "dog_team": "Georgia Tech",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "final": true
   },
   "401929187": {
    "matchup": "Eastern Oregon at Gonzaga",
@@ -1772,12 +1776,15 @@
   "401921879": {
    "matchup": "Washington at USC",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 14.5,
    "fav_team": "USC",
    "dog_team": "Washington",
-   "pregame_total": 149.5
+   "pregame_total": 149.5,
+   "alerted_at": "2026-12-02T23:33:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 137.5 -125 \u2014 Washington at USC (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 137.5 (gap -19.5, bar 5) | H1 59 | as of 23:33:01 ET"
   }
  }
 }
