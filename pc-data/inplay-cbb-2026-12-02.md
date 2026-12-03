@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Over 143.5 -115 — Detroit Mercy at Purdue FW (TRAILING 
 NEW IN-PLAY CBB: PLAY: Under 131.5 -120 — Ball State at Akron (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 131.5 (gap -19.5, bar 5) | H1 56 | as of 19:49:01 ET
 ## 2026-12-02 19:50:23 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -110 — Presbyterian at Butler (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 144.5 (gap -18.5, bar 5) | H1 63 | as of 19:49:01 ET
+## 2026-12-02 19:51:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 -115 — UNC Wilmington at Marshall (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 154.5 (gap -16.5, bar 5) | H1 69 | as of 19:51:01 ET
