@@ -1061,7 +1061,8 @@
    "pregame_total": 137.5,
    "alerted_at": "2026-12-02T19:49:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 130.5 -110 \u2014 SIUE at Indiana St (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 130.5 (gap -8.5, bar 5) | H1 61 | as of 19:49:01 ET"
+   "alert_detail": "PLAY: Under 130.5 -110 \u2014 SIUE at Indiana St (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 130.5 (gap -8.5, bar 5) | H1 61 | as of 19:49:01 ET",
+   "final": true
   },
   "401925711": {
    "matchup": "Winthrop at SC State",
@@ -1125,7 +1126,8 @@
    "spread": 5.5,
    "fav_team": "Queens",
    "dog_team": "Coastal",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "final": true
   },
   "401921749": {
    "matchup": "Monmouth at Cincinnati",
@@ -1553,12 +1555,15 @@
   "401920710": {
    "matchup": "UNC Asheville at Lipscomb",
    "date": "2026-12-03",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Lipscomb",
    "dog_team": "UNC Asheville",
-   "pregame_total": 159.5
+   "pregame_total": 159.5,
+   "alerted_at": "2026-12-02T20:55:02",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 151.5 -110 \u2014 UNC Asheville at Lipscomb (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 151.5 (gap -11.5, bar 5) | H1 70 | as of 20:55:01 ET"
   },
   "401919738": {
    "matchup": "Chicago St at Murray St",
@@ -1628,7 +1633,7 @@
    "date": "2026-12-03",
    "alerted": false,
    "fav": "home",
-   "spread": 13.5,
+   "spread": 14.5,
    "fav_team": "Wyoming",
    "dog_team": "Austin Peay",
    "pregame_total": 150.5
