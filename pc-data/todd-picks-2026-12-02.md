@@ -23,3 +23,5 @@ NEW TODD PLAY: Total 176.5 -114 :: raw: "@everyone ov176.5 fau -114" :: msg 1577
 NEW TODD PLAY: Total 134.5 -110 :: raw: "@everyone un134.5 -110 Davidson (at the half" :: msg 1577852858437738639 :: posted 2026-12-03T01:03:56.540Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 20:06:31 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 162.5 -112 :: raw: "@everyone ov162.5 -112 Cornell (at the half" :: msg 1577853434210549863 :: posted 2026-12-03T01:06:13.815Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 20:09:13 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 169.5 -110 :: raw: "@everyone ov169.5 -110 Cleveland st (at the half" :: msg 1577854174341890239 :: posted 2026-12-03T01:09:10.276Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
