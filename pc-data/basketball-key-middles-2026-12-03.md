@@ -1,0 +1,1 @@
+## 2026-12-03T00:56:18-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 1998 + 0 rows parsed, qualifying only below — 0 NEW middles
