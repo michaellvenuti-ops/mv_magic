@@ -15835,3 +15835,9 @@
 [2026-12-03 10:55:35 ET] futures_pairs.py: OK in 2s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
 [2026-12-03 10:56:34 ET] promo_watch.py: OK in 60s — promo-watch: 12 listed, 0 new, 0 converter attempt(s).
 [2026-12-03 10:56:34 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 11:26:34 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 11:27:32 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 77 events (72 with odds), db total 345374 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-03 11:28:14 ET] dh_arbitrage.py: OK in 42s — ARBITRAGE: NHL BUF Sabres CGY Flames Today 8:00 PM / Today 8:00 PM / table / Points J. Doan Under 0.5 / Points J. Doan 1+ / table | Bally Bet | Bet365
+[2026-12-03 11:28:29 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 11:28:32 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL WAS Commanders TEN Titans Dec-06 1:00 PM — Total — Over 44 ProphetX -103 ($97) / Under 45 Fanatics-NJ -115 ($103) — win+push at 44 and 45 — push 
+[2026-12-03 11:28:32 ET] syncing to GitHub (wide-builds banked new builds)
