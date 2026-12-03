@@ -45,3 +45,5 @@ NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — Bowling Green at Kent State (PACE) |
 NEW IN-PLAY CBB: PLAY: Under 156.5 -115 — Texas Southern at Xavier (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 156.5 (gap -8.5, bar 5) | H1 74 | as of 19:51:01 ET
 ## 2026-12-02 19:53:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 139.5 — Valparaiso at UIC (TRAILING FAVE) | pregame favorite UIC trails at half (Valparaiso leads); pace is slow (proj 130.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 19:53:01 ET
+## 2026-12-02 19:53:39 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Monmouth at Cincinnati (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 125.5 (gap -25.5, bar 5) | H1 50 | as of 19:53:01 ET
