@@ -12,3 +12,13 @@ NCAAB Montana Northern Arizona Today 8:00 PM — Total — Over 140 Bet365 +105 
 NCAAB Grambling St. Howard Today 8:00 PM — Total — Over 144.5 theScore -110 ($102) / Under 145 Bet365 +100 ($98) — win+push at 145 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
 NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 231 Bet365 -102 ($98) / Under 231.5 DraftKings -110 ($102) — win+push at 231 — push +$92.73, miss -5.27 / -5.92 on ~$200 balanced
 NHL CBJ Blue Jackets CAR Hurricanes Today 7:00 PM — Total — Over 6 Caesars -120 ($104) / Under 6 BetMGM +100 ($96) — win+push at 6 — push +$0.00, miss -8.00 / -9.33 on ~$200 balanced
+## 2026-12-03T02:41:52-05:00 — wide-builds: 2 NEW wide builds
+NEW BUILD: NBA CLE Cavaliers CHI Bulls Today 8:15 PM — Total — Over 238 ProphetX +106 ($95) / Under 238.5 Bally Bet -114 ($105) — win+push at 238 — push +$92.11, miss -2.89 / -4.30 on ~$200 balanced
+NEW BUILD: NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 224 ProphetX -109 ($103) / Under 224.5 ProphetX +102 ($97) — win+push at 224 — push +$98.94, miss -4.06 / -2.50 on ~$200 balanced
+(end of new builds — full list below)
+NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 231 Bet365 -102 ($98) / Under 231.5 DraftKings -110 ($102) — win+push at 231 — push +$92.73, miss -5.27 / -5.92 on ~$200 balanced
+NCAAB Grambling St. Howard Today 8:00 PM — Total — Over 144.5 theScore -110 ($102) / Under 145 Bet365 +100 ($98) — win+push at 145 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+NCAAB Montana Northern Arizona Today 8:00 PM — Total — Over 140 Bet365 +105 ($95) / Under 140.5 HardRock -115 ($105) — win+push at 140 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NHL CBJ Blue Jackets CAR Hurricanes Today 7:00 PM — Total — Over 6 Caesars -120 ($104) / Under 6 BetMGM +100 ($96) — win+push at 6 — push +$0.00, miss -8.00 / -9.33 on ~$200 balanced
+NBA CLE Cavaliers CHI Bulls Today 8:15 PM — Total — Over 238 ProphetX +106 ($95) / Under 238.5 Bally Bet -114 ($105) — win+push at 238 — push +$92.11, miss -2.89 / -4.30 on ~$200 balanced
+NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 224 ProphetX -109 ($103) / Under 224.5 ProphetX +102 ($97) — win+push at 224 — push +$98.94, miss -4.06 / -2.50 on ~$200 balanced
