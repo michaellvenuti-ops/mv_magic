@@ -41,3 +41,5 @@ NEW TODD PLAY: Total 58.5 -115 :: raw: "@everyone un58.5 -115 team tot eastern I
 NEW TODD PLAY: Total 148.5 -112 :: raw: "@everyone un148.5 -112 lipscomb" :: msg 1577875821736235011 :: posted 2026-12-03T02:35:11.417Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 21:43:28 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 78.5 -125 :: raw: "@everyone ov78.5 1h -125 Wyoming" :: msg 1577877852630810666 :: posted 2026-12-03T02:43:15.620Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 21:49:49 ET — 1 NEW Todd play
+NEW TODD PLAY: Spread -3.5 -185 :: raw: "@everyone Texas am -3.5 -185 ..risk 1.2 for .65" :: msg 1577879378887712900 :: posted 2026-12-03T02:49:19.508Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
