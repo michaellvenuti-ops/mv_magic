@@ -35,3 +35,9 @@ NEW IN-PLAY CBB: PLAY: Under 131.5 -120 — Ball State at Akron (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 144.5 -110 — Presbyterian at Butler (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 144.5 (gap -18.5, bar 5) | H1 63 | as of 19:49:01 ET
 ## 2026-12-02 19:51:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 154.5 -115 — UNC Wilmington at Marshall (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 154.5 (gap -16.5, bar 5) | H1 69 | as of 19:51:01 ET
+## 2026-12-02 19:51:23 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 -120 — Toledo at Ohio (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 154.5 (gap -14.5, bar 5) | H1 70 | as of 19:51:01 ET
+## 2026-12-02 19:51:43 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 128.5 — Buffalo at W Michigan (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 128.5 (gap -26.5, bar 5) | H1 51 | as of 19:51:01 ET
+## 2026-12-02 19:52:19 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — Bowling Green at Kent State (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 140.5 (gap -8.5, bar 5) | H1 66 | as of 19:51:01 ET
