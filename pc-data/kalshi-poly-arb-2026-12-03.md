@@ -1,0 +1,1 @@
+## 2026-12-03T00:49:13-05:00 — kalshi-poly-arb: 59 complete pairs read, 0 NEW/CHANGED delivered
