@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eagles Tracker (Chet)</title><style>body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.flag{color:#f778ba;font-weight:700}.qual{color:#3fb950;font-weight:700}
+.win{color:#3fb950;font-weight:700}.loss{color:#f85149;font-weight:700}
+.tag{background:#f7ecd9;color:#9a5b00;border-radius:4px;padding:0 6px;font-size:12px;font-weight:700}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+</style></head><body>
+<h1>Eagles Tracker (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 3, 2026 by Chet</p>
+<div class="sub">Mack player-prop model — Philadelphia Eagles skill starters, yards / receptions / completions. Paper only, $100 flat. Updated 2026-12-03 03:31 PM ET.</div>
+<div class="box"><b>How it works (Mack, Vol. 2 — player-based prop models, in Python).</b>
+For each tracked Eagles starter and each of his props:
+(1) <b>Base</b> = the player's per-game mean over his last 10 games, counting only games where he
+actually had the opportunity for that stat (pass attempts &gt; 0 for passing props, rush attempts
+&gt; 0 for rushing props, targets &gt; 0 for receiving props). A DNP or a game with no targets
+is not a zero — it is excluded.
+(2) <b>Opponent adjustment</b> — yardage props scale by opponent points allowed per game vs the
+league average; every prop scales by opponent offensive plays per game vs the league average;
+pass yards get a +1% home bump. Opponent ratings come from ESPN (opponent schedule scores for
+points allowed; the team-stats endpoint for plays per game; league averages from all 32 teams,
+cached 7 days).
+(3) <b>Sigma</b> = the standard deviation of the model's own residuals over the player's logged
+games (actual minus base), floored: pass yards 40, rush yards 15, receiving yards 15, receptions
+1.5, completions 4. Residuals are against the raw base, so sigma absorbs opponent variation too
+— conservative by design.
+(4) <b>Probability</b> = Normal distribution, P(Over) = 1 &minus; &Phi;((line &minus; projection) / sigma).
+A prop <b>flags</b> when the model's edge over the book's implied probability is <b>&ge; 5%</b>,
+and the flagged side also hit in at least 4 of the player's last 10 opportunity games.
+Paper only — $100 flat per flag at the posted price, graded the next morning.
+Lines: HaterPicks public game page (best Over/Under price at tracked US books, recorded at scan time).
+No anytime-TD props (binary, poor Normal fit). Receivers get only receiving yards + receptions —
+HaterPicks posts no third receiver prop.
+A starter listed Out or Doubtful is skipped; a questionable starter is flagged with a QUESTIONABLE
+tag and a DNP grades as a void.
+<b>Roster:</b> verified from the last 4 Eagles box scores (Nov 2 at WAS, Nov 8 vs NYG, Nov 22 vs PIT,
+Nov 26 at DAL) — QB Joe Milton III, RB Saquon Barkley, WR DeVonta Smith, WR Makai Lemon, TE Dallas
+Goedert. Jalen Hurts and A.J. Brown are NOT in the tracker: neither played in any of those 4 games.</div>
+<h2>Paper record</h2><p><b>1-1-0</b> (0 void) &nbsp;·&nbsp; <b>$-9.09</b> over 2 settled &nbsp;·&nbsp; ROI -4.5%</p>
+<h2>2026-11-26 — @ Dallas Cowboys (kickoff 04:30 PM ET)</h2>
+<div class="sub">Lines: HaterPicks arizona-cardinals-vs-philadelphia-eagles (best price per side, tracked US books) · def factor 1.275 · pace factor 1.059</div>
+<h2>Flags today</h2><p>No flags today.</p>
+<h2>All projections today</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Projection</th><th>Sigma</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<tr><td>Joe Milton III</td><td>PASS_YDS</td><td>288.7</td><td>102.6</td><td>213.7</td><td>209.5</td><td>Over -114 FanDuel / Under -114 FanDuel</td><td>78.0%</td><td>+24.7% / -31.3%</td><td>&mdash;</td></tr>
+<tr><td>Joe Milton III</td><td>RUSH_YDS</td><td>38.7</td><td>30.9</td><td>28.7</td><td>26.5</td><td>Over -130 Sleeper / Under -127 Sleeper</td><td>65.4%</td><td>+8.9% / -21.4%</td><td>&mdash;</td></tr>
+<tr><td>Joe Milton III</td><td>COMP</td><td>17.7</td><td>5.1</td><td>16.7</td><td>19.5</td><td>Over -137 Sleeper / Under -119 Sleeper</td><td>36.0%</td><td>-21.8% / +9.7%</td><td>&mdash;</td></tr>
+<tr><td>Saquon Barkley <span class="tag">QUESTIONABLE</span></td><td>RUSH_YDS</td><td>49.8</td><td>31.4</td><td>36.9</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Saquon Barkley <span class="tag">QUESTIONABLE</span></td><td>REC_YDS</td><td>9.9</td><td>15.0</td><td>7.3</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Saquon Barkley <span class="tag">QUESTIONABLE</span></td><td>REC</td><td>1.1</td><td>1.5</td><td>1.0</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>DeVonta Smith <span class="tag">QUESTIONABLE</span></td><td>REC_YDS</td><td>134.6</td><td>62.5</td><td>99.6</td><td>75.5</td><td>Over -128 Sleeper / Under -128 Sleeper</td><td>82.8%</td><td>+26.6% / -38.9%</td><td>&mdash;</td></tr>
+<tr><td>DeVonta Smith <span class="tag">QUESTIONABLE</span></td><td>REC</td><td>8.3</td><td>2.6</td><td>7.8</td><td>6.5</td><td>Over -118 Sleeper / Under -139 Sleeper</td><td>75.2%</td><td>+21.1% / -33.4%</td><td>&mdash;</td></tr>
+<tr><td>Makai Lemon</td><td>REC_YDS</td><td>50.1</td><td>21.8</td><td>37.1</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Makai Lemon</td><td>REC</td><td>4.2</td><td>2.1</td><td>4.0</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Dallas Goedert</td><td>REC_YDS</td><td>47.0</td><td>19.8</td><td>34.8</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Dallas Goedert</td><td>REC</td><td>3.8</td><td>2.3</td><td>3.6</td><td>no line</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+</table></div>
+<h2>Graded flags</h2><div class="wrap"><table><tr><th>Date</th><th>Player</th><th>Prop</th><th>Side</th><th>Line</th><th>Price</th><th>Actual</th><th>Result</th><th>Money</th></tr>
+<tr><td>2026-11-26</td><td>DeVonta Smith</td><td>REC_YDS</td><td>Under</td><td>75.5</td><td>-110 FanDuel</td><td>200.0</td><td class="loss">LOSS</td><td>$-100.00</td></tr>
+<tr><td>2026-11-26</td><td>Joe Milton III</td><td>PASS_YDS</td><td>Over</td><td>209.5</td><td>-110 FanDuel</td><td>331.0</td><td class="win">WIN</td><td>$+90.91</td></tr>
+</table></div>
+<div class="foot">Eagles Tracker — Mack Vol. 2 player-prop model. Paper trading only; nothing here is a bet recommendation. A morning price is never the placing price — verify live before placing. Lines via HaterPicks public pages; game logs, team stats and box scores via ESPN; injuries via ESPN.</div>
+</body></html>
