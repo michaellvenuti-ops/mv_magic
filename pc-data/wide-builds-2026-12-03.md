@@ -155,3 +155,27 @@ NHL CBJ Blue Jackets CAR Hurricanes Today 7:00 PM — Total — Over 6 Caesars -
 NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 226 ProphetX +109 ($94) / Under 226.5 Bally Bet -115 ($106) — win+push at 226 — push +$92.17, miss -1.83 / -3.54 on ~$200 balanced
 NCAAB Weber St. Utah Tech Today 9:00 PM — Total — Over 157.5 BetMGM -110 ($103) / Under 158 ProphetX +103 ($97) — win+push at 158 — push +$93.64, miss -3.09 / -3.36 on ~$200 balanced
 NFL WAS Commanders TEN Titans Dec-06 1:00 PM — Total — Over 44 ProphetX -103 ($97) / Under 45 Fanatics-NJ -115 ($103) — win+push at 44 and 45 — push +$89.57 / +$94.17, miss -7.43 / -8.83 on ~$200 balanced
+## 2026-12-03T12:46:59-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NBA CLE Cavaliers CHI Bulls Today 8:15 PM — Total — Over 236 ProphetX -115 ($105) / Under 236.5 HardRock +105 ($95) — win+push at 236 — push +$99.75, miss -5.25 / -3.70 on ~$200 balanced
+NBA CLE Cavaliers CHI Bulls Today 8:15 PM — Total — Over 238 ProphetX +106 ($95) / Under 238.5 Bally Bet -114 ($105) — win+push at 238 — push +$92.11, miss -2.89 / -4.30 on ~$200 balanced
+NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 224.5 Caesars -109 ($103) / Under 225 ProphetX +102 ($97) — win+push at 225 — push +$94.50, miss -4.06 / -2.50 on ~$200 balanced
+NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 224 ProphetX -109 ($103) / Under 224.5 ProphetX +102 ($97) — win+push at 224 — push +$98.94, miss -4.06 / -2.50 on ~$200 balanced
+NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 226 ProphetX +109 ($94) / Under 226.5 Bally Bet -115 ($106) — win+push at 226 — push +$92.17, miss -1.83 / -3.54 on ~$200 balanced
+NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 229.5 Bally Bet -114 ($105) / Under 230 ProphetX +106 ($95) — win+push at 230 — push +$92.11, miss -4.30 / -2.89 on ~$200 balanced
+NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 231 Bet365 -102 ($98) / Under 231.5 DraftKings -110 ($102) — win+push at 231 — push +$92.73, miss -5.27 / -5.92 on ~$200 balanced
+NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 231 ProphetX -107 ($100) / Under 232 ProphetX -107 ($100) — win+push at 231 and 232 — push +$93.46 / +$93.46, miss -6.54 / -6.54 on ~$200 balanced
+NBA WAS Wizards MIA Heat Today 7:45 PM — Total — Over 232 ProphetX +107 ($96) / Under 232.5 DraftKings -110 ($104) — win+push at 232 — push +$94.55, miss -1.45 / -1.28 on ~$200 balanced
+NCAAB Coppin St. VCU Today 7:00 PM — Total — Over 138.5 theScore +100 ($98) / Under 139 Fanatics-NJ -110 ($102) — win+push at 139 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Grambling St. Howard Today 8:00 PM — Total — Over 144.5 theScore -110 ($102) / Under 145 Bet365 +100 ($98) — win+push at 145 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+NCAAB Montana Northern Arizona Today 8:00 PM — Total — Over 140 Bet365 +105 ($95) / Under 140.5 HardRock -115 ($105) — win+push at 140 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NCAAB Princeton Vermont Today 6:00 PM — Total — Over 137 Bet365 +100 ($97) / Under 137.5 Bally Bet -112 ($103) — win+push at 137 — push +$91.96, miss -5.04 / -6.00 on ~$200 balanced
+NCAAB Sacramento St. CSU Fullerton Today 10:00 PM — Total — Over 166.5 Bet365 +100 ($98) / Under 167 Caesars -110 ($102) — win+push at 167 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB UC Santa Barbara CSU Bakersfield Today 9:30 PM — Total — Over 147 Caesars -110 ($104) / Under 147.5 Fanatics-NJ +105 ($96) — win+push at 147 — push +$100.80, miss -3.20 / -1.45 on ~$200 balanced
+NCAAB Weber St. Utah Tech Today 9:00 PM — Total — Over 157.5 BetMGM -110 ($103) / Under 158 ProphetX +103 ($97) — win+push at 158 — push +$93.64, miss -3.09 / -3.36 on ~$200 balanced
+NCAAB Western Illinois 19 Indiana Today 6:00 PM — Total — Over 143 Caesars -110 ($102) / Under 143.5 HardRock +100 ($98) — win+push at 143 — push +$98.00, miss -4.00 / -5.27 on ~$200 balanced
+NCAAF 7 Wake Forest 4 Miami (FL) Dec-05 12:00 PM — Total — Over 56 Fanatics-NJ -115 ($105) / Under 56.5 ProphetX +106 ($95) — win+push at 56 — push +$100.70, miss -4.30 / -3.70 on ~$200 balanced
+NCAAF North Texas UTSA Dec-05 8:00 PM — Total — Over 54.5 BetMGM -112 ($103) / Under 55 ProphetX +102 ($97) — win+push at 55 — push +$91.96, miss -4.06 / -5.04 on ~$200 balanced
+NFL HOU Texans PIT Steelers Dec-06 8:20 PM — Total — Over 38 ProphetX +102 ($96) / Under 39 HardRock -115 ($104) — win+push at 38 and 39 — push +$90.43 / +$97.92, miss -5.57 / -6.08 on ~$200 balanced
+NFL WAS Commanders TEN Titans Dec-06 1:00 PM — Total — Over 44 ProphetX -103 ($97) / Under 45 Fanatics-NJ -115 ($103) — win+push at 44 and 45 — push +$89.57 / +$94.17, miss -7.43 / -8.83 on ~$200 balanced
+NHL CBJ Blue Jackets CAR Hurricanes Today 7:00 PM — Total — Over 6 Caesars -120 ($104) / Under 6 BetMGM +100 ($96) — win+push at 6 — push +$0.00, miss -8.00 / -9.33 on ~$200 balanced
