@@ -151,3 +151,5 @@ NEW IN-PLAY CBB: PLAY: Over 151.5 — Samford at UAB (TRAILING FAVE) | pregame f
 NEW IN-PLAY CBB: PLAY: Under 119.5 -120 — Bellarmine at Morehead St (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 119.5 (gap -37.5, bar 5) | H1 41 | as of 20:28:02 ET
 ## 2026-12-02 20:46:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 — Illinois St at E Illinois (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 142.5 (gap -16.5, bar 5) | H1 63 | as of 20:46:03 ET
+## 2026-12-02 20:49:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 146.5 -120 — Louisiana Tech at Texas St (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 146.5 (gap -10.5, bar 5) | H1 68 | as of 20:49:02 ET
