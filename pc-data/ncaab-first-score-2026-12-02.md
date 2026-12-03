@@ -69,3 +69,22 @@
 - 2026-12-02: Presbyterian Blue Hose @ Butler Bulldogs — first: Presbyterian Blue Hose (2PT, 0:50 in); lead changes 5; final 70-74
 - 2026-12-02: Samford Bulldogs @ UAB Blazers — first: UAB Blazers (2PT, 1:35 in); lead changes 11; final 85-83
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T22:13:13-05:00 -- NCAAB FIRST SCORE (PC): 11 new final(s) tallied; season 1568 games through 2026-12-02
+- 2026-12-02: Grand Canyon Lopes @ Oklahoma State Cowboys — first: Oklahoma State Cowboys (2PT, 0:20 in); lead changes 2; final 58-77
+- 2026-12-02: Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens — first: Saint Louis Billikens (2PT, 0:45 in); lead changes 4; final 65-110
+- 2026-12-02: Central Arkansas Bears @ Houston Cougars — first: Houston Cougars (2PT, 0:18 in); lead changes 4; final 38-77
+- 2026-12-02: Robert Morris Colonials @ IU Indianapolis Jaguars — first: Robert Morris Colonials (3PT, 0:18 in); lead changes 3; final 67-70
+- 2026-12-02: Bellarmine Knights @ Morehead State Eagles — first: Bellarmine Knights (3PT, 3:45 in); lead changes 4; final 58-51
+- 2026-12-02: Randall Saints @ Tarleton State Texans — first: Tarleton State Texans (3PT, 0:18 in); lead changes 0; final 49-93
+- 2026-12-02: Louisiana Tech Bulldogs @ Texas State Bobcats — first: Louisiana Tech Bulldogs (2PT, 0:26 in); lead changes 1; final 54-82
+- 2026-12-02: Illinois State Redbirds @ Eastern Illinois Panthers — first: Illinois State Redbirds (2PT, 1:08 in); lead changes 4; final 74-57
+- 2026-12-02: Haskell Jayhawks @ Tulsa Golden Hurricane — first: Tulsa Golden Hurricane (3PT, 0:15 in); lead changes 0; final 40-134
+- 2026-12-02: Charleston Cougars @ Charlotte 49ers — first: Charleston Cougars (2PT, 0:31 in); lead changes 5; final 65-75
+- 2026-12-02: UNC Asheville Bulldogs @ Lipscomb Bisons — first: Lipscomb Bisons (2PT, 0:35 in); lead changes 3; final 75-60
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-02T22:56:11-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 1572 games through 2026-12-02
+- 2026-12-02: Ohio State Buckeyes @ Nebraska Cornhuskers — first: Nebraska Cornhuskers (2PT, 1:06 in); lead changes 1; final 85-75
+- 2026-12-02: Houston Christian Huskies @ Louisiana Ragin' Cajuns — first: Louisiana Ragin' Cajuns (FT, 0:50 in); lead changes 13; final 68-63
+- 2026-12-02: Chicago State Cougars @ Murray State Racers — first: Murray State Racers (3PT, 0:25 in); lead changes 0; final 53-89
+- 2026-12-02: Tulane Green Wave @ Southern Miss Golden Eagles — first: Tulane Green Wave (2PT, 0:22 in); lead changes 2; final 94-84
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
