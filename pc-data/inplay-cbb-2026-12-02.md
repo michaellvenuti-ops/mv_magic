@@ -111,3 +111,5 @@ NEW IN-PLAY CBB: PLAY: Over 161.5 -115 — Cornell at Long Island (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Over 169.5 — Youngstown St at Cleveland St (TRAILING FAVE) | pregame favorite Cleveland St trails at half (Youngstown St leads); pace agrees (proj 182.0 vs live 169.5) — comeback-fave Over | H1 91 | as of 20:03:01 ET
 ## 2026-12-02 20:04:23 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — UL Monroe at Lamar (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 20:03:01 ET
+## 2026-12-02 20:04:43 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 153.5 -115 — Toledo at Ohio (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 153.5 (gap -13.5, bar 5) | H1 70 | as of 20:03:01 ET
