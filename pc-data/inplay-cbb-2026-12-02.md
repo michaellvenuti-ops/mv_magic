@@ -61,3 +61,7 @@ NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Monmouth at Cincinnati (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — UNC Wilmington at Marshall (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 152.5 (gap -14.5, bar 5) | H1 69 | as of 19:55:01 ET
 ## 2026-12-02 19:56:20 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Dartmouth at Davidson (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 134.5 (gap -12.5, bar 5) | H1 61 | as of 19:55:01 ET
+## 2026-12-02 19:56:40 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — UL Monroe at Lamar (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 19:55:01 ET
+## 2026-12-02 19:57:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 139.5 — Saint Peter's at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Saint Peter's leads); pace agrees (proj 142.0 vs live 139.5) — comeback-fave Over | H1 71 | as of 19:57:01 ET
