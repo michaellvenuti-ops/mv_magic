@@ -25,3 +25,5 @@ NEW IN-PLAY CBB: PLAY: Under 146.5 -110 — George Mason at High Point (PACE) | 
 NEW IN-PLAY CBB: PLAY: Over 162.5 — N Kentucky at Oakland (TRAILING FAVE) | pregame favorite Oakland trails at half (N Kentucky leads); pace is slow (proj 156.0 vs live 162.5) — the comeback-fave rule bets Over anyway | H1 78 | as of 19:47:01 ET
 ## 2026-12-02 19:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — SIUE at Indiana St (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 130.5 (gap -8.5, bar 5) | H1 61 | as of 19:49:01 ET
+## 2026-12-02 19:49:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 162.5 -120 — Holy Cross at Northeastern (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 162.5 (gap -18.5, bar 5) | H1 72 | as of 19:49:01 ET
