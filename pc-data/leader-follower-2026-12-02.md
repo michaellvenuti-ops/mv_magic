@@ -14,3 +14,7 @@
 ## 2026-12-02T18:59:53-05:00 — pack move, never credited: Texas @ Georgia | 2026-12-02 spread (BetMGM, DraftKings, bet365)
 ## 2026-12-02T18:59:53-05:00 — 24 games, 0 leads credited
 ## 2026-12-02T21:26:02-05:00 — 24 games, 0 leads credited
+## 2026-12-02T22:53:32-05:00 — no-follow: DraftKings Lions @ Falcons | 2026-12-02 spread (only 0 followed)
+## 2026-12-02T22:53:32-05:00 — no-follow: Kalshi Panthers @ Vikings | 2026-12-02 spread (only 0 followed)
+## 2026-12-02T22:53:32-05:00 — no-follow: Fanatics Texas @ Georgia | 2026-12-02 spread (only 1 followed)
+## 2026-12-02T22:53:33-05:00 — 24 games, 0 leads credited
