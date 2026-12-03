@@ -27,3 +27,7 @@ NEW TODD PLAY: Total 162.5 -112 :: raw: "@everyone ov162.5 -112 Cornell (at the 
 NEW TODD PLAY: Total 169.5 -110 :: raw: "@everyone ov169.5 -110 Cleveland st (at the half" :: msg 1577854174341890239 :: posted 2026-12-03T01:09:10.276Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-02 20:17:42 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 152.5 -112 :: raw: "@everyone un152.5 -112 Virginia (at the half" :: msg 1577856195937566892 :: posted 2026-12-03T01:17:12.262Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 20:22:44 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 162.5 -114 :: raw: "@everyone un162.5 -114 vandy" :: msg 1577857554141155331 :: posted 2026-12-03T01:22:36.083Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-02 20:23:34 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 50.5 :: raw: "Liked Maryland eastern shore when they had 30 w like 12.45 left to go un50.5 team tot and got distracted fuck fuck fuck" :: msg 1577857754134093967 :: posted 2026-12-03T01:23:23.765Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
