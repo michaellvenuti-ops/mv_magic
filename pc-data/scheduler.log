@@ -16322,3 +16322,9 @@
 [2026-12-04 09:24:11 ET] total_projectors_scan.py: FAILED (exit 2) in 2s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
 [2026-12-04 09:24:13 ET] spread_cover_daily.py: OK in 3s — spread-cover: games {'NBA': 2, 'NCAAB': 18}, new 0, moved 0, baselines 20.
 [2026-12-04 09:24:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 09:54:14 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 09:55:12 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 77 events (32 with odds), db total 346914 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-04 09:55:42 ET] dh_arbitrage.py: OK in 31s — arbitrage: no new qualifying pairs (silent).
+[2026-12-04 09:55:57 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 09:55:59 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Grambling St. Tennessee St. Today 6:00 PM — Total — Over 153.5 HardRock -110 ($100) / Under 155.5 theScore -110 ($100) — both win 154, 155 — la
+[2026-12-04 09:56:00 ET] syncing to GitHub (wide-builds banked new builds)
