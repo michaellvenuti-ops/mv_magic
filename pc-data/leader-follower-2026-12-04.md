@@ -14,3 +14,8 @@
 LEAD: DraftKings on Texas Tech @ Utah | 2026-12-04 (spread)
 ## 2026-12-04T16:20:36-05:00 — no-follow: Kalshi Dolphins @ Broncos | 2026-12-04 spread (only 0 followed)
 ## 2026-12-04T16:20:36-05:00 — 24 games, 0 leads credited, 1 started games skipped
+## 2026-12-04T18:41:24-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 spread (DraftKings, FanDuel)
+## 2026-12-04T18:41:24-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 total (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T18:41:24-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-04 total (BetMGM, Caesars, DraftKings, Fanatics, bet365)
+## 2026-12-04T18:41:24-05:00 — no-follow: FanDuel North Dakota State @ New Mexico | 2026-12-04 spread (only 0 followed)
+## 2026-12-04T18:41:24-05:00 — 24 games, 0 leads credited, 1 started games skipped
