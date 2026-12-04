@@ -1036,7 +1036,8 @@
   "401925752": {
    "matchup": "Mitchell at C Connecticut",
    "date": "2026-12-04",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401922225": {
    "matchup": "South Dakota at North Florida",
@@ -1054,7 +1055,8 @@
   "401922056": {
    "matchup": "VA Lynchburg at Radford",
    "date": "2026-12-04",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921143": {
    "matchup": "James Madison at Elon",
@@ -1148,12 +1150,15 @@
   "401920955": {
    "matchup": "Washington St at S Illinois",
    "date": "2026-12-04",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Washington St",
    "dog_team": "S Illinois",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "alerted_at": "2026-12-03T20:44:07",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 163.5 -120 \u2014 Washington St at S Illinois (TRAILING FAVE) | pregame favorite Washington St trails at half (S Illinois leads); pace agrees (proj 168.0 vs live 163.5) \u2014 comeback-fave Over | H1 84 | as of 20:44:06 ET"
   },
   "401920850": {
    "matchup": "N Central (MN) at St Thomas",
@@ -1208,7 +1213,7 @@
    "spread": 2.5,
    "fav_team": "Southern Utah",
    "dog_team": "Idaho St",
-   "pregame_total": 149.5
+   "pregame_total": 150.5
   },
   "401913420": {
    "matchup": "Weber St at Utah Tech",
@@ -1248,7 +1253,7 @@
    "spread": 8.5,
    "fav_team": "UC Irvine",
    "dog_team": "UC Riverside",
-   "pregame_total": 142.5
+   "pregame_total": 141.5
   },
   "401917375": {
    "matchup": "Utah Valley at Long Beach St",
