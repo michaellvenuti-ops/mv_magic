@@ -5,3 +5,6 @@
 ## 2026-12-04T07:25:41-05:00 — 24 games, 0 leads credited, 1 started games skipped
 ## 2026-12-04T09:20:00-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 spread (Caesars, DraftKings, FanDuel, bet365)
 ## 2026-12-04T09:20:01-05:00 — 24 games, 0 leads credited, 1 started games skipped
+## 2026-12-04T12:02:35-05:00 — no-follow: DraftKings Lions @ Falcons | 2026-12-04 spread (only 1 followed)
+## 2026-12-04T12:02:35-05:00 — pack move, never credited: North Texas @ UTSA | 2026-12-04 spread (Kalshi, bet365)
+## 2026-12-04T12:02:35-05:00 — 24 games, 0 leads credited, 1 started games skipped
