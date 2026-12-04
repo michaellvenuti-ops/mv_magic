@@ -16104,3 +16104,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-03 20:53:31 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 20:53:32 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-03 20:53:32 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 21:23:32 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 21:24:05 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 77 events (43 with odds), db total 346067 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-03 21:24:06 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 227.5 ProphetX +109 ($94) / Under 228 ProphetX -117 ($106) — win+push at 228 — push +$10
+[2026-12-03 21:24:06 ET] syncing to GitHub (wide-builds banked new builds)
