@@ -374,7 +374,14 @@
    }
   },
   "2026-12-03": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 217.0,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 224.12,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-02, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -387,6 +394,21 @@
     "ticker": "FIVE",
     "vol": 1041781
    }
+  },
+  "2026-12-04": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-03, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "ServiceTitan, Inc. Class A Common Stock",
+    "entry": 79.58,
+    "mcap": 7676433408,
+    "pct": 11.57,
+    "stop": 79.18,
+    "target": 79.98,
+    "ticker": "TTAN",
+    "vol": 503465
+   }
   }
  },
  "meta": {
@@ -394,7 +416,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 13,
+   "no_trades": 14,
    "time_exits": 0,
    "wins": 2
   }
