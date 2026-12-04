@@ -10058,7 +10058,8 @@
    "alert_fav_score": 51,
    "alert_dog_score": 64,
    "alert_ml": 115,
-   "ml_read_at": "2026-12-03T20:54:16"
+   "ml_read_at": "2026-12-03T20:54:16",
+   "final": true
   },
   "401910087": {
    "sport": "NBA",
@@ -10074,11 +10075,21 @@
    "sport": "NBA",
    "matchup": "Jazz at Trail Blazers",
    "date": "2026-12-04",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Trail Blazers",
-   "dog_team": "Jazz"
+   "dog_team": "Jazz",
+   "live_ml": -180,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-03T22:30:04",
+   "board_read_at": "2026-12-03T22:30:03",
+   "alert_expires_at": "2026-12-03T22:33:04",
+   "alert_detail": "2:52 - 1st Quarter",
+   "alert_fav_score": 10,
+   "alert_dog_score": 18,
+   "alert_ml": -180,
+   "ml_read_at": "2026-12-03T22:30:03"
   },
   "401916292": {
    "sport": "NCAAB",
@@ -10117,7 +10128,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "North Florida",
-   "dog_team": "South Dakota"
+   "dog_team": "South Dakota",
+   "final": true
   },
   "401922056": {
    "sport": "NCAAB",
@@ -10134,7 +10146,8 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "James Madison",
-   "dog_team": "Elon"
+   "dog_team": "Elon",
+   "final": true
   },
   "401920203": {
    "sport": "NCAAB",
@@ -10146,7 +10159,8 @@
    "fav_team": "VCU",
    "dog_team": "Coppin St",
    "live_ml": -20000,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401911281": {
    "sport": "NCAAB",
@@ -10156,7 +10170,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Le Moyne",
-   "dog_team": "Binghamton"
+   "dog_team": "Binghamton",
+   "final": true
   },
   "401911204": {
    "sport": "NCAAB",
@@ -10169,7 +10184,8 @@
    "sport": "NCAAB",
    "matchup": "Mission at SE Missouri",
    "date": "2026-12-04",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401919206": {
    "sport": "NCAAB",
@@ -10179,7 +10195,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Green Bay",
-   "dog_team": "N Illinois"
+   "dog_team": "N Illinois",
+   "final": true
   },
   "401928626": {
    "sport": "NCAAB",
@@ -10189,7 +10206,8 @@
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Arkansas St",
-   "dog_team": "Missouri St"
+   "dog_team": "Missouri St",
+   "final": true
   },
   "401928391": {
    "sport": "NCAAB",
@@ -10199,7 +10217,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Howard",
-   "dog_team": "Grambling"
+   "dog_team": "Grambling",
+   "final": true
   },
   "401925068": {
    "sport": "NCAAB",
@@ -10219,13 +10238,15 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Washington St",
-   "dog_team": "S Illinois"
+   "dog_team": "S Illinois",
+   "final": true
   },
   "401920850": {
    "sport": "NCAAB",
    "matchup": "N Central (MN) at St Thomas",
    "date": "2026-12-04",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401919207": {
    "sport": "NCAAB",
@@ -10235,7 +10256,8 @@
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Wright St",
-   "dog_team": "Milwaukee"
+   "dog_team": "Milwaukee",
+   "final": true
   },
   "401913419": {
    "sport": "NCAAB",
@@ -10245,7 +10267,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "N Arizona",
-   "dog_team": "Montana"
+   "dog_team": "Montana",
+   "final": true
   },
   "401913417": {
    "sport": "NCAAB",
@@ -10255,7 +10278,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "N Colorado",
-   "dog_team": "Idaho"
+   "dog_team": "Idaho",
+   "final": true
   },
   "401911526": {
    "sport": "NCAAB",
@@ -10265,7 +10289,8 @@
    "fav": "home",
    "spread": 4.5,
    "fav_team": "N Dakota St",
-   "dog_team": "UC Davis"
+   "dog_team": "UC Davis",
+   "final": true
   },
   "401913418": {
    "sport": "NCAAB",
@@ -10313,7 +10338,7 @@
    "date": "2026-12-04",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 9.5,
    "fav_team": "UC Irvine",
    "dog_team": "UC Riverside"
   },
