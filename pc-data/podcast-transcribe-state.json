@@ -1953,13 +1953,17 @@
   },
   "VSiN By The Books|2026-11-18|VSiN By The Books | November 18, 2026 | Hour 2": {
    "date": "2026-11-18",
+   "done_at": "2026-12-04T15:23:01.071065-05:00",
    "note": "requeued: worker not alive at discover",
    "queued_at": "2026-11-19T21:15:29.906990-05:00",
    "show": "VSiN By The Books",
-   "status": "transcribing",
+   "status": "done",
    "stem": "vsin-by-the-books-2026-11-18-hour-2",
    "title": "VSiN By The Books | November 18, 2026 | Hour 2",
-   "url": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/5a8900de-fb4b-4230-8c00-9f6d8a0a99fd/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=5a8900de-fb4b-4230-8c00-9f6d8a0a99fd&feed=iXBZFZCf"
+   "transcript": "transcripts/vsin-by-the-books-2026-11-18-hour-2.txt",
+   "url": "https://injector.simplecastaudio.com/c311801a-7981-4e6d-a10d-9c0b8105bb2b/episodes/5a8900de-fb4b-4230-8c00-9f6d8a0a99fd/audio/128/default.mp3?aid=rss_feed&awCollectionId=c311801a-7981-4e6d-a10d-9c0b8105bb2b&awEpisodeId=5a8900de-fb4b-4230-8c00-9f6d8a0a99fd&feed=iXBZFZCf",
+   "wall_s": 9037,
+   "words": 9336
   },
   "VSiN By The Books|2026-11-18|VSiN By The Books | November 18, 2026 | Hour 3": {
    "date": "2026-11-18",
@@ -2296,7 +2300,7 @@
   }
  },
  "worker": {
-  "current": "VSiN By The Books|2026-11-18|VSiN By The Books | November 18, 2026 | Hour 2",
-  "heartbeat": "2026-12-04T12:52:23.977127-05:00"
+  "finished": true,
+  "heartbeat": "2026-12-04T15:23:01.321067-05:00"
  }
 }
