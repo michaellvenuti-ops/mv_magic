@@ -8,3 +8,7 @@
 ## 2026-12-04T12:02:35-05:00 — no-follow: DraftKings Lions @ Falcons | 2026-12-04 spread (only 1 followed)
 ## 2026-12-04T12:02:35-05:00 — pack move, never credited: North Texas @ UTSA | 2026-12-04 spread (Kalshi, bet365)
 ## 2026-12-04T12:02:35-05:00 — 24 games, 0 leads credited, 1 started games skipped
+## 2026-12-04T14:02:59-05:00 — pack move, never credited: Lions @ Falcons | 2026-12-04 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, bet365)
+## 2026-12-04T14:02:59-05:00 — pack move, never credited: Texas Tech @ Utah | 2026-12-04 spread (BetMGM, FanDuel, Fanatics, bet365)
+## 2026-12-04T14:03:00-05:00 — 24 games, 1 leads credited, 1 started games skipped
+LEAD: DraftKings on Texas Tech @ Utah | 2026-12-04 (spread)
