@@ -15,3 +15,5 @@ NEW TODD PLAY: 1st Half Total 42.5 -125 :: raw: "@everyone ov42.5 -125 1h tt ark
 NEW TODD PLAY: Total 125.5 -128 :: raw: "@everyone un125.5 -128 lemoyne ..risk 1 for .78" :: msg 1578224863263326231 :: posted 2026-12-04T01:42:09.402Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-03 20:47:16 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 136.5 -130 :: raw: "@everyone un136.5 -130 Elon ..risk 1 for .77" :: msg 1578226146930204805 :: posted 2026-12-04T01:47:15.452Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-03 21:07:49 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 76.5 -110 :: raw: "@everyone ov76.5 -110 Howard team tot (at the half" :: msg 1578231255130972171 :: posted 2026-12-04T02:07:33.342Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
