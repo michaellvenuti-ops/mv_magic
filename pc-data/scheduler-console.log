@@ -16268,3 +16268,25 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-04 06:04:51 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-04; skipping.
 [2026-12-04 06:04:52 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-04 06:04:52 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 06:34:52 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 06:35:49 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 77 events (32 with odds), db total 346606 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-04 06:36:13 ET] dh_arbitrage.py: OK in 24s — ARBITRAGE: NFL PHI Eagles ARI Cardinals Dec-06 4:05 PM / Dec-06 4:05 PM / table / Receptions D. Cooper Under 2.5 / Receptions D. Cooper Over 2.5 / table | BetPa
+[2026-12-04 06:36:28 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 06:36:30 ET] wide_builds.py: OK in 2s — wide_builds: 5 qualifying builds, 0 NEW (banked wide-builds-2026-12-04.md)
+[2026-12-04 06:36:47 ET] dh_low_holds.py: OK in 17s — LOW-HOLDS: NHL SJ Sharks NY Islanders Today 7:00 PM / Today 7:00 PM / table / Assists E. Heineman Under 0.5 / Assists E. Heineman Over 0.5 / table | Bally Bet |
+[2026-12-04 06:37:57 ET] dh_game_middles.py: OK in 70s — GAME MIDDLE: NCAAF North Dakota St. New Mexico Today 9:00 PM / Today 9:00 PM / table / Spread New Mexico -7 / Alt Spread North Dakota St. +8 / table | DraftKing
+[2026-12-04 06:38:43 ET] dh_nhl_totals_middles.py: OK in 46s — nhl-totals-middles: no new qualifying middles.
+[2026-12-04 06:41:15 ET] dh_key_number_middles.py: OK in 152s — key-number-middles: 307 basketball rows excluded (football-only rule).
+[2026-12-04 06:43:51 ET] dh_basketball_key_middles.py: OK in 156s — basketball-key-middles: no new basketball middles.
+[2026-12-04 06:43:56 ET] steam_side.py: OK in 5s — steam-side: 10 games, no new flags (silent).
+[2026-12-04 06:45:03 ET] dh_prop_middles.py: OK in 67s — prop-middles: no new/changed qualifying middles.
+[2026-12-04 06:46:42 ET] dh_sog_middles.py: OK in 99s — - 0 deliverables this run
+[2026-12-04 06:46:44 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 26 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 22.5/24.5 sits at -2.0c vs +EV.
+[2026-12-04 06:46:44 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 179 total tallied.
+[2026-12-04 06:46:45 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 311 total tallied.
+[2026-12-04 06:46:46 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 451 total tallied.
+[2026-12-04 06:46:48 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 1611 total tallied.
+[2026-12-04 06:46:49 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-04 06:46:49 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-04; skipping.
+[2026-12-04 06:46:50 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-04 06:46:50 ET] syncing to GitHub (regular 10-minute sync)
