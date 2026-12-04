@@ -16137,3 +16137,9 @@
 [2026-12-04 01:13:53 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-12-04 01:13:54 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-04 01:13:54 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 01:43:55 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 01:44:55 ET] odds_recorder.py: OK in 30s — SUMMARY: recorded 77 events (32 with odds), db total 346298 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-04 01:46:50 ET] dh_arbitrage.py: OK in 115s — ARBITRAGE: NBA SA Spurs DAL Mavericks Today 9:45 PM / Today 9:45 PM / table / Points D. Vassell Under 12.5 / Alt Points D. Vassell Over 12.5 / table | Bet365 | 
+[2026-12-04 01:47:47 ET] dh_kalshi_poly_arb.py: OK in 57s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 01:47:51 ET] wide_builds.py: OK in 3s — NEW BUILD: NCAAB Sam Houston Rice Today 8:00 PM — Total — Over 155.5 FanDuel -112 ($106) / Under 156 Bet365 +112 ($94) — win+push at 156 — push +$94.64, miss -0
+[2026-12-04 01:47:52 ET] syncing to GitHub (wide-builds banked new builds)
