@@ -31,3 +31,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — UC Riverside at UC Irvine (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 180.5 — Cal Poly at CSU Northridge (PACE) | pace proj 170.0 (H1 85 x 2) vs live total 180.5 (gap -10.5, bar 5) | H1 85 | as of 22:52:03 ET
 ## 2026-12-03 22:58:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 166.5 — Sacramento St at Fullerton (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 166.5 (gap -8.5, bar 5) | H1 79 | as of 22:58:01 ET
+## 2026-12-03 22:58:22 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 152.5 -115 — E Washington at Portland St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 22:58:01 ET
