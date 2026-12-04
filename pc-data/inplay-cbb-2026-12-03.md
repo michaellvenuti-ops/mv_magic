@@ -21,3 +21,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 -110 — UC Davis at N Dakota St (2ND BITE) | 
 NEW IN-PLAY CBB: PLAY: Over 139.5 -110 — Montana at N Arizona (TRAILING FAVE) | pregame favorite N Arizona trails at half (Montana leads); pace is slow (proj 130.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 20:57:01 ET
 ## 2026-12-03 21:00:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Grambling at Howard (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 141.5 (gap -11.5, bar 5) | H1 65 | as of 21:00:02 ET
+## 2026-12-03 21:21:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 153.5 — Idaho St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Idaho St leads); pace is slow (proj 148.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 21:21:01 ET
