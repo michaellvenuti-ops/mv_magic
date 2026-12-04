@@ -16477,3 +16477,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-04 14:05:56 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-04; skipping.
 [2026-12-04 14:05:57 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-04 14:05:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 14:35:57 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 14:36:59 ET] odds_recorder.py: OK in 32s — SUMMARY: recorded 60 events (56 with odds), db total 347154 snapshots / 2444 events, feeds ok 6 fail 0
+[2026-12-04 14:37:16 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NFL SF 49ers NY Giants Dec-06 1:00 PM / Dec-06 1:00 PM / table bar_chart / Receptions M. Fields Over 3.5 NO / Alt Receptions M. Fields 4+ / table | K
+[2026-12-04 14:37:34 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 14:37:35 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Quinnipiac Iona Today 7:00 PM — Total — Over 133 Fanatics-NJ -110 ($103) / Under 133.5 ProphetX +101 ($97) — win+push at 133 — push +$97.97, mi
+[2026-12-04 14:37:35 ET] syncing to GitHub (wide-builds banked new builds)
