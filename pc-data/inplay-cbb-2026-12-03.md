@@ -11,3 +11,7 @@ NEW IN-PLAY CBB: PLAY: Over 148.5 — N Illinois at Green Bay (TRAILING FAVE) | 
 NEW IN-PLAY CBB: PLAY: Over 163.5 -120 — Washington St at S Illinois (TRAILING FAVE) | pregame favorite Washington St trails at half (S Illinois leads); pace agrees (proj 168.0 vs live 163.5) — comeback-fave Over | H1 84 | as of 20:44:06 ET
 ## 2026-12-03 20:49:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 141.5 -105 — Idaho at N Colorado (TRAILING FAVE) | pregame favorite N Colorado trails at half (Idaho leads); pace is slow (proj 124.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 62 | as of 20:49:03 ET
+## 2026-12-03 20:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 155.5 -115 — Missouri St at Arkansas St (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 20:51:03 ET
+## 2026-12-03 20:52:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 151.5 -120 — Wright St at Milwaukee (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 151.5 (gap -7.5, bar 5) | H1 72 | as of 20:52:05 ET
