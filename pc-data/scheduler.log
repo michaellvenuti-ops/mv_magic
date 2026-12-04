@@ -16473,3 +16473,9 @@
 [2026-12-04 16:20:34 ET] rlm.py: OK in 3s
 [2026-12-04 16:20:36 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
 [2026-12-04 16:20:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 16:50:36 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 16:51:34 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 60 events (56 with odds), db total 347274 snapshots / 2444 events, feeds ok 6 fail 0
+[2026-12-04 16:51:49 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA PHI 76ers ATL Hawks Today 7:15 PM / Today 7:15 PM / table / 3PT FGs K. Flemings Under 0.5 / 3PT FGs K. Flemings Over 0.5 / table bar_chart | BetR
+[2026-12-04 16:52:06 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 16:52:07 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAF Louisiana Tech Georgia Southern Today 7:00 PM — Total — Over 50.5 theScore +100 ($98) / Under 51 ProphetX -108 ($102) — win+push at 51 — push +
+[2026-12-04 16:52:07 ET] syncing to GitHub (wide-builds banked new builds)
