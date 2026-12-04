@@ -25,3 +25,5 @@ NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Grambling at Howard (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Over 153.5 — Idaho St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Idaho St leads); pace is slow (proj 148.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 21:21:01 ET
 ## 2026-12-03 21:46:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 164.5 -115 — Weber St at Utah Tech (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 164.5 (gap -6.5, bar 5) | H1 79 | as of 21:46:02 ET
+## 2026-12-03 22:50:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — UC Riverside at UC Irvine (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 22:50:02 ET
