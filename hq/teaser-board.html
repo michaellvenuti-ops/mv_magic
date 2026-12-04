@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaser Board — Chris Zenyuk's 6-Point System vs Closing Spreads</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 960px; margin: 0 auto; padding: 20px; color: #1a1a1a; background: #fff; line-height: 1.5; }
+  h1 { font-size: 1.6em; margin-bottom: 0.1em; }
+  h2 { font-size: 1.25em; border-bottom: 2px solid #ddd; padding-bottom: 4px; margin-top: 1.6em; }
+  h3 { font-size: 1.05em; margin-top: 1.2em; }
+  .sub { color: #555; margin-top: 0; }
+  .verdict { background: #fff8e1; border: 1px solid #e6c200; border-left: 6px solid #e6c200; padding: 14px 16px; margin: 16px 0; }
+  .verdict b { font-size: 1.05em; }
+  .caveat { background: #fdecea; border: 1px solid #d32f2f; border-left: 6px solid #d32f2f; padding: 12px 16px; margin: 16px 0; }
+  .good { color: #1b7a2e; font-weight: 700; }
+  .bad { color: #b3261e; font-weight: 700; }
+  table { border-collapse: collapse; margin: 10px 0; width: 100%; font-size: 0.95em; }
+  th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
+  th { background: #f2f2f2; }
+  td.num, th.num { text-align: right; }
+  .note { color: #555; font-size: 0.9em; }
+  .small { font-size: 0.9em; }
+  ul { margin: 6px 0; }
+  li { margin-bottom: 4px; }
+  footer { margin-top: 2em; color: #666; font-size: 0.85em; border-top: 1px solid #ddd; padding-top: 10px; }
+  code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Teaser Board — Chris Zenyuk's 6-Point System, Tested on Closing Spreads</h1>
+<p class="sub">Source: "Beating The Book: 2026 NFL Week 13 MegaPod" (VSiN, Dec 2, 2026). Chris Zenyuk, "Las Vegas Chris" — bets almost all model plays as 6-point teasers, crosses zero freely, lags legs by time, doesn't marry legs, skips the teaser when the moneyline is cheaper than about −282. Data: closing spreads + finals from the closing-lines mirror, <b>1,394 games</b> — NFL 178 (Sep 9–Dec 3), FBS 883 (Aug 29–Nov 28), NBA 333 (Oct 13–Dec 3). All rates use each file's <code>vs Line</code> (favorite's margin minus the closing spread) directly; 1,394/1,394 rows parsed, 0 errors.</p>
+
+<div class="caveat"><b>KEY CAVEAT — read this first.</b> Chris never says "closing spread" on the show. His lines are the Wednesday show-time consensus lines discussed on air. This board tests his system on <b>closing</b> spreads — the honest test, and it flatters his numbers less: a line that moves against you by kickoff turns some of his "covers" into losses, and the 6-point rescue margin is exactly the kind of thing line movement eats. His own record math also doesn't reconcile: "31 and 20 … 64 and a half percent" — 31–20 is 60.8%, not 64.5%. Do not quote 64.5% without that flag.</div>
+
+<div class="verdict"><b>Verdict: the team list checks out exactly — the edge does not.</b> All six of Chris's one-loss teams (Buffalo, Jacksonville, Kansas City, the Giants, San Francisco, Detroit) really do have exactly <b>one</b> 6-point teaser loss each on closing spreads in Weeks 1–12, and exactly seven more teams have two. But blind 6-point teasing of every game does <b>not</b> clear the break-even bar at −120 in any league (NFL pooled leg rate 71.6% vs 73.9% needed). His implied 90.2% per-leg rate on his 51 model plays is selection + show-time lines, not a general edge. The one subset that does clear −120 on closers is NFL Wong teasers (77.2%, n = 57 legs) — small sample, and the FBS/NBA Wong subsets do not clear it. Paper only; nothing here is a bet.</div>
+
+<h2>1. Chris's claims vs closing spreads</h2>
+<table>
+<tr><th>Claim (show)</th><th>What he said</th><th>Closing spreads say</th><th>Verdict</th></tr>
+<tr><td>15 of 20 model losses rescued by a 6-pt teaser</td><td>75% rescue rate, since Week 6, his 51 plays</td><td>NFL population rescue: favorites 33/83 (39.8%), dogs 36/90 (40.0%). FBS ~33%, NBA fav 30.7% / dog 41.6%.</td><td class="bad">Not general — his plays rescued at ~2× the population rate</td></tr>
+<tr><td>Only ONE teaser loss in the last five weeks</td><td>Weeks 8–12, his plays (count unstated)</td><td>NFL Weeks 8–12 (Oct 26–Nov 30, 71 games): 13 favorite-side teaser losses, 26 dog-side losses.</td><td class="bad">Not general — the population lost 13 favorite-teases in that window</td></tr>
+<tr><td>Six teams lost only ONE 6-pt teaser all season</td><td>Buffalo, Jacksonville, Kansas City, Giants, San Francisco, Detroit</td><td>Exactly right: each has 1 teaser loss in 11 games (Weeks 1–12). See §6.</td><td class="good">CONFIRMED on closers</td></tr>
+<tr><td>Seven more teams lost only TWO</td><td>Names not given</td><td>Exactly 7 teams have 2 losses: Seahawks, Commanders, Dolphins, Vikings, Bears, Panthers, Broncos.</td><td class="good">CONFIRMED on closers</td></tr>
+<tr><td>10-pt teaser changed the result vs 6-pt in only ONE game all season</td><td>His model plays only</td><td>Population: 30 of 178 NFL games (16.9%), 144 of 883 FBS (16.3%), 73 of 333 NBA (21.9%) change result.</td><td class="bad">Not general — the extra 4 points matter ~17% of the time</td></tr>
+<tr><td>"25 percent of Wongs are losers"</td><td>His dismissal of Wong-only teasers</td><td>NFL Wong pooled: 44–13 (77.2%) — clears −120. But FBS Wong pooled 67.5%, NBA 68.9% — do not.</td><td>Mixed — his own 75% number clears −120; the population Wong only does in the NFL</td></tr>
+</table>
+
+<h2>2. Break-even bars (2-team teaser, legs independent)</h2>
+<table>
+<tr><th>Teaser price</th><th class="num">Per-leg break-even</th><th class="num">2-team win % needed</th></tr>
+<tr><td>−120</td><td class="num">73.9%</td><td class="num">54.5%</td></tr>
+<tr><td>−110</td><td class="num">72.4%</td><td class="num">52.4%</td></tr>
+<tr><td>−130</td><td class="num">75.2%</td><td class="num">56.5%</td></tr>
+<tr><td>3-team at +180</td><td class="num">71.0%</td><td class="num">—</td></tr>
+<tr><td>3-team at +160</td><td class="num">72.7%</td><td class="num">—</td></tr>
+</table>
+<p class="note">Per-leg rate = W / (W + L) on decided legs (pushes excluded; NFL pooled had 4 pushes in 356 legs — immaterial). A 2-team teaser at a pooled per-leg rate p wins p² of the time if the legs are independent.</p>
+
+<h2>3. 6-point teaser cover rates (closing spreads)</h2>
+<table>
+<tr><th>League</th><th class="num">Games</th><th>Teased favorite (W-L-P)</th><th class="num">Fav %</th><th>Teased dog (W-L-P)</th><th class="num">Dog %</th><th>Pooled leg</th><th class="num">Pooled %</th></tr>
+<tr><td><b>NFL</b></td><td class="num">178</td><td>128–46–4</td><td class="num">73.6%</td><td>124–54–0</td><td class="num">69.7%</td><td>252–100–4</td><td class="num"><b>71.6%</b></td></tr>
+<tr><td><b>FBS</b></td><td class="num">883</td><td>597–282–4</td><td class="num">67.9%</td><td>586–296–1</td><td class="num">66.4%</td><td>1183–578–5</td><td class="num"><b>67.2%</b></td></tr>
+<tr><td><b>NBA</b></td><td class="num">333</td><td>209–124–0</td><td class="num">62.8%</td><td>243–90–0</td><td class="num">73.0%</td><td>452–214–0</td><td class="num"><b>67.9%</b></td></tr>
+</table>
+<p><b>Does it clear the bars?</b> NFL pooled 71.6% fails −120 (73.9%), −110 (72.4%) and −130 (75.2%). NFL favorites alone (73.6%) miss −120 by 0.3 points but clear −110. NFL dogs (69.7%) clear nothing. FBS and NBA pooled rates clear nothing at any juice. As 2-teamers at −120, the pooled rates lose <b>−$7.22 (NFL), −$20.65 (FBS), −$18.57 (NBA) per $120 risked</b>. NFL favorites only at −110: +$3.76 per $110 (+3.4%).</p>
+
+<h2>4. 10-point teasers — and the 10-vs-6 delta</h2>
+<table>
+<tr><th>League</th><th>Teased favorite (W-L-P)</th><th class="num">Fav %</th><th>Teased dog (W-L-P)</th><th class="num">Dog %</th><th>Games where 10-pt changes the 6-pt result</th></tr>
+<tr><td><b>NFL</b></td><td>146–29–3</td><td class="num">83.4%</td><td>136–42–0</td><td class="num">76.4%</td><td>30 of 178 (16.9%) — 18 fav-side, 12 dog-side</td></tr>
+<tr><td><b>FBS</b></td><td>680–197–6</td><td class="num">77.5%</td><td>647–231–5</td><td class="num">73.7%</td><td>144 of 883 (16.3%) — 83 fav-side, 61 dog-side</td></tr>
+<tr><td><b>NBA</b></td><td>256–77–0</td><td class="num">76.9%</td><td>269–64–0</td><td class="num">80.8%</td><td>73 of 333 (21.9%) — 47 fav-side, 26 dog-side</td></tr>
+</table>
+<p>Chris calls the 10-pointer a "security blanket" and says it changed the result once all season on his plays. On the population it changes the result in about <b>1 game in 6</b> — the extra 4 points are worth far more than his selected plays suggest. Even so, a 10-point teaser costs much more juice than a 6-pointer in most books, so the higher cover rate does not by itself mean a better bet.</p>
+
+<h2>5. 6-point cover rate by closing-spread bucket</h2>
+<p class="note">Bucket = closing spread magnitude. Fav % / Dog % are the teased-leg win rates (pushes excluded from the denominator).</p>
+<h3>NFL (178 games)</h3>
+<table>
+<tr><th>Spread</th><th class="num">Games</th><th class="num">Teased fav %</th><th class="num">Teased dog %</th></tr>
+<tr><td>1–2.5</td><td class="num">39</td><td class="num">71.8%</td><td class="num">79.5%</td></tr>
+<tr><td>3</td><td class="num">34</td><td class="num">74.2%</td><td class="num">55.9%</td></tr>
+<tr><td>3.5–6</td><td class="num">46</td><td class="num">71.7%</td><td class="num">69.6%</td></tr>
+<tr><td>6.5–7</td><td class="num">23</td><td class="num">77.3%</td><td class="num"><b>82.6%</b></td></tr>
+<tr><td>7.5–8.5 (Wong fav)</td><td class="num">18</td><td class="num">72.2%</td><td class="num">61.1%</td></tr>
+<tr><td>9–10</td><td class="num">6</td><td class="num">66.7%</td><td class="num">83.3%</td></tr>
+<tr><td>10.5+</td><td class="num">12</td><td class="num">83.3%</td><td class="num">58.3%</td></tr>
+</table>
+<h3>FBS (883 games)</h3>
+<table>
+<tr><th>Spread</th><th class="num">Games</th><th class="num">Teased fav %</th><th class="num">Teased dog %</th></tr>
+<tr><td>1–2.5</td><td class="num">108</td><td class="num">68.5%</td><td class="num">68.5%</td></tr>
+<tr><td>3</td><td class="num">64</td><td class="num">67.2%</td><td class="num">71.9%</td></tr>
+<tr><td>3.5–6</td><td class="num">140</td><td class="num">67.9%</td><td class="num">72.1%</td></tr>
+<tr><td>6.5–7</td><td class="num">68</td><td class="num">72.1%</td><td class="num">67.6%</td></tr>
+<tr><td>7.5–8.5 (Wong fav)</td><td class="num">53</td><td class="num">66.0%</td><td class="num">69.8%</td></tr>
+<tr><td>9–10</td><td class="num">52</td><td class="num">75.0%</td><td class="num">52.9%</td></tr>
+<tr><td>10.5+</td><td class="num">398</td><td class="num">66.5%</td><td class="num">64.1%</td></tr>
+</table>
+<p class="note">45% of FBS games close at 10.5+ — big-spread blowouts dominate the college sample and drag the pooled rate down.</p>
+<h3>NBA (333 games)</h3>
+<table>
+<tr><th>Spread</th><th class="num">Games</th><th class="num">Teased fav %</th><th class="num">Teased dog %</th></tr>
+<tr><td>1–2.5</td><td class="num">72</td><td class="num">54.2%</td><td class="num">72.2%</td></tr>
+<tr><td>3</td><td class="num">0</td><td class="num">—</td><td class="num">— (no NBA game closed at exactly 3 in this window)</td></tr>
+<tr><td>3.5–6</td><td class="num">102</td><td class="num">60.8%</td><td class="num">68.6%</td></tr>
+<tr><td>6.5–7</td><td class="num">29</td><td class="num">69.0%</td><td class="num"><b>86.2%</b></td></tr>
+<tr><td>7.5–8.5 (Wong fav)</td><td class="num">47</td><td class="num">63.8%</td><td class="num">70.2%</td></tr>
+<tr><td>9–10</td><td class="num">19</td><td class="num">84.2%</td><td class="num">84.2%</td></tr>
+<tr><td>10.5+</td><td class="num">64</td><td class="num">65.6%</td><td class="num">73.4%</td></tr>
+</table>
+
+<h2>6. Wong teasers (through 3 and 7)</h2>
+<p>Wong favorite: closing spread −7.5 to −8.5, teased to −1.5/−2.5. Wong dog: closing spread −1.5/−2.5, teasing the dog to +7.5/+8.5.</p>
+<table>
+<tr><th>League</th><th>Wong favorite</th><th class="num">Rate</th><th>Wong dog</th><th class="num">Rate</th><th>Pooled Wong</th><th class="num">Pooled</th></tr>
+<tr><td><b>NFL</b></td><td>13–5–0 (n=18)</td><td class="num">72.2%</td><td>31–8–0 (n=39)</td><td class="num">79.5%</td><td>44–13 (n=57)</td><td class="num"><b>77.2%</b></td></tr>
+<tr><td><b>FBS</b></td><td>35–18–0 (n=53)</td><td class="num">66.0%</td><td>73–34–0 (n=107)</td><td class="num">68.2%</td><td>108–52 (n=160)</td><td class="num">67.5%</td></tr>
+<tr><td><b>NBA</b></td><td>30–17–0 (n=47)</td><td class="num">63.8%</td><td>52–20–0 (n=72)</td><td class="num">72.2%</td><td>82–37 (n=119)</td><td class="num">68.9%</td></tr>
+</table>
+<p>NFL Wong pooled (77.2%) is the <b>only</b> subset on this board that clears the −120 bar (73.9%) — a 2-teamer of Wong legs wins ~59.6% of the time, +$11.09 per $120 risked (+9.2% ROI) at −120, +$15.13 at −110. But n = 57 legs, it's a selected subset, and the FBS/NBA Wong subsets (67.5% / 68.9%) do not clear it. Chris's own number — "25% of Wongs are losers" (75%) — also clears −120, so his dismissal of Wongs is overstated even on his own math; they are not automatic, but they are not dead at −120 either. They die at −130 (75.2% bar).</p>
+
+<h2>7. The six-team check — CONFIRMED</h2>
+<p>Teasing <b>that team</b> (favorite side when favored, dog side when the dog), 6 points, closing spreads, NFL Weeks 1–12 (games through Nov 30; 11 games per team — 12 weeks minus the bye).</p>
+<table>
+<tr><th>Team</th><th>Games</th><th>As favorite</th><th>As dog</th><th class="num">Teaser losses</th><th>The one loss</th></tr>
+<tr><td><b>Buffalo Bills</b></td><td class="num">11</td><td>9–1–0</td><td>1–0–0</td><td class="num"><b>1</b></td><td>Oct 4, as −7 fav vs Patriots, vs Line −10.0 (lost by 3)</td></tr>
+<tr><td><b>Jacksonville Jaguars</b></td><td class="num">11</td><td>8–1–0</td><td>2–0–0</td><td class="num"><b>1</b></td><td>Nov 22, as −6 fav vs Giants, vs Line −11.0 (lost by 5)</td></tr>
+<tr><td><b>Kansas City Chiefs</b></td><td class="num">11</td><td>8–0–0</td><td>2–1–0</td><td class="num"><b>1</b></td><td>Oct 25, as +3 dog vs Seahawks, vs Line +14.0 (lost by 17)</td></tr>
+<tr><td><b>New York Giants</b></td><td class="num">11</td><td>4–0–0</td><td>6–1–0</td><td class="num"><b>1</b></td><td>Sep 21, as +7 dog vs Rams, vs Line +15.0 (lost by 22)</td></tr>
+<tr><td><b>San Francisco 49ers</b></td><td class="num">11</td><td>7–1–0</td><td>3–0–0</td><td class="num"><b>1</b></td><td>Oct 25, as −2.5 fav vs Falcons, vs Line −11.5 (lost by 9)</td></tr>
+<tr><td><b>Detroit Lions</b></td><td class="num">11</td><td>7–1–1</td><td>2–0–0</td><td class="num"><b>1</b></td><td>Oct 4, as −4.5 fav vs Panthers, vs Line −10.5 (lost by 6)</td></tr>
+</table>
+<p><b>Full loss distribution (all 32 teams, Weeks 1–12):</b> 1 loss — 6 teams (the six above). 2 losses — 7 teams (Seahawks, Commanders, Dolphins, Vikings, Bears, Panthers, Broncos). 3 losses — 8 teams. 4 losses — 4 teams. 5 losses — 4 teams. 6 losses — 2 teams (Chargers, Cardinals). 7 losses — 1 team (Falcons). Both of Chris's team-count claims reproduce <b>exactly</b> on closing spreads. That is a real signal about the 2026 season — but it is descriptive, not predictive: the teams were identified after the fact, in the same season, with no holdout. Teasing them going forward is a different bet than the one that produced the 91.7%.</p>
+
+<h2>8. Rescue rates — what a 6-point tease actually saves</h2>
+<p>Among games where the straight side lost, the share a 6-point teaser would have rescued:</p>
+<table>
+<tr><th>League</th><th>Straight favorite losses</th><th class="num">Rescued by 6-pt</th><th>Straight dog losses</th><th class="num">Rescued by 6-pt</th></tr>
+<tr><td><b>NFL</b></td><td class="num">83</td><td class="num">33 (39.8%)</td><td class="num">90</td><td class="num">36 (40.0%)</td></tr>
+<tr><td><b>FBS</b></td><td class="num">427</td><td class="num">141 (33.0%)</td><td class="num">442</td><td class="num">145 (32.8%)</td></tr>
+<tr><td><b>NBA</b></td><td class="num">179</td><td class="num">55 (30.7%)</td><td class="num">154</td><td class="num">64 (41.6%)</td></tr>
+</table>
+<p>Chris rescued 15 of 20 (75%) of his model losses. The population rescues ~40% in the NFL, ~33% in FBS. His plays are selected — the teaser is not a 75% rescue machine in general. (A 10-point teaser rescues more: NFL fav 61.4%, dog 53.3% — but at a much steeper price.)</p>
+
+<h2>9. Last five weeks analogue (Weeks 8–12)</h2>
+<p>NFL, Oct 26–Nov 30, 71 games: teased favorites 57–13–1, teased dogs 45–26–0. The population lost <b>13 favorite-side teasers</b> in five weeks — Chris's "one teaser loss" is a hot streak on his own (unstated count of) plays, not the shape of the league.</p>
+
+<h2>10. What the board does NOT test</h2>
+<ul>
+<li><b>Non-conference home favorites 6.5–7</b> (his situational angle, e.g. Tampa Bay −6.5): the values files don't record home/away or conference for every game, so this angle can't be tested from this dataset. It stays a watchlist item, not a verified edge.</li>
+<li><b>7-point and 13-point teasers:</b> Chris gives no 7-point analysis on the show and nothing on 13-pointers beyond a name-drop. No rates exist to test.</li>
+<li><b>His Week 13 legs</b> (Arizona +10.5, Tampa Bay −6.5): the games haven't been played yet at build time; they grade when the week closes.</li>
+<li><b>Moneyline-skip rule:</b> "don't tease when the ML is cheaper than −282" — a pricing rule, not a coverage claim; it needs live moneylines to apply, not history.</li>
+<li><b>Straight cover rates for context:</b> favorites covered the straight closing spread in 52.0% of NFL games, 50.9% of FBS, 46.2% of NBA — the market is roughly efficient, which is why the teaser has to earn its keep on the extra points alone.</li>
+</ul>
+
+<h2>Methodology</h2>
+<ul class="small">
+<li>Every game comes from <code>~/workspace/football-closing-lines/*-values.json</code> (the closing-lines mirror, including the Dec 4 backfill: NBA 84, NFL 29, FBS 171 games). Spread and <code>vs Line</code> are taken from the files as recorded; a teased favorite wins when <code>vs Line &gt; −T</code>, a teased dog when <code>vs Line &lt; +T</code>, for T = 6 or 10. Pushes are counted separately and excluded from rate denominators.</li>
+<li>Matchup strings come in four shapes ("Fav −X vs Dog", "Away @ Home −X", "Fav −X @ Home", "Fav −X"); all 1,394 rows parsed, 0 errors. 413 rows name only the favorite; for the six-team check, the 68 NFL dog identities were resolved against ESPN scoreboards by date + final score + favorite team (all 68 resolved).</li>
+<li>2-team win rates assume the two legs are independent. In reality, same-slate legs can correlate (weather, market moves), so treat p² as an approximation.</li>
+<li>Weeks 1–12 = games dated ≤ Nov 30, 2026. The Dec 3 game (Rams −1.5 vs Chiefs) is Week 13 and is excluded from the six-team check but included in the full-season NFL rates.</li>
+<li>No bets were placed for this board. Paper analysis only.</li>
+</ul>
+
+<footer>
+Built Dec 4, 2026 from the closing-lines mirror (1,394 games). Source episode: Beating The Book Week 13 MegaPod, Dec 2, 2026. Chris Zenyuk's system as stated on the show; the board's numbers are closing-spread results, not his show-time-line numbers. Rebuild when the season closes or the mirror grows.
+</footer>
+</body>
+</html>
