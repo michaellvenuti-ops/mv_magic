@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charlie Munger System — 200-Day SPY Trend</title>
+<style>
+body{font-family:Georgia,serif;max-width:900px;margin:0 auto;padding:20px 16px;color:#1a1a1a;background:#fdfdf8}
+h1{font-size:1.7rem;margin:0 0 4px}
+.sub{color:#555;margin:0 0 18px}
+.signal{border:3px solid #222;border-radius:12px;padding:18px;text-align:center;margin:18px 0}
+.signal.in{background:#e6f4ea;border-color:#137333}
+.signal.out{background:#fce8e6;border-color:#a50e0e}
+.signal .big{font-size:2.4rem;font-weight:bold}
+.signal .why{font-size:1.05rem;margin-top:6px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.92rem}
+th,td{border:1px solid #ccc;padding:6px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#eee}
+h2{margin-top:28px;border-bottom:2px solid #222;padding-bottom:4px}
+.box{background:#fff8e1;border:1px solid #e6c200;border-radius:8px;padding:12px 16px;margin:16px 0}
+.caveats{background:#f1f3f4;border:1px solid #999;border-radius:8px;padding:12px 16px;margin:16px 0}
+.caveats li{margin-bottom:8px}
+footer{color:#666;font-size:.85rem;margin-top:24px}
+.pos{color:#137333}.neg{color:#a50e0e}
+</style></head><body>
+<h1>The Charlie Munger System</h1>
+<p class="sub">200-day moving-average trend system on the S&amp;P 500 (SPY) &mdash; from the
+<a href="https://www.instagram.com/reel/DdZquhPPHo8/">@pb_ema reel</a> (Ty Rey).
+Paper only &mdash; no real money, no orders. Updated 2026-12-04.</p>
+
+<div class="signal in">
+<div class="big">IN — OWN SPY</div>
+<div class="why">SPY $739.18 &mdash; +0.65% above the 200-day average<br>Last crossover: 2026-12-01 → IN (2 days ago)</div>
+</div>
+
+<h2>Right now</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>SPY close (latest)</td><td>$739.18 on 2026-12-03</td></tr>
+<tr><td>200-day simple moving average</td><td>$734.43</td></tr>
+<tr><td>Distance from the average</td><td>+0.65% above the 200-day average</td></tr>
+<tr><td>Signal</td><td>IN — OWN SPY</td></tr>
+<tr><td>Last crossover</td><td>2026-12-01 → IN (2 days ago)</td></tr>
+</table>
+
+<h2>Paper portfolio — started $1,000 on Dec 4, 2026</h2>
+<table>
+<tr><th>Item</th><th>Value</th></tr>
+<tr><td>System value (marked 2026-12-03)</td><td>$998.00 (-0.20%)</td></tr>
+<tr><td>Buy-and-hold SPY from the same start</td><td>$1,000.00 (+0.00%)</td></tr>
+<tr><td>Position</td><td>IN</td></tr>
+<tr><td>Shares held / cash held</td><td>1.3501 shares / —</td></tr>
+</table>
+<p style="font-size:.9rem;color:#555">When OUT, the portfolio sits in cash at 0% yield &mdash;
+T-bill interest is NOT counted, so the OUT periods earn nothing here.
+Trades execute at the close on crossover days and pay 0.2% per trade.</p>
+
+<h2>Trade log</h2>
+<table>
+<tr><th>Date</th><th>Action</th><th>Price</th><th>Shares</th><th>Cost</th><th>Note</th></tr>
+<tr><td>2026-12-03</td><td>BUY</td><td>$739.18</td><td>1.3501</td><td>$2.00</td><td>Initial position — signal IN at start</td></tr>
+
+</table>
+
+<h2>Backtests — the rule vs buy-and-hold</h2>
+<table>
+<tr><th>Window</th><th>Total return</th><th>CAGR</th><th>Trades</th>
+<th>Max drawdown</th><th>% time in market</th><th>Period</th></tr>
+<tr><td>1 year</td><td>+4.59%</td><td>+4.58%</td><td>5</td><td>+6.3%</td><td>+91.7%</td><td>2025-12-02 → 2026-12-03</td></tr>
+<tr><td>1 year (net of 0.2%/trade)</td><td>+3.55%</td><td>+3.54%</td><td>5</td><td>+6.7%</td><td>+91.7%</td><td>2025-12-02 → 2026-12-03</td></tr>
+<tr><td>1 year buy-and-hold</td><td>+8.46%</td><td>+8.44%</td><td>1</td><td>+11.5%</td><td>100.0%</td><td>2025-12-02 → 2026-12-03</td></tr>
+<tr><td>5 years</td><td>+37.61%</td><td>+6.59%</td><td>35</td><td>+20.8%</td><td>+75.9%</td><td>2021-12-02 → 2026-12-03</td></tr>
+<tr><td>5 years (net of 0.2%/trade)</td><td>+28.30%</td><td>+5.11%</td><td>35</td><td>+24.1%</td><td>+75.9%</td><td>2021-12-02 → 2026-12-03</td></tr>
+<tr><td>5 years buy-and-hold</td><td>+61.60%</td><td>+10.07%</td><td>1</td><td>+25.4%</td><td>100.0%</td><td>2021-12-02 → 2026-12-03</td></tr>
+<tr><td>20 years (^GSPC)</td><td>+236.04%</td><td>+6.25%</td><td>127</td><td>+21.3%</td><td>+77.3%</td><td>2006-12-01 → 2026-12-03</td></tr>
+<tr><td>20 years (^GSPC) (net of 0.2%/trade)</td><td>+160.60%</td><td>+4.90%</td><td>127</td><td>+24.9%</td><td>+77.3%</td><td>2006-12-01 → 2026-12-03</td></tr>
+<tr><td>20 years (^GSPC) buy-and-hold</td><td>+430.24%</td><td>+8.70%</td><td>1</td><td>+56.8%</td><td>100.0%</td><td>2006-12-01 → 2026-12-03</td></tr>
+
+</table>
+<p style="font-size:.9rem;color:#555">Gross = before trading costs. Net = after 0.2% per trade.
+The 1- and 5-year windows use SPY; the 20-year window uses the S&amp;P 500
+index (^GSPC) because the video's rule is an index rule. Backtests are
+in-sample history, not a promise — the rule can and does lose to
+buy-and-hold for years at a time.</p>
+
+<div class="box">
+<h2 style="margin-top:0;border:none">The rules</h2>
+<ol>
+<li>Market: S&amp;P 500, tradable proxy SPY.</li>
+<li>BUY (go IN) when the SPY close is ABOVE its 200-day simple moving average.</li>
+<li>SELL (go OUT to cash) when the SPY close drops BELOW the 200-day average.</li>
+<li>Trade at the CLOSE on the day the signal flips. Cost: 0.2% per trade.</li>
+<li>When OUT, hold cash at 0% (no T-bill yield counted).</li>
+<li>Paper only — this page never places a trade.</li>
+</ol>
+</div>
+
+<div class="caveats">
+<h2 style="margin-top:0;border:none">Honest caveats — read these first</h2>
+<ul>
+<li><b>Attribution is disputed.</b> The video attributes this rule to Charlie Munger,
+but top commenters dispute it, and Munger himself publicly dismissed technical
+analysis as astrology. The attribution is the creator's claim, not a verified fact.</li>
+<li><b>The video's green line is not this line.</b> The chart in the reel draws its
+"green line" from the creator's proprietary PB EMA ribbon on TradingView
+(protected source code) — it cannot be reproduced. This page implements the
+plain 200-day SIMPLE moving average that the video's backtest chart is labeled with.</li>
+<li><b>No seasonality.</b> The caption says "seasonality" but the video contains no
+seasonal component of any kind. None is built here.</li>
+<li><b>Costs eat the win.</b> The video's own closing caveat: 0.2% a trade on 562
+trades cuts the 3.3x win to 7%. Frequent flipping is the enemy of this system —
+see the net-of-costs rows in the backtest table above.</li>
+<li><b>Past ≠ future.</b> A 200-day trend rule keeps you out of long bear markets
+and also whipsaws you in choppy ones. The backtests above are history, not a forecast.</li>
+</ul>
+</div>
+
+<footer>Source: @pb_ema (Ty Rey), Instagram reel DdZquhPPHo8, Sep 17, 2026.
+Data: Yahoo Finance (SPY 5y, ^GSPC 20y). Built Dec 4, 2026. Paper only.</footer>
+</body></html>
