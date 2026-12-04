@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Over 153.5 — Idaho St at Southern Utah (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 164.5 -115 — Weber St at Utah Tech (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 164.5 (gap -6.5, bar 5) | H1 79 | as of 21:46:02 ET
 ## 2026-12-03 22:50:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — UC Riverside at UC Irvine (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 22:50:02 ET
+## 2026-12-03 22:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 180.5 — Cal Poly at CSU Northridge (PACE) | pace proj 170.0 (H1 85 x 2) vs live total 180.5 (gap -10.5, bar 5) | H1 85 | as of 22:52:03 ET
