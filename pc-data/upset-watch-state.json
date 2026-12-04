@@ -8974,7 +8974,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Rams",
-   "dog_team": "Chiefs"
+   "dog_team": "Chiefs",
+   "final": true
   },
   "401873098": {
    "sport": "NFL",
@@ -10069,7 +10070,8 @@
    "fav": "away",
    "spread": 4.5,
    "fav_team": "Cavaliers",
-   "dog_team": "Bulls"
+   "dog_team": "Bulls",
+   "final": true
   },
   "401910089": {
    "sport": "NBA",
@@ -10228,7 +10230,8 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "UT Rio Grande",
-   "dog_team": "Nicholls"
+   "dog_team": "Nicholls",
+   "final": true
   },
   "401920955": {
    "sport": "NCAAB",
@@ -10300,7 +10303,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Southern Utah",
-   "dog_team": "Idaho St"
+   "dog_team": "Idaho St",
+   "final": true
   },
   "401913420": {
    "sport": "NCAAB",
@@ -10310,7 +10314,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Utah Tech",
-   "dog_team": "Weber St"
+   "dog_team": "Weber St",
+   "final": true
   },
   "401917378": {
    "sport": "NCAAB",
@@ -10320,7 +10325,8 @@
    "fav": "away",
    "spread": 9.5,
    "fav_team": "Santa Barbara",
-   "dog_team": "Bakersfield"
+   "dog_team": "Bakersfield",
+   "final": true
   },
   "401917379": {
    "sport": "NCAAB",
@@ -10350,7 +10356,8 @@
    "fav": "away",
    "spread": 6.5,
    "fav_team": "Utah Valley",
-   "dog_team": "Long Beach St"
+   "dog_team": "Long Beach St",
+   "final": true
   },
   "401917374": {
    "sport": "NCAAB",
@@ -10376,11 +10383,21 @@
    "sport": "NCAAB",
    "matchup": "CA Baptist at UC San Diego",
    "date": "2026-12-04",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "UC San Diego",
-   "dog_team": "CA Baptist"
+   "dog_team": "CA Baptist",
+   "live_ml": -145,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-04T00:04:13",
+   "board_read_at": "2026-12-04T00:04:12",
+   "alert_expires_at": "2026-12-04T00:07:13",
+   "alert_detail": "11:20 - 2nd Half",
+   "alert_fav_score": 49,
+   "alert_dog_score": 52,
+   "alert_ml": -145,
+   "ml_read_at": "2026-12-04T00:04:13"
   }
  }
 }
