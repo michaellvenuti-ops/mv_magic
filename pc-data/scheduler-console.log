@@ -16152,3 +16152,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-03 23:29:55 ET] pace_board.py: OK in 2s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 23:30:00 ET] nba_overs_pregame.py: OK in 4s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-03 23:30:00 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 00:00:01 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 00:01:02 ET] odds_recorder.py: OK in 31s — SUMMARY: recorded 77 events (32 with odds), db total 346221 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-04 00:06:33 ET] dh_arbitrage.py: FAILED (exit 1) in 331s —   - waiting for locator("body")
+[2026-12-04 00:10:09 ET] dh_kalshi_poly_arb.py: FAILED (exit 1) in 216s —   - navigating to "https://darkhorseodds.com/arbitrage", waiting until "domcontentloaded"
+[2026-12-04 00:10:15 ET] wide_builds.py: OK in 4s — NEW BUILD: NFL CIN Bengals CLE Browns Dec-06 1:00 PM — Pass + Rush Yards J. Burrow — Over 274.5 BetMGM +105 ($96) / Under 277.5 BetParx -114 ($104) — both win 2
+[2026-12-04 00:10:15 ET] syncing to GitHub (wide-builds banked new builds)
