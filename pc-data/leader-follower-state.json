@@ -345,11 +345,11 @@
    "books": {
     "BetMGM": {
      "spread": 7.0,
-     "total": 46.0
+     "total": 46.5
     },
     "Caesars": {
      "spread": 7.0,
-     "total": 46.0
+     "total": 46.5
     },
     "DraftKings": {
      "spread": 7.0,
@@ -361,10 +361,10 @@
     },
     "Fanatics": {
      "spread": 7.0,
-     "total": 46.0
+     "total": 46.5
     },
     "Hard Rock": {
-     "spread": 6.5,
+     "spread": 7.0,
      "total": 46.0
     },
     "Kalshi": {
@@ -5158,27 +5158,27 @@
    "books": {
     "BetMGM": {
      "spread": 7.0,
-     "total": 42.0
+     "total": 41.0
     },
     "Caesars": {
      "spread": 7.0,
-     "total": 41.5
+     "total": 41.0
     },
     "DraftKings": {
      "spread": 7.0,
-     "total": 41.5
+     "total": 40.5
     },
     "FanDuel": {
      "spread": 7.0,
-     "total": 41.5
+     "total": 40.5
     },
     "Fanatics": {
      "spread": 7.0,
-     "total": 41.5
+     "total": 41.0
     },
     "Hard Rock": {
      "spread": 7.5,
-     "total": 41.5
+     "total": 41.0
     },
     "Kalshi": {
      "spread": 7.5,
@@ -5186,7 +5186,7 @@
     },
     "bet365": {
      "spread": 7.5,
-     "total": 41.5
+     "total": 40.5
     }
    },
    "pending": []
@@ -9828,7 +9828,7 @@
      "total": 41.5
     },
     "FanDuel": {
-     "spread": -6.5,
+     "spread": -5.5,
      "total": 41.5
     },
     "Fanatics": {
@@ -9848,7 +9848,16 @@
      "total": 41.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "FanDuel",
+     "direction": 1,
+     "market": "spread",
+     "new": -5.5,
+     "old": -6.5,
+     "ts": "2026-12-04T18:41:24-05:00"
+    }
+   ]
   },
   "Chargers @ Ravens | 2026-11-10": {
    "books": {
@@ -14762,7 +14771,7 @@
      "total": 36.0
     },
     "Kalshi": {
-     "spread": -17.5,
+     "spread": -16.5,
      "total": 36.5
     },
     "bet365": {
@@ -15739,7 +15748,7 @@
     },
     "DraftKings": {
      "spread": 4.5,
-     "total": 37.5
+     "total": 38.5
     },
     "FanDuel": {
      "spread": 4.5,
@@ -23639,31 +23648,15 @@
    "books": {
     "BetMGM": {
      "spread": -11.5,
-     "total": 51.5
-    },
-    "Caesars": {
-     "spread": -11.5,
-     "total": 50.5
+     "total": 40.5
     },
     "DraftKings": {
-     "spread": -11.5,
-     "total": 50.5
+     "spread": -12.5,
+     "total": 40.5
     },
     "FanDuel": {
-     "spread": -11.5,
-     "total": 50.5
-    },
-    "Fanatics": {
-     "spread": -11.5,
-     "total": 50.5
-    },
-    "Kalshi": {
-     "spread": -11.5,
-     "total": 50.5
-    },
-    "bet365": {
-     "spread": -11.5,
-     "total": 50.5
+     "spread": -12.5,
+     "total": 40.5
     }
    },
    "pending": []
@@ -24055,7 +24048,7 @@
     },
     "DraftKings": {
      "spread": -3.0,
-     "total": 44.5
+     "total": 43.5
     },
     "FanDuel": {
      "spread": -3.0,
@@ -38551,19 +38544,19 @@
    "books": {
     "BetMGM": {
      "spread": -9.5,
-     "total": 38.5
+     "total": 37.5
     },
     "Caesars": {
      "spread": -9.5,
-     "total": 38.5
+     "total": 38.0
     },
     "DraftKings": {
      "spread": -9.5,
-     "total": 38.5
+     "total": 37.5
     },
     "FanDuel": {
-     "spread": -8.5,
-     "total": 38.5
+     "spread": -9.5,
+     "total": 37.5
     },
     "Fanatics": {
      "spread": -9.5,
@@ -38575,19 +38568,10 @@
     },
     "bet365": {
      "spread": -9.5,
-     "total": 38.5
+     "total": 37.5
     }
    },
-   "pending": [
-    {
-     "book": "FanDuel",
-     "direction": 1,
-     "market": "spread",
-     "new": -8.5,
-     "old": -9.5,
-     "ts": "2026-12-04T16:20:36-05:00"
-    }
-   ]
+   "pending": []
   },
   "North Dakota State @ San Jose State | 2026-11-23": {
    "books": {
@@ -39430,11 +39414,11 @@
   "North Texas @ UTSA | 2026-12-04": {
    "books": {
     "BetMGM": {
-     "spread": -5.0,
+     "spread": -4.5,
      "total": 57.5
     },
     "Caesars": {
-     "spread": -5.0,
+     "spread": -4.5,
      "total": 57.5
     },
     "DraftKings": {
@@ -39446,8 +39430,8 @@
      "total": 57.5
     },
     "Fanatics": {
-     "spread": -5.0,
-     "total": 57.0
+     "spread": -4.5,
+     "total": 57.5
     },
     "Kalshi": {
      "spread": -4.5,
@@ -43579,7 +43563,7 @@
   "Packers @ Saints | 2026-12-04": {
    "books": {
     "BetMGM": {
-     "spread": 5.5,
+     "spread": 6.0,
      "total": 43.5
     },
     "Caesars": {
@@ -50205,35 +50189,44 @@
   "San Diego State @ Boise State | 2026-12-04": {
    "books": {
     "BetMGM": {
-     "spread": -17.5,
-     "total": 57.5
+     "spread": -17.0,
+     "total": 55.5
     },
     "Caesars": {
      "spread": -17.5,
-     "total": 57.5
+     "total": 55.5
     },
     "DraftKings": {
-     "spread": -17.5,
-     "total": 57.5
+     "spread": -16.5,
+     "total": 55.5
     },
     "FanDuel": {
      "spread": -17.5,
-     "total": 57.5
+     "total": 56.5
     },
     "Fanatics": {
-     "spread": -17.5,
-     "total": 57.5
+     "spread": -17.0,
+     "total": 55.5
     },
     "Kalshi": {
      "spread": -17.5,
-     "total": 57.5
+     "total": 56.5
     },
     "bet365": {
      "spread": -17.5,
-     "total": 57.5
+     "total": 55.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "DraftKings",
+     "direction": 1,
+     "market": "spread",
+     "new": -16.5,
+     "old": -17.5,
+     "ts": "2026-12-04T18:41:24-05:00"
+    }
+   ]
   },
   "San Diego State @ Washington State | 2026-11-23": {
    "books": {
@@ -55874,11 +55867,11 @@
    "books": {
     "BetMGM": {
      "spread": 2.5,
-     "total": 38.0
+     "total": 37.0
     },
     "Caesars": {
      "spread": 2.0,
-     "total": 38.0
+     "total": 37.0
     },
     "DraftKings": {
      "spread": 2.5,
@@ -55889,12 +55882,12 @@
      "total": 37.5
     },
     "Fanatics": {
-     "spread": 2.0,
-     "total": 38.0
+     "spread": 2.5,
+     "total": 37.0
     },
     "Hard Rock": {
      "spread": 2.0,
-     "total": 37.5
+     "total": 37.0
     },
     "Kalshi": {
      "spread": 2.5,
@@ -55902,7 +55895,7 @@
     },
     "bet365": {
      "spread": 2.5,
-     "total": 38.5
+     "total": 37.5
     }
    },
    "pending": []
@@ -56068,7 +56061,7 @@
     },
     "Fanatics": {
      "spread": -8.0,
-     "total": 44.0
+     "total": 43.5
     },
     "Kalshi": {
      "spread": -9.5,
@@ -57980,8 +57973,8 @@
      "total": 62.5
     },
     "Caesars": {
-     "spread": -1.5,
-     "total": 62.0
+     "spread": -1.0,
+     "total": 62.5
     },
     "DraftKings": {
      "spread": -1.5,
@@ -57992,12 +57985,12 @@
      "total": 62.5
     },
     "Fanatics": {
-     "spread": -1.5,
-     "total": 62.0
+     "spread": -1.0,
+     "total": 63.0
     },
     "Kalshi": {
      "spread": -1.5,
-     "total": 61.5
+     "total": 62.5
     },
     "bet365": {
      "spread": -1.5,
@@ -58577,7 +58570,7 @@
     },
     "Fanatics": {
      "spread": 7.5,
-     "total": 49.5
+     "total": 49.0
     },
     "Kalshi": {
      "spread": 7.5,
@@ -61063,7 +61056,7 @@
     },
     "Caesars": {
      "spread": -14.0,
-     "total": 38.0
+     "total": 38.5
     },
     "DraftKings": {
      "spread": -14.0,
@@ -61071,7 +61064,7 @@
     },
     "FanDuel": {
      "spread": -13.5,
-     "total": 37.5
+     "total": 38.5
     },
     "Fanatics": {
      "spread": -14.0,
