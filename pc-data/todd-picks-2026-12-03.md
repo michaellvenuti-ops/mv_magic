@@ -21,3 +21,5 @@ NEW TODD PLAY: Total 76.5 -110 :: raw: "@everyone ov76.5 -110 Howard team tot (a
 NEW TODD PLAY: Total 39.5 -114 :: raw: "@everyone ov39.5 -114 chiefs nfl" :: msg 1578233981978022162 :: posted 2026-12-04T02:18:23.473Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-03 21:47:37 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 186.5 -110 :: raw: "@everyone un186.5 uc Davis -110" :: msg 1578241276518858826 :: posted 2026-12-04T02:47:22.627Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-03 21:59:16 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 162.5 -115 :: raw: "@everyone ov162.5 -115 Utah tech (at the half" :: msg 1578244169783316491 :: posted 2026-12-04T02:58:52.435Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
