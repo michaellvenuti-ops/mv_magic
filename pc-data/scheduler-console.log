@@ -16539,3 +16539,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-04 17:32:12 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-04; skipping.
 [2026-12-04 17:32:13 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-04 17:32:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 18:02:13 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 18:03:12 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 60 events (54 with odds), db total 347334 snapshots / 2444 events, feeds ok 6 fail 0
+[2026-12-04 18:03:27 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NBA BOS Celtics DET Pistons Dec-05 7:45 PM / Dec-05 7:45 PM / table / Assists I. Joe Under 2.5 / Alt Assists I. Joe 3+ / table | DraftKings | Bet365
+[2026-12-04 18:03:42 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 18:03:43 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAF 15 UCLA 10 Indiana Dec-05 8:00 PM — Total — Over 39 Fanatics-NJ +100 ($98) / Under 39.5 ProphetX -107 ($102) — win+push at 39 — push +$95.33, m
+[2026-12-04 18:03:43 ET] syncing to GitHub (wide-builds banked new builds)
