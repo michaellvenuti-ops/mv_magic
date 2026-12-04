@@ -16083,3 +16083,24 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-03 20:12:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-03; skipping.
 [2026-12-03 20:12:03 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-03 20:12:03 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-03 20:42:04 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-03 20:43:01 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 77 events (44 with odds), db total 345990 snapshots / 2417 events, feeds ok 6 fail 0
+[2026-12-03 20:43:17 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA SA Spurs DAL Mavericks Dec-04 9:45 PM / Dec-04 9:45 PM / table / Pts+Rebs J. Champagnie Under 14.5 / Pts+Rebs J. Champagnie 15+ / table | BetParx
+[2026-12-03 20:43:35 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-03 20:43:36 ET] wide_builds.py: OK in 1s — wide_builds: 13 qualifying builds, 0 NEW (banked wide-builds-2026-12-03.md)
+[2026-12-03 20:44:42 ET] dh_game_middles.py: OK in 66s — GAME MIDDLE: NCAAB Weber St. Utah Tech Today 9:00 PM / Today 9:00 PM / table / Total Over 157.5 / Alt Total Under 158 / table bar_chart | Bally Bet | ProphetX —
+[2026-12-03 20:45:25 ET] dh_nhl_totals_middles.py: OK in 43s — NHL TOTAL MIDDLE: NHL DAL Stars SEA Kraken Today 10:00 PM / Today 10:00 PM / table / 2nd Period Total Under 2 / 2nd Period Total Over 1.5 / table bar_chart | Be
+[2026-12-03 20:47:59 ET] dh_key_number_middles.py: OK in 154s — key-number-middles: 454 basketball rows excluded (football-only rule).
+[2026-12-03 20:50:36 ET] dh_basketball_key_middles.py: OK in 157s — basketball-key-middles: no new basketball middles.
+[2026-12-03 20:50:38 ET] steam_side.py: OK in 3s — steam-side: 10 games, no new flags (silent).
+[2026-12-03 20:51:37 ET] dh_prop_middles.py: OK in 59s — PROP MIDDLE CLEAN : NFL BUF Bills NE Patriots Dec-06 4:25 PM / Dec-06 4:25 PM / table / Passing Yards T. DeVito Under 172.5 / Alt Pass Yards T. DeVito 170+ / ta
+[2026-12-03 20:53:08 ET] dh_sog_middles.py: OK in 90s — - 0 deliverables this run
+[2026-12-03 20:53:09 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 22.5/24.5 sits at -2.0c vs +EV.
+[2026-12-03 20:53:12 ET] nfl_first_score.py: OK in 3s — nfl-first-score: 0 new, 0 unverified, 178 total tallied.
+[2026-12-03 20:53:14 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 309 total tallied.
+[2026-12-03 20:53:17 ET] nhl_first_goal.py: OK in 3s — nhl-first-goal: 0 new, 0 unverified, 439 total tallied.
+[2026-12-03 20:53:28 ET] ncaab_first_score.py: OK in 11s — ncaab-first-score: 3 new, 0 unverified, 1587 total tallied.
+[2026-12-03 20:53:30 ET] ncaaf_first_score.py: OK in 3s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-03 20:53:31 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-03; skipping.
+[2026-12-03 20:53:32 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-03 20:53:32 ET] syncing to GitHub (regular 10-minute sync)
