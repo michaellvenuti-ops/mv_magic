@@ -1,5 +1,5 @@
 {
- "through": "2026-11-30",
+ "through": "2026-12-03",
  "games": [
   {
    "away": "New England Patriots",
@@ -1772,14 +1772,24 @@
    "ties": 1
   },
   {
-   "date": "2026-11-30",
    "away": "Carolina Panthers",
-   "home": "Tampa Bay Buccaneers",
+   "date": "2026-11-30",
+   "final": "38-20",
    "first": "Carolina Panthers",
-   "seq": "3-0>10-0>17-0>17-7>17-14>24-14>31-14>31-20>38-20",
+   "home": "Tampa Bay Buccaneers",
    "lead_changes": 0,
+   "seq": "3-0>10-0>17-0>17-7>17-14>24-14>31-14>31-20>38-20",
+   "ties": 0
+  },
+  {
+   "date": "2026-12-03",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "first": "Kansas City Chiefs",
+   "seq": "3-0>3-7>6-7>9-7>9-10>17-10",
+   "lead_changes": 4,
    "ties": 0,
-   "final": "38-20"
+   "final": "17-10"
   }
  ],
  "tally": {
@@ -1817,14 +1827,14 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Los Angeles Rams": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "won_when_first": 4,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 60.0,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Arizona Cardinals": {
@@ -2125,27 +2135,27 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Kansas City Chiefs": {
-   "gp": 11,
-   "scored_first": 5,
-   "won_when_first": 5,
+   "gp": 12,
+   "scored_first": 6,
+   "won_when_first": 6,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 100.0,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   }
  },
  "league": {
-  "games": 178,
-  "games_with_goal": 178,
+  "games": 179,
+  "games_with_goal": 179,
   "home_scored_first": 94,
-  "first_team_won": 113,
+  "first_team_won": 114,
   "first_team_won_by_one": 2,
   "first_team_won_by_one_pct": 1.1,
-  "avg_lead_changes": 1.21,
-  "home_scored_first_pct": 52.8,
-  "first_team_win_pct": 63.5
+  "avg_lead_changes": 1.23,
+  "home_scored_first_pct": 52.5,
+  "first_team_win_pct": 63.7
  },
  "lead_changes": [
   {
@@ -3919,14 +3929,24 @@
    "ties": 1
   },
   {
-   "date": "2026-11-30",
    "away": "Carolina Panthers",
-   "home": "Tampa Bay Buccaneers",
+   "date": "2026-11-30",
+   "final": "38-20",
    "first": "Carolina Panthers",
-   "seq": "3-0>10-0>17-0>17-7>17-14>24-14>31-14>31-20>38-20",
+   "home": "Tampa Bay Buccaneers",
    "lead_changes": 0,
+   "seq": "3-0>10-0>17-0>17-7>17-14>24-14>31-14>31-20>38-20",
+   "ties": 0
+  },
+  {
+   "date": "2026-12-03",
+   "away": "Kansas City Chiefs",
+   "home": "Los Angeles Rams",
+   "first": "Kansas City Chiefs",
+   "seq": "3-0>3-7>6-7>9-7>9-10>17-10",
+   "lead_changes": 4,
    "ties": 0,
-   "final": "38-20"
+   "final": "17-10"
   }
  ],
  "lead_change_team_avgs": {
@@ -3946,9 +3966,9 @@
    "avg_per_game": 1.18
   },
   "Los Angeles Rams": {
-   "games": 11,
-   "lead_changes": 21,
-   "avg_per_game": 1.91
+   "games": 12,
+   "lead_changes": 25,
+   "avg_per_game": 2.08
   },
   "Arizona Cardinals": {
    "games": 12,
@@ -4086,9 +4106,9 @@
    "avg_per_game": 1.09
   },
   "Kansas City Chiefs": {
-   "games": 11,
-   "lead_changes": 15,
-   "avg_per_game": 1.36
+   "games": 12,
+   "lead_changes": 19,
+   "avg_per_game": 1.58
   }
  }
 }
