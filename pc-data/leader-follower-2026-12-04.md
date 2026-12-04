@@ -12,3 +12,5 @@
 ## 2026-12-04T14:02:59-05:00 — pack move, never credited: Texas Tech @ Utah | 2026-12-04 spread (BetMGM, FanDuel, Fanatics, bet365)
 ## 2026-12-04T14:03:00-05:00 — 24 games, 1 leads credited, 1 started games skipped
 LEAD: DraftKings on Texas Tech @ Utah | 2026-12-04 (spread)
+## 2026-12-04T16:20:36-05:00 — no-follow: Kalshi Dolphins @ Broncos | 2026-12-04 spread (only 0 followed)
+## 2026-12-04T16:20:36-05:00 — 24 games, 0 leads credited, 1 started games skipped
