@@ -14,3 +14,6 @@
 ## 2026-12-03T17:44:30-05:00 — pack move, never credited: North Texas @ UTSA | 2026-12-03 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
 ## 2026-12-03T17:44:30-05:00 — pack move, never credited: North Texas @ UTSA | 2026-12-03 total (BetMGM, Caesars, DraftKings, FanDuel, bet365)
 ## 2026-12-03T17:44:30-05:00 — 24 games, 0 leads credited
+## 2026-12-03T20:09:13-05:00 — pack move, never credited: Chiefs @ Rams | 2026-12-03 spread (BetMGM, Caesars, DraftKings, FanDuel, bet365)
+## 2026-12-03T20:09:13-05:00 — pack move, never credited: Texas @ Georgia | 2026-12-03 spread (DraftKings, bet365)
+## 2026-12-03T20:09:13-05:00 — 24 games, 0 leads credited
