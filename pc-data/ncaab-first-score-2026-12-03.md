@@ -13,3 +13,15 @@
 - 2026-12-03: St. Francis (IL) Fighting Saints @ Fordham Rams — first: Fordham Rams (3PT, 0:55 in); lead changes 0; final 43-92
 - 2026-12-03: Mitchell Mariners @ Central Connecticut Blue Devils — first: Central Connecticut Blue Devils (2PT, 0:44 in); lead changes 6; final 47-91
 - 2026-12-03: Virginia Lynchburg Dragons @ Radford Highlanders — first: Radford Highlanders (3PT, 1:06 in); lead changes 0; final 59-147
+## 2026-12-03T22:04:35-05:00 -- NCAAB FIRST SCORE (PC): 11 new final(s) tallied; season 1598 games through 2026-12-03
+- 2026-12-03: Missouri State Bears @ Arkansas State Red Wolves — first: Arkansas State Red Wolves (2PT, 0:16 in); lead changes 0; final 69-89
+- 2026-12-03: UC Davis Aggies @ North Dakota State Bison — first: UC Davis Aggies (2PT, 0:29 in); lead changes 10; final 98-95
+- 2026-12-03: South Dakota Coyotes @ North Florida Ospreys — first: North Florida Ospreys (2PT, 0:59 in); lead changes 3; final 78-67
+- 2026-12-03: James Madison Dukes @ Elon Phoenix — first: Elon Phoenix (FT, 0:27 in); lead changes 4; final 70-78
+- 2026-12-03: Coppin State Eagles @ VCU Rams — first: VCU Rams (2PT, 0:31 in); lead changes 4; final 55-93
+- 2026-12-03: Binghamton Bearcats @ Le Moyne Dolphins — first: Binghamton Bearcats (3PT, 1:10 in); lead changes 10; final 60-59
+- 2026-12-03: Mission Patriots @ Southeast Missouri State Redhawks — first: Southeast Missouri State Redhawks (2PT, 0:43 in); lead changes 0; final 70-97
+- 2026-12-03: Northern Illinois Huskies @ Green Bay Phoenix — first: Northern Illinois Huskies (3PT, 0:49 in); lead changes 4; final 74-71
+- 2026-12-03: Washington State Cougars @ Southern Illinois Salukis — first: Washington State Cougars (2PT, 0:32 in); lead changes 5; final 69-84
+- 2026-12-03: North Central (MN) Rams @ St. Thomas Tommies — first: St. Thomas Tommies (FT, 0:25 in); lead changes 0; final 44-106
+- 2026-12-03: Wright State Raiders @ Milwaukee Panthers — first: Wright State Raiders (3PT, 1:20 in); lead changes 0; final 86-67
