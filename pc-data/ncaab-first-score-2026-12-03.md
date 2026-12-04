@@ -6,3 +6,6 @@
 - 2026-12-02: Pacific Tigers @ Nevada Wolf Pack — first: Nevada Wolf Pack (2PT, 0:54 in); lead changes 0; final 64-79
 ## 2026-12-03T00:58:57-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1582 games through 2026-12-02
 - 2026-12-02: Washington Huskies @ USC Trojans — first: USC Trojans (2PT, 0:24 in); lead changes 8; final 72-77
+## 2026-12-03T20:11:59-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 1584 games through 2026-12-03
+- 2026-12-03: Western Illinois Leathernecks @ Indiana Hoosiers — first: Western Illinois Leathernecks (2PT, 0:31 in); lead changes 1; final 57-88
+- 2026-12-03: Princeton Tigers @ Vermont Catamounts — first: Vermont Catamounts (2PT, 0:18 in); lead changes 5; final 78-73
