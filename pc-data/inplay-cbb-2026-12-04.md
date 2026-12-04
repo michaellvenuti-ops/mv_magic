@@ -3,3 +3,5 @@
 NEW IN-PLAY CBB: PLAY: Over 145.5 — Brown at Bryant (TRAILING FAVE) | pregame favorite Bryant trails at half (Brown leads); pace is slow (proj 144.0 vs live 145.5) — the comeback-fave rule bets Over anyway | H1 72 | as of 18:44:03 ET
 ## 2026-12-04 18:46:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — Grambling at Tennessee St (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 133.5 (gap -27.5, bar 5) | H1 53 | as of 18:46:02 ET
+## 2026-12-04 18:53:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 129.5 — Columbia at New Haven (TRAILING FAVE) | pregame favorite Columbia trails at half (New Haven leads); pace is slow (proj 118.0 vs live 129.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 18:53:01 ET
