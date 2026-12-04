@@ -25,3 +25,10 @@
 - 2026-12-03: Washington State Cougars @ Southern Illinois Salukis — first: Washington State Cougars (2PT, 0:32 in); lead changes 5; final 69-84
 - 2026-12-03: North Central (MN) Rams @ St. Thomas Tommies — first: St. Thomas Tommies (FT, 0:25 in); lead changes 0; final 44-106
 - 2026-12-03: Wright State Raiders @ Milwaukee Panthers — first: Wright State Raiders (3PT, 1:20 in); lead changes 0; final 86-67
+## 2026-12-03T23:29:51-05:00 -- NCAAB FIRST SCORE (PC): 6 new final(s) tallied; season 1604 games through 2026-12-03
+- 2026-12-03: Grambling Tigers @ Howard Bison — first: Howard Bison (FT, 1:05 in); lead changes 2; final 71-81
+- 2026-12-03: UT Rio Grande Valley Vaqueros @ Nicholls Colonels — first: UT Rio Grande Valley Vaqueros (2PT, 0:33 in); lead changes 2; final 77-72
+- 2026-12-03: Montana Grizzlies @ Northern Arizona Lumberjacks — first: Northern Arizona Lumberjacks (2PT, 0:39 in); lead changes 5; final 80-62
+- 2026-12-03: Idaho Vandals @ Northern Colorado Bears — first: Idaho Vandals (2PT, 0:29 in); lead changes 5; final 74-76
+- 2026-12-03: Idaho State Bengals @ Southern Utah Thunderbirds — first: Idaho State Bengals (2PT, 0:43 in); lead changes 0; final 86-70
+- 2026-12-03: Weber State Wildcats @ Utah Tech Trailblazers — first: Utah Tech Trailblazers (2PT, 0:59 in); lead changes 6; final 77-82
