@@ -16116,3 +16116,24 @@
 [2026-12-04 00:10:09 ET] dh_kalshi_poly_arb.py: FAILED (exit 1) in 216s —   - navigating to "https://darkhorseodds.com/arbitrage", waiting until "domcontentloaded"
 [2026-12-04 00:10:15 ET] wide_builds.py: OK in 4s — NEW BUILD: NFL CIN Bengals CLE Browns Dec-06 1:00 PM — Pass + Rush Yards J. Burrow — Over 274.5 BetMGM +105 ($96) / Under 277.5 BetParx -114 ($104) — both win 2
 [2026-12-04 00:10:15 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-04 00:40:15 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 00:42:31 ET] dh_low_holds.py: OK in 136s — LOW-HOLDS: NBA PHI 76ers ATL Hawks Today 7:15 PM / Today 7:15 PM / table / Alt Spread ATL Hawks +11.5 / Alt Spread PHI 76ers -11.5 / table | Bally Bet | Fanatic
+[2026-12-04 00:46:26 ET] dh_game_middles.py: OK in 234s — GAME MIDDLE: NBA SA Spurs DAL Mavericks Today 9:45 PM / Today 9:45 PM / table / Points N. Marshall Under 10.5 / Alt Points N. Marshall 10+ / table | DraftKings 
+[2026-12-04 00:48:51 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 143s — nhl-totals-middles: preset AND filter switches failed (panel did not open) — no rows read. No state written.
+[2026-12-04 00:54:23 ET] dh_key_number_middles.py: OK in 332s — key-number-middles: 267 basketball rows excluded (football-only rule).
+[2026-12-04 01:00:41 ET] dh_basketball_key_middles.py: OK in 378s — basketball-key-middles: no new basketball middles.
+[2026-12-04 01:01:21 ET] hung_number.py: FAILED (exit 2) in 40s — write state. Re-run with --dump and send the dump file.
+[2026-12-04 01:01:25 ET] rlm.py: OK in 4s
+[2026-12-04 01:01:28 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-04 01:01:30 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-04 01:05:25 ET] dh_prop_middles.py: OK in 235s — PROP MIDDLE CLEAN : NFL JAX Jaguars CHI Bears Dec-06 1:00 PM / Dec-06 1:00 PM / table / Rec + Rush Yards D. Swift Over 62.5 / Rec + Rush Yards D. Swift Under 64
+[2026-12-04 01:13:30 ET] dh_sog_middles.py: OK in 484s — - 0 deliverables this run
+[2026-12-04 01:13:41 ET] dh_team_total_middles.py: OK in 10s — team-total-middles: 26 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Dallas 22.5/24.5 sits at -2.0c vs +EV.
+[2026-12-04 01:13:43 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 179 total tallied.
+[2026-12-04 01:13:45 ET] nba_first_score.py: OK in 2s — nba-first-score: 1 new, 1 unverified, 311 total tallied.
+[2026-12-04 01:13:47 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 3 new, 0 unverified, 451 total tallied.
+[2026-12-04 01:13:50 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 7 new, 0 unverified, 1611 total tallied.
+[2026-12-04 01:13:51 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 889 total tallied.
+[2026-12-04 01:13:53 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
+[2026-12-04 01:13:54 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-04 01:13:54 ET] syncing to GitHub (regular 10-minute sync)
