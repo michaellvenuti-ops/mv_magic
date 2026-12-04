@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — South Dakota at North Florida (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Under 130.5 -115 — Binghamton at Le Moyne (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 130.5 (gap -26.5, bar 5) | H1 52 | as of 19:51:01 ET
 ## 2026-12-03 20:20:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 148.5 — N Illinois at Green Bay (TRAILING FAVE) | pregame favorite Green Bay trails at half (N Illinois leads); pace is slow (proj 142.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 20:20:02 ET
+## 2026-12-03 20:44:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 163.5 -120 — Washington St at S Illinois (TRAILING FAVE) | pregame favorite Washington St trails at half (S Illinois leads); pace agrees (proj 168.0 vs live 163.5) — comeback-fave Over | H1 84 | as of 20:44:06 ET
