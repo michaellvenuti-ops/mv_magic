@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Over 141.5 -105 — Idaho at N Colorado (TRAILING FAVE) |
 NEW IN-PLAY CBB: PLAY: Under 155.5 -115 — Missouri St at Arkansas St (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 20:51:03 ET
 ## 2026-12-03 20:52:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 -120 — Wright St at Milwaukee (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 151.5 (gap -7.5, bar 5) | H1 72 | as of 20:52:05 ET
+## 2026-12-03 20:53:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 169.5 -110 — UC Davis at N Dakota St (2ND BITE) | 1H total 93 cleared implied 1H line 71.75 by +21.2; pace proj 186.0 vs live total 169.5 -- take the Over again at the half | H1 93 | as of 20:53:03 ET
