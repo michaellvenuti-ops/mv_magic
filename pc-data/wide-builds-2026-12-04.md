@@ -36,3 +36,12 @@ NCAAB Sam Houston Rice Today 8:00 PM — Total — Over 155.5 FanDuel -112 ($106
 NFL CIN Bengals CLE Browns Dec-06 1:00 PM — Pass + Rush Yards J. Burrow — Over 274.5 BetMGM +105 ($96) / Under 277.5 BetParx -114 ($104) — both win 275, 276, 277 — land +$192.03, miss -4.77 / -3.20 on ~$200 balanced
 NHL CHI Blackhawks STL Blues Today 8:00 PM — Total — Over 6 Caesars -117 ($104) / Under 6 BetMGM +100 ($96) — win+push at 6 — push +$0.00, miss -8.00 / -7.11 on ~$200 balanced
 NCAAB Columbia New Haven Today 6:00 PM — Total — Over 129.5 theScore -115 ($105) / Under 130 Bet365 +105 ($95) — win+push at 130 — push +$91.30, miss -5.25 / -3.70 on ~$200 balanced
+## 2026-12-04T06:36:29-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NBA SA Spurs DAL Mavericks Today 9:45 PM — Total — Over 223.5 Bet365 -109 ($105) / Under 224 ProphetX +111 ($95) — win+push at 224 — push +$96.33, miss +0.45 / +1.33 on ~$200 balanced
+NBA UTA Jazz POR Trail Blazers Today 10:15 PM — Total — Over 228 Bet365 +106 ($95) / Under 229 ProphetX -114 ($105) — win+push at 228 and 229 — push +$92.11 / +$100.70, miss -2.89 / -4.30 on ~$200 balanced
+NCAAB Columbia New Haven Today 6:00 PM — Total — Over 129.5 theScore -115 ($105) / Under 130 Bet365 +105 ($95) — win+push at 130 — push +$91.30, miss -5.25 / -3.70 on ~$200 balanced
+NCAAB Columbia New Haven Today 6:00 PM — Total — Over 131 Bet365 +105 ($96) / Under 131.5 Caesars -110 ($104) — win+push at 131 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
+NCAAB Sam Houston Rice Today 8:00 PM — Total — Over 155.5 FanDuel -112 ($106) / Under 156 Bet365 +112 ($94) — win+push at 156 — push +$94.64, miss -0.72 / +0.64 on ~$200 balanced
+NFL CIN Bengals CLE Browns Dec-06 1:00 PM — Pass + Rush Yards J. Burrow — Over 274.5 BetMGM +105 ($96) / Under 277.5 BetParx -114 ($104) — both win 275, 276, 277 — land +$192.03, miss -4.77 / -3.20 on ~$200 balanced
+NHL CHI Blackhawks STL Blues Today 8:00 PM — Total — Over 6 Caesars -117 ($104) / Under 6 BetMGM +100 ($96) — win+push at 6 — push +$0.00, miss -8.00 / -7.11 on ~$200 balanced
