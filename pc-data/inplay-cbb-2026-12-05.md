@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -115 — ETSU at VMI (PACE) | pace proj 128.0
 NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — Stony Brook at Maine (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 130.5 (gap -14.5, bar 5) | H1 58 | as of 13:48:03 ET
 ## 2026-12-05 13:49:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 149.5 -110 — App State at Kentucky (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 13:49:03 ET
+## 2026-12-05 13:49:09 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 — The Citadel at W Carolina (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 137.5 (gap -17.5, bar 5) | H1 60 | as of 13:49:03 ET
