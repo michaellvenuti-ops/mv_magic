@@ -21,3 +21,5 @@ NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — Stony Brook at Maine (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 149.5 -110 — App State at Kentucky (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 13:49:03 ET
 ## 2026-12-05 13:49:09 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 137.5 — The Citadel at W Carolina (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 137.5 (gap -17.5, bar 5) | H1 60 | as of 13:49:03 ET
+## 2026-12-05 13:51:11 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 155.5 -108 — Nebraska at Creighton (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 155.5 (gap -9.5, bar 5) | H1 73 | as of 13:51:09 ET
