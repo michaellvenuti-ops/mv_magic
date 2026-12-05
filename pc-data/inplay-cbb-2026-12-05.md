@@ -125,3 +125,7 @@ NEW IN-PLAY CBB: PLAY: Over 177.5 — Temple at Penn (2ND BITE) | 1H total 96 cl
 NEW IN-PLAY CBB: PLAY: Over 161.5 -120 — Stetson at Miami (2ND BITE) | 1H total 84 cleared implied 1H line 76.75 by +7.2; pace proj 168.0 vs live total 161.5 -- take the Over again at the half | H1 84 | as of 17:49:02 ET
 ## 2026-12-05 17:49:41 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 163.5 — Samford at Tennessee Tech (TRAILING FAVE) | pregame favorite Tennessee Tech trails at half (Samford leads); pace is slow (proj 148.0 vs live 163.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 17:49:02 ET
+## 2026-12-05 17:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 157.5 — Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET
+## 2026-12-05 17:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 155.5 -110 — Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET
