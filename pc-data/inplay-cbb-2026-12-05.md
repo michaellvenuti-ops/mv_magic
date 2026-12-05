@@ -135,3 +135,7 @@ NEW IN-PLAY CBB: PLAY: Under 130.5 -109 — SMU at DePaul (PACE) | pace proj 104
 NEW IN-PLAY CBB: PLAY: Under 120.5 -106 — Texas St at Houston (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 120.5 (gap -18.5, bar 5) | H1 51 | as of 18:27:01 ET
 ## 2026-12-05 18:30:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 157.5 -120 — UAB at Troy (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 18:30:02 ET
+## 2026-12-05 18:31:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 158.5 — Kennesaw St at Austin Peay (TRAILING FAVE) | pregame favorite Austin Peay trails at half (Kennesaw St leads); pace is slow (proj 146.0 vs live 158.5) — the comeback-fave rule bets Over anyway | H1 73 | as of 18:31:01 ET
+## 2026-12-05 18:51:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Kent State at Toledo (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 145.5 (gap -21.5, bar 5) | H1 62 | as of 18:51:02 ET
