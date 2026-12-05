@@ -74,3 +74,4 @@ KEY 17: NCAAF Lehigh Stephen F. Austin Today 2:00 PM / Today 2:00 PM / table / S
 KEY 17: NCAAF Lehigh Stephen F. Austin Today 2:00 PM / Today 2:00 PM / table / Spread Stephen F. Austin -16.5 / Spread Lehigh +17.5 / table | theScore | Bally Bet margins [17] :: -110 $1,000 theScore, theScore, -110 / +100 $955 Bally Bet, Bally Bet, +100
 KEY 17: NCAAF Lehigh Stephen F. Austin Today 2:00 PM / Today 2:00 PM / table / Spread Stephen F. Austin -16.5 / Spread Lehigh +17.5 / table | theScore | Bally Bet margins [17] :: -110 $1,000 theScore, theScore, -110 / +100 $955 Bally Bet, Bally Bet, +100
 ## 2026-12-05T12:31:01-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1601 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-05T13:48:08-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1861 + 0 rows parsed, qualifying only below — 0 NEW middles
