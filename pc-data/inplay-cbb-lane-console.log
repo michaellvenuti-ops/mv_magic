@@ -48479,3 +48479,416 @@ SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged
 NO TRIGGER
 SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
 [2026-12-05 14:41:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 14:42:04 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-450: PLAY: Under 122.5 -120 — UMBC at Delaware St (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 122.5 (gap -30.5, bar 5) | H1 46 | as of 14:43:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 3c2c882c1ffe61ffc0635a5f1cb2e04caf1087ce but expected aec649f144c9bdf9b02f75d01562b73d83ac7bf2","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (e019ae207754)
+github: log push failed (HTTP 409: {'error': '{"message":"is at dc74776e38dbcd7797f3322a4bf46922839acde6 but expected e019ae207754d4571eb8cc8bff40fe7bb3536b9b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (bda9af78e126)
+NEW FLAG INP-451: PLAY: Over 153.5 -120 — Georgia St at UL Monroe (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 153.5 (gap +6.5, bar 5) | H1 80 | as of 14:43:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 8939ad701c64ead675f6824bb8d56bc7c428a72d but expected bda9af78e1267e9570f64142fccda217247c872e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (497f2d329ee3)
+github: log push failed (HTTP 409: {'error': '{"message":"is at fc0e5a0b416ef7cb7a638d6b1a65d197b3f850df but expected 497f2d329ee3d428b351cfd18eb05fe710d82846","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 40b3d19b9fae38c87becb44da9cd6b5bc0ee661e but expected 0fd705ce9d38b60c309ca485b35316c23c49441e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 122.5 -120 — UMBC at Delaware St (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 122.5 (gap -30.5, bar 5) | H1 46 | as of 14:43:03 ET
+TRIGGER: PLAY: Over 153.5 -120 — Georgia St at UL Monroe (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 153.5 (gap +6.5, bar 5) | H1 80 | as of 14:43:03 ET
+SUMMARY: 121 games checked, 3 at halftime, 2 new flag(s)
+[2026-12-05 14:44:18 ET] lane run: inplay_cbb_watch exit 0 in 77s -- 2 new alert(s) (UMBC at Delaware St; Georgia St at UL Monroe)
+[2026-12-05 14:44:19 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 3c83da5210a31e669d6e62940cecdcbc173d6ee2 but expected 40b3d19b9fae38c87becb44da9cd6b5bc0ee661e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:44:24 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at e227036d8947a0337536623631525a7d30e8198d but expected 6f82f6a9726d619edb250ee5a837db2692a4be7e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:44:24 ET] fast push gave up -- the regular 10-min sync is the backstop
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-452: PLAY: Over 146.5 — E Illinois at Bellarmine (2ND BITE) | 1H total 80 cleared implied 1H line 66.25 by +13.8; pace proj 160.0 vs live total 146.5 -- take the Over again at the half | H1 80 | as of 14:45:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (501ae1e5da67)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 1afa87f1335aa5e74384a45e5a0b8966f2ec832e but expected 501ae1e5da6721654bd805754e4df93c82170cf7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 9856db375b82e618616c32fcf621e891bba560fa but expected a4ddfd5023abed5eff161a66031ee99d298f83c5","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-453: PLAY: Over 132.5 — St Thomas at Bucknell (TRAILING FAVE) | pregame favorite St Thomas trails at half (Bucknell leads); pace is slow (proj 114.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 57 | as of 14:45:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (74ebaadc8b25)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 6f042f10c8d645423d6248408860201d12169e11 but expected 74ebaadc8b258a7365f04ed88375b602e6400c90","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at ba84fb495bdbfe878a44e5c2437a1e505c6dcfb6 but expected 92c67ab04a4151bea9489bbda19454373158f227","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-454: PLAY: Over 156.5 — Norfolk St at Campbell (2ND BITE) | 1H total 79 cleared implied 1H line 72.25 by +6.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:45:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (3da72810ebe2)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 8d0df4a8f6df589698830cdf9ab3e08f07a7ddd9 but expected 3da72810ebe2030fa73c88f2a9f3eee3185c31fc","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 2e0b9e23b7d5b16c20dd95da84ee36aed4e4d400 but expected a1a1d648e66890c446e2cb207ac73009a6b1ccd4","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 141.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 146.5 — E Illinois at Bellarmine (2ND BITE) | 1H total 80 cleared implied 1H line 66.25 by +13.8; pace proj 160.0 vs live total 146.5 -- take the Over again at the half | H1 80 | as of 14:45:02 ET
+TRIGGER: PLAY: Over 132.5 — St Thomas at Bucknell (TRAILING FAVE) | pregame favorite St Thomas trails at half (Bucknell leads); pace is slow (proj 114.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 57 | as of 14:45:02 ET
+TRIGGER: PLAY: Over 156.5 — Norfolk St at Campbell (2ND BITE) | 1H total 79 cleared implied 1H line 72.25 by +6.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:45:02 ET
+SUMMARY: 121 games checked, 5 at halftime, 3 new flag(s)
+[2026-12-05 14:46:04 ET] lane run: inplay_cbb_watch exit 0 in 63s -- 3 new alert(s) (E Illinois at Bellarmine; St Thomas at Bucknell; Norfolk St at Campbell)
+[2026-12-05 14:46:06 ET] fast push OK (attempt 1, commit 99f64aded944) for 3 new alert(s)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-455: PLAY: Over 138.5 — Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (f20f887c57b8)
+github: pushed pc-data/inplay-cbb-log.json (46f7b1cc8e05)
+NEW FLAG INP-456: PLAY: Over 169.5 — Cornell at Colgate (TRAILING FAVE) | pregame favorite Colgate trails at half (Cornell leads); pace agrees (proj 172.0 vs live 169.5) — comeback-fave Over | H1 86 | as of 14:47:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (e743e2ab0cec)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 42241227d300fff9d213717821236ee30cb33de6 but expected e743e2ab0cec6d219a16b016aae772086fd87546","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at a1afe7cc31162002b909df7b73899df277547a03 but expected 73ea83a926659a7e47eb346b4e6c74f8aaba3f1e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 141.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 138.5 — Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET
+TRIGGER: PLAY: Over 169.5 — Cornell at Colgate (TRAILING FAVE) | pregame favorite Colgate trails at half (Cornell leads); pace agrees (proj 172.0 vs live 169.5) — comeback-fave Over | H1 86 | as of 14:47:02 ET
+SUMMARY: 121 games checked, 5 at halftime, 2 new flag(s)
+[2026-12-05 14:47:27 ET] lane run: inplay_cbb_watch exit 0 in 26s -- 2 new alert(s) (Yale at Delaware; Cornell at Colgate)
+[2026-12-05 14:47:29 ET] fast push OK (attempt 1, commit b95e5b0726bd) for 2 new alert(s)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-457: PLAY: Over 143.5 — Western KY at Evansville (TRAILING FAVE) | pregame favorite Western KY trails at half (Evansville leads); pace is slow (proj 128.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 14:48:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at a1f74caf4490957f8a9500c20f0da2763e1f9788 but expected 44d58ed0f829ec55d5964c2d7d3b8fac81be87c2","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at 590a1de71fdc07b7a8d2f8c46354651dfa96f776 but expected e82bb1eba252ab69decadfb5f30f3a017844525b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at b509065b83a63668e5b1342838bd4134ca34ab32 but expected 590a1de71fdc07b7a8d2f8c46354651dfa96f776","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (dad13a3117f1)
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-458: PLAY: Over 170.5 — Oakland at IU Indy (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 170.5 -- take the Over again at the half | H1 88 | as of 14:48:03 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (c58c8eb05adc)
+github: pushed pc-data/inplay-cbb-log.json (8a5ed168fa25)
+NEW FLAG INP-459: PLAY: Under 145.5 -115 — Radford at East Carolina (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 14:48:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 4b217718fb7a132c7983e787b9e599501876f990 but expected 8a5ed168fa25cac46b0c61a546963d8a96031fdb","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (57a5b0a7665a)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 98ae180481f75e980abd722b7039da18007d5fb5 but expected 57a5b0a7665acd8f4b5326c3aadf6b090bfe8ac7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 683d1ab1e38b923ea6b5c313b916ea4363b9e0dc but expected 5659004af37eb039c309fbc464956d0cb2b1410e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 143.5 — Western KY at Evansville (TRAILING FAVE) | pregame favorite Western KY trails at half (Evansville leads); pace is slow (proj 128.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 14:48:03 ET
+TRIGGER: PLAY: Over 170.5 — Oakland at IU Indy (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 170.5 -- take the Over again at the half | H1 88 | as of 14:48:03 ET
+TRIGGER: PLAY: Under 145.5 -115 — Radford at East Carolina (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 14:48:03 ET
+SUMMARY: 121 games checked, 6 at halftime, 3 new flag(s)
+[2026-12-05 14:49:22 ET] lane run: inplay_cbb_watch exit 0 in 80s -- 3 new alert(s) (Western KY at Evansville; Oakland at IU Indy; Radford at East Carolina)
+[2026-12-05 14:49:23 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at abdd6ce4fb7159d4d57c146dac08b4d1c9e4311f but expected 683d1ab1e38b923ea6b5c313b916ea4363b9e0dc","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:49:27 ET] fast push OK (attempt 2, commit 168cb2a9350c) for 3 new alert(s)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-460: PLAY: Over 144.5 — Presbyterian at Morehead St (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Morehead St leads); pace is slow (proj 132.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 14:50:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (06453f8f01b2)
+github: log push failed (HTTP 409: {'error': '{"message":"is at e1ed69d56bfc3361fd7e5e12515f56cb0a56a132 but expected 06453f8f01b2336f0cea6e77a2b01a9a878de746","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 31eda9834ab05acc61aec6660056a6d0d64eba20 but expected a5c2aad8e7f5113e5244858c3b90627880dbb241","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-461: PLAY: Over 135.5 — Mercyhurst at Morgan St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Morgan St leads); pace is slow (proj 122.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 14:50:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (8f02dd953660)
+github: pushed pc-data/inplay-cbb-log.json (f87f2a4b1625)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-462: PLAY: Under 154.5 — Cleveland St at Purdue FW (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 154.5 (gap -14.5, bar 5) | H1 70 | as of 14:50:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at ad0d9edde4aef17f70b957dea7b45259aa323ace but expected f87f2a4b1625750f67d6e5373dd644f9ab143b8c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at 807f9e5181eeb363412cfc572a0627da79d47f90 but expected ec924ac2e2b31f89b32e00eb2d643367dc59fcd2","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at 71e24265a623b2c3310b2791c25cc0b724f7cf74 but expected 807f9e5181eeb363412cfc572a0627da79d47f90","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 030876ec06ff1ccf0ed004032f1931f2ae7cf8ea but expected 0ea953c52b2afc943a9d9c8268c63526667a8d1f","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-463: PLAY: Under 147.5 -115 — Furman at UNC Greensboro (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:50:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (d4f1926433a0)
+github: log push failed (HTTP 409: {'error': '{"message":"is at b9e8a91b9632e3a4e0333c67e8438621d5319c82 but expected 043d2f14201a8477e9f0f6d4226ac6c64231a388","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at d018b88dea2fc4439ff83afb5223a23b3030c952 but expected 01cb4769b91831ee71787c78f2eb2f2abe6e89df","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 144.5 — Presbyterian at Morehead St (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Morehead St leads); pace is slow (proj 132.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 14:50:02 ET
+TRIGGER: PLAY: Over 135.5 — Mercyhurst at Morgan St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Morgan St leads); pace is slow (proj 122.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 14:50:02 ET
+TRIGGER: PLAY: Under 154.5 — Cleveland St at Purdue FW (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 154.5 (gap -14.5, bar 5) | H1 70 | as of 14:50:02 ET
+TRIGGER: PLAY: Under 147.5 -115 — Furman at UNC Greensboro (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:50:02 ET
+SUMMARY: 121 games checked, 7 at halftime, 4 new flag(s)
+[2026-12-05 14:51:25 ET] lane run: inplay_cbb_watch exit 0 in 84s -- 4 new alert(s) (Presbyterian at Morehead St; Mercyhurst at Morgan St; Cleveland St at Purdue FW; Furman at UNC Greensboro)
+[2026-12-05 14:51:26 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 505e5ebbfe71f5891ba9bd9f3548fa32c9c725d8 but expected d018b88dea2fc4439ff83afb5223a23b3030c952","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:51:31 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 987218d8cef492d1d350a361997eeb4060b8a751 but expected affa66d522519fea8abcd42084fccf4e5d85c46d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:51:31 ET] fast push gave up -- the regular 10-min sync is the backstop
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Kansas Chrstn at C Arkansas | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-464: PLAY: Under 136.5 -120 — Monmouth at Lehigh (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 136.5 (gap -26.5, bar 5) | H1 55 | as of 14:52:03 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (05500eba193a)
+github: pushed pc-data/inplay-cbb-log.json (a3b84811a834)
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+NEW FLAG INP-465: PLAY: Under 136.5 -114 — Wisconsin at Marquette (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 136.5 (gap -16.5, bar 5) | H1 60 | as of 14:52:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at e8722416a07668b8f9a23dd613628dc3d659d255 but expected a3b84811a834b7813c94faf2f32b60c83c57d128","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (39e7bd3105a6)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 25f70b402fc56aa1e1b956a18f7f1f6615810f0f but expected 39e7bd3105a655cbdb3e9f98a10ad4cc708dc0c5","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 6dcd77ac565f9b0e4ef3a8da4a617416d50a3e14 but expected 24bab70f1a34f928d92d985638a93726d8dda345","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 136.5 -120 — Monmouth at Lehigh (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 136.5 (gap -26.5, bar 5) | H1 55 | as of 14:52:03 ET
+TRIGGER: PLAY: Under 136.5 -114 — Wisconsin at Marquette (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 136.5 (gap -16.5, bar 5) | H1 60 | as of 14:52:03 ET
+SUMMARY: 121 games checked, 6 at halftime, 2 new flag(s)
+[2026-12-05 14:52:44 ET] lane run: inplay_cbb_watch exit 0 in 43s -- 2 new alert(s) (Monmouth at Lehigh; Wisconsin at Marquette)
+[2026-12-05 14:52:45 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at e6cdb292b9d08907289e426fa1737a7ba2a84381 but expected 6dcd77ac565f9b0e4ef3a8da4a617416d50a3e14","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:52:50 ET] fast push OK (attempt 2, commit db508d17693b) for 2 new alert(s)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-466: PLAY: Under 141.5 -120 — Hofstra at LSU (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 141.5 (gap -7.5, bar 5) | H1 67 | as of 14:53:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (2178fe2d7689)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 2cfc3edb63349d051d9059ae0fc77ad522a02dd2 but expected 2178fe2d7689d31a0d120f6efba4ada8903dd9a7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (1823c581c77b)
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-467: PLAY: Over 161.5 — Wright St at Green Bay (TRAILING FAVE) | pregame favorite Wright St trails at half (Green Bay leads); pace is slow (proj 160.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 80 | as of 14:53:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (2b5f7fd66ee9)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 7117e5bd0d593ba5b290b0ab0a41ee90ea303a09 but expected 2b5f7fd66ee96baf7e3f65a9455df948d117c72f","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at d6c7a164553d81c3ef1cdd7f10f513a9b8d3aaf7 but expected 34060935f5c5e9789592565662a6db6176e3ae08","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Under 141.5 -120 — Hofstra at LSU (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 141.5 (gap -7.5, bar 5) | H1 67 | as of 14:53:02 ET
+TRIGGER: PLAY: Over 161.5 — Wright St at Green Bay (TRAILING FAVE) | pregame favorite Wright St trails at half (Green Bay leads); pace is slow (proj 160.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 80 | as of 14:53:02 ET
+SUMMARY: 121 games checked, 6 at halftime, 2 new flag(s)
+[2026-12-05 14:53:44 ET] lane run: inplay_cbb_watch exit 0 in 43s -- 2 new alert(s) (Hofstra at LSU; Wright St at Green Bay)
+[2026-12-05 14:53:46 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at bac356f9fe831e0040df4b62e56c8c4b6bdc9757 but expected d6c7a164553d81c3ef1cdd7f10f513a9b8d3aaf7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:53:50 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at a0917f08b93acdcad359cda438e6ace16f6d5cb3 but expected 197160dd8ab811c7f2f60cff4a6334db0f451ceb","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:53:50 ET] fast push gave up -- the regular 10-min sync is the backstop
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-468: PLAY: Over 156.5 — Omaha at Lindenwood (2ND BITE) | 1H total 79 cleared implied 1H line 73.25 by +5.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:54:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 7c6e8bfe129d75621a54a7b332670e98d9455140 but expected 0bdde8871d5fe1b1f6e7747f9139991684611436","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at d41d75542af9bbf27a0c3f1365a16843727e1f74 but expected f0695abc953cfe5f5877749ffe3374d351803887","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at 850f677c270f4c8de4851ae06b7b4c70f23a8904 but expected d41d75542af9bbf27a0c3f1365a16843727e1f74","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 66424058c5fa87614521e25f97de1c76623de912 but expected 5c54b4e753a2c8843409717136bc9fbcc32cfd7b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 156.5 — Omaha at Lindenwood (2ND BITE) | 1H total 79 cleared implied 1H line 73.25 by +5.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:54:02 ET
+SUMMARY: 121 games checked, 5 at halftime, 1 new flag(s)
+[2026-12-05 14:54:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Omaha at Lindenwood)
+[2026-12-05 14:54:42 ET] fast push OK (attempt 1, commit 7118382da9cc) for 1 new alert(s)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-469: PLAY: Under 147.5 -109 — TCU at Notre Dame (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:55:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (5ca6764c51a3)
+github: log push failed (HTTP 409: {'error': '{"message":"is at d58ee1ba8ed2cf795c8220352b6c827554ab9090 but expected 5ca6764c51a3e879643324990df9c3cc251bf2f5","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (e5162b0b2793)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Under 147.5 -109 — TCU at Notre Dame (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:55:02 ET
+SUMMARY: 121 games checked, 5 at halftime, 1 new flag(s)
+[2026-12-05 14:55:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (TCU at Notre Dame)
+[2026-12-05 14:55:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 9d6b835c61162d33bbd85b234098d7e31e8ef17d but expected e5162b0b2793b48a6cfc50485a06904529867dea","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:55:30 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 91600e35fc69f5d674193b5df5b0d239b5b859c0 but expected 6651869363470ac5e55a2d32dec1ad3d058e5878","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:55:30 ET] fast push gave up -- the regular 10-min sync is the backstop
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP SC Upstate at NC Central | at half but no live total on SAO (never alerted without a line)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 4 at halftime, 0 new flag(s)
+[2026-12-05 14:56:05 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NEW FLAG INP-470: PLAY: Under 128.5 -115 — Illinois St at Chicago St (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 128.5 (gap -22.5, bar 5) | H1 53 | as of 14:57:30 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (6f5dba0f4484)
+github: pushed pc-data/inplay-cbb-log.json (b4205ae481a6)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+NEW FLAG INP-471: PLAY: Under 133.5 -110 — W Michigan at Bowling Green (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 133.5 (gap -21.5, bar 5) | H1 56 | as of 14:57:30 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (edaf1be1f54b)
+github: pushed pc-data/inplay-cbb-log.json (3d81a60eb09e)
+TRIGGER: PLAY: Under 128.5 -115 — Illinois St at Chicago St (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 128.5 (gap -22.5, bar 5) | H1 53 | as of 14:57:30 ET
+TRIGGER: PLAY: Under 133.5 -110 — W Michigan at Bowling Green (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 133.5 (gap -21.5, bar 5) | H1 56 | as of 14:57:30 ET
+SUMMARY: 121 games checked, 5 at halftime, 2 new flag(s)
+[2026-12-05 14:57:40 ET] lane run: inplay_cbb_watch exit 0 in 19s -- 2 new alert(s) (Illinois St at Chicago St; W Michigan at Bowling Green)
+[2026-12-05 14:57:42 ET] fast push OK (attempt 1, commit 0b678fd13582) for 2 new alert(s)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-472: PLAY: Under 133.5 -105 — La Salle at Drexel (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 133.5 (gap -17.5, bar 5) | H1 58 | as of 14:58:12 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (4b0baf3f38ad)
+github: pushed pc-data/inplay-cbb-log.json (a4a1bc59acb2)
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+TRIGGER: PLAY: Under 133.5 -105 — La Salle at Drexel (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 133.5 (gap -17.5, bar 5) | H1 58 | as of 14:58:12 ET
+SUMMARY: 121 games checked, 4 at halftime, 1 new flag(s)
+[2026-12-05 14:58:18 ET] lane run: inplay_cbb_watch exit 0 in 15s -- 1 new alert(s) (La Salle at Drexel)
+[2026-12-05 14:58:20 ET] fast push OK (attempt 1, commit e0caec6a98ba) for 1 new alert(s)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO FLAG Richmond at Old Dominion | H1 70 proj 140.0 vs live 142.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 3 at halftime, 0 new flag(s)
+[2026-12-05 14:59:07 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 0 new alert(s)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:00:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:01:05 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:02:09 ET] lane run: inplay_cbb_watch exit 0 in 5s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:03:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+SKIP Long Island at G Washington | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:04:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP NC A&T at MD Eastern | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:05:11 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Brescia at Chattanooga | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 15:06:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 15:07:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 148.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:08:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 148.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:09:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 148.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:10:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+SKIP Florida Polyte at North Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:11:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:12:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NEW FLAG INP-473: PLAY: Under 128.5 -120 — New Mexico St at New Mexico (PACE) | pace proj 88.0 (H1 44 x 2) vs live total 128.5 (gap -40.5, bar 5) | H1 44 | as of 15:13:01 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (b7ab2b42fcaa)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 665f45a2919bd668270a1df43408bfaa7ecc5290 but expected b7ab2b42fcaad1aec1a6ed426f7b51b6c54af29d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (c753168a0689)
+TRIGGER: PLAY: Under 128.5 -120 — New Mexico St at New Mexico (PACE) | pace proj 88.0 (H1 44 x 2) vs live total 128.5 (gap -40.5, bar 5) | H1 44 | as of 15:13:01 ET
+SUMMARY: 121 games checked, 2 at halftime, 1 new flag(s)
+[2026-12-05 15:13:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (New Mexico St at New Mexico)
+[2026-12-05 15:13:25 ET] fast push OK (attempt 1, commit 6aacf35061e6) for 1 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:14:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:15:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:16:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+SKIP Pensacola Chrs at West Florida | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:17:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:18:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:19:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 15:20:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Drake at Michigan St | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:21:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Drake at Michigan St | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:22:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Drake at Michigan St | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:23:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Drake at Michigan St | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO FLAG Incarnate Word at SE Louisiana | H1 72 proj 144.0 vs live 145.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 15:24:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
