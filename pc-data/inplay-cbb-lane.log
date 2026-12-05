@@ -14898,3 +14898,63 @@
 [2026-12-05 14:40:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
 [2026-12-05 14:41:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
 [2026-12-05 14:42:04 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+[2026-12-05 14:44:18 ET] lane run: inplay_cbb_watch exit 0 in 77s -- 2 new alert(s) (UMBC at Delaware St; Georgia St at UL Monroe)
+[2026-12-05 14:44:19 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 3c83da5210a31e669d6e62940cecdcbc173d6ee2 but expected 40b3d19b9fae38c87becb44da9cd6b5bc0ee661e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:44:24 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at e227036d8947a0337536623631525a7d30e8198d but expected 6f82f6a9726d619edb250ee5a837db2692a4be7e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:44:24 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-05 14:46:04 ET] lane run: inplay_cbb_watch exit 0 in 63s -- 3 new alert(s) (E Illinois at Bellarmine; St Thomas at Bucknell; Norfolk St at Campbell)
+[2026-12-05 14:46:06 ET] fast push OK (attempt 1, commit 99f64aded944) for 3 new alert(s)
+[2026-12-05 14:47:27 ET] lane run: inplay_cbb_watch exit 0 in 26s -- 2 new alert(s) (Yale at Delaware; Cornell at Colgate)
+[2026-12-05 14:47:29 ET] fast push OK (attempt 1, commit b95e5b0726bd) for 2 new alert(s)
+[2026-12-05 14:49:22 ET] lane run: inplay_cbb_watch exit 0 in 80s -- 3 new alert(s) (Western KY at Evansville; Oakland at IU Indy; Radford at East Carolina)
+[2026-12-05 14:49:23 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at abdd6ce4fb7159d4d57c146dac08b4d1c9e4311f but expected 683d1ab1e38b923ea6b5c313b916ea4363b9e0dc","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:49:27 ET] fast push OK (attempt 2, commit 168cb2a9350c) for 3 new alert(s)
+[2026-12-05 14:51:25 ET] lane run: inplay_cbb_watch exit 0 in 84s -- 4 new alert(s) (Presbyterian at Morehead St; Mercyhurst at Morgan St; Cleveland St at Purdue FW; Furman at UNC Greensboro)
+[2026-12-05 14:51:26 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 505e5ebbfe71f5891ba9bd9f3548fa32c9c725d8 but expected d018b88dea2fc4439ff83afb5223a23b3030c952","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:51:31 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 987218d8cef492d1d350a361997eeb4060b8a751 but expected affa66d522519fea8abcd42084fccf4e5d85c46d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:51:31 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-05 14:52:44 ET] lane run: inplay_cbb_watch exit 0 in 43s -- 2 new alert(s) (Monmouth at Lehigh; Wisconsin at Marquette)
+[2026-12-05 14:52:45 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at e6cdb292b9d08907289e426fa1737a7ba2a84381 but expected 6dcd77ac565f9b0e4ef3a8da4a617416d50a3e14","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:52:50 ET] fast push OK (attempt 2, commit db508d17693b) for 2 new alert(s)
+[2026-12-05 14:53:44 ET] lane run: inplay_cbb_watch exit 0 in 43s -- 2 new alert(s) (Hofstra at LSU; Wright St at Green Bay)
+[2026-12-05 14:53:46 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at bac356f9fe831e0040df4b62e56c8c4b6bdc9757 but expected d6c7a164553d81c3ef1cdd7f10f513a9b8d3aaf7","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:53:50 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at a0917f08b93acdcad359cda438e6ace16f6d5cb3 but expected 197160dd8ab811c7f2f60cff4a6334db0f451ceb","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:53:50 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-05 14:54:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Omaha at Lindenwood)
+[2026-12-05 14:54:42 ET] fast push OK (attempt 1, commit 7118382da9cc) for 1 new alert(s)
+[2026-12-05 14:55:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (TCU at Notre Dame)
+[2026-12-05 14:55:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 9d6b835c61162d33bbd85b234098d7e31e8ef17d but expected e5162b0b2793b48a6cfc50485a06904529867dea","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:55:30 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 91600e35fc69f5d674193b5df5b0d239b5b859c0 but expected 6651869363470ac5e55a2d32dec1ad3d058e5878","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 14:55:30 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-05 14:56:05 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+[2026-12-05 14:57:40 ET] lane run: inplay_cbb_watch exit 0 in 19s -- 2 new alert(s) (Illinois St at Chicago St; W Michigan at Bowling Green)
+[2026-12-05 14:57:42 ET] fast push OK (attempt 1, commit 0b678fd13582) for 2 new alert(s)
+[2026-12-05 14:58:18 ET] lane run: inplay_cbb_watch exit 0 in 15s -- 1 new alert(s) (La Salle at Drexel)
+[2026-12-05 14:58:20 ET] fast push OK (attempt 1, commit e0caec6a98ba) for 1 new alert(s)
+[2026-12-05 14:59:07 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 0 new alert(s)
+[2026-12-05 15:00:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:01:05 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+[2026-12-05 15:02:09 ET] lane run: inplay_cbb_watch exit 0 in 5s -- 0 new alert(s)
+[2026-12-05 15:03:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:04:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:05:11 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+[2026-12-05 15:06:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-05 15:07:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:08:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:09:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:10:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:11:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:12:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:13:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (New Mexico St at New Mexico)
+[2026-12-05 15:13:25 ET] fast push OK (attempt 1, commit 6aacf35061e6) for 1 new alert(s)
+[2026-12-05 15:14:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:15:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:16:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:17:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:18:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:19:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:20:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:21:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:22:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:23:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-05 15:24:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
