@@ -99,3 +99,5 @@ NEW IN-PLAY CBB: PLAY: Over 169.5 -110 — Winthrop at Coastal (TRAILING FAVE) |
 NEW IN-PLAY CBB: PLAY: Under 152.5 -109 — Saint Mary's at Oklahoma St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 16:01:02 ET
 ## 2026-12-05 16:44:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -110 — Wofford at Mercer (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 144.5 (gap -24.5, bar 5) | H1 60 | as of 16:44:02 ET
+## 2026-12-05 16:46:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 121.5 — Denver at SIUE (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 121.5 (gap -23.5, bar 5) | H1 49 | as of 16:46:02 ET
