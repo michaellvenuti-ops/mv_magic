@@ -79,3 +79,5 @@ NEW IN-PLAY CBB: PLAY: Under 128.5 -115 — Illinois St at Chicago St (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 133.5 -110 — W Michigan at Bowling Green (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 133.5 (gap -21.5, bar 5) | H1 56 | as of 14:57:30 ET
 ## 2026-12-05 14:58:14 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -105 — La Salle at Drexel (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 133.5 (gap -17.5, bar 5) | H1 58 | as of 14:58:12 ET
+## 2026-12-05 15:13:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 128.5 -120 — New Mexico St at New Mexico (PACE) | pace proj 88.0 (H1 44 x 2) vs live total 128.5 (gap -40.5, bar 5) | H1 44 | as of 15:13:01 ET
