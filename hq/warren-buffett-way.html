@@ -78,10 +78,10 @@ i.w.seg-on { background:#22304d; }
 <div class="callout blue"><strong>About this page.</strong> The audiobook (Random House Audio, read by Stephen Hoy) was transcribed on the Mac with faster-whisper (base model) &mdash; 88,026 words across 9 parts, about 10.5 hours of audio. The transcript below is machine-generated: names and numbers are occasionally misheard (for example &ldquo;Hacksdram&rdquo; for Hagstrom), but the substance is intact. Where the page quotes the book, the wording follows the transcript. This is the Third Edition (2013) &mdash; it predates the 30th Anniversary Edition (2026), so there is no Apple, Alphabet, or Domino&rsquo;s chapter and no Greg Abel chapter here.</div>
 
 <h2>Ask the book</h2>
-<p>Type a question and the bot searches the full transcript for the most relevant passages. It does not reason freely &mdash; it finds and shows you what the book actually says, with the part each passage came from.</p>
+<p>Ask a question and the book answers in plain words &mdash; the smart bot reads the transcript and replies with the passage and timestamp it used. It only answers from this book. If your Mac isn&rsquo;t reachable, it falls back to plain keyword search instead.</p>
 <div class="chat">
   <div id="chat-log">
-    <div class="msg bot">Ask me anything about the book &mdash; try one of the suggestions below, or type your own. I search the transcript and quote the passages I find.</div>
+    <div class="msg bot">Ask me anything about the book &mdash; try one of the suggestions below, or type your own. I read the transcript and answer in plain words, with the passages I used.</div>
   </div>
   <div class="chat-row">
     <input id="chat-input" type="text" placeholder="Ask the book&hellip;" autocomplete="off">
@@ -227,9 +227,21 @@ i.w.seg-on { background:#22304d; }
   var log = document.getElementById('chat-log');
   var input = document.getElementById('chat-input');
   var sendBtn = document.getElementById('chat-send');
-  var index = null; // [{part:number, text:string}]
-  var STOP = new Set(('a,an,the,and,or,of,to,in,on,for,what,whats,does,do,is,are,was,were,how,why,when,where,which,who,whom,whose,it,its,this,that,these,those,by,with,from,as,at,be,been,can,could,should,would,will,i,you,he,she,we,they,my,his,her,their,our,your,me,him,us,them,about,into,over,under,not,no,yes,if,then,than,so,but,also,one,two,three,very,just,like,get,gets,did,have,has,had,there,here,all,any,each,more,most,some,other,only,own,same,such,too,up,down,out,off,again,once,am,an,are,is,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,i,me,my,we,our,you,your,he,him,his,she,her,it,its,they,them,their,what,which,who,whom,this,that,these,those,am,is,are,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,im,youre,hes,shes,its,were,was,the,of,and,a,an,to,in,for,on,by,at,from,with,as,into,through,after,over,between,out,against,during,without,before,under,around,among,book,buffett,warren'.split(',')));
+  var BOOK_SLUG = 'warren-buffett-way';
+  var SMART_BASES = ['https://192.168.1.226:8766', 'https://100.93.244.87:8766'];
+  var smartBase = null;    /* working base once probed */
+  var smartProbed = false; /* probe attempted this page load */
+  var index = null;
+  var STOP = new Set(('a,an,the,and,or,of,to,in,on,for,what,whats,does,do,is,are,was,were,how,why,when,where,which,who,whom,whose,it,its,this,that,these,those,by,with,from,as,at,be,been,can,could,should,would,will,i,you,he,she,we,they,my,his,her,their,our,you,your,me,him,us,them,about,into,over,under,not,no,yes,if,then,than,so,but,also,one,two,three,very,just,like,get,gets,did,have,has,had,there,here,all,any,each,more,most,some,other,only,own,same,such,too,up,down,out,off,again,once,am,an,are,is,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,i,me,my,we,our,you,your,he,him,his,she,her,it,its,they,them,their,what,which,who,whom,this,that,these,those,am,is,are,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,im,youre,hes,shes,its,were,was,the,of,and,a,an,to,in,for,on,by,at,from,with,as,into,through,after,over,between,out,against,during,without,before,under,around,among,book,buffett,warren'.split(',')));
   function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function expandNumbers(t){
+    return t.replace(/\d{3,}/g, function(run){
+      if(run.length === 4){ return run + ' ' + run.slice(0,2) + ' ' + run.slice(2); }
+      if(run.length === 3){ return run + ' ' + run.slice(0,2) + ' ' + run.slice(2) + ' ' + run.slice(0,1) + ' ' + run.slice(1); }
+      return run;
+    });
+  }
+  function normText(t){ return expandNumbers(t.toLowerCase()); }
   function buildIndex(){
     if(index) return index;
     index = [];
@@ -250,15 +262,15 @@ i.w.seg-on { background:#22304d; }
   }
   function tokens(q){
     return q.toLowerCase().replace(/[^a-z0-9\s']/g,' ').split(/\s+/)
-      .filter(function(w){ return w.length > 2 && !STOP.has(w); });
+      .filter(function(w){ return (w.length > 2 || /^\d+$/.test(w)) && !STOP.has(w); });
   }
   function search(q){
     var idx = buildIndex();
     var toks = tokens(q);
     if(!toks.length) return [];
-    var phrase = q.toLowerCase().replace(/[^a-z0-9\s']/g,' ').replace(/\s+/g,' ').trim();
+    var phrase = normText(q).replace(/\s+/g,' ').trim();
     var scored = idx.map(function(c){
-      var low = c.text.toLowerCase();
+      var low = normText(c.text);
       var score = 0, hits = 0;
       toks.forEach(function(t){
         var n = low.split(t).length - 1;
@@ -276,12 +288,13 @@ i.w.seg-on { background:#22304d; }
     div.innerHTML = htmlContent;
     log.appendChild(div);
     log.scrollTop = log.scrollHeight;
+    return div;
   }
-  function ask(q){
-    q = (q || '').trim();
-    if(!q) return;
-    addMsg('user', esc(q));
-    input.value = '';
+  function fmtTime(s){
+    s = Math.round(s || 0);
+    return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
+  }
+  function showSearchResults(q){
     var results = search(q);
     if(!results.length){
       addMsg('bot', 'I couldn&rsquo;t find that in the book. Try different words &mdash; for example, ' +
@@ -297,6 +310,84 @@ i.w.seg-on { background:#22304d; }
     });
     out += '<span class="bot-note">From the transcript of the audiobook &mdash; searched, not generated.</span>';
     addMsg('bot', out);
+  }
+  function fetchTimeout(url, opts, ms){
+    return new Promise(function(resolve, reject){
+      var done = false;
+      var timer = setTimeout(function(){ if(!done){ done = true; reject(new Error('timeout')); } }, ms);
+      fetch(url, opts).then(function(r){ if(!done){ done = true; clearTimeout(timer); resolve(r); } },
+        function(e){ if(!done){ done = true; clearTimeout(timer); reject(e); } });
+    });
+  }
+  function probeSmart(){
+    if(smartProbed) return Promise.resolve(smartBase);
+    smartProbed = true;
+    return new Promise(function(resolve){
+      var pending = SMART_BASES.length, settled = false;
+      SMART_BASES.forEach(function(base){
+        fetchTimeout(base + '/status.json', {mode: 'cors'}, 2000).then(function(r){
+          if(!settled && r && r.ok){ settled = true; smartBase = base; resolve(base); }
+          else if(--pending === 0 && !settled){ resolve(null); }
+        }, function(){
+          if(--pending === 0 && !settled){ resolve(null); }
+        });
+      });
+    });
+  }
+  function renderSmartAnswer(a){
+    var out = '<p>' + esc(a.text || '') + '</p>';
+    (a.citations || []).forEach(function(c){
+      out += '<blockquote><span class="cite">Part ' + c.part + ' &mdash; ' + fmtTime(c.start) + '</span>' + esc(c.text || '') + '</blockquote>';
+    });
+    out += '<span class="bot-note">Answered from the book&rsquo;s transcript &mdash; grounded in what the book actually says. If the book doesn&rsquo;t cover it, the bot says so.</span>';
+    addMsg('bot', out);
+  }
+  function pollAnswer(base, id, q, onDone){
+    var waitNote = addMsg('bot', '<p>Asking the book&hellip; the smart answer usually takes under 3 minutes.</p><span class="bot-note">Your question went to the Mac at home — nothing leaves your network except the question itself.</span>');
+    var started = Date.now();
+    var timer = setInterval(function(){
+      if(Date.now() - started > 6 * 60 * 1000){
+        clearInterval(timer);
+        waitNote.innerHTML = '<p>The smart answer didn&rsquo;t come back in time — here&rsquo;s the plain search instead:</p>';
+        showSearchResults(q);
+        onDone(true);
+        return;
+      }
+      fetchTimeout(base + '/answer/' + id + '.json', {mode: 'cors'}, 4000).then(function(r){
+        if(!r.ok) return;
+        return r.json();
+      }).then(function(data){
+        if(data && data.status === 'answered' && data.answer){
+          clearInterval(timer);
+          waitNote.remove();
+          renderSmartAnswer(data.answer);
+          onDone(true);
+        }
+      }, function(){ /* transient error — keep polling */ });
+    }, 5000);
+  }
+  function askSmart(q, onDone){
+    probeSmart().then(function(base){
+      if(!base){ onDone(false); return; }
+      fetchTimeout(base + '/ask', {method: 'POST', mode: 'cors',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({book: BOOK_SLUG, question: q})}, 5000).then(function(r){
+        if(!r.ok){ onDone(false); return; }
+        return r.json();
+      }).then(function(data){
+        if(!data || !data.id){ onDone(false); return; }
+        pollAnswer(base, data.id, q, onDone);
+      }, function(){ onDone(false); });
+    });
+  }
+  function ask(q){
+    q = (q || '').trim();
+    if(!q) return;
+    addMsg('user', esc(q));
+    input.value = '';
+    askSmart(q, function(smartTaken){
+      if(!smartTaken) showSearchResults(q);
+    });
   }
   sendBtn.addEventListener('click', function(){ ask(input.value); });
   input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ ask(input.value); } });
