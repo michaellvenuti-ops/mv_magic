@@ -923,12 +923,15 @@
   "401920908": {
    "matchup": "Yale at Delaware",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Yale",
    "dog_team": "Delaware",
-   "pregame_total": 136.5
+   "pregame_total": 136.5,
+   "alerted_at": "2026-12-05T14:47:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 138.5 \u2014 Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) \u2014 the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET"
   },
   "401920851": {
    "matchup": "St Thomas at Bucknell",
@@ -956,12 +959,15 @@
   "401920777": {
    "matchup": "Cornell at Colgate",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Colgate",
    "dog_team": "Cornell",
-   "pregame_total": 157.5
+   "pregame_total": 157.5,
+   "alerted_at": "2026-12-05T14:47:07",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 169.5 \u2014 Cornell at Colgate (TRAILING FAVE) | pregame favorite Colgate trails at half (Cornell leads); pace agrees (proj 172.0 vs live 169.5) \u2014 comeback-fave Over | H1 86 | as of 14:47:02 ET"
   },
   "401920744": {
    "matchup": "Norfolk St at Campbell",
@@ -1367,7 +1373,7 @@
    "spread": 2.5,
    "fav_team": "Temple",
    "dog_team": "Penn",
-   "pregame_total": 151.5
+   "pregame_total": 152.5
   },
   "401921724": {
    "matchup": "Stetson at Miami",
