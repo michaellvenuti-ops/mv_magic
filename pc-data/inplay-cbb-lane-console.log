@@ -49582,3 +49582,171 @@ SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
 [2026-12-05 17:45:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 469b6e81c7e4b1a17a5e69282d4b8d2613dba5a2 but expected 360a1ed221d2538dc80fb3bc91d06bc5a7050dce","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
 [2026-12-05 17:45:30 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 35ba6c32adf21d8d1fbe07c468e95b7834a69e64 but expected e8ce370bfd610beede63c9dc6d1edc8b52fc70bb","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
 [2026-12-05 17:45:30 ET] fast push gave up -- the regular 10-min sync is the backstop
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-493: PLAY: Over 177.5 — Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at b42744d971479cdcc6326640e3e56b53a0a0d6a8 but expected cd7099f67f7a7765cc86b644bbe07aa33227e368","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at b183d8e7eb6c00d5c7071b4ed488252ec6602f83 but expected 1ef851689eb555bc727f953a64d3edddc5af42fc","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at b777f33b2aa1684bdc017dc8f512ea1e4c4cc675 but expected b183d8e7eb6c00d5c7071b4ed488252ec6602f83","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"pc-data/inplay-cbb-log.json does not match 89030eb0872a442fe1c4ab16996b275ee3488f97","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Over 177.5 — Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 17:46:40 ET] lane run: inplay_cbb_watch exit 0 in 38s -- 1 new alert(s) (Temple at Penn)
+[2026-12-05 17:46:41 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 24d650e147a9d5915a1db6e242752acbee7b991f but expected b3fe8ed7a0a0686496cdbda387d774c0430e8c61","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 17:46:45 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 74105067eaef221886b37e64edf959a90b54a8ef but expected 627ff93945607cf7ce88d0ac41690d7e6bd24eb8","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 17:46:45 ET] fast push gave up -- the regular 10-min sync is the backstop
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:47:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:48:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-494: PLAY: Over 161.5 -120 — Stetson at Miami (2ND BITE) | 1H total 84 cleared implied 1H line 76.75 by +7.2; pace proj 168.0 vs live total 161.5 -- take the Over again at the half | H1 84 | as of 17:49:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 3fc15408ecc8e3d424d4c84fc6f7a98e1a03dd55 but expected 27d6818d3a53f4b6a9e6c7f133eeacb78e680b46","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at d2abf0b2d9ae0789708f4204d8ea0fd8c612fa05 but expected d16908d788da04e2b771a6da6fcb4b5356164899","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at 771601e6e281eb3b4cf357a89e687c53ccfc1aeb but expected d2abf0b2d9ae0789708f4204d8ea0fd8c612fa05","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 4a17fd90f77df4752d13cd2e58537f046bb87aee but expected ef12df9478a1674caf0a1ee10b30181df78d9b62","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-495: PLAY: Over 163.5 — Samford at Tennessee Tech (TRAILING FAVE) | pregame favorite Tennessee Tech trails at half (Samford leads); pace is slow (proj 148.0 vs live 163.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 17:49:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at b24ea828ec477d78de8f1248525f9d9cf1f355ae but expected 4a17fd90f77df4752d13cd2e58537f046bb87aee","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (200278ccf476)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 690bd942e5f2352ef10a1680e8b11b806875b2da but expected 200278ccf4762c3404cc49f171c2dcb7fb051fca","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 6c4ebed0609c84f6e1d5ae965104208766c4be0b but expected 93991fb0ced8ccd677c4373669d81ffc5afe9834","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Over 161.5 -120 — Stetson at Miami (2ND BITE) | 1H total 84 cleared implied 1H line 76.75 by +7.2; pace proj 168.0 vs live total 161.5 -- take the Over again at the half | H1 84 | as of 17:49:02 ET
+TRIGGER: PLAY: Over 163.5 — Samford at Tennessee Tech (TRAILING FAVE) | pregame favorite Tennessee Tech trails at half (Samford leads); pace is slow (proj 148.0 vs live 163.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 17:49:02 ET
+SUMMARY: 121 games checked, 2 at halftime, 2 new flag(s)
+[2026-12-05 17:50:17 ET] lane run: inplay_cbb_watch exit 0 in 76s -- 2 new alert(s) (Stetson at Miami; Samford at Tennessee Tech)
+[2026-12-05 17:50:18 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 5d9d31ddd9202de3c67c7c3e41e806616767a587 but expected 6c4ebed0609c84f6e1d5ae965104208766c4be0b","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 17:50:23 ET] fast push OK (attempt 2, commit c4b55fec3edb) for 2 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-496: PLAY: Over 157.5 — Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 22cf8fb40a7a5605d3292a9ca9ae0a6501dbf9af but expected 754aa6213636ebd9dfe07f997d3eb78d253c1a2a","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at bb0c1c7c0b3d3ea517d82624c12274ad4df2e44d but expected 75295f411ca5b4e2646d4868e1ff1cafecdff151","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at 11cccc6b1e839484bfb885944913df8bf4931eff but expected bb0c1c7c0b3d3ea517d82624c12274ad4df2e44d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at a36b6a4ac2f09ea6a5dcd223d7bd07e721589924 but expected 983906c8cec454af2c072930ed3a910725b305e1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Over 157.5 — Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 17:51:40 ET] lane run: inplay_cbb_watch exit 0 in 38s -- 1 new alert(s) (Hou Christian at McNeese)
+[2026-12-05 17:51:41 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 69bfa4efbd1e02411708d2fc3a129224f33e0d1b but expected a36b6a4ac2f09ea6a5dcd223d7bd07e721589924","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 17:51:45 ET] fast push OK (attempt 2, commit 45f164b7a99d) for 1 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:52:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:53:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:54:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:55:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-497: PLAY: Under 155.5 -110 — Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (9a8b81eb2c6d)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 31332d47d28aed68b3abaddab5d695c0df508e51 but expected 9a8b81eb2c6dfdebfb78734f14d33731412210f4","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (20261ab3dc74)
+TRIGGER: PLAY: Under 155.5 -110 — Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 17:56:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (Miami OH at Buffalo)
+[2026-12-05 17:56:26 ET] fast push OK (attempt 1, commit adf488b4a378) for 1 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:57:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:58:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 17:59:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:00:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:01:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:02:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+SKIP Rhodes at Lipscomb | at half but no pregame snapshot (never judged -- no invented lines)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:03:06 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:04:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:05:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:06:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:07:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 18:08:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:09:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:10:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:11:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:12:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:13:03 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:14:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:15:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:16:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:17:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP CSU Northridge at Bakersfield | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 18:18:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
