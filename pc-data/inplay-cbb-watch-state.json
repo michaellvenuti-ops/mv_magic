@@ -1190,7 +1190,8 @@
    "pregame_total": 142.5,
    "alerted_at": "2026-12-05T14:52:08",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 136.5 -114 \u2014 Wisconsin at Marquette (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 136.5 (gap -16.5, bar 5) | H1 60 | as of 14:52:03 ET"
+   "alert_detail": "PLAY: Under 136.5 -114 \u2014 Wisconsin at Marquette (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 136.5 (gap -16.5, bar 5) | H1 60 | as of 14:52:03 ET",
+   "final": true
   },
   "401924899": {
    "matchup": "New Mexico St at New Mexico",
@@ -1319,12 +1320,15 @@
   "401917558": {
    "matchup": "Saint Mary's at Oklahoma St",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Oklahoma St",
    "dog_team": "Saint Mary's",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "alerted_at": "2026-12-05T16:01:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 152.5 -109 \u2014 Saint Mary's at Oklahoma St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 16:01:02 ET"
   },
   "401911282": {
    "matchup": "Alfred St at Binghamton",
@@ -1346,7 +1350,7 @@
    "date": "2026-12-05",
    "alerted": false,
    "fav": "away",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "USC",
    "dog_team": "Oregon",
    "pregame_total": 153.5
@@ -1489,7 +1493,7 @@
    "spread": 9.5,
    "fav_team": "McNeese",
    "dog_team": "Hou Christian",
-   "pregame_total": 141.5
+   "pregame_total": 142.5
   },
   "401920711": {
    "matchup": "Rhodes at Lipscomb",
