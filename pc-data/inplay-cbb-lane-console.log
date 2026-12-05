@@ -49226,3 +49226,182 @@ SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
 NO TRIGGER
 SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
 [2026-12-05 16:39:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 16:40:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 16:41:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 16:42:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 16:43:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-482: PLAY: Under 144.5 -110 — Wofford at Mercer (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 144.5 (gap -24.5, bar 5) | H1 60 | as of 16:44:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 424ec19f021afbb3f739d325fd5b40715aca9f4a but expected 00174f6614a2470ce1fde13943801b0a6eef8751","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (e7487578445b)
+github: log push failed (HTTP 409: {'error': '{"message":"is at 0a1dc093f0d03d2ad93b62caeb5ae1716e08c11c but expected e7487578445b719736bc969b96fcce200ccdc48f","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 803dbf1000702e8f9f8cdd2a6eea958853d71530 but expected 6771fec0d36fac40f6207ce07e58c4a82816eeb1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 144.5 -110 — Wofford at Mercer (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 144.5 (gap -24.5, bar 5) | H1 60 | as of 16:44:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 16:44:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Wofford at Mercer)
+[2026-12-05 16:44:42 ET] fast push OK (attempt 1, commit 6998a42e020f) for 1 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 16:45:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-483: PLAY: Under 121.5 — Denver at SIUE (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 121.5 (gap -23.5, bar 5) | H1 49 | as of 16:46:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at c4199f711fbaf569a27739eb236d762d987893fd but expected f7029a48ad42e8c3f19b91dc876d763ad3c60c21","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (f3ac2e9dda45)
+github: log push failed (HTTP 409: {'error': '{"message":"is at f27a3fc85a40bd13b95d4c210c321f153b47ce39 but expected f3ac2e9dda4566da98c7388679cf1a6a46bd5ad3","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 4492cd7ccc791672557167dd690d6560d0d76ff8 but expected 9bfb4a383c071612b370a53deb59a919f9355a84","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 121.5 — Denver at SIUE (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 121.5 (gap -23.5, bar 5) | H1 49 | as of 16:46:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 16:46:41 ET] lane run: inplay_cbb_watch exit 0 in 40s -- 1 new alert(s) (Denver at SIUE)
+[2026-12-05 16:46:42 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 0443475ab56fd6fded1f819ae5aa97f67b88b9bf but expected 4492cd7ccc791672557167dd690d6560d0d76ff8","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 16:46:46 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at ff540134bfa37741360c300969c1987cb2612b0b but expected 67e9a8918d52095df3c24daa6764fc53eafa221f","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 16:46:46 ET] fast push gave up -- the regular 10-min sync is the backstop
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NEW FLAG INP-484: PLAY: Under 153.5 -110 — Oral Roberts at Arkansas (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 153.5 (gap -7.5, bar 5) | H1 73 | as of 16:47:01 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at a5cdcb70dc915033a8200e3bb8f1200693ed76e4 but expected 9a3ab6b0114790af3d5c403a19a5e03c85b947d0","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at 6ee00beb6ef0e56866b55473a265c8799abf9c39 but expected 1d006793bbd1ff1aa47b6948657d19b5c19ddf76","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at a68eff9d532d7edb234d1cbdae622926be54de22 but expected 6ee00beb6ef0e56866b55473a265c8799abf9c39","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 2f427b2328d8591a728b5fbb6881a79341b53896 but expected 7dba7fb6511815adb2be11c85edce902e8147bfa","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 153.5 -110 — Oral Roberts at Arkansas (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 153.5 (gap -7.5, bar 5) | H1 73 | as of 16:47:01 ET
+SUMMARY: 121 games checked, 2 at halftime, 1 new flag(s)
+[2026-12-05 16:47:39 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Oral Roberts at Arkansas)
+[2026-12-05 16:47:41 ET] fast push OK (attempt 1, commit d3414c61b015) for 1 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 158.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:48:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:49:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:50:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:51:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NEW FLAG INP-485: PLAY: Over 165.5 — North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) — comeback-fave Over | H1 87 | as of 16:52:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (4b6bb2abb04f)
+github: pushed pc-data/inplay-cbb-log.json (6a7ab962601d)
+TRIGGER: PLAY: Over 165.5 — North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) — comeback-fave Over | H1 87 | as of 16:52:02 ET
+SUMMARY: 121 games checked, 2 at halftime, 1 new flag(s)
+[2026-12-05 16:52:08 ET] lane run: inplay_cbb_watch exit 0 in 7s -- 1 new alert(s) (North Dakota at UTEP)
+[2026-12-05 16:52:09 ET] fast push OK (attempt 1, commit f521bae99c73) for 1 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NEW FLAG INP-486: PLAY: Under 155.5 -118 — USC at Oregon (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 155.5 (gap -13.5, bar 5) | H1 71 | as of 16:53:05 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (7b3cce432193)
+github: pushed pc-data/inplay-cbb-log.json (ac4ea853edab)
+TRIGGER: PLAY: Under 155.5 -118 — USC at Oregon (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 155.5 (gap -13.5, bar 5) | H1 71 | as of 16:53:05 ET
+SUMMARY: 121 games checked, 2 at halftime, 1 new flag(s)
+[2026-12-05 16:53:13 ET] lane run: inplay_cbb_watch exit 0 in 9s -- 1 new alert(s) (USC at Oregon)
+[2026-12-05 16:53:15 ET] fast push OK (attempt 1, commit ffaebfdbeb2c) for 1 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:54:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:55:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NEW FLAG INP-487: PLAY: Under 127.5 -114 — San Diego at Wyoming (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 16:56:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (5c7a96b04d66)
+github: pushed pc-data/inplay-cbb-log.json (43d6f3a5e927)
+NEW FLAG INP-488: PLAY: Under 147.5 -120 — Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (ef471685e86b)
+github: pushed pc-data/inplay-cbb-log.json (5c17463c68f7)
+TRIGGER: PLAY: Under 127.5 -114 — San Diego at Wyoming (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 16:56:02 ET
+TRIGGER: PLAY: Under 147.5 -120 — Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET
+SUMMARY: 121 games checked, 3 at halftime, 2 new flag(s)
+[2026-12-05 16:56:11 ET] lane run: inplay_cbb_watch exit 0 in 10s -- 2 new alert(s) (San Diego at Wyoming; Sacramento St at Utah Valley)
+[2026-12-05 16:56:13 ET] fast push OK (attempt 1, commit 04ef64da4bfb) for 2 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 16:57:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 16:58:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 16:59:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:00:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:01:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:02:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:03:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:04:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:05:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 159.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:06:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Northwestern at BYU | H1 80 proj 160.0 vs live 159.5 (inside bars / no H1)
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 2 at halftime, 0 new flag(s)
+[2026-12-05 17:07:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+SKIP E Washington at N Colorado | at half but no live total on SAO (never alerted without a line)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 17:08:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
