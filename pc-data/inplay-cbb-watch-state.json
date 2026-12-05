@@ -1427,7 +1427,8 @@
    "spread": 1.5,
    "fav_team": "Texas A&M-CC",
    "dog_team": "Nicholls",
-   "pregame_total": 138.5
+   "pregame_total": 138.5,
+   "final": true
   },
   "401917560": {
    "matchup": "San Diego at Wyoming",
@@ -1454,7 +1455,8 @@
    "pregame_total": 154.5,
    "alerted_at": "2026-12-05T16:56:07",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 147.5 -120 \u2014 Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET"
+   "alert_detail": "PLAY: Under 147.5 -120 \u2014 Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET",
+   "final": true
   },
   "401913421": {
    "matchup": "E Washington at N Colorado",
@@ -1492,7 +1494,8 @@
    "pregame_total": 145.5,
    "alerted_at": "2026-12-05T16:52:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 165.5 \u2014 North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) \u2014 comeback-fave Over | H1 87 | as of 16:52:02 ET"
+   "alert_detail": "PLAY: Over 165.5 \u2014 North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) \u2014 comeback-fave Over | H1 87 | as of 16:52:02 ET",
+   "final": true
   },
   "401924914": {
    "matchup": "UNLV at San Diego St",
@@ -1518,7 +1521,8 @@
    "pregame_total": 137.5,
    "alerted_at": "2026-12-05T17:28:08",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 147.5 -110 \u2014 New Hampshire at Boston U (TRAILING FAVE) | pregame favorite Boston U trails at half (New Hampshire leads); pace agrees (proj 148.0 vs live 147.5) \u2014 comeback-fave Over | H1 74 | as of 17:28:06 ET"
+   "alert_detail": "PLAY: Over 147.5 -110 \u2014 New Hampshire at Boston U (TRAILING FAVE) | pregame favorite Boston U trails at half (New Hampshire leads); pace agrees (proj 148.0 vs live 147.5) \u2014 comeback-fave Over | H1 74 | as of 17:28:06 ET",
+   "final": true
   },
   "401920384": {
    "matchup": "Virginia Tech at West Virginia",
@@ -1639,12 +1643,15 @@
   "401925704": {
    "matchup": "Texas St at Houston",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Houston",
    "dog_team": "Texas St",
-   "pregame_total": 135.5
+   "pregame_total": 135.5,
+   "alerted_at": "2026-12-05T18:27:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 120.5 -106 \u2014 Texas St at Houston (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 120.5 (gap -18.5, bar 5) | H1 51 | as of 18:27:01 ET"
   },
   "401917956": {
    "matchup": "Kennesaw St at Austin Peay",
@@ -1659,12 +1666,15 @@
   "401909508": {
    "matchup": "SMU at DePaul",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 7.5,
    "fav_team": "DePaul",
    "dog_team": "SMU",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "alerted_at": "2026-12-05T18:20:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 130.5 -109 \u2014 SMU at DePaul (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 130.5 (gap -26.5, bar 5) | H1 52 | as of 18:20:02 ET"
   },
   "401925051": {
    "matchup": "UT Rio Grande at LSU N Orleans",
@@ -1774,7 +1784,7 @@
    "spread": 1.5,
    "fav_team": "Abilene Chrstn",
    "dog_team": "S Dakota St",
-   "pregame_total": 147.5
+   "pregame_total": 146.5
   },
   "401917381": {
    "matchup": "Long Beach St at Fullerton",
@@ -1811,7 +1821,7 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 16.5,
+   "spread": 15.5,
    "fav_team": "Boston College",
    "dog_team": "UMass Lowell",
    "pregame_total": 136.5
