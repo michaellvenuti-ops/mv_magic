@@ -247,16 +247,19 @@ i.w.seg-on { background:#22304d; }
     index = [];
     document.querySelectorAll('.ttext').forEach(function(el){
       var part = parseInt(el.getAttribute('data-part'), 10);
+      var words = el.querySelectorAll('.w');
       var sentences = el.textContent.match(/[^.!?]+[.!?]+["']?\s*/g) || [el.textContent];
-      var buf = '';
+      var buf = '', wi = 0, chunkStart = null;
       sentences.forEach(function(s){
+        if(chunkStart === null && words[wi]) chunkStart = parseFloat(words[wi].getAttribute('data-s')) || 0;
+        wi += s.trim().split(/\s+/).length;
         buf += s + ' ';
         if(buf.split(/\s+/).length >= 120){
-          index.push({part: part, text: buf.trim()});
-          buf = '';
+          if(!/Copyright/.test(buf)) index.push({part: part, text: buf.trim(), start: chunkStart});
+          buf = ''; chunkStart = null;
         }
       });
-      if(buf.trim()) index.push({part: part, text: buf.trim()});
+      if(buf.trim() && !/Copyright/.test(buf)) index.push({part: part, text: buf.trim(), start: chunkStart});
     });
     return index;
   }
@@ -306,7 +309,7 @@ i.w.seg-on { background:#22304d; }
     var out = '<p>I found ' + results.length + ' passage' + (results.length > 1 ? 's' : '') +
       ' in Part ' + parts.join(', Part ') + ':</p>';
     results.forEach(function(r){
-      out += '<blockquote><span class="cite">Part ' + r.c.part + '</span>' + esc(r.c.text) + '</blockquote>';
+      out += '<blockquote><span class="cite">Part ' + r.c.part + (r.c.start != null ? ' &mdash; ' + fmtTime(r.c.start) : '') + '</span>' + esc(r.c.text) + '</blockquote>';
     });
     out += '<span class="bot-note">From the transcript of the audiobook &mdash; searched, not generated.</span>';
     addMsg('bot', out);
