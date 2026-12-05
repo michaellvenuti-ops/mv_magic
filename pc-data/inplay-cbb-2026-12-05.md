@@ -109,3 +109,5 @@ NEW IN-PLAY CBB: PLAY: Over 165.5 — North Dakota at UTEP (TRAILING FAVE) | pre
 NEW IN-PLAY CBB: PLAY: Under 155.5 -118 — USC at Oregon (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 155.5 (gap -13.5, bar 5) | H1 71 | as of 16:53:05 ET
 ## 2026-12-05 16:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 127.5 -114 — San Diego at Wyoming (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 16:56:02 ET
+## 2026-12-05 16:56:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 147.5 -120 — Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET
