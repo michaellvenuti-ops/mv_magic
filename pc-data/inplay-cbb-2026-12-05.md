@@ -39,3 +39,5 @@ NEW IN-PLAY CBB: PLAY: Under 122.5 -120 — UMBC at Delaware St (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Over 153.5 -120 — Georgia St at UL Monroe (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 153.5 (gap +6.5, bar 5) | H1 80 | as of 14:43:03 ET
 ## 2026-12-05 14:45:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 146.5 — E Illinois at Bellarmine (2ND BITE) | 1H total 80 cleared implied 1H line 66.25 by +13.8; pace proj 160.0 vs live total 146.5 -- take the Over again at the half | H1 80 | as of 14:45:02 ET
+## 2026-12-05 14:45:24 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 132.5 — St Thomas at Bucknell (TRAILING FAVE) | pregame favorite St Thomas trails at half (Bucknell leads); pace is slow (proj 114.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 57 | as of 14:45:02 ET
