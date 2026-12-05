@@ -11,3 +11,7 @@ NEW TODD PLAY: 1st Half Total 74.5 -115 :: raw: "@everyone ov74.5 -115 Siena 1h"
 NEW TODD PLAY: Total 147.5 -122 :: raw: "@everyone ov147.5 -122 fdu" :: msg 1578571572816515164 :: posted 2026-12-05T00:39:51.401Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-04 19:42:06 ET — 1 NEW Todd play
 NEW TODD PLAY: Moneyline -160 :: raw: "@everyone seton hall ml -160 ..risk 1.3 for .81" :: msg 1578572043748909117 :: posted 2026-12-05T00:41:43.680Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 20:23:41 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 29.5 -105 :: raw: "@everyone un29.5 -105 1h Utah cfb" :: msg 1578582479726444638 :: posted 2026-12-05T01:23:11.811Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 20:25:33 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 7.5 -145 :: raw: "@everyone un7.5 1h team tot San Diego st CFB -145 ..risk 1 for .69" :: msg 1578583044124708895 :: posted 2026-12-05T01:25:26.374Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
