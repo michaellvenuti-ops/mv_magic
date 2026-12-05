@@ -47,3 +47,7 @@ NEW IN-PLAY CBB: PLAY: Over 156.5 — Norfolk St at Campbell (2ND BITE) | 1H tot
 NEW IN-PLAY CBB: PLAY: Over 138.5 — Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET
 ## 2026-12-05 14:47:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 169.5 — Cornell at Colgate (TRAILING FAVE) | pregame favorite Colgate trails at half (Cornell leads); pace agrees (proj 172.0 vs live 169.5) — comeback-fave Over | H1 86 | as of 14:47:02 ET
+## 2026-12-05 14:48:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 143.5 — Western KY at Evansville (TRAILING FAVE) | pregame favorite Western KY trails at half (Evansville leads); pace is slow (proj 128.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 14:48:03 ET
+## 2026-12-05 14:48:41 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 170.5 — Oakland at IU Indy (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 170.5 -- take the Over again at the half | H1 88 | as of 14:48:03 ET
