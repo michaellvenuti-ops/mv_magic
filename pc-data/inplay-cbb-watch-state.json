@@ -656,7 +656,8 @@
    "pregame_total": 149.5,
    "alerted_at": "2026-12-05T13:26:05",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 153.5 -119 \u2014 FAU at St Bonaventure (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 153.5 (gap -9.5, bar 5) | H1 72 | as of 13:26:03 ET"
+   "alert_detail": "PLAY: Under 153.5 -119 \u2014 FAU at St Bonaventure (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 153.5 (gap -9.5, bar 5) | H1 72 | as of 13:26:03 ET",
+   "final": true
   },
   "401909497": {
    "matchup": "Nebraska at Creighton",
@@ -803,12 +804,15 @@
   "401921812": {
    "matchup": "Hofstra at LSU",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 24.5,
    "fav_team": "LSU",
    "dog_team": "Hofstra",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-05T14:53:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 141.5 -120 \u2014 Hofstra at LSU (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 141.5 (gap -7.5, bar 5) | H1 67 | as of 14:53:02 ET"
   },
   "401929278": {
    "matchup": "La Salle at Drexel",
@@ -823,12 +827,15 @@
   "401929041": {
    "matchup": "Omaha at Lindenwood",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Omaha",
    "dog_team": "Lindenwood",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-12-05T14:54:04",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 156.5 \u2014 Omaha at Lindenwood (2ND BITE) | 1H total 79 cleared implied 1H line 73.25 by +5.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:54:02 ET"
   },
   "401927370": {
    "matchup": "Western KY at Evansville",
@@ -1054,12 +1061,15 @@
   "401919209": {
    "matchup": "Wright St at Green Bay",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 4.5,
    "fav_team": "Wright St",
    "dog_team": "Green Bay",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-05T14:53:24",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 161.5 \u2014 Wright St at Green Bay (TRAILING FAVE) | pregame favorite Wright St trails at half (Green Bay leads); pace is slow (proj 160.0 vs live 161.5) \u2014 the comeback-fave rule bets Over anyway | H1 80 | as of 14:53:02 ET"
   },
   "401919051": {
    "matchup": "TCU at Notre Dame",
