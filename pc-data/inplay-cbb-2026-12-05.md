@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Over 153.5 — Louisville at Michigan (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Under 146.5 -120 — Arizona at St John's (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 146.5 (gap -30.5, bar 5) | H1 58 | as of 12:55:02 ET
 ## 2026-12-05 12:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 120.5 -107 — Arizona St at Oklahoma (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 120.5 (gap -28.5, bar 5) | H1 46 | as of 12:56:03 ET
+## 2026-12-05 13:00:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -110 — Providence at Rhode Island (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 13:00:03 ET
