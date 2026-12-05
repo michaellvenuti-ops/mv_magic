@@ -83,3 +83,7 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -105 — La Salle at Drexel (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Under 128.5 -120 — New Mexico St at New Mexico (PACE) | pace proj 88.0 (H1 44 x 2) vs live total 128.5 (gap -40.5, bar 5) | H1 44 | as of 15:13:01 ET
 ## 2026-12-05 15:43:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 134.5 -110 — UTSA at South Alabama (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 134.5 (gap -24.5, bar 5) | H1 55 | as of 15:43:02 ET
+## 2026-12-05 15:43:23 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 142.5 — Milwaukee at N Illinois (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 142.5 (gap -6.5, bar 5) | H1 68 | as of 15:43:02 ET
+## 2026-12-05 15:48:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -108 — Washington at Utah (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 15:48:02 ET
