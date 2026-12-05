@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>Gaudino Covered-Call Paper Test</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;
+padding:20px;color:#222}h1{font-size:26px}h2{font-size:19px;margin-top:28px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;font-size:14px}
+th{background:#f2f2f2}.rule{background:#f7f7f7;border-left:4px solid #888;
+padding:10px 14px;margin:12px 0}.mine{border-color:#2a7}.stat{font-size:17px}
+small{color:#666}</style></head><body>
+<h1>Gaudino Covered-Call Paper Test</h1>
+<p>Paper only — no orders, no real money. Testing James Gaudino's
+(@the_10_minute_trader) real system: <b>weekly covered calls on
+pre-qualified dividend stocks</b>, targeting ~1% a week in premium.
+Forward test only, started Monday Dec 7, 2026. There is <b>no backtest</b>:
+no free source carries historical option prices.</p>
+<div class="rule"><b>What Gaudino actually says</b> (reels + posts, Dec 5, 2026):
+weekly covered calls + cash-secured puts on profitable dividend payers;
+screen = companies that increased profits for at least 20 years, with long
+dividend-raise streaks; target ~1% a week; Rule #1 — never buy anything you
+don't want to hold long term, and long term is 30 days to him.
+He never states an entry day, strike selection, called-away handling, the
+"5 Keys", or any win rate — so the rules below are <b>my implementation</b>,
+not his recipe.</div>
+<div class="rule mine"><b>My implementation (the test's rules):</b> universe =
+his six named stocks (ADP, BDX, Spire, Darden, Genuine Parts, Kimberly-Clark);
+only names with listed weekly options trade. Paper $100,000, max 3 positions,
+100 shares each. Monday ~10:00 ET: buy shares, sell 1 call for the coming
+Friday at the first strike at or above the price (his example used the ATM
+strike); premium collected = the call BID. Friday: close at/above the strike
+&rarr; called away; below &rarr; keep shares, premium banks, roll next
+Monday. Still held after 4 weekly cycles (~28 days) &rarr; sell at Friday's
+close (his 30-day cap). No stop-loss — he holds. Dividends received while
+holding count toward P/L. Fee $0.65 per call sold. Each week graded vs the
+1% target. Cash-secured puts are part of his system but NOT in this test.</div>
+<p class="stat">Portfolio: <b>$100,000.00</b> (started $100,000, +0.00%) &nbsp;|&nbsp;
+Cash: $100,000.00 &nbsp;|&nbsp; Open: 0 &nbsp;|&nbsp; Closed: 0</p>
+<p class="stat">Weeks graded: 0 &nbsp;|&nbsp; At/above 1% target: 0
+&nbsp;|&nbsp; Called away: 0 &nbsp;|&nbsp; Closed P/L: $0.00</p>
+<h2>Open positions</h2>
+<table><tr><th>Stock</th><th>Entry</th><th>Entry price</th>
+<th>Weeks</th><th>Calls sold</th><th>Premium banked</th>
+<th>Dividends</th></tr><tr><td colspan=7>No open positions yet — first entries Monday Dec 7.</td></tr></table>
+<h2>Weekly log</h2>
+<table><tr><th>Week ending</th><th>Stock</th><th>Strike</th>
+<th>Premium %</th><th>Friday close</th><th>Outcome</th>
+<th>Week P/L</th></tr><tr><td colspan=7>No weeks graded yet.</td></tr></table>
+<h2>Closed positions</h2>
+<table><tr><th>Stock</th><th>Held</th><th>Closed as</th>
+<th>Total P/L</th><th>Return</th><th>Weeks</th></tr><tr><td colspan=6>No closed positions yet.</td></tr></table>
+<h2>Universe — weekly-options check</h2>
+<p><small>Checked each run. KMB + ADP list Friday weeklies; BDX, Spire,
+Darden and Genuine Parts show only the monthly expiry on Nasdaq's chain, so
+they sit out until weeklies list. That is a market fact, not a screen choice.</small></p>
+<p><small>Data: Nasdaq option-chain API (chains + price), Yahoo Finance chart
+API (closes + dividends). Page rebuilt every run. Updated 2026-12-05 08:51 ET.</small></p>
+</body></html>
