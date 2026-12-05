@@ -95,3 +95,5 @@ NEW IN-PLAY CBB: PLAY: Over 159.5 — FIU at Jacksonville (TRAILING FAVE) | preg
 NEW IN-PLAY CBB: PLAY: Under 135.5 — Tarleton St at Pitt (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 135.5 (gap -21.5, bar 5) | H1 57 | as of 15:52:02 ET
 ## 2026-12-05 15:59:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 169.5 -110 — Winthrop at Coastal (TRAILING FAVE) | pregame favorite Coastal trails at half (Winthrop leads); pace agrees (proj 170.0 vs live 169.5) — comeback-fave Over | H1 85 | as of 15:59:02 ET
+## 2026-12-05 16:01:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 152.5 -109 — Saint Mary's at Oklahoma St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 16:01:02 ET
