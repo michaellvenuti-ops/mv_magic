@@ -1508,7 +1508,8 @@
    "pregame_total": 156.5,
    "alerted_at": "2026-12-05T17:29:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 147.5 -112 \u2014 UNLV at San Diego St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 147.5 (gap -15.5, bar 5) | H1 66 | as of 17:29:02 ET"
+   "alert_detail": "PLAY: Under 147.5 -112 \u2014 UNLV at San Diego St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 147.5 (gap -15.5, bar 5) | H1 66 | as of 17:29:02 ET",
+   "final": true
   },
   "401923403": {
    "matchup": "New Hampshire at Boston U",
@@ -1535,7 +1536,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-05T17:30:05",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 141.5 -114 \u2014 Virginia Tech at West Virginia (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 17:30:03 ET"
+   "alert_detail": "PLAY: Under 141.5 -114 \u2014 Virginia Tech at West Virginia (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 17:30:03 ET",
+   "final": true
   },
   "401929279": {
    "matchup": "Temple at Penn",
@@ -1561,7 +1563,8 @@
    "pregame_total": 153.5,
    "alerted_at": "2026-12-05T17:49:04",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 161.5 -120 \u2014 Stetson at Miami (2ND BITE) | 1H total 84 cleared implied 1H line 76.75 by +7.2; pace proj 168.0 vs live total 161.5 -- take the Over again at the half | H1 84 | as of 17:49:02 ET"
+   "alert_detail": "PLAY: Over 161.5 -120 \u2014 Stetson at Miami (2ND BITE) | 1H total 84 cleared implied 1H line 76.75 by +7.2; pace proj 168.0 vs live total 161.5 -- take the Over again at the half | H1 84 | as of 17:49:02 ET",
+   "final": true
   },
   "401924956": {
    "matchup": "Hou Christian at McNeese",
@@ -1579,7 +1582,8 @@
   "401920711": {
    "matchup": "Rhodes at Lipscomb",
    "date": "2026-12-05",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401917385": {
    "matchup": "CSU Northridge at Bakersfield",
@@ -1602,7 +1606,8 @@
    "pregame_total": 149.5,
    "alerted_at": "2026-12-05T17:45:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 156.5 \u2014 Idaho at Portland St (TRAILING FAVE) | pregame favorite Portland St trails at half (Idaho leads); pace is slow (proj 150.0 vs live 156.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 17:45:02 ET"
+   "alert_detail": "PLAY: Over 156.5 \u2014 Idaho at Portland St (TRAILING FAVE) | pregame favorite Portland St trails at half (Idaho leads); pace is slow (proj 150.0 vs live 156.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 17:45:02 ET",
+   "final": true
   },
   "401911824": {
    "matchup": "Samford at Tennessee Tech",
@@ -1705,12 +1710,15 @@
   "401911039": {
    "matchup": "Kent State at Toledo",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Toledo",
    "dog_team": "Kent State",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "alerted_at": "2026-12-05T18:51:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 145.5 -120 \u2014 Kent State at Toledo (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 145.5 (gap -21.5, bar 5) | H1 62 | as of 18:51:02 ET"
   },
   "401922033": {
    "matchup": "Montana at Utah State",
@@ -1737,7 +1745,7 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 13.5,
+   "spread": 12.5,
    "fav_team": "Lamar",
    "dog_team": "N'Western St",
    "pregame_total": 150.5
@@ -1757,10 +1765,10 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 9.5,
+   "spread": 10.5,
    "fav_team": "Duquesne",
    "dog_team": "Kansas City",
-   "pregame_total": 139.5
+   "pregame_total": 140.5
   },
   "401920861": {
    "matchup": "Bethune at Marshall",
@@ -1800,7 +1808,7 @@
    "spread": 7.5,
    "fav_team": "Fullerton",
    "dog_team": "Long Beach St",
-   "pregame_total": 156.5
+   "pregame_total": 157.5
   },
   "401912234": {
    "matchup": "Army at UAlbany",
@@ -1870,7 +1878,7 @@
    "spread": 9.5,
    "fav_team": "Pepperdine",
    "dog_team": "FGCU",
-   "pregame_total": 149.5
+   "pregame_total": 148.5
   },
   "401913424": {
    "matchup": "Montana St at N Arizona",
@@ -1887,10 +1895,10 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 8.5,
    "fav_team": "Grand Canyon",
    "dog_team": "Santa Clara",
-   "pregame_total": 165.5
+   "pregame_total": 166.5
   },
   "401909777": {
    "matchup": "Purdue at Iowa State",
