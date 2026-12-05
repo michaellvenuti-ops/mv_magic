@@ -883,7 +883,8 @@
    "spread": 2.5,
    "fav_team": "NC Central",
    "dog_team": "SC Upstate",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "final": true
   },
   "401922255": {
    "matchup": "Pensacola Chrs at West Florida",
@@ -929,7 +930,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-05T14:43:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 122.5 -120 \u2014 UMBC at Delaware St (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 122.5 (gap -30.5, bar 5) | H1 46 | as of 14:43:03 ET"
+   "alert_detail": "PLAY: Under 122.5 -120 \u2014 UMBC at Delaware St (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 122.5 (gap -30.5, bar 5) | H1 46 | as of 14:43:03 ET",
+   "final": true
   },
   "401920979": {
    "matchup": "Brescia at Chattanooga",
@@ -960,7 +962,8 @@
    "pregame_total": 136.5,
    "alerted_at": "2026-12-05T14:47:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 138.5 \u2014 Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) \u2014 the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET"
+   "alert_detail": "PLAY: Over 138.5 \u2014 Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) \u2014 the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET",
+   "final": true
   },
   "401920851": {
    "matchup": "St Thomas at Bucknell",
@@ -1032,7 +1035,8 @@
    "spread": 22.5,
    "fav_team": "G Washington",
    "dog_team": "Long Island",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "final": true
   },
   "401919739": {
    "matchup": "Illinois St at Chicago St",
@@ -1152,7 +1156,8 @@
    "spread": 1.5,
    "fav_team": "Old Dominion",
    "dog_team": "Richmond",
-   "pregame_total": 137.5
+   "pregame_total": 137.5,
+   "final": true
   },
   "401911040": {
    "matchup": "W Michigan at Bowling Green",
@@ -1249,22 +1254,28 @@
   "401921760": {
    "matchup": "Washington at Utah",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Utah",
    "dog_team": "Washington",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-05T15:48:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 141.5 -108 \u2014 Washington at Utah (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 15:48:02 ET"
   },
   "401920881": {
    "matchup": "FIU at Jacksonville",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "FIU",
    "dog_team": "Jacksonville",
-   "pregame_total": 158.5
+   "pregame_total": 158.5,
+   "alerted_at": "2026-12-05T15:51:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 159.5 \u2014 FIU at Jacksonville (TRAILING FAVE) | pregame favorite FIU trails at half (Jacksonville leads); pace is slow (proj 146.0 vs live 159.5) \u2014 the comeback-fave rule bets Over anyway | H1 73 | as of 15:51:02 ET"
   },
   "401919208": {
    "matchup": "Milwaukee at N Illinois",
@@ -1282,12 +1293,15 @@
   "401911043": {
    "matchup": "Ohio at C Michigan",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Ohio",
    "dog_team": "C Michigan",
-   "pregame_total": 159.5
+   "pregame_total": 159.5,
+   "alerted_at": "2026-12-05T15:48:24",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 159.5 \u2014 Ohio at C Michigan (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 159.5 (gap -9.5, bar 5) | H1 75 | as of 15:48:02 ET"
   },
   "401917558": {
    "matchup": "Saint Mary's at Oklahoma St",
@@ -1309,7 +1323,7 @@
    "date": "2026-12-05",
    "alerted": false,
    "fav": "home",
-   "spread": 14.5,
+   "spread": 15.5,
    "fav_team": "BYU",
    "dog_team": "Northwestern",
    "pregame_total": 151.5
@@ -1369,7 +1383,7 @@
    "date": "2026-12-05",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 8.5,
    "fav_team": "Utah Valley",
    "dog_team": "Sacramento St",
    "pregame_total": 154.5
@@ -1399,7 +1413,7 @@
    "date": "2026-12-05",
    "alerted": false,
    "fav": "home",
-   "spread": 11.5,
+   "spread": 12.5,
    "fav_team": "UTEP",
    "dog_team": "North Dakota",
    "pregame_total": 145.5
