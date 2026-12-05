@@ -29,3 +29,7 @@ NEW IN-PLAY CBB: PLAY: Over 156.5 — Lafayette at FDU (TRAILING FAVE) | pregame
 NEW IN-PLAY CBB: PLAY: Under 128.5 -115 — Bradley at North Texas (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 128.5 (gap -10.5, bar 5) | H1 59 | as of 20:44:02 ET
 ## 2026-12-04 20:52:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 158.5 — Sam Houston at Rice (TRAILING FAVE) | pregame favorite Sam Houston trails at half (Rice leads); pace is slow (proj 152.0 vs live 158.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:52:02 ET
+## 2026-12-04 21:24:24 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 135.5 -125 — Florida A&M at Norfolk St (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 135.5 (gap -11.5, bar 5) | H1 62 | as of 21:24:22 ET
+## 2026-12-04 22:44:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 140.5 -115 — Hawai'i at LMU (TRAILING FAVE) | pregame favorite LMU trails at half (Hawai'i leads); pace is slow (proj 122.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 22:44:02 ET
