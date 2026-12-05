@@ -1324,7 +1324,8 @@
    "pregame_total": 142.5,
    "alerted_at": "2026-12-05T15:43:23",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 142.5 \u2014 Milwaukee at N Illinois (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 142.5 (gap -6.5, bar 5) | H1 68 | as of 15:43:02 ET"
+   "alert_detail": "PLAY: Under 142.5 \u2014 Milwaukee at N Illinois (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 142.5 (gap -6.5, bar 5) | H1 68 | as of 15:43:02 ET",
+   "final": true
   },
   "401911043": {
    "matchup": "Ohio at C Michigan",
@@ -1459,12 +1460,15 @@
   "401911536": {
    "matchup": "North Dakota at UTEP",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "UTEP",
    "dog_team": "North Dakota",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-05T16:52:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 165.5 \u2014 North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) \u2014 comeback-fave Over | H1 87 | as of 16:52:02 ET"
   },
   "401924914": {
    "matchup": "UNLV at San Diego St",
@@ -1559,7 +1563,7 @@
    "spread": 8.5,
    "fav_team": "Tennessee Tech",
    "dog_team": "Samford",
-   "pregame_total": 171.5
+   "pregame_total": 170.5
   },
   "401911042": {
    "matchup": "Miami OH at Buffalo",
@@ -1629,7 +1633,7 @@
    "spread": 18.5,
    "fav_team": "Tennessee St",
    "dog_team": "Florida A&M",
-   "pregame_total": 150.5
+   "pregame_total": 149.5
   },
   "401911039": {
    "matchup": "Kent State at Toledo",
@@ -1669,7 +1673,7 @@
    "spread": 13.5,
    "fav_team": "Lamar",
    "dog_team": "N'Western St",
-   "pregame_total": 151.5
+   "pregame_total": 150.5
   },
   "401921067": {
    "matchup": "South Dakota at San Francisco",
@@ -1679,7 +1683,7 @@
    "spread": 8.5,
    "fav_team": "San Francisco",
    "dog_team": "South Dakota",
-   "pregame_total": 143.5
+   "pregame_total": 142.5
   },
   "401921011": {
    "matchup": "Kansas City at Duquesne",
