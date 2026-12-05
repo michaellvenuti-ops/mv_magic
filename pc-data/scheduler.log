@@ -16547,3 +16547,9 @@
 [2026-12-04 19:55:56 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-04; skipping.
 [2026-12-04 19:55:57 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-04 19:55:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-04 20:25:57 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-04 20:27:05 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 60 events (33 with odds), db total 347454 snapshots / 2444 events, feeds ok 6 fail 0
+[2026-12-04 20:27:21 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA MEM Grizzlies POR Trail Blazers Dec-05 10:15 PM / Dec-05 10:15 PM / table / Pts+Ast+Rebs D. Avdija Under 39.5 / Pts+Ast+Rebs D. Avdija 40+ / tabl
+[2026-12-04 20:27:36 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-04 20:27:37 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Purdue Iowa St. Dec-05 8:00 PM — Total — Over 139.5 FanDuel -115 ($105) / Under 140 Bet365 +105 ($95) — win+push at 140 — push +$91.30, miss -5
+[2026-12-04 20:27:37 ET] syncing to GitHub (wide-builds banked new builds)
