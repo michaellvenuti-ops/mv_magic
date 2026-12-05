@@ -832,12 +832,15 @@
   "401927370": {
    "matchup": "Western KY at Evansville",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 9.5,
    "fav_team": "Western KY",
    "dog_team": "Evansville",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "alerted_at": "2026-12-05T14:48:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 143.5 \u2014 Western KY at Evansville (TRAILING FAVE) | pregame favorite Western KY trails at half (Evansville leads); pace is slow (proj 128.0 vs live 143.5) \u2014 the comeback-fave rule bets Over anyway | H1 64 | as of 14:48:03 ET"
   },
   "401926759": {
    "matchup": "Monmouth at Lehigh",
@@ -1025,12 +1028,15 @@
   "401919211": {
    "matchup": "Oakland at IU Indy",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Oakland",
    "dog_team": "IU Indy",
-   "pregame_total": 155.5
+   "pregame_total": 155.5,
+   "alerted_at": "2026-12-05T14:48:41",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 170.5 \u2014 Oakland at IU Indy (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 170.5 -- take the Over again at the half | H1 88 | as of 14:48:03 ET"
   },
   "401919209": {
    "matchup": "Wright St at Green Bay",
@@ -1055,12 +1061,15 @@
   "401918981": {
    "matchup": "Radford at East Carolina",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 2.5,
    "fav_team": "East Carolina",
    "dog_team": "Radford",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-05T14:48:45",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 145.5 -115 \u2014 Radford at East Carolina (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 14:48:03 ET"
   },
   "401917922": {
    "matchup": "Kansas Chrstn at C Arkansas",
@@ -1795,7 +1804,7 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 4.5,
+   "spread": 3.5,
    "fav_team": "Colorado",
    "dog_team": "Colorado St",
    "pregame_total": 151.5
