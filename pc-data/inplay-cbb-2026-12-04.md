@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Over 135.5 — Rider at Canisius (TRAILING FAVE) | pregam
 NEW IN-PLAY CBB: PLAY: Under 145.5 -110 — Manhattan at Fairfield (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 19:48:03 ET
 ## 2026-12-04 19:48:09 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -110 — Wagner at High Point (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:48:03 ET
+## 2026-12-04 19:48:13 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 146.5 — Kansas St at Seton Hall (TRAILING FAVE) | pregame favorite Seton Hall trails at half (Kansas St leads); pace is slow (proj 138.0 vs live 146.5) — the comeback-fave rule bets Over anyway | H1 69 | as of 19:48:03 ET
