@@ -89,3 +89,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 — Milwaukee at N Illinois (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Under 141.5 -108 — Washington at Utah (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 15:48:02 ET
 ## 2026-12-05 15:48:24 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 159.5 — Ohio at C Michigan (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 159.5 (gap -9.5, bar 5) | H1 75 | as of 15:48:02 ET
+## 2026-12-05 15:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 159.5 — FIU at Jacksonville (TRAILING FAVE) | pregame favorite FIU trails at half (Jacksonville leads); pace is slow (proj 146.0 vs live 159.5) — the comeback-fave rule bets Over anyway | H1 73 | as of 15:51:02 ET
