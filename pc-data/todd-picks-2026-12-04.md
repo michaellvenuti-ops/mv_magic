@@ -9,3 +9,5 @@ NEW TODD PLAY: Total 129.5 -122 :: raw: "@everyone un129.5 -122 grambling cbb" :
 NEW TODD PLAY: 1st Half Total 74.5 -115 :: raw: "@everyone ov74.5 -115 Siena 1h" :: msg 1578568002050195537 :: posted 2026-12-05T00:25:40.064Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-04 19:39:57 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 147.5 -122 :: raw: "@everyone ov147.5 -122 fdu" :: msg 1578571572816515164 :: posted 2026-12-05T00:39:51.401Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 19:42:06 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -160 :: raw: "@everyone seton hall ml -160 ..risk 1.3 for .81" :: msg 1578572043748909117 :: posted 2026-12-05T00:41:43.680Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
