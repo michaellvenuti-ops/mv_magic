@@ -18,3 +18,4 @@ NEW MIDDLE: NCAAB TOTAL SPANKY baseline: NCAAB Lafayette Fairleigh Dickinson Tod
 (end of new middles — full qualifying list below)
 NCAAB TOTAL [SPANKY] ~7.0%: NCAAB Lafayette Fairleigh Dickinson Today 7:00 PM / Today 7:00 PM / table / Total Over 137.5 / Alt Total Under 140.5 / table | Bet365 | Caesars window [138, 139, 140] :: -110 $1,000 Bet365, Bet365, -110 / +105 $931 Caesars, Caesars, +105
 NCAAB TOTAL [SPANKY] ~7.0%: NCAAB Lafayette Fairleigh Dickinson Today 7:00 PM / Today 7:00 PM / table / Total Over 137.5 / Alt Total Under 140.5 / table | Bet365 | DraftKings window [138, 139, 140] :: -110 $1,000 Bet365, Bet365, -110 / +100 $955 DraftKings, DraftKings, +100
+## 2026-12-04T19:53:10-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 1349 + 0 rows parsed, qualifying only below — 0 NEW middles
