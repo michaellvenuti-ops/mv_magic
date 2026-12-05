@@ -55,3 +55,5 @@ NEW IN-PLAY CBB: PLAY: Over 170.5 — Oakland at IU Indy (2ND BITE) | 1H total 8
 NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — Radford at East Carolina (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 14:48:03 ET
 ## 2026-12-05 14:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 144.5 — Presbyterian at Morehead St (TRAILING FAVE) | pregame favorite Presbyterian trails at half (Morehead St leads); pace is slow (proj 132.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 14:50:02 ET
+## 2026-12-05 14:50:24 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 135.5 — Mercyhurst at Morgan St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Morgan St leads); pace is slow (proj 122.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 14:50:02 ET
