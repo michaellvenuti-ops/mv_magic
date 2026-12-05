@@ -45,3 +45,5 @@ NEW IN-PLAY CBB: PLAY: Over 132.5 — St Thomas at Bucknell (TRAILING FAVE) | pr
 NEW IN-PLAY CBB: PLAY: Over 156.5 — Norfolk St at Campbell (2ND BITE) | 1H total 79 cleared implied 1H line 72.25 by +6.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:45:02 ET
 ## 2026-12-05 14:47:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 138.5 — Yale at Delaware (TRAILING FAVE) | pregame favorite Yale trails at half (Delaware leads); pace is slow (proj 130.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 14:47:02 ET
+## 2026-12-05 14:47:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 169.5 — Cornell at Colgate (TRAILING FAVE) | pregame favorite Colgate trails at half (Cornell leads); pace agrees (proj 172.0 vs live 169.5) — comeback-fave Over | H1 86 | as of 14:47:02 ET
