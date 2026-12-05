@@ -129,3 +129,5 @@ NEW IN-PLAY CBB: PLAY: Over 163.5 — Samford at Tennessee Tech (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Over 157.5 — Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET
 ## 2026-12-05 17:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 155.5 -110 — Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET
+## 2026-12-05 18:20:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 130.5 -109 — SMU at DePaul (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 130.5 (gap -26.5, bar 5) | H1 52 | as of 18:20:02 ET
