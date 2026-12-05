@@ -878,7 +878,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-05T14:52:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 136.5 -120 \u2014 Monmouth at Lehigh (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 136.5 (gap -26.5, bar 5) | H1 55 | as of 14:52:03 ET"
+   "alert_detail": "PLAY: Under 136.5 -120 \u2014 Monmouth at Lehigh (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 136.5 (gap -26.5, bar 5) | H1 55 | as of 14:52:03 ET",
+   "final": true
   },
   "401922286": {
    "matchup": "SC Upstate at NC Central",
@@ -1439,12 +1440,15 @@
   "401911823": {
    "matchup": "Wofford at Mercer",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Mercer",
    "dog_team": "Wofford",
-   "pregame_total": 164.5
+   "pregame_total": 164.5,
+   "alerted_at": "2026-12-05T16:44:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 144.5 -110 \u2014 Wofford at Mercer (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 144.5 (gap -24.5, bar 5) | H1 60 | as of 16:44:02 ET"
   },
   "401911536": {
    "matchup": "North Dakota at UTEP",
@@ -1816,10 +1820,10 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 9.5,
+   "spread": 8.5,
    "fav_team": "Iowa State",
    "dog_team": "Purdue",
-   "pregame_total": 138.5
+   "pregame_total": 139.5
   },
   "401909547": {
    "matchup": "Xavier at Cincinnati",
@@ -1849,7 +1853,7 @@
    "spread": 17.5,
    "fav_team": "Oregon St",
    "dog_team": "Southern Miss",
-   "pregame_total": 158.5
+   "pregame_total": 157.5
   },
   "401913425": {
    "matchup": "Weber St at Southern Utah",
