@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — Merrimack at Siena (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 156.5 — Lafayette at FDU (TRAILING FAVE) | pregame favorite Lafayette trails at half (FDU leads); pace agrees (proj 160.0 vs live 156.5) — comeback-fave Over | H1 80 | as of 19:59:02 ET
 ## 2026-12-04 20:44:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 128.5 -115 — Bradley at North Texas (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 128.5 (gap -10.5, bar 5) | H1 59 | as of 20:44:02 ET
+## 2026-12-04 20:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 158.5 — Sam Houston at Rice (TRAILING FAVE) | pregame favorite Sam Houston trails at half (Rice leads); pace is slow (proj 152.0 vs live 158.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:52:02 ET
