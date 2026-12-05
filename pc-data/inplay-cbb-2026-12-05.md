@@ -69,3 +69,7 @@ NEW IN-PLAY CBB: PLAY: Under 136.5 -114 — Wisconsin at Marquette (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Hofstra at LSU (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 141.5 (gap -7.5, bar 5) | H1 67 | as of 14:53:02 ET
 ## 2026-12-05 14:53:24 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 161.5 — Wright St at Green Bay (TRAILING FAVE) | pregame favorite Wright St trails at half (Green Bay leads); pace is slow (proj 160.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 80 | as of 14:53:02 ET
+## 2026-12-05 14:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 156.5 — Omaha at Lindenwood (2ND BITE) | 1H total 79 cleared implied 1H line 73.25 by +5.8; pace proj 158.0 vs live total 156.5 -- take the Over again at the half | H1 79 | as of 14:54:02 ET
+## 2026-12-05 14:55:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 147.5 -109 — TCU at Notre Dame (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:55:02 ET
