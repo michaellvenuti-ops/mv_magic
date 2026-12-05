@@ -115,3 +115,5 @@ NEW IN-PLAY CBB: PLAY: Under 147.5 -120 — Sacramento St at Utah Valley (PACE) 
 NEW IN-PLAY CBB: PLAY: Over 147.5 -110 — New Hampshire at Boston U (TRAILING FAVE) | pregame favorite Boston U trails at half (New Hampshire leads); pace agrees (proj 148.0 vs live 147.5) — comeback-fave Over | H1 74 | as of 17:28:06 ET
 ## 2026-12-05 17:29:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 147.5 -112 — UNLV at San Diego St (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 147.5 (gap -15.5, bar 5) | H1 66 | as of 17:29:02 ET
+## 2026-12-05 17:30:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -114 — Virginia Tech at West Virginia (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 17:30:03 ET
