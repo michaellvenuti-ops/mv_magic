@@ -17419,3 +17419,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-05 17:31:49 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
 [2026-12-05 17:31:51 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
 [2026-12-05 17:31:51 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-05 18:01:51 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-05 18:02:52 ET] odds_recorder.py: OK in 31s — SUMMARY: recorded 168 events (57 with odds), db total 353070 snapshots / 2579 events, feeds ok 6 fail 0
+[2026-12-05 18:03:12 ET] dh_arbitrage.py: OK in 20s — ARBITRAGE: NBA LA Lakers OKC Thunder Dec-06 7:15 PM / Dec-06 7:15 PM / table / Ast+Rebs Q. Grimes Under 5.5 / Ast+Rebs Q. Grimes 6+ / table | FanDuel | Bet365
+[2026-12-05 18:03:30 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-05 18:03:33 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Cal Poly UC Santa Barbara Today 9:00 PM — Total — Over 159.5 theScore -110 ($103) / Under 160 ProphetX +102 ($97) — win+push at 160 — push +$93
+[2026-12-05 18:03:33 ET] syncing to GitHub (wide-builds banked new builds)
