@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Under 123.5 -110 — Holy Cross at Stonehill (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Over 143.5 — N Kentucky at Detroit Mercy (TRAILING FAVE) | pregame favorite N Kentucky trails at half (Detroit Mercy leads); pace is slow (proj 124.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 62 | as of 13:51:09 ET
 ## 2026-12-05 13:52:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — Youngstown St at Robert Morris (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 133.5 (gap -19.5, bar 5) | H1 57 | as of 13:52:03 ET
+## 2026-12-05 13:53:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 153.5 -115 — Queens at Gardner-Webb (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 153.5 (gap -13.5, bar 5) | H1 70 | as of 13:53:02 ET
