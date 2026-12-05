@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Over 177.5 — Dayton at Florida St (2ND BITE) | 1H total
 NEW IN-PLAY CBB: PLAY: Under 153.5 -119 — FAU at St Bonaventure (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 153.5 (gap -9.5, bar 5) | H1 72 | as of 13:26:03 ET
 ## 2026-12-05 13:46:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -115 — ETSU at VMI (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 13:46:02 ET
+## 2026-12-05 13:48:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — Stony Brook at Maine (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 130.5 (gap -14.5, bar 5) | H1 58 | as of 13:48:03 ET
