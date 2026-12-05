@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Under 120.5 -107 — Arizona St at Oklahoma (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 148.5 -110 — Providence at Rhode Island (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 13:00:03 ET
 ## 2026-12-05 13:01:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 158.5 -119 — Memphis at Baylor (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 158.5 (gap -8.5, bar 5) | H1 75 | as of 13:01:02 ET
+## 2026-12-05 13:02:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 177.5 — Dayton at Florida St (2ND BITE) | 1H total 99 cleared implied 1H line 75.25 by +23.8; pace proj 198.0 vs live total 177.5 -- take the Over again at the half | H1 99 | as of 13:02:03 ET
