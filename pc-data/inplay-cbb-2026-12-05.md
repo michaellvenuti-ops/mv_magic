@@ -119,3 +119,5 @@ NEW IN-PLAY CBB: PLAY: Under 147.5 -112 — UNLV at San Diego St (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 141.5 -114 — Virginia Tech at West Virginia (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 141.5 (gap -9.5, bar 5) | H1 66 | as of 17:30:03 ET
 ## 2026-12-05 17:45:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 156.5 — Idaho at Portland St (TRAILING FAVE) | pregame favorite Portland St trails at half (Idaho leads); pace is slow (proj 150.0 vs live 156.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 17:45:02 ET
+## 2026-12-05 17:46:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 177.5 — Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET
