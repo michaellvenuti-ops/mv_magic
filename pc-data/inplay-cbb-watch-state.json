@@ -1272,7 +1272,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-05T15:43:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 134.5 -110 \u2014 UTSA at South Alabama (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 134.5 (gap -24.5, bar 5) | H1 55 | as of 15:43:02 ET"
+   "alert_detail": "PLAY: Under 134.5 -110 \u2014 UTSA at South Alabama (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 134.5 (gap -24.5, bar 5) | H1 55 | as of 15:43:02 ET",
+   "final": true
   },
   "401925712": {
    "matchup": "Winthrop at Coastal",
@@ -1420,22 +1421,28 @@
   "401917560": {
    "matchup": "San Diego at Wyoming",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Wyoming",
    "dog_team": "San Diego",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-12-05T16:56:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 127.5 -114 \u2014 San Diego at Wyoming (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 16:56:02 ET"
   },
   "401917382": {
    "matchup": "Sacramento St at Utah Valley",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Utah Valley",
    "dog_team": "Sacramento St",
-   "pregame_total": 154.5
+   "pregame_total": 154.5,
+   "alerted_at": "2026-12-05T16:56:07",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 147.5 -120 \u2014 Sacramento St at Utah Valley (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 147.5 (gap -17.5, bar 5) | H1 65 | as of 16:56:02 ET"
   },
   "401913421": {
    "matchup": "E Washington at N Colorado",
@@ -1833,10 +1840,10 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 9.5,
    "fav_team": "Iowa State",
    "dog_team": "Purdue",
-   "pregame_total": 139.5
+   "pregame_total": 138.5
   },
   "401909547": {
    "matchup": "Xavier at Cincinnati",
