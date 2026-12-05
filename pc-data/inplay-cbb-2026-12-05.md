@@ -75,3 +75,5 @@ NEW IN-PLAY CBB: PLAY: Over 156.5 — Omaha at Lindenwood (2ND BITE) | 1H total 
 NEW IN-PLAY CBB: PLAY: Under 147.5 -109 — TCU at Notre Dame (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 14:55:02 ET
 ## 2026-12-05 14:57:32 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 128.5 -115 — Illinois St at Chicago St (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 128.5 (gap -22.5, bar 5) | H1 53 | as of 14:57:30 ET
+## 2026-12-05 14:57:37 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 133.5 -110 — W Michigan at Bowling Green (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 133.5 (gap -21.5, bar 5) | H1 56 | as of 14:57:30 ET
