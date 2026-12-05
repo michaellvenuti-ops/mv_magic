@@ -35,3 +35,5 @@ NEW IN-PLAY CBB: PLAY: Under 153.5 -115 — Queens at Gardner-Webb (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Over 134.5 — E Michigan at Ball State (TRAILING FAVE) | pregame favorite E Michigan trails at half (Ball State leads); pace is slow (proj 124.0 vs live 134.5) — the comeback-fave rule bets Over anyway | H1 62 | as of 14:02:02 ET
 ## 2026-12-05 14:43:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 122.5 -120 — UMBC at Delaware St (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 122.5 (gap -30.5, bar 5) | H1 46 | as of 14:43:03 ET
+## 2026-12-05 14:43:41 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 153.5 -120 — Georgia St at UL Monroe (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 153.5 (gap +6.5, bar 5) | H1 80 | as of 14:43:03 ET
