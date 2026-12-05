@@ -3,3 +3,7 @@
 NEW TODD PLAY: Total 50.5 -109 :: raw: "@everyone rare pregame CFB play Ov50.5 la tech game -109" :: msg 1578545782406258794 :: posted 2026-12-04T22:57:22.488Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-04 18:25:24 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 71.5 -120 :: raw: "@everyone ov71.5 -120 brown 1h cbb" :: msg 1578552808167313520 :: posted 2026-12-04T23:25:17.560Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 19:11:12 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 129.5 -122 :: raw: "@everyone un129.5 -122 grambling cbb" :: msg 1578564273234386955 :: posted 2026-12-05T00:10:51.045Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 19:25:43 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 74.5 -115 :: raw: "@everyone ov74.5 -115 Siena 1h" :: msg 1578568002050195537 :: posted 2026-12-05T00:25:40.064Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
