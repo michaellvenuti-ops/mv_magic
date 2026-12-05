@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 — Kansas St at Seton Hall (TRAILING FAVE) | 
 NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Sacred Heart at Marist (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 129.5 (gap -21.5, bar 5) | H1 54 | as of 19:49:05 ET
 ## 2026-12-04 19:50:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -120 — Quinnipiac at Iona (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 138.5 (gap -6.5, bar 5) | H1 66 | as of 19:50:03 ET
+## 2026-12-04 19:55:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Harvard at Duke (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 19:55:04 ET
