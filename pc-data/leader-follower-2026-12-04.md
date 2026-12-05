@@ -19,3 +19,23 @@ LEAD: DraftKings on Texas Tech @ Utah | 2026-12-04 (spread)
 ## 2026-12-04T18:41:24-05:00 — pack move, never credited: San Diego State @ Boise State | 2026-12-04 total (BetMGM, Caesars, DraftKings, Fanatics, bet365)
 ## 2026-12-04T18:41:24-05:00 — no-follow: FanDuel North Dakota State @ New Mexico | 2026-12-04 spread (only 0 followed)
 ## 2026-12-04T18:41:24-05:00 — 24 games, 0 leads credited, 1 started games skipped
+## 2026-12-04T21:06:26-05:00 — no-follow: FanDuel Chargers @ Buccaneers | 2026-12-04 spread (only 0 followed)
+## 2026-12-04T21:06:26-05:00 — pack move, never credited: Eagles @ Cardinals | 2026-12-04 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-04T21:06:26-05:00 — pack move, never credited: Texans @ Steelers | 2026-12-04 spread (DraftKings, bet365)
+## 2026-12-04T21:06:26-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 spread (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T21:06:26-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T21:06:26-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T21:06:26-05:00 — kickoff passed, dropped 1 pending candidate(s) uncredited: San Diego State @ Boise State | 2026-12-04
+## 2026-12-04T21:06:27-05:00 — 24 games, 0 leads credited, 3 started games skipped
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 spread (BetMGM, DraftKings)
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 total (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: North Dakota State @ New Mexico | 2026-12-04 spread (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: North Dakota State @ New Mexico | 2026-12-04 total (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T22:11:56-05:00 — pack move, never credited: Jacksonville State @ Liberty | 2026-12-04 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T22:11:56-05:00 — 24 games, 0 leads credited, 3 started games skipped
+## 2026-12-04T23:27:15-05:00 — pack move, never credited: North Dakota State @ New Mexico | 2026-12-04 spread (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T23:27:15-05:00 — pack move, never credited: North Dakota State @ New Mexico | 2026-12-04 total (BetMGM, DraftKings, FanDuel)
+## 2026-12-04T23:27:15-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 spread (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T23:27:15-05:00 — pack move, never credited: Louisiana Tech @ Georgia Southern | 2026-12-04 total (BetMGM, DraftKings, FanDuel, Kalshi)
+## 2026-12-04T23:27:15-05:00 — 24 games, 0 leads credited, 3 started games skipped
