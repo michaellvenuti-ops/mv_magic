@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Mount St Marys at Niagara (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 135.5 — Rider at Canisius (TRAILING FAVE) | pregame favorite Canisius trails at half (Rider leads); pace is slow (proj 122.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 19:47:02 ET
 ## 2026-12-04 19:48:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -110 — Manhattan at Fairfield (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 145.5 (gap -9.5, bar 5) | H1 68 | as of 19:48:03 ET
+## 2026-12-04 19:48:09 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 129.5 -110 — Wagner at High Point (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:48:03 ET
