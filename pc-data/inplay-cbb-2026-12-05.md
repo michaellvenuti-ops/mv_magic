@@ -131,3 +131,7 @@ NEW IN-PLAY CBB: PLAY: Over 157.5 — Hou Christian at McNeese (2ND BITE) | 1H t
 NEW IN-PLAY CBB: PLAY: Under 155.5 -110 — Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET
 ## 2026-12-05 18:20:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 130.5 -109 — SMU at DePaul (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 130.5 (gap -26.5, bar 5) | H1 52 | as of 18:20:02 ET
+## 2026-12-05 18:27:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 120.5 -106 — Texas St at Houston (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 120.5 (gap -18.5, bar 5) | H1 51 | as of 18:27:01 ET
+## 2026-12-05 18:30:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 157.5 -120 — UAB at Troy (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 18:30:02 ET
