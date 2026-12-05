@@ -107,3 +107,5 @@ NEW IN-PLAY CBB: PLAY: Under 153.5 -110 — Oral Roberts at Arkansas (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 165.5 — North Dakota at UTEP (TRAILING FAVE) | pregame favorite UTEP trails at half (North Dakota leads); pace agrees (proj 174.0 vs live 165.5) — comeback-fave Over | H1 87 | as of 16:52:02 ET
 ## 2026-12-05 16:53:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 155.5 -118 — USC at Oregon (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 155.5 (gap -13.5, bar 5) | H1 71 | as of 16:53:05 ET
+## 2026-12-05 16:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 127.5 -114 — San Diego at Wyoming (PACE) | pace proj 102.0 (H1 51 x 2) vs live total 127.5 (gap -25.5, bar 5) | H1 51 | as of 16:56:02 ET
