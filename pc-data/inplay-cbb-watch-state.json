@@ -1363,7 +1363,8 @@
   "401911282": {
    "matchup": "Alfred St at Binghamton",
    "date": "2026-12-05",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920738": {
    "matchup": "Northwestern at BYU",
@@ -1528,12 +1529,15 @@
   "401929279": {
    "matchup": "Temple at Penn",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Temple",
    "dog_team": "Penn",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "alerted_at": "2026-12-05T17:46:04",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 177.5 \u2014 Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET"
   },
   "401921724": {
    "matchup": "Stetson at Miami",
@@ -1573,12 +1577,15 @@
   "401913422": {
    "matchup": "Idaho at Portland St",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Portland St",
    "dog_team": "Idaho",
-   "pregame_total": 149.5
+   "pregame_total": 149.5,
+   "alerted_at": "2026-12-05T17:45:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 156.5 \u2014 Idaho at Portland St (TRAILING FAVE) | pregame favorite Portland St trails at half (Idaho leads); pace is slow (proj 150.0 vs live 156.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 17:45:02 ET"
   },
   "401911824": {
    "matchup": "Samford at Tennessee Tech",
@@ -1668,7 +1675,7 @@
    "spread": 1.5,
    "fav_team": "Toledo",
    "dog_team": "Kent State",
-   "pregame_total": 152.5
+   "pregame_total": 153.5
   },
   "401922033": {
    "matchup": "Montana at Utah State",
