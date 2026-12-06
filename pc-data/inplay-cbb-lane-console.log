@@ -50420,3 +50420,203 @@ SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
 NO TRIGGER
 SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
 [2026-12-05 20:45:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:46:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-513: PLAY: Under 145.5 -115 — MTSU at Belmont (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 145.5 (gap -7.5, bar 5) | H1 69 | as of 20:47:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 42af4ead6f75533a22e0a6e538e845837ad1696b but expected 4ef08c46af6006f3da119287b2df0c3ce02fa849","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (e0bb21ff932a)
+github: log push failed (HTTP 409: {'error': '{"message":"is at c739aa1eacddd445ed12558494b040298ecfbc75 but expected e0bb21ff932a77cd5a1bbe908f831cfcdb5a09d6","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 14c01ae7676a9619ddcf28a1b5bf5c6245a8170e but expected 25ef4c2d92604e7e434f15870c3351a4f150806c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+TRIGGER: PLAY: Under 145.5 -115 — MTSU at Belmont (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 145.5 (gap -7.5, bar 5) | H1 69 | as of 20:47:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 20:47:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (MTSU at Belmont)
+[2026-12-05 20:47:42 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 0b24cc9562afa5e899918b362360828923205355 but expected 14c01ae7676a9619ddcf28a1b5bf5c6245a8170e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 20:47:46 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 2b2c09e634c61c3f25a0b9923b37c20e5c1fd288 but expected 7ae61302ffb6757e3138a2087b4ad3b618f47f6e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 20:47:46 ET] fast push gave up -- the regular 10-min sync is the backstop
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:48:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-514: PLAY: Under 132.5 — East Texas A&M at SF Austin (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 132.5 (gap -20.5, bar 5) | H1 56 | as of 20:49:03 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (b95e3f967acf)
+github: log push failed (HTTP 409: {'error': '{"message":"is at b8a3820c190fd9353bd7a4ae2646711d8760ffb5 but expected b95e3f967acf431b953af8875d76730b0ecdf485","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (ef33bc5736bd)
+TRIGGER: PLAY: Under 132.5 — East Texas A&M at SF Austin (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 132.5 (gap -20.5, bar 5) | H1 56 | as of 20:49:03 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 20:49:25 ET] lane run: inplay_cbb_watch exit 0 in 24s -- 1 new alert(s) (East Texas A&M at SF Austin)
+[2026-12-05 20:49:26 ET] fast push OK (attempt 1, commit 2083544b91f6) for 1 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:50:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-515: PLAY: Under 124.5 -114 — Purdue at Iowa State (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 124.5 (gap -24.5, bar 5) | H1 50 | as of 20:51:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 99f303870f09564578fd9bd4989de65d1634f261 but expected 98333a440e6b9ace1ff4d3cbaa43d04ba037f52d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry ok (640d2f00395e)
+github: pushed pc-data/inplay-cbb-log.json (4333eec78cbb)
+TRIGGER: PLAY: Under 124.5 -114 — Purdue at Iowa State (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 124.5 (gap -24.5, bar 5) | H1 50 | as of 20:51:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 20:51:23 ET] lane run: inplay_cbb_watch exit 0 in 22s -- 1 new alert(s) (Purdue at Iowa State)
+[2026-12-05 20:51:24 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at b5998813844748b581ada9908ec84bf570013221 but expected 4333eec78cbbba2a497941085812dfdf7fa1e9b1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 20:51:29 ET] fast push OK (attempt 2, commit 018895f83c52) for 1 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:52:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:53:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:54:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-516: PLAY: Under 149.5 -120 — FGCU at Pepperdine (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 20:55:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (99810c95b8f5)
+github: log push failed (HTTP 409: {'error': '{"message":"is at d42b1d44121a1512c4ab08404d5d8b72aa9df1f3 but expected 99810c95b8f512d5628ae2afa06204dbbfc2f3af","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry failed (HTTP 409: {'error': '{"message":"is at 7866e1c8484e9143ed06763a26eb3a12cc1cdb65 but expected 335af3a43f44c5b603cb485fb937f68e9a8912d4","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+NEW FLAG INP-517: PLAY: Over 150.5 -115 — Montana St at N Arizona (TRAILING FAVE) | pregame favorite Montana St trails at half (N Arizona leads); pace is slow (proj 150.0 vs live 150.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 20:55:02 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (f944a1fa8a49)
+github: pushed pc-data/inplay-cbb-log.json (3a0114fba02c)
+TRIGGER: PLAY: Under 149.5 -120 — FGCU at Pepperdine (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 20:55:02 ET
+TRIGGER: PLAY: Over 150.5 -115 — Montana St at N Arizona (TRAILING FAVE) | pregame favorite Montana St trails at half (N Arizona leads); pace is slow (proj 150.0 vs live 150.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 20:55:02 ET
+SUMMARY: 121 games checked, 2 at halftime, 2 new flag(s)
+[2026-12-05 20:55:28 ET] lane run: inplay_cbb_watch exit 0 in 27s -- 2 new alert(s) (FGCU at Pepperdine; Montana St at N Arizona)
+[2026-12-05 20:55:29 ET] fast push OK (attempt 1, commit 50b9cb40af78) for 2 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:56:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:57:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:58:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 20:59:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 160.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:00:04 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 162.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:01:06 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 162.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:02:28 ET] lane run: inplay_cbb_watch exit 0 in 15s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 162.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:03:06 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-518: PLAY: Over 165.5 — Santa Clara at Grand Canyon (TRAILING FAVE) | pregame favorite Grand Canyon trails at half (Santa Clara leads); pace is slow (proj 154.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 21:04:10 ET ntfy=sent
+github: pushed pc-data/inplay-cbb-2026-12-05.md (cb90033f72c3)
+github: pushed pc-data/inplay-cbb-log.json (3303b762bd1f)
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+TRIGGER: PLAY: Over 165.5 — Santa Clara at Grand Canyon (TRAILING FAVE) | pregame favorite Grand Canyon trails at half (Santa Clara leads); pace is slow (proj 154.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 21:04:10 ET
+SUMMARY: 121 games checked, 2 at halftime, 1 new flag(s)
+[2026-12-05 21:04:18 ET] lane run: inplay_cbb_watch exit 0 in 16s -- 1 new alert(s) (Santa Clara at Grand Canyon)
+[2026-12-05 21:04:20 ET] fast push OK (attempt 1, commit 3c058b4fe4ab) for 1 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:05:05 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:06:06 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:07:07 ET] lane run: inplay_cbb_watch exit 0 in 4s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:08:04 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:09:16 ET] lane run: inplay_cbb_watch exit 0 in 12s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:10:05 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:11:12 ET] lane run: inplay_cbb_watch exit 0 in 7s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:12:04 ET] lane run: inplay_cbb_watch exit 0 in 3s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:13:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NO FLAG Xavier at Cincinnati | H1 80 proj 160.0 vs live 161.5 (inside bars / no H1)
+NO TRIGGER
+SUMMARY: 121 games checked, 1 at halftime, 0 new flag(s)
+[2026-12-05 21:14:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:15:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:16:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:17:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:18:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:19:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-519: PLAY: Over 161.5 — Weber St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Weber St leads); pace is slow (proj 156.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 78 | as of 21:20:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 5ab67b0e7aa7df8e6740c2296dcde18acce4173a but expected 48124e165029a9108cbdfcea9da67c9322f95640","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at 9328ae9b6ec356bdb4abecb1cf9970b523f51088 but expected 6f77163e3923ffafb1502fc84c6f098f3cfdc662","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: log push failed (HTTP 409: {'error': '{"message":"is at cf476b96d3d0d5cad074890c92cab749dcff5159 but expected 9328ae9b6ec356bdb4abecb1cf9970b523f51088","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: log retry ok (6e7a80b96387)
+TRIGGER: PLAY: Over 161.5 — Weber St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Weber St leads); pace is slow (proj 156.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 78 | as of 21:20:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 21:20:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Weber St at Southern Utah)
+[2026-12-05 21:20:41 ET] fast push OK (attempt 1, commit 7e8fc3af36ca) for 1 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:21:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:22:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:23:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:24:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:25:01 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+TORVIK FAIL: BartTorvik table header not found -- continuing without profile tags
+NEW FLAG INP-520: PLAY: Under 127.5 -120 — Hampton at Howard (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 127.5 (gap -15.5, bar 5) | H1 56 | as of 21:26:02 ET ntfy=sent
+github: push failed (HTTP 409: {'error': '{"message":"is at 93e1781a377aa42d6797b6b8b8414c6ce3315763 but expected aba232a760728e2f256f2bffd5868cb7a554b637","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}), retrying once in 15s
+github: retry failed (HTTP 409: {'error': '{"message":"is at b6f0662d88e07dd12dd0c5238cce9641d65d2efd but expected 3d08c5e3a6d5b0b93bbd4ab2fd8475cbda36b609","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'})
+github: pushed pc-data/inplay-cbb-log.json (744e3d0fb797)
+TRIGGER: PLAY: Under 127.5 -120 — Hampton at Howard (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 127.5 (gap -15.5, bar 5) | H1 56 | as of 21:26:02 ET
+SUMMARY: 121 games checked, 1 at halftime, 1 new flag(s)
+[2026-12-05 21:26:23 ET] lane run: inplay_cbb_watch exit 0 in 22s -- 1 new alert(s) (Hampton at Howard)
+[2026-12-05 21:26:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at a1c25078a632c8b2f2d9face88acf1d5ef93a395 but expected 744e3d0fb7974886264ceac5aea715da6ab33412","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-05 21:26:29 ET] fast push OK (attempt 2, commit 1aeb28516b33) for 1 new alert(s)
+NO TRIGGER
+SUMMARY: 121 games checked, 0 at halftime, 0 new flag(s)
+[2026-12-05 21:27:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
