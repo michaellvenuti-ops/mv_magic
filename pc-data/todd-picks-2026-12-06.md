@@ -39,3 +39,7 @@ NEW TODD PLAY: Total 21.5 -116 :: raw: "@everyone parlay Broncos 3q ml , Steeler
 NEW TODD PLAY: Total 3.5 -115 :: raw: "@everyone un3.5 team tot panthers -115 3q" :: msg 1579269287325991046 :: posted 2026-12-06T22:52:19.503Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 17:58:16 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread +1.5 -118 :: raw: "@everyone pats +1.5 -118 3q" :: msg 1579270724181295177 :: posted 2026-12-06T22:58:02.076Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 18:10:24 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 47 -124 :: raw: "@everyone un47 -124 Broncos game" :: msg 1579273801265315955 :: posted 2026-12-06T23:10:15.710Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 18:55:28 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 54.5 -130 :: raw: "@everyone un54.5 -130 pats game" :: msg 1579285103564296364 :: posted 2026-12-06T23:55:10.388Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
