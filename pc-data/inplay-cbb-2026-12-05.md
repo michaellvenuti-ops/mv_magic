@@ -171,3 +171,7 @@ NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — FGCU at Pepperdine (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 150.5 -115 — Montana St at N Arizona (TRAILING FAVE) | pregame favorite Montana St trails at half (N Arizona leads); pace is slow (proj 150.0 vs live 150.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 20:55:02 ET
 ## 2026-12-05 21:04:13 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 165.5 — Santa Clara at Grand Canyon (TRAILING FAVE) | pregame favorite Grand Canyon trails at half (Santa Clara leads); pace is slow (proj 154.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 21:04:10 ET
+## 2026-12-05 21:20:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 161.5 — Weber St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Weber St leads); pace is slow (proj 156.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 78 | as of 21:20:02 ET
+## 2026-12-05 21:26:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Hampton at Howard (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 127.5 (gap -15.5, bar 5) | H1 56 | as of 21:26:02 ET
