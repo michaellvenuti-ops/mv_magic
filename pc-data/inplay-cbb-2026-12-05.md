@@ -153,3 +153,5 @@ NEW IN-PLAY CBB: PLAY: Over 174.5 -110 — Long Beach St at Fullerton (TRAILING 
 NEW IN-PLAY CBB: PLAY: Under 157.5 -115 — Valparaiso at UNC Wilmington (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 19:54:02 ET
 ## 2026-12-05 19:54:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 138.5 — South Dakota at San Francisco (TRAILING FAVE) | pregame favorite San Francisco trails at half (South Dakota leads); pace is slow (proj 126.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 19:54:02 ET
+## 2026-12-05 19:54:11 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 161.5 -116 — Boise St at Wichita St (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 161.5 (gap -11.5, bar 5) | H1 75 | as of 19:54:02 ET
