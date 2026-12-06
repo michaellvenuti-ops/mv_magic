@@ -175,3 +175,7 @@ NEW IN-PLAY CBB: PLAY: Over 165.5 — Santa Clara at Grand Canyon (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Over 161.5 — Weber St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Weber St leads); pace is slow (proj 156.0 vs live 161.5) — the comeback-fave rule bets Over anyway | H1 78 | as of 21:20:02 ET
 ## 2026-12-05 21:26:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Hampton at Howard (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 127.5 (gap -15.5, bar 5) | H1 56 | as of 21:26:02 ET
+## 2026-12-05 21:41:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 172.5 — Southern Miss at Oregon St (TRAILING FAVE) | pregame favorite Oregon St trails at half (Southern Miss leads); pace agrees (proj 174.0 vs live 172.5) — comeback-fave Over | H1 87 | as of 21:41:02 ET
+## 2026-12-05 21:43:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 165.5 — Idaho St at Utah Tech (TRAILING FAVE) | pregame favorite Utah Tech trails at half (Idaho St leads); pace agrees (proj 168.0 vs live 165.5) — comeback-fave Over | H1 84 | as of 21:43:01 ET
