@@ -45,3 +45,5 @@ NEW IN-PLAY CBB: PLAY: Over 171.5 — Longwood at James Madison (2ND BITE) | 1H 
 NEW IN-PLAY CBB: PLAY: Under 149.5 -115 — Miss Valley St at North Texas (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 16:54:02 ET
 ## 2026-12-06 16:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 130.5 -125 — Louisiana Tech at Jax State (TRAILING FAVE) | pregame favorite Jax State trails at half (Louisiana Tech leads); pace is slow (proj 120.0 vs live 130.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 16:55:02 ET
+## 2026-12-06 17:03:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 162.5 — N Dakota St at Washington St (2ND BITE) | 1H total 84 cleared implied 1H line 74.75 by +9.2; pace proj 168.0 vs live total 162.5 -- take the Over again at the half | H1 84 | as of 17:03:02 ET
