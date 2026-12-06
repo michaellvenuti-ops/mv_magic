@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — Vermont at Florida (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Under 131.5 -115 — UT Martin at South Carolina (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 131.5 (gap -9.5, bar 5) | H1 61 | as of 12:48:02 ET
 ## 2026-12-06 12:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 147.5 -117 — Maryland at Ohio State (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 147.5 (gap -5.5, bar 5) | H1 71 | as of 12:56:02 ET
+## 2026-12-06 13:45:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 107.5 -120 — Marist at Iona (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 107.5 (gap -25.5, bar 5) | H1 41 | as of 13:45:03 ET
