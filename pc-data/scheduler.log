@@ -17451,3 +17451,29 @@
 [2026-12-05 21:12:41 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-05; skipping.
 [2026-12-05 21:12:42 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-05 21:12:42 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-05 21:42:42 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-05 21:44:06 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 168 events (20 with odds), db total 353574 snapshots / 2579 events, feeds ok 6 fail 0
+[2026-12-05 21:44:25 ET] dh_arbitrage.py: OK in 19s — ARBITRAGE: NHL DAL Stars VAN Canucks Today 10:00 PM / Today 10:00 PM / table / Shots B. Boeser Under 2.5 / Shots B. Boeser 3+ / table | DraftKings | FanDuel
+[2026-12-05 21:44:44 ET] dh_kalshi_poly_arb.py: OK in 20s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-05 21:44:47 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAF Navy Army Dec-12 3:00 PM — Total — Over 39 Bet365 -108 ($101) / Under 39.5 Bally Bet -103 ($99) — win+push at 39 — push +$96.12, miss -4.88 / -
+[2026-12-05 21:44:47 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-05 22:14:47 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-05 22:16:14 ET] dh_game_middles.py: OK in 86s — GAME MIDDLE: NBA LA Clippers MIN Timberwolves Dec-06 7:15 PM / Dec-06 7:15 PM / table / Alt Total Under 220.5 / Alt Total Over 220 / table bar_chart | Bally Bet
+[2026-12-05 22:16:57 ET] dh_nhl_totals_middles.py: OK in 43s — NHL TOTAL MIDDLE: NHL OTT Senators MTL Canadiens Dec-06 7:00 PM / Dec-06 7:00 PM / table / Total Under 6.5 / Total Over 6 / table bar_chart | Fliff | ProphetX —
+[2026-12-05 22:19:33 ET] dh_key_number_middles.py: OK in 156s — key-number-middles: 472 basketball rows excluded (football-only rule).
+[2026-12-05 22:22:04 ET] dh_basketball_key_middles.py: OK in 151s — basketball-key-middles: no new basketball middles.
+[2026-12-05 22:22:38 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-05 22:22:42 ET] rlm.py: OK in 3s
+[2026-12-05 22:22:44 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-05 22:22:46 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-05 22:23:47 ET] dh_prop_middles.py: OK in 61s — PROP MIDDLE CLEAN : NFL DAL Cowboys SEA Seahawks Dec-07 8:15 PM / Dec-07 8:15 PM / table / Rec + Rush Yards Z. Charbonnet Under 101.5 / Rec + Rush Yards Z. Char
+[2026-12-05 22:25:20 ET] dh_sog_middles.py: OK in 93s — - 0 deliverables this run
+[2026-12-05 22:25:21 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 26 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 22.5/24.5 sits at -1.0c vs 
+[2026-12-05 22:25:23 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 179 total tallied.
+[2026-12-05 22:25:25 ET] nba_first_score.py: OK in 2s — nba-first-score: 1 new, 1 unverified, 314 total tallied.
+[2026-12-05 22:25:26 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 4 new, 0 unverified, 464 total tallied.
+[2026-12-05 22:25:31 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 12 new, 0 unverified, 1742 total tallied.
+[2026-12-05 22:25:32 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 897 total tallied.
+[2026-12-05 22:25:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-05; skipping.
+[2026-12-05 22:25:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-05 22:25:34 ET] syncing to GitHub (regular 10-minute sync)
