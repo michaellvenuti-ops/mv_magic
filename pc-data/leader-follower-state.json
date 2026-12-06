@@ -381,48 +381,39 @@
   "49ers @ Giants | 2026-12-05": {
    "books": {
     "BetMGM": {
-     "spread": 7.0,
-     "total": 46.5
+     "spread": 7.5,
+     "total": 47.0
     },
     "Caesars": {
-     "spread": 7.0,
+     "spread": 7.5,
      "total": 46.5
     },
     "DraftKings": {
-     "spread": 7.0,
-     "total": 46.5
+     "spread": 7.5,
+     "total": 47.5
     },
     "FanDuel": {
-     "spread": 7.0,
+     "spread": 7.5,
      "total": 46.5
     },
     "Fanatics": {
-     "spread": 7.0,
+     "spread": 7.5,
      "total": 46.5
     },
     "Hard Rock": {
      "spread": 7.0,
-     "total": 46.5
+     "total": 47.0
     },
     "Kalshi": {
      "spread": 7.5,
      "total": 46.5
     },
     "bet365": {
-     "spread": 6.5,
-     "total": 46.5
+     "spread": 7.5,
+     "total": 47.5
     }
    },
-   "pending": [
-    {
-     "book": "Kalshi",
-     "direction": 1,
-     "market": "spread",
-     "new": 7.5,
-     "old": 6.5,
-     "ts": "2026-12-05T17:31:49-05:00"
-    }
-   ]
+   "pending": []
   },
   "Air Force @ Army | 2026-11-05": {
    "books": {
@@ -9994,7 +9985,7 @@
     },
     "Hard Rock": {
      "spread": -6.0,
-     "total": 41.5
+     "total": 42.0
     },
     "Kalshi": {
      "spread": -5.5,
@@ -14299,7 +14290,7 @@
     },
     "Fanatics": {
      "spread": -7.0,
-     "total": 52.0
+     "total": 52.5
     },
     "Hard Rock": {
      "spread": -7.0,
@@ -15011,7 +15002,7 @@
    "books": {
     "BetMGM": {
      "spread": -17.0,
-     "total": 36.0
+     "total": 36.5
     },
     "Caesars": {
      "spread": -17.0,
@@ -15026,7 +15017,7 @@
      "total": 36.5
     },
     "Fanatics": {
-     "spread": -17.0,
+     "spread": -16.5,
      "total": 36.5
     },
     "Hard Rock": {
@@ -15034,7 +15025,7 @@
      "total": 36.0
     },
     "Kalshi": {
-     "spread": -16.5,
+     "spread": -17.5,
      "total": 36.5
     },
     "bet365": {
@@ -15042,7 +15033,16 @@
      "total": 36.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "Kalshi",
+     "direction": -1,
+     "market": "spread",
+     "new": -17.5,
+     "old": -16.5,
+     "ts": "2026-12-05T19:55:17-05:00"
+    }
+   ]
   },
   "Dolphins @ Colts | 2026-11-10": {
    "books": {
@@ -16040,7 +16040,7 @@
    "books": {
     "BetMGM": {
      "spread": 4.0,
-     "total": 37.5
+     "total": 38.0
     },
     "Caesars": {
      "spread": 4.0,
@@ -16055,7 +16055,7 @@
      "total": 38.5
     },
     "Fanatics": {
-     "spread": 4.0,
+     "spread": 3.5,
      "total": 38.0
     },
     "Hard Rock": {
@@ -39924,12 +39924,12 @@
   "North Texas @ UTSA | 2026-12-05": {
    "books": {
     "BetMGM": {
-     "spread": -4.5,
-     "total": 58.5
+     "spread": -4.0,
+     "total": 57.5
     },
     "Caesars": {
      "spread": -4.5,
-     "total": 58.0
+     "total": 57.5
     },
     "DraftKings": {
      "spread": -4.5,
@@ -39940,8 +39940,8 @@
      "total": 57.5
     },
     "Fanatics": {
-     "spread": -4.5,
-     "total": 58.0
+     "spread": -4.0,
+     "total": 57.5
     },
     "Kalshi": {
      "spread": -4.5,
@@ -44796,7 +44796,7 @@
      "total": 44.5
     },
     "FanDuel": {
-     "spread": -6.5,
+     "spread": -7.0,
      "total": 44.5
     },
     "Fanatics": {
@@ -61775,23 +61775,23 @@
     },
     "Caesars": {
      "spread": -14.0,
-     "total": 40.5
+     "total": 41.5
     },
     "DraftKings": {
      "spread": -14.0,
      "total": 40.5
     },
     "FanDuel": {
-     "spread": -13.5,
-     "total": 40.5
+     "spread": -14.5,
+     "total": 41.5
     },
     "Fanatics": {
      "spread": -14.0,
-     "total": 39.5
+     "total": 40.5
     },
     "Kalshi": {
      "spread": -14.5,
-     "total": 39.5
+     "total": 40.5
     },
     "bet365": {
      "spread": -14.5,
@@ -70066,6 +70066,11 @@
      "game": "Kennesaw State @ Western Kentucky | 2026-11-28",
      "market": "total",
      "ts": "2026-11-28T16:23:21-05:00"
+    },
+    {
+     "game": "49ers @ Giants | 2026-12-05",
+     "market": "spread",
+     "ts": "2026-12-05T19:55:17-05:00"
     }
    ],
    "bet365": [
