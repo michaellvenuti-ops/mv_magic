@@ -17501,3 +17501,35 @@
 [2026-12-05 23:38:19 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-05; skipping.
 [2026-12-05 23:38:21 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-05 23:38:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-06 00:08:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-06 00:09:24 ET] odds_recorder.py: OK in 33s — SUMMARY: recorded 168 events (13 with odds), db total 353910 snapshots / 2579 events, feeds ok 6 fail 0
+[2026-12-06 00:10:11 ET] dh_arbitrage.py: OK in 47s — arbitrage: no new qualifying pairs (silent).
+[2026-12-06 00:10:30 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-06 00:10:33 ET] wide_builds.py: OK in 3s — NEW BUILD: NBA LA Clippers MIN Timberwolves Dec-06 7:15 PM — Total — Over 219 ProphetX -102 ($99) / Under 219.5 Bet365 -106 ($101) — win+push at 219 — push +$95
+[2026-12-06 00:10:34 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-06 00:40:34 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-06 00:41:53 ET] dh_game_middles.py: OK in 79s — GAME MIDDLE: NCAAB Mount St. Mary's Canisius Today 1:00 PM / Today 1:00 PM / table / Spread Mount St. Mary's -3.5 / Spread Canisius +4.5 / table | Bally Bet | t
+[2026-12-06 00:42:45 ET] dh_nhl_totals_middles.py: OK in 51s — NHL TOTAL MIDDLE: NHL OTT Senators MTL Canadiens Today 7:00 PM / Today 7:00 PM / table / Total Under 6.5 / Total Over 6 / table | DraftKings | Caesars — window 
+[2026-12-06 00:45:23 ET] dh_key_number_middles.py: OK in 158s — key-number-middles: 262 basketball rows excluded (football-only rule).
+[2026-12-06 00:48:30 ET] dh_basketball_key_middles.py: OK in 187s — basketball-key-middles: no new basketball middles.
+[2026-12-06 00:49:08 ET] hung_number.py: FAILED (exit 2) in 37s — write state. Re-run with --dump and send the dump file.
+[2026-12-06 00:49:13 ET] rlm.py: OK in 5s
+[2026-12-06 00:49:16 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-06 00:49:17 ET] steam_side.py: OK in 2s — steam-side: 10 games, no new flags (silent).
+[2026-12-06 00:50:26 ET] dh_prop_middles.py: OK in 68s — PROP MIDDLE CLEAN : NFL MIA Dolphins DEN Broncos Today 4:05 PM / Today 4:05 PM / table / Receiving Yards C. Douglas Under 40.5 / Alt Recv Yards C. Douglas 40+ /
+[2026-12-06 00:52:08 ET] dh_sog_middles.py: OK in 102s — - 0 deliverables this run
+[2026-12-06 00:52:11 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 26 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 22.5/24.5 sits at -1.0c vs 
+[2026-12-06 00:52:12 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 179 total tallied.
+[2026-12-06 00:52:13 ET] nba_first_score.py: OK in 2s — nba-first-score: 1 new, 1 unverified, 315 total tallied.
+[2026-12-06 00:52:15 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 2 new, 0 unverified, 467 total tallied.
+[2026-12-06 00:52:17 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 2 new, 0 unverified, 1752 total tallied.
+[2026-12-06 00:52:18 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 1 new, 0 unverified, 899 total tallied.
+[2026-12-06 00:52:20 ET] pace_board.py: OK in 2s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
+[2026-12-06 00:52:21 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-06 00:52:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-06 01:22:21 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-06 01:23:26 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 168 events (13 with odds), db total 354078 snapshots / 2579 events, feeds ok 6 fail 0
+[2026-12-06 01:24:11 ET] dh_arbitrage.py: OK in 45s — arbitrage: no new qualifying pairs (silent).
+[2026-12-06 01:24:27 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-06 01:24:30 ET] wide_builds.py: OK in 2s — NEW BUILD: NHL EDM Oilers CHI Blackhawks Today 7:00 PM — Total — Over 6 BetMGM -115 ($102) / Under 6 Caesars -104 ($98) — win+push at 6 — push +$0.00, miss -7.7
+[2026-12-06 01:24:30 ET] syncing to GitHub (wide-builds banked new builds)
