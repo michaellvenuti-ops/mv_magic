@@ -149,3 +149,5 @@ NEW IN-PLAY CBB: PLAY: Under 131.5 — Army at UAlbany (PACE) | pace proj 106.0 
 NEW IN-PLAY CBB: PLAY: Under 130.5 -115 — UMass Lowell at Boston College (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 130.5 (gap -12.5, bar 5) | H1 59 | as of 19:51:01 ET
 ## 2026-12-05 19:52:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 174.5 -110 — Long Beach St at Fullerton (TRAILING FAVE) | pregame favorite Fullerton trails at half (Long Beach St leads); pace agrees (proj 180.0 vs live 174.5) — comeback-fave Over | H1 90 | as of 19:52:06 ET
+## 2026-12-05 19:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 157.5 -115 — Valparaiso at UNC Wilmington (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 19:54:02 ET
