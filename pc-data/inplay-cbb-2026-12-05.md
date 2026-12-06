@@ -143,3 +143,5 @@ NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Kent State at Toledo (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 149.5 -125 — Montana at Utah State (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 149.5 (gap -13.5, bar 5) | H1 68 | as of 19:26:03 ET
 ## 2026-12-05 19:43:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — Kansas City at Duquesne (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 133.5 (gap -19.5, bar 5) | H1 57 | as of 19:43:01 ET
+## 2026-12-05 19:47:26 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 131.5 — Army at UAlbany (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 131.5 (gap -25.5, bar 5) | H1 53 | as of 19:47:25 ET
