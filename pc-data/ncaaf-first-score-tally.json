@@ -12518,18 +12518,18 @@
    "winner": "Utah Utes"
   },
   {
-   "date": "2026-12-05",
    "away": "Texas Longhorns",
-   "home": "Georgia Bulldogs",
+   "date": "2026-12-05",
+   "final": "17-34",
    "first": "Georgia Bulldogs",
-   "first_side": "home",
-   "first_kind": "TD",
    "first_elapsed_sec": 368,
-   "winner": "Georgia Bulldogs",
-   "seq": "0-7>0-10>3-10>3-17>3-24>10-24>17-24>17-27>17-34",
+   "first_kind": "TD",
+   "first_side": "home",
+   "home": "Georgia Bulldogs",
    "lead_changes": 0,
+   "seq": "0-7>0-10>3-10>3-17>3-24>10-24>17-24>17-27>17-34",
    "ties": 0,
-   "final": "17-34"
+   "winner": "Georgia Bulldogs"
   },
   {
    "away": "Toledo Rockets",
@@ -12544,6 +12544,20 @@
    "seq": "7-0>10-0>10-7>10-14>10-16>17-16",
    "ties": 0,
    "winner": "Toledo Rockets"
+  },
+  {
+   "date": "2026-12-05",
+   "away": "UCLA Bruins",
+   "home": "Indiana Hoosiers",
+   "first": "UCLA Bruins",
+   "first_side": "away",
+   "first_kind": "TD",
+   "first_elapsed_sec": 376,
+   "winner": "Indiana Hoosiers",
+   "seq": "7-0>7-3>7-10>7-17>14-17>14-24>21-24>21-31",
+   "lead_changes": 1,
+   "ties": 0,
+   "final": "21-31"
   },
   {
    "away": "Wake Forest Demon Deacons",
@@ -14546,7 +14560,7 @@
    "won_by_one_when_first_pct": 11.1
   },
   "Indiana Hoosiers": {
-   "gp": 12,
+   "gp": 13,
    "scored_first": 8,
    "kinds": {
     "FG": 1,
@@ -14554,11 +14568,11 @@
     "Safety": 1
    },
    "won_when_first": 8,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 66.7,
+   "scored_first_pct": 61.5,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 60.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Northern Arizona Lumberjacks": {
@@ -15138,18 +15152,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "UCLA Bruins": {
-   "gp": 12,
-   "scored_first": 8,
+   "gp": 13,
+   "scored_first": 9,
    "kinds": {
     "FG": 4,
-    "TD": 4,
+    "TD": 5,
     "Safety": 0
    },
    "won_when_first": 8,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 66.7,
-   "win_pct_when_first": 100.0,
+   "scored_first_pct": 69.2,
+   "win_pct_when_first": 88.9,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -16371,20 +16385,20 @@
   }
  },
  "league": {
-  "games": 897,
+  "games": 898,
   "home_scored_first": 529,
   "first_team_won": 624,
   "first_team_won_by_one": 13,
   "first_team_won_by_one_pct": 1.4,
   "kinds": {
    "FG": 250,
-   "TD": 645,
+   "TD": 646,
    "Safety": 2
   },
   "avg_lead_changes": 0.99,
   "median_first_score_sec": 345,
-  "home_scored_first_pct": 59.0,
-  "first_team_win_pct": 69.6
+  "home_scored_first_pct": 58.9,
+  "first_team_win_pct": 69.5
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -17008,9 +17022,9 @@
    "avg_per_game": 0.42
   },
   "Indiana Hoosiers": {
-   "games": 12,
-   "lead_changes": 8,
-   "avg_per_game": 0.67
+   "games": 13,
+   "lead_changes": 9,
+   "avg_per_game": 0.69
   },
   "Northern Arizona Lumberjacks": {
    "games": 1,
@@ -17193,9 +17207,9 @@
    "avg_per_game": 0.73
   },
   "UCLA Bruins": {
-   "games": 12,
-   "lead_changes": 8,
-   "avg_per_game": 0.67
+   "games": 13,
+   "lead_changes": 9,
+   "avg_per_game": 0.69
   },
   "California Golden Bears": {
    "games": 11,
