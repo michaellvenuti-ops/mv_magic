@@ -1796,7 +1796,8 @@
    "pregame_total": 140.5,
    "alerted_at": "2026-12-05T19:43:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 133.5 -120 \u2014 Kansas City at Duquesne (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 133.5 (gap -19.5, bar 5) | H1 57 | as of 19:43:01 ET"
+   "alert_detail": "PLAY: Under 133.5 -120 \u2014 Kansas City at Duquesne (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 133.5 (gap -19.5, bar 5) | H1 57 | as of 19:43:01 ET",
+   "final": true
   },
   "401920861": {
    "matchup": "Bethune at Marshall",
@@ -1806,7 +1807,8 @@
    "spread": 6.5,
    "fav_team": "Marshall",
    "dog_team": "Bethune",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "final": true
   },
   "401919035": {
    "matchup": "Boise St at Wichita St",
@@ -1819,7 +1821,8 @@
    "pregame_total": 161.5,
    "alerted_at": "2026-12-05T19:54:11",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 161.5 -116 \u2014 Boise St at Wichita St (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 161.5 (gap -11.5, bar 5) | H1 75 | as of 19:54:02 ET"
+   "alert_detail": "PLAY: Under 161.5 -116 \u2014 Boise St at Wichita St (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 161.5 (gap -11.5, bar 5) | H1 75 | as of 19:54:02 ET",
+   "final": true
   },
   "401917970": {
    "matchup": "S Dakota St at Abilene Chrstn",
@@ -1843,7 +1846,8 @@
    "pregame_total": 157.5,
    "alerted_at": "2026-12-05T19:52:08",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 174.5 -110 \u2014 Long Beach St at Fullerton (TRAILING FAVE) | pregame favorite Fullerton trails at half (Long Beach St leads); pace agrees (proj 180.0 vs live 174.5) \u2014 comeback-fave Over | H1 90 | as of 19:52:06 ET"
+   "alert_detail": "PLAY: Over 174.5 -110 \u2014 Long Beach St at Fullerton (TRAILING FAVE) | pregame favorite Fullerton trails at half (Long Beach St leads); pace agrees (proj 180.0 vs live 174.5) \u2014 comeback-fave Over | H1 90 | as of 19:52:06 ET",
+   "final": true
   },
   "401912234": {
    "matchup": "Army at UAlbany",
@@ -2006,12 +2010,15 @@
   "401913425": {
    "matchup": "Weber St at Southern Utah",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 4.5,
    "fav_team": "Southern Utah",
    "dog_team": "Weber St",
-   "pregame_total": 160.5
+   "pregame_total": 160.5,
+   "alerted_at": "2026-12-05T21:20:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 161.5 \u2014 Weber St at Southern Utah (TRAILING FAVE) | pregame favorite Southern Utah trails at half (Weber St leads); pace is slow (proj 156.0 vs live 161.5) \u2014 the comeback-fave rule bets Over anyway | H1 78 | as of 21:20:02 ET"
   },
   "401917383": {
    "matchup": "CA Baptist at UC Riverside",
