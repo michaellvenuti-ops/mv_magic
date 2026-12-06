@@ -12,3 +12,5 @@
 - 2026-12-05: Colorado Avalanche @ New York Rangers — first goal: Colorado Avalanche (EV, Brent Burns, 3:52 in); lead changes 2; final 4-3
 - 2026-12-05: Toronto Maple Leafs @ Carolina Hurricanes — first goal: Toronto Maple Leafs (PP, Nick Paul, 11:23 in); lead changes 3; final 3-4
 - 2026-12-05: Winnipeg Jets @ Vegas Golden Knights — first goal: Winnipeg Jets (EV, Mark Scheifele, 35:57 in); lead changes 1; final 2-3
+## 2026-12-05T23:38:15-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 465 games through 2026-12-05
+- 2026-12-05: Philadelphia Flyers @ Minnesota Wild — first goal: Minnesota Wild (EV, Maxim Shabanov, 24:51 in); lead changes 0; final 1-2
