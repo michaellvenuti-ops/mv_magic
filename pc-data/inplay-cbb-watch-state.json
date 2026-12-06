@@ -1829,7 +1829,8 @@
    "spread": 1.5,
    "fav_team": "Abilene Chrstn",
    "dog_team": "S Dakota St",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "final": true
   },
   "401917381": {
    "matchup": "Long Beach St at Fullerton",
@@ -1878,7 +1879,8 @@
    "pregame_total": 136.5,
    "alerted_at": "2026-12-05T19:51:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 130.5 -115 \u2014 UMass Lowell at Boston College (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 130.5 (gap -12.5, bar 5) | H1 59 | as of 19:51:01 ET"
+   "alert_detail": "PLAY: Under 130.5 -115 \u2014 UMass Lowell at Boston College (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 130.5 (gap -12.5, bar 5) | H1 59 | as of 19:51:01 ET",
+   "final": true
   },
   "401929280": {
    "matchup": "Saint Joseph's at Villanova",
@@ -1948,12 +1950,15 @@
   "401911350": {
    "matchup": "Santa Clara at Grand Canyon",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Grand Canyon",
    "dog_team": "Santa Clara",
-   "pregame_total": 166.5
+   "pregame_total": 166.5,
+   "alerted_at": "2026-12-05T21:04:13",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 165.5 \u2014 Santa Clara at Grand Canyon (TRAILING FAVE) | pregame favorite Grand Canyon trails at half (Santa Clara leads); pace is slow (proj 154.0 vs live 165.5) \u2014 the comeback-fave rule bets Over anyway | H1 77 | as of 21:04:10 ET"
   },
   "401909777": {
    "matchup": "Purdue at Iowa State",
