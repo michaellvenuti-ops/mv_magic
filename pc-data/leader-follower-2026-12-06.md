@@ -1,1 +1,3 @@
 ## 2026-12-06T00:49:16-05:00 — 24 games, 0 leads credited, 8 started games skipped
+## 2026-12-06T03:33:08-05:00 — pack move, never credited: Texans @ Steelers | 2026-12-06 spread (DraftKings, bet365)
+## 2026-12-06T03:33:09-05:00 — 24 games, 0 leads credited, 8 started games skipped
