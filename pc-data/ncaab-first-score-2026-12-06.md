@@ -29,3 +29,7 @@
 - 2026-12-06: Maine Maritime Mariners @ Dartmouth Big Green — first: Dartmouth Big Green (FT, 0:53 in); lead changes 0; final 61-98
 - 2026-12-06: Navy Midshipmen @ Air Force Falcons — first: Navy Midshipmen (FT, 0:19 in); lead changes 1; final 74-88
 - 2026-12-06: Southeast Missouri State Redhawks @ Saint Louis Billikens — first: Southeast Missouri State Redhawks (2PT, 0:23 in); lead changes 3; final 73-98
+## 2026-12-06T17:31:27-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 1779 games through 2026-12-06
+- 2026-12-06: Little Rock Trojans @ Arkansas State Red Wolves — first: Arkansas State Red Wolves (3PT, 0:30 in); lead changes 12; final 77-88
+- 2026-12-06: Calumet St. Joseph Crimson Wave @ UIC Flames — first: Calumet St. Joseph Crimson Wave (3PT, 1:04 in); lead changes 1; final 47-131
+- 2026-12-06: Butler Bulldogs @ North Carolina Tar Heels — first: Butler Bulldogs (2PT, 0:53 in); lead changes 1; final 80-84
