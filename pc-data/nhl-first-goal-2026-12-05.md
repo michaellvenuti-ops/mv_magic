@@ -7,3 +7,8 @@
 - 2026-12-05: Columbus Blue Jackets @ Nashville Predators — first goal: Nashville Predators (PP, Filip Forsberg, 19:10 in); lead changes 1; final 2-1
 - 2026-12-05: New Jersey Devils @ Pittsburgh Penguins — first goal: New Jersey Devils (EV, Jack Hughes, 16:59 in); lead changes 0; final 7-4
 - 2026-12-05: Washington Capitals @ Calgary Flames — first goal: Washington Capitals (EV, Pierre-Luc Dubois, 19:17 in); lead changes 0; final 10-3
+## 2026-12-05T22:25:26-05:00 -- NHL FIRST GOAL (PC): 4 new final(s) tallied; season 464 games through 2026-12-05
+- 2026-12-05: Tampa Bay Lightning @ Ottawa Senators — first goal: Ottawa Senators (EV, Tyler Kleven, 2:32 in); lead changes 0; final 0-4
+- 2026-12-05: Colorado Avalanche @ New York Rangers — first goal: Colorado Avalanche (EV, Brent Burns, 3:52 in); lead changes 2; final 4-3
+- 2026-12-05: Toronto Maple Leafs @ Carolina Hurricanes — first goal: Toronto Maple Leafs (PP, Nick Paul, 11:23 in); lead changes 3; final 3-4
+- 2026-12-05: Winnipeg Jets @ Vegas Golden Knights — first goal: Winnipeg Jets (EV, Mark Scheifele, 35:57 in); lead changes 1; final 2-3
