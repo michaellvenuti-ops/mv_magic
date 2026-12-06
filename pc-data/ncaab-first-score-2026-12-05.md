@@ -93,3 +93,13 @@
 - 2026-12-05: Miami (OH) RedHawks @ Buffalo Bulls — first: Miami (OH) RedHawks (FT, 0:17 in); lead changes 9; final 72-75
 - 2026-12-05: SMU Mustangs @ DePaul Blue Demons — first: SMU Mustangs (2PT, 0:25 in); lead changes 6; final 61-57
 - 2026-12-05: UAB Blazers @ Troy Trojans — first: Troy Trojans (FT, 0:17 in); lead changes 3; final 84-75
+## 2026-12-05T21:12:39-05:00 -- NCAAB FIRST SCORE (PC): 9 new final(s) tallied; season 1730 games through 2026-12-05
+- 2026-12-05: Kansas City Roos @ Duquesne Dukes — first: Kansas City Roos (2PT, 1:33 in); lead changes 4; final 76-71
+- 2026-12-05: Bethune-Cookman Wildcats @ Marshall Thundering Herd — first: Marshall Thundering Herd (2PT, 0:17 in); lead changes 4; final 74-86
+- 2026-12-05: Boise State Broncos @ Wichita State Shockers — first: Wichita State Shockers (FT, 0:17 in); lead changes 4; final 75-93
+- 2026-12-05: Long Beach State Beach @ Cal State Fullerton Titans — first: Long Beach State Beach (2PT, 0:45 in); lead changes 6; final 91-84
+- 2026-12-05: UT Rio Grande Valley Vaqueros @ LSU New Orleans Privateers — first: UT Rio Grande Valley Vaqueros (3PT, 0:16 in); lead changes 6; final 78-73
+- 2026-12-05: Kent State Golden Flashes @ Toledo Rockets — first: Toledo Rockets (3PT, 0:47 in); lead changes 5; final 72-56
+- 2026-12-05: Montana Grizzlies @ Utah State Aggies — first: Montana Grizzlies (3PT, 0:13 in); lead changes 1; final 47-97
+- 2026-12-05: South Dakota State Jackrabbits @ Abilene Christian Wildcats — first: Abilene Christian Wildcats (2PT, 0:43 in); lead changes 3; final 75-58
+- 2026-12-05: UMass Lowell River Hawks @ Boston College Eagles — first: Boston College Eagles (2PT, 0:23 in); lead changes 4; final 59-75
