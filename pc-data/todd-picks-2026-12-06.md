@@ -23,3 +23,5 @@ NEW TODD PLAY: Total 47.5 -120 :: raw: "@everyone ov47.5 attempts burrow -120 be
 NEW TODD PLAY: Total 46.5 -115 :: raw: "@everyone ov46.5 -115 titans" :: msg 1579230225722507325 :: posted 2026-12-06T20:17:06.491Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 16:07:40 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 45.5 :: raw: "Tried to get burrow at ov45.5 and ended up w 47.5 and it’s gonna cost me" :: msg 1579242867984040109 :: posted 2026-12-06T21:07:20.641Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 16:17:46 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) 380 :: raw: "@everyone tie 1q dolphins +380..risk .20 for .76" :: msg 1579245474811093098 :: posted 2026-12-06T21:17:42.157Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
