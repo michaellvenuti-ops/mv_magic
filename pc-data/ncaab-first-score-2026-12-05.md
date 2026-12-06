@@ -103,3 +103,16 @@
 - 2026-12-05: Montana Grizzlies @ Utah State Aggies — first: Montana Grizzlies (3PT, 0:13 in); lead changes 1; final 47-97
 - 2026-12-05: South Dakota State Jackrabbits @ Abilene Christian Wildcats — first: Abilene Christian Wildcats (2PT, 0:43 in); lead changes 3; final 75-58
 - 2026-12-05: UMass Lowell River Hawks @ Boston College Eagles — first: Boston College Eagles (2PT, 0:23 in); lead changes 4; final 59-75
+## 2026-12-05T22:25:31-05:00 -- NCAAB FIRST SCORE (PC): 12 new final(s) tallied; season 1742 games through 2026-12-05
+- 2026-12-05: Florida Gulf Coast Eagles @ Pepperdine Waves — first: Pepperdine Waves (2PT, 0:42 in); lead changes 4; final 67-75
+- 2026-12-05: Valparaiso Beacons @ UNC Wilmington Seahawks — first: Valparaiso Beacons (2PT, 0:20 in); lead changes 1; final 77-87
+- 2026-12-05: Northwestern State Demons @ Lamar Cardinals — first: Northwestern State Demons (2PT, 1:25 in); lead changes 2; final 70-69
+- 2026-12-05: South Dakota Coyotes @ San Francisco Dons — first: San Francisco Dons (2PT, 1:16 in); lead changes 8; final 58-79
+- 2026-12-05: Army Black Knights @ UAlbany Great Danes — first: Army Black Knights (2PT, 0:31 in); lead changes 16; final 93-86
+- 2026-12-05: Charleston Southern Buccaneers @ South Carolina State Bulldogs — first: South Carolina State Bulldogs (2PT, 1:28 in); lead changes 4; final 54-59
+- 2026-12-05: Villanova Wildcats @ Saint Joseph's Hawks — first: Saint Joseph's Hawks (2PT, 1:11 in); lead changes 5; final 74-68
+- 2026-12-05: East Texas A&M Lions @ Stephen F. Austin Lumberjacks — first: East Texas A&M Lions (2PT, 0:46 in); lead changes 7; final 66-73
+- 2026-12-05: Middle Tennessee Blue Raiders @ Belmont Bruins — first: Belmont Bruins (3PT, 0:22 in); lead changes 2; final 65-71
+- 2026-12-05: Montana State Bobcats @ Northern Arizona Lumberjacks — first: Montana State Bobcats (2PT, 0:30 in); lead changes 5; final 61-80
+- 2026-12-05: Purdue Boilermakers @ Iowa State Cyclones — first: Purdue Boilermakers (3PT, 0:41 in); lead changes 3; final 43-69
+- 2026-12-05: Xavier Musketeers @ Cincinnati Bearcats — first: Cincinnati Bearcats (2PT, 0:11 in); lead changes 2; final 81-95
