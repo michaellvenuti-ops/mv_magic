@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Under 147.5 -117 — Maryland at Ohio State (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 107.5 -120 — Marist at Iona (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 107.5 (gap -25.5, bar 5) | H1 41 | as of 13:45:03 ET
 ## 2026-12-06 13:46:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 146.5 — Princeton at Northeastern (TRAILING FAVE) | pregame favorite Princeton trails at half (Northeastern leads); pace is slow (proj 128.0 vs live 146.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 13:46:02 ET
+## 2026-12-06 13:48:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 128.5 -105 — Fairfield at Merrimack (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 128.5 (gap -12.5, bar 5) | H1 58 | as of 13:48:03 ET
