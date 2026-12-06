@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 — Princeton at Northeastern (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 128.5 -105 — Fairfield at Merrimack (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 128.5 (gap -12.5, bar 5) | H1 58 | as of 13:48:03 ET
 ## 2026-12-06 13:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — S Indiana at Indiana St (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 139.5 (gap -13.5, bar 5) | H1 63 | as of 13:50:02 ET
+## 2026-12-06 13:51:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Le Moyne at Clemson (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 125.5 (gap -27.5, bar 5) | H1 49 | as of 13:51:01 ET
