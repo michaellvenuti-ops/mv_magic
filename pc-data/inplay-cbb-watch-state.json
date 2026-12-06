@@ -1033,7 +1033,8 @@
    "spread": 10.5,
    "fav_team": "Arkansas St",
    "dog_team": "Little Rock",
-   "pregame_total": 169.5
+   "pregame_total": 169.5,
+   "final": true
   },
   "401928860": {
    "matchup": "Calumet at UIC",
@@ -1052,7 +1053,8 @@
    "pregame_total": 156.5,
    "alerted_at": "2026-12-06T15:50:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 150.5 -107 \u2014 Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET"
+   "alert_detail": "PLAY: Under 150.5 -107 \u2014 Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET",
+   "final": true
   },
   "401911315": {
    "matchup": "Brown at C Connecticut",
@@ -1132,22 +1134,28 @@
   "401920800": {
    "matchup": "E Kentucky at Auburn",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 31.5,
    "fav_team": "Auburn",
    "dog_team": "E Kentucky",
-   "pregame_total": 153.5
+   "pregame_total": 153.5,
+   "alerted_at": "2026-12-06T17:38:04",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 174.5 \u2014 E Kentucky at Auburn (2ND BITE) | 1H total 93 cleared implied 1H line 76.75 by +16.2; pace proj 186.0 vs live total 174.5 -- take the Over again at the half | H1 93 | as of 17:38:03 ET"
   },
   "401920311": {
    "matchup": "Murray St at Georgia Tech",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 10.5,
    "fav_team": "Murray St",
    "dog_team": "Georgia Tech",
-   "pregame_total": 169.5
+   "pregame_total": 169.5,
+   "alerted_at": "2026-12-06T17:05:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 172.5 -118 \u2014 Murray St at Georgia Tech (PACE) | pace proj 164.0 (H1 82 x 2) vs live total 172.5 (gap -8.5, bar 5) | H1 82 | as of 17:05:02 ET"
   },
   "401917561": {
    "matchup": "Pacific at Stanford",
@@ -1187,7 +1195,7 @@
    "date": "2026-12-07",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "Tennessee",
    "dog_team": "NC State",
    "pregame_total": 146.5
@@ -1197,7 +1205,7 @@
    "date": "2026-12-07",
    "alerted": false,
    "fav": "away",
-   "spread": 10.5,
+   "spread": 11.5,
    "fav_team": "Tulsa",
    "dog_team": "Missouri St",
    "pregame_total": 141.5
