@@ -12519,31 +12519,45 @@
   },
   {
    "date": "2026-12-05",
-   "away": "Toledo Rockets",
-   "home": "Buffalo Bulls",
-   "first": "Toledo Rockets",
-   "first_side": "away",
+   "away": "Texas Longhorns",
+   "home": "Georgia Bulldogs",
+   "first": "Georgia Bulldogs",
+   "first_side": "home",
    "first_kind": "TD",
-   "first_elapsed_sec": 199,
-   "winner": "Toledo Rockets",
-   "seq": "7-0>10-0>10-7>10-14>10-16>17-16",
-   "lead_changes": 2,
+   "first_elapsed_sec": 368,
+   "winner": "Georgia Bulldogs",
+   "seq": "0-7>0-10>3-10>3-17>3-24>10-24>17-24>17-27>17-34",
+   "lead_changes": 0,
    "ties": 0,
-   "final": "17-16"
+   "final": "17-34"
   },
   {
+   "away": "Toledo Rockets",
    "date": "2026-12-05",
-   "away": "Wake Forest Demon Deacons",
-   "home": "Miami Hurricanes",
-   "first": "Wake Forest Demon Deacons",
-   "first_side": "away",
+   "final": "17-16",
+   "first": "Toledo Rockets",
+   "first_elapsed_sec": 199,
    "first_kind": "TD",
-   "first_elapsed_sec": 262,
-   "winner": "Wake Forest Demon Deacons",
-   "seq": "7-0>7-7>10-7>10-14>10-21>17-21>17-24>24-24>24-31>31-31>34-31",
+   "first_side": "away",
+   "home": "Buffalo Bulls",
    "lead_changes": 2,
+   "seq": "7-0>10-0>10-7>10-14>10-16>17-16",
+   "ties": 0,
+   "winner": "Toledo Rockets"
+  },
+  {
+   "away": "Wake Forest Demon Deacons",
+   "date": "2026-12-05",
+   "final": "34-31",
+   "first": "Wake Forest Demon Deacons",
+   "first_elapsed_sec": 262,
+   "first_kind": "TD",
+   "first_side": "away",
+   "home": "Miami Hurricanes",
+   "lead_changes": 2,
+   "seq": "7-0>7-7>10-7>10-14>10-21>17-21>17-24>24-24>24-31>31-31>34-31",
    "ties": 3,
-   "final": "34-31"
+   "winner": "Wake Forest Demon Deacons"
   }
  ],
  "tally": {
@@ -14980,18 +14994,18 @@
    "won_by_one_when_first_pct": null
   },
   "Georgia Bulldogs": {
-   "gp": 12,
-   "scored_first": 11,
+   "gp": 13,
+   "scored_first": 12,
    "kinds": {
     "FG": 1,
-    "TD": 10,
+    "TD": 11,
     "Safety": 0
    },
-   "won_when_first": 10,
+   "won_when_first": 11,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 91.7,
-   "win_pct_when_first": 90.9,
+   "scored_first_pct": 92.3,
+   "win_pct_when_first": 91.7,
    "win_pct_when_not_first": 100.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -15012,7 +15026,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Texas Longhorns": {
-   "gp": 12,
+   "gp": 13,
    "scored_first": 10,
    "kinds": {
     "FG": 2,
@@ -15022,9 +15036,9 @@
    "won_when_first": 8,
    "won_when_not_first": 2,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 83.3,
+   "scored_first_pct": 76.9,
    "win_pct_when_first": 80.0,
-   "win_pct_when_not_first": 100.0,
+   "win_pct_when_not_first": 66.7,
    "won_by_one_when_first_pct": 10.0
   },
   "The Citadel Bulldogs": {
@@ -16357,20 +16371,20 @@
   }
  },
  "league": {
-  "games": 896,
-  "home_scored_first": 528,
-  "first_team_won": 623,
+  "games": 897,
+  "home_scored_first": 529,
+  "first_team_won": 624,
   "first_team_won_by_one": 13,
-  "first_team_won_by_one_pct": 1.5,
+  "first_team_won_by_one_pct": 1.4,
   "kinds": {
    "FG": 250,
-   "TD": 644,
+   "TD": 645,
    "Safety": 2
   },
   "avg_lead_changes": 0.99,
-  "median_first_score_sec": 344,
-  "home_scored_first_pct": 58.9,
-  "first_team_win_pct": 69.5
+  "median_first_score_sec": 345,
+  "home_scored_first_pct": 59.0,
+  "first_team_win_pct": 69.6
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -17134,9 +17148,9 @@
    "avg_per_game": 0.0
   },
   "Georgia Bulldogs": {
-   "games": 12,
+   "games": 13,
    "lead_changes": 4,
-   "avg_per_game": 0.33
+   "avg_per_game": 0.31
   },
   "Texas State Bobcats": {
    "games": 12,
@@ -17144,9 +17158,9 @@
    "avg_per_game": 1.5
   },
   "Texas Longhorns": {
-   "games": 12,
+   "games": 13,
    "lead_changes": 6,
-   "avg_per_game": 0.5
+   "avg_per_game": 0.46
   },
   "The Citadel Bulldogs": {
    "games": 2,
