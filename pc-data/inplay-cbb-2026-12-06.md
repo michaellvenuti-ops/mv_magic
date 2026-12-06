@@ -25,3 +25,7 @@ NEW IN-PLAY CBB: PLAY: Over 181.5 — Davidson at Charleston (2ND BITE) | 1H tot
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Rider at Niagara (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 141.5 (gap -11.5, bar 5) | H1 65 | as of 14:48:02 ET
 ## 2026-12-06 14:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 144.5 — Sacred Heart at Saint Peter's (TRAILING FAVE) | pregame favorite Sacred Heart trails at half (Saint Peter's leads); pace is slow (proj 142.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 14:49:02 ET
+## 2026-12-06 14:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 168.5 -120 — Siena at Quinnipiac (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 168.5 (gap -8.5, bar 5) | H1 80 | as of 14:52:02 ET
+## 2026-12-06 14:53:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 139.5 — Louisiana at Tulane (TRAILING FAVE) | pregame favorite Tulane trails at half (Louisiana leads); pace is slow (proj 134.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 14:53:02 ET
