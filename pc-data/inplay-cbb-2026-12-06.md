@@ -37,3 +37,5 @@ NEW IN-PLAY CBB: PLAY: Under 163.5 -115 — Navy at Air Force (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Under 150.5 -107 — Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET
 ## 2026-12-06 16:18:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 124.5 -115 — Brown at C Connecticut (TRAILING FAVE) | pregame favorite Brown trails at half (C Connecticut leads); pace is slow (proj 106.0 vs live 124.5) — the comeback-fave rule bets Over anyway | H1 53 | as of 16:18:02 ET
+## 2026-12-06 16:50:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 119.5 -108 — Pacific at Stanford (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 119.5 (gap -21.5, bar 5) | H1 49 | as of 16:50:03 ET
