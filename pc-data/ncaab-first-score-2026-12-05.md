@@ -116,3 +116,12 @@
 - 2026-12-05: Montana State Bobcats @ Northern Arizona Lumberjacks — first: Montana State Bobcats (2PT, 0:30 in); lead changes 5; final 61-80
 - 2026-12-05: Purdue Boilermakers @ Iowa State Cyclones — first: Purdue Boilermakers (3PT, 0:41 in); lead changes 3; final 43-69
 - 2026-12-05: Xavier Musketeers @ Cincinnati Bearcats — first: Cincinnati Bearcats (2PT, 0:11 in); lead changes 2; final 81-95
+## 2026-12-05T23:38:18-05:00 -- NCAAB FIRST SCORE (PC): 8 new final(s) tallied; season 1750 games through 2026-12-05
+- 2026-12-05: Santa Clara Broncos @ Grand Canyon Lopes — first: Santa Clara Broncos (FT, 1:13 in); lead changes 5; final 78-83
+- 2026-12-05: Hampton Pirates @ Howard Bison — first: Howard Bison (2PT, 2:44 in); lead changes 6; final 60-64
+- 2026-12-05: Southern Miss Golden Eagles @ Oregon State Beavers — first: Southern Miss Golden Eagles (FT, 0:27 in); lead changes 3; final 85-99
+- 2026-12-05: Weber State Wildcats @ Southern Utah Thunderbirds — first: Southern Utah Thunderbirds (FT, 0:22 in); lead changes 3; final 78-77
+- 2026-12-05: California Baptist Lancers @ UC Riverside Highlanders — first: California Baptist Lancers (FT, 0:37 in); lead changes 6; final 73-62
+- 2026-12-05: Cal Poly Mustangs @ UC Santa Barbara Gauchos — first: UC Santa Barbara Gauchos (3PT, 1:09 in); lead changes 0; final 56-72
+- 2026-12-05: Idaho State Bengals @ Utah Tech Trailblazers — first: Idaho State Bengals (2PT, 0:29 in); lead changes 13; final 74-84
+- 2026-12-05: Seattle U Redhawks @ San José State Spartans — first: Seattle U Redhawks (3PT, 0:29 in); lead changes 10; final 73-62
