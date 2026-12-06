@@ -794,7 +794,8 @@
    "pregame_total": 129.5,
    "alerted_at": "2026-12-06T13:48:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 128.5 -105 \u2014 Fairfield at Merrimack (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 128.5 (gap -12.5, bar 5) | H1 58 | as of 13:48:03 ET"
+   "alert_detail": "PLAY: Under 128.5 -105 \u2014 Fairfield at Merrimack (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 128.5 (gap -12.5, bar 5) | H1 58 | as of 13:48:03 ET",
+   "final": true
   },
   "401923396": {
    "matchup": "S Indiana at Indiana St",
@@ -833,7 +834,8 @@
    "pregame_total": 148.5,
    "alerted_at": "2026-12-06T13:46:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 146.5 \u2014 Princeton at Northeastern (TRAILING FAVE) | pregame favorite Princeton trails at half (Northeastern leads); pace is slow (proj 128.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 64 | as of 13:46:02 ET"
+   "alert_detail": "PLAY: Over 146.5 \u2014 Princeton at Northeastern (TRAILING FAVE) | pregame favorite Princeton trails at half (Northeastern leads); pace is slow (proj 128.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 64 | as of 13:46:02 ET",
+   "final": true
   },
   "401920282": {
    "matchup": "Mount St Marys at Canisius",
@@ -984,12 +986,15 @@
   "401911340": {
    "matchup": "Navy at Air Force",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Air Force",
    "dog_team": "Navy",
-   "pregame_total": 151.5
+   "pregame_total": 151.5,
+   "alerted_at": "2026-12-06T14:59:08",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 163.5 -115 \u2014 Navy at Air Force (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 163.5 (gap -5.5, bar 5) | H1 79 | as of 14:59:06 ET"
   },
   "401911257": {
    "matchup": "SE Missouri at Saint Louis",
