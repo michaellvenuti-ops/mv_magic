@@ -77,3 +77,19 @@
 - 2026-12-05: Wofford Terriers @ Mercer Bears — first: Wofford Terriers (2PT, 0:26 in); lead changes 3; final 70-74
 - 2026-12-05: North Dakota Fighting Hawks @ UTEP Miners — first: North Dakota Fighting Hawks (3PT, 0:21 in); lead changes 4; final 79-75
 - 2026-12-05: New Hampshire Wildcats @ Boston University Terriers — first: Boston University Terriers (2PT, 0:14 in); lead changes 14; final 77-80
+## 2026-12-05T19:58:29-05:00 -- NCAAB FIRST SCORE (PC): 15 new final(s) tallied; season 1721 games through 2026-12-05
+- 2026-12-05: Kennesaw State Owls @ Austin Peay Governors — first: Kennesaw State Owls (3PT, 0:34 in); lead changes 0; final 84-66
+- 2026-12-05: Tennessee State Tigers @ Florida A&M Rattlers — first: Florida A&M Rattlers (3PT, 0:17 in); lead changes 1; final 93-56
+- 2026-12-05: Texas State Bobcats @ Houston Cougars — first: Houston Cougars (3PT, 0:12 in); lead changes 6; final 51-73
+- 2026-12-05: Stetson Hatters @ Miami Hurricanes — first: Miami Hurricanes (2PT, 0:30 in); lead changes 6; final 61-102
+- 2026-12-05: UNLV Rebels @ San Diego State Aztecs — first: UNLV Rebels (3PT, 0:21 in); lead changes 3; final 62-87
+- 2026-12-05: Virginia Tech Hokies @ West Virginia Mountaineers — first: West Virginia Mountaineers (2PT, 0:13 in); lead changes 12; final 59-64
+- 2026-12-05: Temple Owls @ Pennsylvania Quakers — first: Temple Owls (3PT, 0:20 in); lead changes 11; final 88-94
+- 2026-12-05: Houston Christian Huskies @ McNeese Cowboys — first: McNeese Cowboys (2PT, 0:32 in); lead changes 2; final 72-92
+- 2026-12-05: Rhodes Lynx @ Lipscomb Bisons — first: Lipscomb Bisons (3PT, 1:54 in); lead changes 0; final 63-85
+- 2026-12-05: Cal State Northridge Matadors @ Cal State Bakersfield Roadrunners — first: Cal State Bakersfield Roadrunners (2PT, 0:49 in); lead changes 5; final 90-84
+- 2026-12-05: Idaho Vandals @ Portland State Vikings — first: Idaho Vandals (2PT, 0:44 in); lead changes 9; final 71-78
+- 2026-12-05: Samford Bulldogs @ Tennessee Tech Golden Eagles — first: Tennessee Tech Golden Eagles (2PT, 0:41 in); lead changes 4; final 101-108
+- 2026-12-05: Miami (OH) RedHawks @ Buffalo Bulls — first: Miami (OH) RedHawks (FT, 0:17 in); lead changes 9; final 72-75
+- 2026-12-05: SMU Mustangs @ DePaul Blue Demons — first: SMU Mustangs (2PT, 0:25 in); lead changes 6; final 61-57
+- 2026-12-05: UAB Blazers @ Troy Trojans — first: Troy Trojans (FT, 0:17 in); lead changes 3; final 84-75
