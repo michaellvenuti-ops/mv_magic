@@ -31,3 +31,5 @@ NEW TODD PLAY: Moneyline -120 :: raw: "@everyone Cards -120 ml" :: msg 157924670
 NEW TODD PLAY: Total 7.5 -158 :: raw: "@everyone un7.5 -158 panthers team tot ..risk 1.2 for .76" :: msg 1579251005382598738 :: posted 2026-12-06T21:39:40.748Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 16:48:39 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 31.5 -120 :: raw: "@everyone ov31.5 -120 eagles game 1h" :: msg 1579253138790158419 :: posted 2026-12-06T21:48:09.392Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 17:07:07 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 34.5 -110 :: raw: "@everyone devito ov34.5 rush -110 risk 55 for .50" :: msg 1579257901388926978 :: posted 2026-12-06T22:07:04.884Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
