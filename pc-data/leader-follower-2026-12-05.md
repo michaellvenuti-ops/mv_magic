@@ -16,3 +16,5 @@
 ## 2026-12-05T17:31:49-05:00 — 24 games, 0 leads credited, 6 started games skipped
 ## 2026-12-05T19:55:17-05:00 — 24 games, 1 leads credited, 6 started games skipped
 LEAD: Kalshi on 49ers @ Giants | 2026-12-05 (spread)
+## 2026-12-05T22:22:44-05:00 — no-follow: Kalshi Dolphins @ Broncos | 2026-12-05 spread (only 0 followed)
+## 2026-12-05T22:22:44-05:00 — 24 games, 0 leads credited, 8 started games skipped
