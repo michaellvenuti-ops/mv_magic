@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Over 144.5 — Sacred Heart at Saint Peter's (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Under 168.5 -120 — Siena at Quinnipiac (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 168.5 (gap -8.5, bar 5) | H1 80 | as of 14:52:02 ET
 ## 2026-12-06 14:53:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 139.5 — Louisiana at Tulane (TRAILING FAVE) | pregame favorite Tulane trails at half (Louisiana leads); pace is slow (proj 134.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 14:53:02 ET
+## 2026-12-06 14:54:08 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 173.5 — SE Missouri at Saint Louis (2ND BITE) | 1H total 89 cleared implied 1H line 80.25 by +8.8; pace proj 178.0 vs live total 173.5 -- take the Over again at the half | H1 89 | as of 14:54:06 ET
