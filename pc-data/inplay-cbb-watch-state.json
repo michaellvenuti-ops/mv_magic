@@ -859,7 +859,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-06T13:51:02",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 125.5 -115 \u2014 Le Moyne at Clemson (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 125.5 (gap -27.5, bar 5) | H1 49 | as of 13:51:01 ET"
+   "alert_detail": "PLAY: Under 125.5 -115 \u2014 Le Moyne at Clemson (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 125.5 (gap -27.5, bar 5) | H1 49 | as of 13:51:01 ET",
+   "final": true
   },
   "401912217": {
    "matchup": "American at UCF",
@@ -869,7 +870,8 @@
    "spread": 14.5,
    "fav_team": "UCF",
    "dog_team": "American",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "final": true
   },
   "401909732": {
    "matchup": "Wake Forest at UMass",
@@ -923,12 +925,15 @@
   "401924860": {
    "matchup": "Siena at Quinnipiac",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 4.5,
    "fav_team": "Siena",
    "dog_team": "Quinnipiac",
-   "pregame_total": 165.5
+   "pregame_total": 165.5,
+   "alerted_at": "2026-12-06T14:52:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 168.5 -120 \u2014 Siena at Quinnipiac (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 168.5 (gap -8.5, bar 5) | H1 80 | as of 14:52:02 ET"
   },
   "401924846": {
    "matchup": "Rider at Niagara",
@@ -966,12 +971,15 @@
   "401919009": {
    "matchup": "Louisiana at Tulane",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 5.5,
    "fav_team": "Tulane",
    "dog_team": "Louisiana",
-   "pregame_total": 132.5
+   "pregame_total": 132.5,
+   "alerted_at": "2026-12-06T14:53:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 139.5 \u2014 Louisiana at Tulane (TRAILING FAVE) | pregame favorite Tulane trails at half (Louisiana leads); pace is slow (proj 134.0 vs live 139.5) \u2014 the comeback-fave rule bets Over anyway | H1 67 | as of 14:53:02 ET"
   },
   "401911340": {
    "matchup": "Navy at Air Force",
@@ -986,12 +994,15 @@
   "401911257": {
    "matchup": "SE Missouri at Saint Louis",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 22.5,
    "fav_team": "Saint Louis",
    "dog_team": "SE Missouri",
-   "pregame_total": 160.5
+   "pregame_total": 160.5,
+   "alerted_at": "2026-12-06T14:54:08",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 173.5 \u2014 SE Missouri at Saint Louis (2ND BITE) | 1H total 89 cleared implied 1H line 80.25 by +8.8; pace proj 178.0 vs live total 173.5 -- take the Over again at the half | H1 89 | as of 14:54:06 ET"
   },
   "401929382": {
    "matchup": "Little Rock at Arkansas St",
