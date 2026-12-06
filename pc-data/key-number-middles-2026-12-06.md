@@ -17,3 +17,4 @@ KEY 6: NFL BUF Bills NE Patriots Today 4:25 PM / Today 4:25 PM / table / 1st Hal
 KEY 6: NFL BUF Bills NE Patriots Today 4:25 PM / Today 4:25 PM / table / 1st Half Spread BUF Bills -5.5 / 1st Half Spread NE Patriots +6.5 / table | Bally Bet | FanDuel margins [6] :: -108 $1,000 Bally Bet, Bally Bet, -108 / +100 $963 FanDuel, FanDuel, +100
 ## 2026-12-06T08:42:28-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1975 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-06T09:40:46-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1954 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-06T11:05:41-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1835 + 0 rows parsed, qualifying only below — 0 NEW middles
