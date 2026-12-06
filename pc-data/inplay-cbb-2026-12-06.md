@@ -1,3 +1,5 @@
 # In-play CBB (Todd mimic) — 2026-12-06 (PC watch, live NCAAB)
 ## 2026-12-06 12:45:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — Vermont at Florida (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 139.5 (gap -5.5, bar 5) | H1 67 | as of 12:45:02 ET
+## 2026-12-06 12:48:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 131.5 -115 — UT Martin at South Carolina (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 131.5 (gap -9.5, bar 5) | H1 61 | as of 12:48:02 ET
