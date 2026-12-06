@@ -5,3 +5,5 @@
 - 2026-12-06: Green Bay Packers @ New Orleans Saints — first: Green Bay Packers; lead changes 0; final 33-20
 - 2026-12-06: San Francisco 49ers @ New York Giants — first: New York Giants; lead changes 5; final 33-23
 - 2026-12-06: Los Angeles Chargers @ Tampa Bay Buccaneers — first: Tampa Bay Buccaneers; lead changes 0; final 12-20
+## 2026-12-06T17:31:23-05:00 -- NFL FIRST SCORE (PC): 1 new final(s) tallied; season 186 games through 2026-12-06
+- 2026-12-06: Cincinnati Bengals @ Cleveland Browns — first: Cleveland Browns; lead changes 0; final 10-27
