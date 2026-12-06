@@ -161,3 +161,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -120 — N'Western St at Lamar (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Under 144.5 -111 — Villanova at Saint Joseph's (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 20:30:06 ET
 ## 2026-12-05 20:47:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — MTSU at Belmont (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 145.5 (gap -7.5, bar 5) | H1 69 | as of 20:47:02 ET
+## 2026-12-05 20:49:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 132.5 — East Texas A&M at SF Austin (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 132.5 (gap -20.5, bar 5) | H1 56 | as of 20:49:03 ET
