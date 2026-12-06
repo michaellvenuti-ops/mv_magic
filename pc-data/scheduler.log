@@ -17427,3 +17427,9 @@
 [2026-12-05 19:58:31 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-05; skipping.
 [2026-12-05 19:58:32 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-05 19:58:32 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-05 20:28:32 ET] sync_to_github.py: TIMEOUT after 30 min — skipped, others continue
+[2026-12-05 20:29:34 ET] odds_recorder.py: OK in 32s — SUMMARY: recorded 168 events (27 with odds), db total 353406 snapshots / 2579 events, feeds ok 6 fail 0
+[2026-12-05 20:30:10 ET] dh_arbitrage.py: OK in 36s — ARBITRAGE: NCAAB UC San Diego UC Irvine Today 10:00 PM / Today 10:00 PM / table / Alt Total Under 157.5 / Alt Total Over 157.5 / table | Fanatics-NJ | Bet365
+[2026-12-05 20:30:31 ET] dh_kalshi_poly_arb.py: OK in 21s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-05 20:30:36 ET] wide_builds.py: OK in 3s — NEW BUILD: NCAAB Longwood James Madison Dec-06 4:00 PM — Total — Over 157 Fanatics-NJ -110 ($102) / Under 157.5 DraftKings +100 ($98) — win+push at 157 — push +
+[2026-12-05 20:30:36 ET] syncing to GitHub (wide-builds banked new builds)
