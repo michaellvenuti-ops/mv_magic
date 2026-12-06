@@ -13,3 +13,19 @@
 - 2026-12-06: Princeton Tigers @ Northeastern Huskies — first: Princeton Tigers (2PT, 0:16 in); lead changes 3; final 72-77
 - 2026-12-06: Le Moyne Dolphins @ Clemson Tigers — first: Clemson Tigers (3PT, 2:27 in); lead changes 0; final 40-64
 - 2026-12-06: American University Eagles @ UCF Knights — first: UCF Knights (2PT, 0:42 in); lead changes 4; final 58-86
+## 2026-12-06T16:18:24-05:00 -- NCAAB FIRST SCORE (PC): 15 new final(s) tallied; season 1776 games through 2026-12-06
+- 2026-12-06: North Alabama Lions @ Charlotte 49ers — first: North Alabama Lions (2PT, 0:22 in); lead changes 3; final 78-89
+- 2026-12-06: Rider Broncs @ Niagara Purple Eagles — first: Niagara Purple Eagles (2PT, 0:28 in); lead changes 6; final 75-80
+- 2026-12-06: Louisiana Ragin' Cajuns @ Tulane Green Wave — first: Louisiana Ragin' Cajuns (2PT, 0:16 in); lead changes 8; final 78-73
+- 2026-12-06: Marist Red Foxes @ Iona Gaels — first: Iona Gaels (FT, 1:40 in); lead changes 6; final 55-57
+- 2026-12-06: Mount St. Mary's Mountaineers @ Canisius Golden Griffins — first: Mount St. Mary's Mountaineers (2PT, 0:20 in); lead changes 2; final 68-65
+- 2026-12-06: Wake Forest Demon Deacons @ Massachusetts Minutemen — first: Wake Forest Demon Deacons (3PT, 0:17 in); lead changes 4; final 88-59
+- 2026-12-06: Davidson Wildcats @ Charleston Cougars — first: Davidson Wildcats (FT, 0:43 in); lead changes 12; final 98-79
+- 2026-12-06: Sacred Heart Pioneers @ Saint Peter's Peacocks — first: Sacred Heart Pioneers (2PT, 0:21 in); lead changes 3; final 64-79
+- 2026-12-06: Siena Saints @ Quinnipiac Bobcats — first: Siena Saints (2PT, 1:13 in); lead changes 0; final 99-78
+- 2026-12-06: Alice Lloyd Eagles @ UNC Asheville Bulldogs — first: UNC Asheville Bulldogs (2PT, 0:32 in); lead changes 0; final 59-109
+- 2026-12-06: North Carolina Wesleyan Battling Bishops @ Elon Phoenix — first: Elon Phoenix (2PT, 0:14 in); lead changes 4; final 68-102
+- 2026-12-06: William Peace Pacers @ High Point Panthers — first: High Point Panthers (3PT, 0:31 in); lead changes 0; final 61-127
+- 2026-12-06: Maine Maritime Mariners @ Dartmouth Big Green — first: Dartmouth Big Green (FT, 0:53 in); lead changes 0; final 61-98
+- 2026-12-06: Navy Midshipmen @ Air Force Falcons — first: Navy Midshipmen (FT, 0:19 in); lead changes 1; final 74-88
+- 2026-12-06: Southeast Missouri State Redhawks @ Saint Louis Billikens — first: Southeast Missouri State Redhawks (2PT, 0:23 in); lead changes 3; final 73-98
