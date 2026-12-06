@@ -165,3 +165,5 @@ NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — MTSU at Belmont (PACE) | pace proj 1
 NEW IN-PLAY CBB: PLAY: Under 132.5 — East Texas A&M at SF Austin (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 132.5 (gap -20.5, bar 5) | H1 56 | as of 20:49:03 ET
 ## 2026-12-05 20:51:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 124.5 -114 — Purdue at Iowa State (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 124.5 (gap -24.5, bar 5) | H1 50 | as of 20:51:02 ET
+## 2026-12-05 20:55:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — FGCU at Pepperdine (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 20:55:02 ET
