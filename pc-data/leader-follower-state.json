@@ -419,7 +419,7 @@
    "books": {
     "BetMGM": {
      "spread": 7.0,
-     "total": 47.5
+     "total": 48.0
     },
     "Caesars": {
      "spread": 7.0,
@@ -430,7 +430,7 @@
      "total": 47.5
     },
     "FanDuel": {
-     "spread": 7.0,
+     "spread": 7.5,
      "total": 47.5
     },
     "Fanatics": {
@@ -438,8 +438,8 @@
      "total": 47.5
     },
     "Hard Rock": {
-     "spread": 7.5,
-     "total": 47.5
+     "spread": 7.0,
+     "total": 48.0
     },
     "Kalshi": {
      "spread": 7.5,
@@ -5306,7 +5306,7 @@
    "books": {
     "BetMGM": {
      "spread": 7.0,
-     "total": 39.5
+     "total": 39.0
     },
     "Caesars": {
      "spread": 7.0,
@@ -5317,23 +5317,23 @@
      "total": 39.5
     },
     "FanDuel": {
-     "spread": 7.0,
+     "spread": 6.5,
      "total": 39.5
     },
     "Fanatics": {
      "spread": 7.0,
-     "total": 39.5
+     "total": 39.0
     },
     "Hard Rock": {
-     "spread": 7.5,
-     "total": 39.5
+     "spread": 7.0,
+     "total": 39.0
     },
     "Kalshi": {
      "spread": 7.5,
      "total": 39.5
     },
     "bet365": {
-     "spread": 7.5,
+     "spread": 6.5,
      "total": 39.5
     }
    },
@@ -10113,7 +10113,7 @@
    "books": {
     "BetMGM": {
      "spread": -6.0,
-     "total": 41.5
+     "total": 42.0
     },
     "Caesars": {
      "spread": -6.0,
@@ -10128,7 +10128,7 @@
      "total": 41.5
     },
     "Fanatics": {
-     "spread": -5.5,
+     "spread": -6.5,
      "total": 41.5
     },
     "Hard Rock": {
@@ -10136,7 +10136,7 @@
      "total": 41.5
     },
     "Kalshi": {
-     "spread": -5.5,
+     "spread": -6.5,
      "total": 41.5
     },
     "bet365": {
@@ -14137,7 +14137,7 @@
     },
     "Hard Rock": {
      "spread": 3.5,
-     "total": 41.5
+     "total": 41.0
     },
     "Kalshi": {
      "spread": 3.5,
@@ -15272,8 +15272,8 @@
      "total": 37.0
     },
     "DraftKings": {
-     "spread": -17.5,
-     "total": 37.5
+     "spread": -16.5,
+     "total": 36.5
     },
     "FanDuel": {
      "spread": -16.5,
@@ -16347,7 +16347,7 @@
     },
     "Fanatics": {
      "spread": 4.0,
-     "total": 38.5
+     "total": 38.0
     },
     "Hard Rock": {
      "spread": 3.5,
@@ -24787,7 +24787,7 @@
    "books": {
     "BetMGM": {
      "spread": -3.0,
-     "total": 43.0
+     "total": 42.5
     },
     "Caesars": {
      "spread": -3.0,
@@ -24807,7 +24807,7 @@
     },
     "Hard Rock": {
      "spread": -3.0,
-     "total": 42.5
+     "total": 42.0
     },
     "Kalshi": {
      "spread": -3.5,
@@ -44619,19 +44619,19 @@
      "total": 45.0
     },
     "Caesars": {
-     "spread": 6.0,
-     "total": 44.5
+     "spread": 6.5,
+     "total": 45.5
     },
     "DraftKings": {
-     "spread": 6.0,
+     "spread": 6.5,
      "total": 44.5
     },
     "FanDuel": {
      "spread": 6.5,
-     "total": 44.5
+     "total": 45.5
     },
     "Fanatics": {
-     "spread": 6.0,
+     "spread": 6.5,
      "total": 45.0
     },
     "Hard Rock": {
@@ -44640,23 +44640,14 @@
     },
     "Kalshi": {
      "spread": 6.5,
-     "total": 44.5
+     "total": 45.5
     },
     "bet365": {
      "spread": 6.5,
-     "total": 44.5
+     "total": 45.5
     }
    },
-   "pending": [
-    {
-     "book": "Hard Rock",
-     "direction": 1,
-     "market": "total",
-     "new": 45.0,
-     "old": 43.5,
-     "ts": "2026-12-06T11:09:09-05:00"
-    }
-   ]
+   "pending": []
   },
   "Panthers @ Buccaneers | 2026-11-24": {
    "books": {
@@ -57078,7 +57069,7 @@
      "total": 36.5
     },
     "Caesars": {
-     "spread": 2.5,
+     "spread": 2.0,
      "total": 36.5
     },
     "DraftKings": {
@@ -70636,6 +70627,13 @@
      "game": "Florida Atlantic @ East Carolina | 2026-11-28",
      "market": "spread",
      "ts": "2026-11-28T12:42:52-05:00"
+    }
+   ],
+   "Hard Rock": [
+    {
+     "game": "Packers @ Saints | 2026-12-06",
+     "market": "total",
+     "ts": "2026-12-06T12:36:34-05:00"
     }
    ],
    "Kalshi": [
