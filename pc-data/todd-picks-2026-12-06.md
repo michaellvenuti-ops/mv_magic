@@ -19,3 +19,5 @@ NEW TODD PLAY: Todd play (in-play CBB) 310 :: raw: "@everyone tie 3q +310 bengal
 NEW TODD PLAY: Spread +3.5 -120 :: raw: "@everyone jags +3.5 -120" :: msg 1579223079912210554 :: posted 2026-12-06T19:48:42.797Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 15:01:58 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 47.5 -120 :: raw: "@everyone ov47.5 attempts burrow -120 bengals" :: msg 1579226377092337717 :: posted 2026-12-06T20:01:48.906Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 15:17:20 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 46.5 -115 :: raw: "@everyone ov46.5 -115 titans" :: msg 1579230225722507325 :: posted 2026-12-06T20:17:06.491Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
