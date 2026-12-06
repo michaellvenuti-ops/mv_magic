@@ -185,3 +185,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 — Cal Poly at Santa Barbara (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 130.5 -105 — CA Baptist at UC Riverside (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 130.5 (gap -16.5, bar 5) | H1 57 | as of 21:52:02 ET
 ## 2026-12-05 22:48:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Colorado St at Colorado (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 141.5 (gap -21.5, bar 5) | H1 60 | as of 22:48:02 ET
+## 2026-12-05 23:01:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 147.5 -110 — UC San Diego at UC Irvine (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 147.5 (gap -13.5, bar 5) | H1 67 | as of 23:01:02 ET
