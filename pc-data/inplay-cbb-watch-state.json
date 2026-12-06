@@ -1550,7 +1550,8 @@
    "pregame_total": 150.5,
    "alerted_at": "2026-12-05T17:46:04",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 177.5 \u2014 Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET"
+   "alert_detail": "PLAY: Over 177.5 \u2014 Temple at Penn (2ND BITE) | 1H total 96 cleared implied 1H line 75.25 by +20.8; pace proj 192.0 vs live total 177.5 -- take the Over again at the half | H1 96 | as of 17:46:03 ET",
+   "final": true
   },
   "401921724": {
    "matchup": "Stetson at Miami",
@@ -1577,7 +1578,8 @@
    "pregame_total": 140.5,
    "alerted_at": "2026-12-05T17:51:04",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 157.5 \u2014 Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET"
+   "alert_detail": "PLAY: Over 157.5 \u2014 Hou Christian at McNeese (2ND BITE) | 1H total 80 cleared implied 1H line 70.25 by +9.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 17:51:02 ET",
+   "final": true
   },
   "401920711": {
    "matchup": "Rhodes at Lipscomb",
@@ -1633,7 +1635,8 @@
    "pregame_total": 155.5,
    "alerted_at": "2026-12-05T17:56:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 155.5 -110 \u2014 Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET"
+   "alert_detail": "PLAY: Under 155.5 -110 \u2014 Miami OH at Buffalo (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 155.5 (gap -7.5, bar 5) | H1 74 | as of 17:56:02 ET",
+   "final": true
   },
   "401919023": {
    "matchup": "UAB at Troy",
@@ -1723,12 +1726,15 @@
   "401922033": {
    "matchup": "Montana at Utah State",
    "date": "2026-12-05",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 24.5,
    "fav_team": "Utah State",
    "dog_team": "Montana",
-   "pregame_total": 151.5
+   "pregame_total": 151.5,
+   "alerted_at": "2026-12-05T19:26:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 149.5 -125 \u2014 Montana at Utah State (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 149.5 (gap -13.5, bar 5) | H1 68 | as of 19:26:03 ET"
   },
   "401926865": {
    "matchup": "Valparaiso at UNC Wilmington",
@@ -1845,7 +1851,7 @@
    "date": "2026-12-06",
    "alerted": false,
    "fav": "away",
-   "spread": 9.5,
+   "spread": 8.5,
    "fav_team": "Villanova",
    "dog_team": "Saint Joseph's",
    "pregame_total": 146.5
@@ -1988,7 +1994,7 @@
    "spread": 2.5,
    "fav_team": "Seattle U",
    "dog_team": "San Jos\u00e9 St",
-   "pregame_total": 145.5
+   "pregame_total": 146.5
   },
   "401917384": {
    "matchup": "UC San Diego at UC Irvine",
