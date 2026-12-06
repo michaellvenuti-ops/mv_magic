@@ -957,7 +957,8 @@
   "401922294": {
    "matchup": "Alice Lloyd at UNC Asheville",
    "date": "2026-12-06",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921144": {
    "matchup": "NC Wesleyan at Elon",
@@ -967,7 +968,8 @@
   "401920417": {
    "matchup": "Will Peace at High Point",
    "date": "2026-12-06",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920240": {
    "matchup": "Maine Maritime at Dartmouth",
@@ -1031,12 +1033,15 @@
   "401902284": {
    "matchup": "Butler at North Carolina",
    "date": "2026-12-06",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 6.5,
    "fav_team": "North Carolina",
    "dog_team": "Butler",
-   "pregame_total": 156.5
+   "pregame_total": 156.5,
+   "alerted_at": "2026-12-06T15:50:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 150.5 -107 \u2014 Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET"
   },
   "401911315": {
    "matchup": "Brown at C Connecticut",
@@ -1066,7 +1071,7 @@
    "spread": 2.5,
    "fav_team": "Jax State",
    "dog_team": "Louisiana Tech",
-   "pregame_total": 133.5
+   "pregame_total": 134.5
   },
   "401925833": {
    "matchup": "Miss Valley St at North Texas",
@@ -1086,7 +1091,7 @@
    "spread": 9.5,
    "fav_team": "James Madison",
    "dog_team": "Longwood",
-   "pregame_total": 158.5
+   "pregame_total": 159.5
   },
   "401920812": {
    "matchup": "AR-Pine Bluff at Texas A&M",
@@ -1176,7 +1181,7 @@
    "spread": 9.5,
    "fav_team": "Vanderbilt",
    "dog_team": "California",
-   "pregame_total": 150.5
+   "pregame_total": 151.5
   }
  }
 }
