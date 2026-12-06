@@ -11,3 +11,7 @@ NEW TODD PLAY: 1st Half Total 62.5 -102 :: raw: "@everyone un62.5 -102 1h Ohio s
 NEW TODD PLAY: Todd play (in-play CBB) -175 :: raw: "@everyone touchdown 1q bears game “no” -175 ..risk 1 for .57" :: msg 1579201107878613153 :: posted 2026-12-06T18:21:24.256Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 13:30:50 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 116.5 -114 :: raw: "@everyone chase bengals ov116.5 -114 rec" :: msg 1579203447385759876 :: posted 2026-12-06T18:30:42.038Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 14:37:50 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 9.5 -112 :: raw: "@everyone un9.5 -112 3q packers game" :: msg 1579220272232267927 :: posted 2026-12-06T19:37:33.394Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 14:45:31 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) 310 :: raw: "@everyone tie 3q +310 bengals game ..risk .25 for .78" :: msg 1579222168334499953 :: posted 2026-12-06T19:45:05.460Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
