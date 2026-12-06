@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futures Pairs (Arb Watch) (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:20px;margin:28px 0 6px} h3{font-size:16px;margin:18px 0 2px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+.note{color:#d29922;font-size:13px;margin:6px 0}
+.warn{color:#f85149;font-size:13px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;min-width:560px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+ul,ol{padding-left:22px} li{margin:2px 0}
+a{color:#58a6ff}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.card{border:1px solid #30363d;border-radius:10px;padding:14px 16px;margin:12px 0;background:#121821}
+.card h2{margin-top:0}
+.play{border:1px solid #30363d;border-left:6px solid #58a6ff;border-radius:10px;padding:14px 16px;margin:12px 0;background:#141c2a}
+.play .pick{font-size:20px;font-weight:800;color:#7ee2a0;line-height:1.3}
+.play .legs{font-size:15px;margin-top:4px}
+.play .meta{color:#9da7b3;font-size:13px;margin-top:4px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.badge.win{background:#1f6f3a;color:#fff} .badge.loss{background:#8b1e1e;color:#fff}
+.badge.push{background:#555;color:#fff} .badge.pending{background:#7a5b00;color:#fff}
+.badge.clean{background:#1f6f3a;color:#fff} .badge.risk{background:#7a3b00;color:#fff}
+details{border:1px solid #30363d;border-radius:10px;padding:10px 14px;margin-top:20px}
+details summary{cursor:pointer;font-weight:700;font-size:16px}
+</style></head><body>
+<div class='note'>Snapshot of this board at end of day 2026-12-06 (archived daily; live version is the un-dated board page).</div>
+<h1>Futures Pairs (Arb Watch) (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 5, 2026 by Chet</p>
+<div class="sub">Latest scan list: futures-pairs-2026-12-05.md · page built 2026-12-05 23:44 ET</div>
+
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Saturday, December 5, 2026</h2>
+<p>Read time: board pull 08:46–09:07 ET; pairs scan ~09:24–09:36 ET.</p>
+<h3>Input</h3>
+<ul>
+<li>Today&#x27;s board JSON (<code>futures-board-2026-12-05.json</code>) exists, written by this morning&#x27;s 08:44 board run (pulled ~09:03 ET). Same 5 markets, 83 rows, no fallback needed.</li>
+<li>All 5 markets live, none concluded. Stale cells excluded per the board&#x27;s stale sets (Patriots BetMGM +20,000; Gibbs bet365 +600; Williams bet365 +2,000 / FanDuel +5,000; Goff BetMGM +25,000; Love/Dak/Young/Cousins BetMGM longshots; Thunder Caesars +950; Timberwolves Caesars +950; Raptors/Cavaliers/Nuggets Caesars; Lightning DK/Caesars/Hard Rock; Avalanche Caesars; Golden Knights Caesars; Mammoth/Canadiens/Senators Caesars; Heisman DK-only rows).</li>
+</ul>
+<h3>Deliverables (2 — price gaps, NOT locks)</h3>
+<ol>
+<li><b>NFL MVP 2026 — Joe Burrow — FanDuel −110 (52.38% implied) vs Kalshi Yes 45% — gap 7.38 pts.</b> Known pair (first reported Oct 31). Material change: Yes leg moved 1 implied point (46% → 45%); book leg −115 → −110. Re-delivered.</li>
+<li><b>NFL MVP 2026 — Joe Burrow — FanDuel −110 (52.38% implied) vs Polymarket US Yes 47% — gap 5.38 pts.</b> Same pair, other exchange. Material change: Yes leg moved 2 implied points (45% → 47%); book leg −115 → −110. Re-delivered.</li>
+<li>Neither pair is covered by <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code> (checked — no Burrow/MVP entries in either), so no dedupe skip.</li>
+<li>No voice note: gaps-only delivery, no arb pairs to cover (same as the Dec 4 run).</li>
+</ol>
+<h3>Arb check — none</h3>
+<ul>
+<li>One team screened as an arb candidate: <b>Carolina Hurricanes, Stanley Cup</b> — Caesars +550 (15.38% implied) vs Kalshi Yes 19% (diff +3.62). Live No price read from the Kalshi event page (https://kalshi.com/markets/kxnhl/stanley-cup, &quot;2026-27 Stanley Cup® Final Winner&quot;, read 09:35 ET, read-only, no sign-in): <b>No 82¢</b> (Yes 19¢, both shown directly on the page and confirmed in the trade panel — not derived). Combined 15.38% + 82% = 97.38% — above the 97% bar (profit 2.62%, under the 3% edge bar), <b>no arb</b>. Polymarket US Yes 17% vs the same book leg gives diff +1.62 — not a candidate, no read needed.</li>
+<li><b>Brock Purdy, NFL MVP</b> — Bet365 +300 (25.00% implied) vs Kalshi Yes 28% (diff exactly +3.00). No read taken: a Kalshi No ask cannot be below 72¢ while Yes is 28¢, so the combined cost cannot go below 97.00% and profit cannot exceed 3.00% — it cannot clear the over-3% bar even in the best case. Polymarket US Yes 27% (diff +2.00) — not a candidate.</li>
+<li>No other team cleared the arb screen (Yes − best book implied &gt; 3) on today&#x27;s data. Nearest non-candidates: Oilers +2.91, Dampier +2.91, Timberwolves +2.31, Jaxon Smith-Njigba +2.21 — all mathematically unable to clear the bar (No ask ≥ 100 − Yes).</li>
+</ul>
+<h3>Other gaps</h3>
+<ul>
+<li>No other team cleared the ≥5-point price-gap bar on either exchange today (nearest: Burrow is the only one; next nearest Knicks −3.09 / Smith −3.31, book side above exchange).</li>
+<li>Purdy&#x27;s old state gap pairs (DraftKings +275 / FanDuel +290, last seen Nov 28–29) no longer qualify — best book is now Bet365 +300 (gap 3.00 Kalshi / 2.00 Poly); DK still +275 but gap is only 1.33 pts. Kept in state, last_seen unchanged.</li>
+</ul>
+<h3>State</h3>
+<ul>
+<li><code>futures-pairs-state.json</code>: Burrow FanDuel/Kalshi and Burrow FanDuel/Polymarket US updated (book −110, 52.38%; Yes 45%/47%; gaps 7.38/5.38; last_seen 2026-12-05T09:36:00-05:00). Backup saved as <code>futures-pairs-state.json.bak-1205</code>. All other pairs kept, last_seen unchanged. Still 61 pairs in state.</li>
+</ul></details>
+<div class="foot">You place every bet yourself; nothing here places a bet. Lines and prices are snapshots from the scan's last run — verify in the book app before placing, since lines move. Never bet a leg whose book or price is missing.</div>
+</body></html>
