@@ -7,3 +7,5 @@
 - 2026-12-05: Toledo Rockets @ Buffalo Bulls — first: Toledo Rockets (TD, 3:19 in); lead changes 2; final 17-16
 ## 2026-12-05T19:58:30-05:00 -- NCAAF FIRST SCORE (PC): 1 new final(s) tallied; season 897 games through 2026-12-05
 - 2026-12-05: Texas Longhorns @ Georgia Bulldogs — first: Georgia Bulldogs (TD, 6:08 in); lead changes 0; final 17-34
+## 2026-12-05T23:38:19-05:00 -- NCAAF FIRST SCORE (PC): 1 new final(s) tallied; season 898 games through 2026-12-05
+- 2026-12-05: UCLA Bruins @ Indiana Hoosiers — first: UCLA Bruins (TD, 6:16 in); lead changes 1; final 21-31
