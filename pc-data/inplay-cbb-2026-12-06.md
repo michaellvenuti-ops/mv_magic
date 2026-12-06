@@ -35,3 +35,5 @@ NEW IN-PLAY CBB: PLAY: Over 173.5 — SE Missouri at Saint Louis (2ND BITE) | 1H
 NEW IN-PLAY CBB: PLAY: Under 163.5 -115 — Navy at Air Force (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 163.5 (gap -5.5, bar 5) | H1 79 | as of 14:59:06 ET
 ## 2026-12-06 15:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 150.5 -107 — Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET
+## 2026-12-06 16:18:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 124.5 -115 — Brown at C Connecticut (TRAILING FAVE) | pregame favorite Brown trails at half (C Connecticut leads); pace is slow (proj 106.0 vs live 124.5) — the comeback-fave rule bets Over anyway | H1 53 | as of 16:18:02 ET
