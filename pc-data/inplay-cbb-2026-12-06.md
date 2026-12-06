@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Over 139.5 — Louisiana at Tulane (TRAILING FAVE) | preg
 NEW IN-PLAY CBB: PLAY: Over 173.5 — SE Missouri at Saint Louis (2ND BITE) | 1H total 89 cleared implied 1H line 80.25 by +8.8; pace proj 178.0 vs live total 173.5 -- take the Over again at the half | H1 89 | as of 14:54:06 ET
 ## 2026-12-06 14:59:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 163.5 -115 — Navy at Air Force (PACE) | pace proj 158.0 (H1 79 x 2) vs live total 163.5 (gap -5.5, bar 5) | H1 79 | as of 14:59:06 ET
+## 2026-12-06 15:50:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -107 — Butler at North Carolina (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 150.5 (gap -20.5, bar 5) | H1 65 | as of 15:50:02 ET
