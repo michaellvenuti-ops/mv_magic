@@ -51,3 +51,29 @@
 - 2026-12-05: Richmond Spiders @ Old Dominion Monarchs — first: Old Dominion Monarchs (2PT, 0:56 in); lead changes 10; final 59-66
 - 2026-12-05: Western Michigan Broncos @ Bowling Green Falcons — first: Bowling Green Falcons (2PT, 1:11 in); lead changes 0; final 64-84
 - 2026-12-05: Wisconsin Badgers @ Marquette Golden Eagles — first: Marquette Golden Eagles (3PT, 1:32 in); lead changes 0; final 52-85
+## 2026-12-05T18:44:28-05:00 -- NCAAB FIRST SCORE (PC): 25 new final(s) tallied; season 1706 games through 2026-12-05
+- 2026-12-05: Drake Bulldogs @ Michigan State Spartans — first: Drake Bulldogs (2PT, 0:31 in); lead changes 3; final 67-77
+- 2026-12-05: Northwestern Wildcats @ BYU Cougars — first: BYU Cougars (2PT, 0:17 in); lead changes 0; final 57-91
+- 2026-12-05: USC Trojans @ Oregon Ducks — first: Oregon Ducks (2PT, 0:17 in); lead changes 5; final 81-75
+- 2026-12-05: Tarleton State Texans @ Pittsburgh Panthers — first: Tarleton State Texans (2PT, 0:57 in); lead changes 7; final 50-70
+- 2026-12-05: Monmouth Hawks @ Lehigh Mountain Hawks — first: Lehigh Mountain Hawks (3PT, 0:15 in); lead changes 6; final 71-74
+- 2026-12-05: Incarnate Word Cardinals @ SE Louisiana Lions — first: SE Louisiana Lions (3PT, 0:22 in); lead changes 0; final 63-68
+- 2026-12-05: New Mexico State Aggies @ New Mexico Lobos — first: New Mexico Lobos (FT, 1:17 in); lead changes 6; final 64-72
+- 2026-12-05: Southern Jaguars @ Fresno State Bulldogs — first: Fresno State Bulldogs (3PT, 1:32 in); lead changes 0; final 69-87
+- 2026-12-05: UTSA Roadrunners @ South Alabama Jaguars — first: UTSA Roadrunners (2PT, 1:24 in); lead changes 1; final 65-75
+- 2026-12-05: Winthrop Eagles @ Coastal Carolina Chanticleers — first: Coastal Carolina Chanticleers (3PT, 0:58 in); lead changes 12; final 80-88
+- 2026-12-05: Washington Huskies @ Utah Utes — first: Utah Utes (2PT, 0:35 in); lead changes 0; final 67-76
+- 2026-12-05: Florida International Panthers @ Jacksonville Dolphins — first: Jacksonville Dolphins (2PT, 0:32 in); lead changes 13; final 79-77
+- 2026-12-05: Milwaukee Panthers @ Northern Illinois Huskies — first: Northern Illinois Huskies (FT, 1:12 in); lead changes 6; final 66-84
+- 2026-12-05: Ohio Bobcats @ Central Michigan Chippewas — first: Central Michigan Chippewas (2PT, 0:50 in); lead changes 1; final 91-77
+- 2026-12-05: Saint Mary's Gaels @ Oklahoma State Cowboys — first: Oklahoma State Cowboys (3PT, 0:49 in); lead changes 4; final 65-87
+- 2026-12-05: Alfred State Pioneers @ Binghamton Bearcats — first: Binghamton Bearcats (2PT, 0:22 in); lead changes 12; final 76-81
+- 2026-12-05: Oral Roberts Golden Eagles @ Arkansas Razorbacks — first: Arkansas Razorbacks (2PT, 0:22 in); lead changes 12; final 69-80
+- 2026-12-05: Denver Pioneers @ SIU Edwardsville Cougars — first: SIU Edwardsville Cougars (2PT, 0:57 in); lead changes 4; final 56-58
+- 2026-12-05: Texas A&M-Corpus Christi Islanders @ Nicholls Colonels — first: Texas A&M-Corpus Christi Islanders (2PT, 0:28 in); lead changes 0; final 86-66
+- 2026-12-05: San Diego Toreros @ Wyoming Cowboys — first: San Diego Toreros (3PT, 0:25 in); lead changes 11; final 62-65
+- 2026-12-05: Sacramento State Hornets @ Utah Valley Wolverines — first: Utah Valley Wolverines (2PT, 0:31 in); lead changes 2; final 59-86
+- 2026-12-05: Eastern Washington Eagles @ Northern Colorado Bears — first: Northern Colorado Bears (2PT, 0:14 in); lead changes 0; final 73-82
+- 2026-12-05: Wofford Terriers @ Mercer Bears — first: Wofford Terriers (2PT, 0:26 in); lead changes 3; final 70-74
+- 2026-12-05: North Dakota Fighting Hawks @ UTEP Miners — first: North Dakota Fighting Hawks (3PT, 0:21 in); lead changes 4; final 79-75
+- 2026-12-05: New Hampshire Wildcats @ Boston University Terriers — first: Boston University Terriers (2PT, 0:14 in); lead changes 14; final 77-80
