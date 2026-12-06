@@ -7282,20 +7282,20 @@
    "winner": "Anaheim Ducks"
   },
   {
-   "date": "2026-12-05",
    "away": "Colorado Avalanche",
-   "home": "New York Rangers",
+   "date": "2026-12-05",
+   "final": "4-3",
    "first": "Colorado Avalanche",
+   "first_elapsed_sec": 232,
+   "first_scorer": "Brent Burns",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Brent Burns",
-   "first_elapsed_sec": 232,
-   "winner": "Colorado Avalanche",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>2-2>2-3>3-3>4-3",
+   "home": "New York Rangers",
    "lead_changes": 2,
+   "seq": "1-0>1-1>1-2>2-2>2-3>3-3>4-3",
+   "shootout": false,
    "ties": 3,
-   "final": "4-3"
+   "winner": "Colorado Avalanche"
   },
   {
    "away": "Columbus Blue Jackets",
@@ -7363,35 +7363,51 @@
   },
   {
    "date": "2026-12-05",
-   "away": "Tampa Bay Lightning",
-   "home": "Ottawa Senators",
-   "first": "Ottawa Senators",
+   "away": "Philadelphia Flyers",
+   "home": "Minnesota Wild",
+   "first": "Minnesota Wild",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Tyler Kleven",
-   "first_elapsed_sec": 152,
-   "winner": "Ottawa Senators",
+   "first_scorer": "Maxim Shabanov",
+   "first_elapsed_sec": 1491,
+   "winner": "Minnesota Wild",
    "shootout": false,
-   "seq": "0-1>0-2>0-3>0-4",
+   "seq": "0-1>1-1>1-2",
    "lead_changes": 0,
-   "ties": 0,
-   "final": "0-4"
+   "ties": 1,
+   "final": "1-2"
   },
   {
+   "away": "Tampa Bay Lightning",
    "date": "2026-12-05",
+   "final": "0-4",
+   "first": "Ottawa Senators",
+   "first_elapsed_sec": 152,
+   "first_scorer": "Tyler Kleven",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Ottawa Senators",
+   "lead_changes": 0,
+   "seq": "0-1>0-2>0-3>0-4",
+   "shootout": false,
+   "ties": 0,
+   "winner": "Ottawa Senators"
+  },
+  {
    "away": "Toronto Maple Leafs",
-   "home": "Carolina Hurricanes",
+   "date": "2026-12-05",
+   "final": "3-4",
    "first": "Toronto Maple Leafs",
+   "first_elapsed_sec": 683,
+   "first_scorer": "Nick Paul",
    "first_side": "away",
    "first_strength": "PP",
-   "first_scorer": "Nick Paul",
-   "first_elapsed_sec": 683,
-   "winner": "Carolina Hurricanes",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>2-2>3-2>3-3>3-4",
+   "home": "Carolina Hurricanes",
    "lead_changes": 3,
+   "seq": "1-0>1-1>1-2>2-2>3-2>3-3>3-4",
+   "shootout": false,
    "ties": 3,
-   "final": "3-4"
+   "winner": "Carolina Hurricanes"
   },
   {
    "away": "Washington Capitals",
@@ -7410,20 +7426,20 @@
    "winner": "Washington Capitals"
   },
   {
-   "date": "2026-12-05",
    "away": "Winnipeg Jets",
-   "home": "Vegas Golden Knights",
+   "date": "2026-12-05",
+   "final": "2-3",
    "first": "Winnipeg Jets",
+   "first_elapsed_sec": 2157,
+   "first_scorer": "Mark Scheifele",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Mark Scheifele",
-   "first_elapsed_sec": 2157,
-   "winner": "Vegas Golden Knights",
-   "shootout": false,
-   "seq": "1-0>2-0>2-1>2-2>2-3",
+   "home": "Vegas Golden Knights",
    "lead_changes": 1,
+   "seq": "1-0>2-0>2-1>2-2>2-3",
+   "shootout": false,
    "ties": 1,
-   "final": "2-3"
+   "winner": "Vegas Golden Knights"
   }
  ],
  "tally": {
@@ -7556,20 +7572,20 @@
    "won_by_one_when_first_pct": 37.5
   },
   "Minnesota Wild": {
-   "gp": 31,
-   "scored_first": 23,
+   "gp": 32,
+   "scored_first": 24,
    "strengths": {
-    "EV": 18,
+    "EV": 19,
     "PP": 5,
     "SH": 0
    },
-   "won_when_first": 17,
+   "won_when_first": 18,
    "won_when_not_first": 3,
-   "won_by_one_when_first": 2,
-   "scored_first_pct": 74.2,
-   "win_pct_when_first": 73.9,
+   "won_by_one_when_first": 3,
+   "scored_first_pct": 75.0,
+   "win_pct_when_first": 75.0,
    "win_pct_when_not_first": 37.5,
-   "won_by_one_when_first_pct": 8.7
+   "won_by_one_when_first_pct": 12.5
   },
   "Nashville Predators": {
    "gp": 29,
@@ -7588,7 +7604,7 @@
    "won_by_one_when_first_pct": 23.5
   },
   "Philadelphia Flyers": {
-   "gp": 30,
+   "gp": 31,
    "scored_first": 12,
    "strengths": {
     "EV": 9,
@@ -7598,9 +7614,9 @@
    "won_when_first": 6,
    "won_when_not_first": 4,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 40.0,
+   "scored_first_pct": 38.7,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 22.2,
+   "win_pct_when_not_first": 21.1,
    "won_by_one_when_first_pct": 16.7
   },
   "New Jersey Devils": {
@@ -7941,21 +7957,21 @@
   }
  },
  "league": {
-  "games": 464,
-  "games_with_goal": 462,
+  "games": 465,
+  "games_with_goal": 463,
   "shootouts": 37,
-  "home_scored_first": 225,
-  "first_team_won": 301,
-  "first_team_won_by_one": 93,
-  "first_team_won_by_one_pct": 20.1,
+  "home_scored_first": 226,
+  "first_team_won": 302,
+  "first_team_won_by_one": 94,
+  "first_team_won_by_one_pct": 20.3,
   "strengths": {
-   "EV": 362,
+   "EV": 363,
    "PP": 94,
    "SH": 6
   },
-  "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 877,
-  "home_scored_first_pct": 48.7,
+  "avg_lead_changes": 0.49,
+  "median_first_goal_sec": 880,
+  "home_scored_first_pct": 48.8,
   "first_team_win_pct": 65.2
  },
  "lead_change_team_avgs": {
@@ -8000,9 +8016,9 @@
    "avg_per_game": 0.53
   },
   "Minnesota Wild": {
-   "games": 31,
+   "games": 32,
    "lead_changes": 11,
-   "avg_per_game": 0.35
+   "avg_per_game": 0.34
   },
   "Nashville Predators": {
    "games": 29,
@@ -8010,9 +8026,9 @@
    "avg_per_game": 0.55
   },
   "Philadelphia Flyers": {
-   "games": 30,
+   "games": 31,
    "lead_changes": 14,
-   "avg_per_game": 0.47
+   "avg_per_game": 0.45
   },
   "New Jersey Devils": {
    "games": 30,
