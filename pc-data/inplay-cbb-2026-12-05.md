@@ -157,3 +157,5 @@ NEW IN-PLAY CBB: PLAY: Over 138.5 — South Dakota at San Francisco (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Under 161.5 -116 — Boise St at Wichita St (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 161.5 (gap -11.5, bar 5) | H1 75 | as of 19:54:02 ET
 ## 2026-12-05 20:04:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 -120 — N'Western St at Lamar (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 142.5 (gap -14.5, bar 5) | H1 64 | as of 20:04:02 ET
+## 2026-12-05 20:30:08 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 144.5 -111 — Villanova at Saint Joseph's (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 20:30:06 ET
