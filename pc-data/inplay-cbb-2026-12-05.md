@@ -141,3 +141,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Kennesaw St at Austin Peay (TRAILING FAVE)
 NEW IN-PLAY CBB: PLAY: Under 145.5 -120 — Kent State at Toledo (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 145.5 (gap -21.5, bar 5) | H1 62 | as of 18:51:02 ET
 ## 2026-12-05 19:26:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 149.5 -125 — Montana at Utah State (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 149.5 (gap -13.5, bar 5) | H1 68 | as of 19:26:03 ET
+## 2026-12-05 19:43:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — Kansas City at Duquesne (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 133.5 (gap -19.5, bar 5) | H1 57 | as of 19:43:01 ET
