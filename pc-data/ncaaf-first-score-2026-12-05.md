@@ -5,3 +5,5 @@
 ## 2026-12-05T16:24:55-05:00 -- NCAAF FIRST SCORE (PC): 2 new final(s) tallied; season 896 games through 2026-12-05
 - 2026-12-05: Wake Forest Demon Deacons @ Miami Hurricanes — first: Wake Forest Demon Deacons (TD, 4:22 in); lead changes 2; final 34-31
 - 2026-12-05: Toledo Rockets @ Buffalo Bulls — first: Toledo Rockets (TD, 3:19 in); lead changes 2; final 17-16
+## 2026-12-05T19:58:30-05:00 -- NCAAF FIRST SCORE (PC): 1 new final(s) tallied; season 897 games through 2026-12-05
+- 2026-12-05: Texas Longhorns @ Georgia Bulldogs — first: Georgia Bulldogs (TD, 6:08 in); lead changes 0; final 17-34
