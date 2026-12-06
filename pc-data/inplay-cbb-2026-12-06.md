@@ -23,3 +23,5 @@ NEW IN-PLAY CBB: PLAY: Over 159.5 — Wake Forest at UMass (2ND BITE) | 1H total
 NEW IN-PLAY CBB: PLAY: Over 181.5 — Davidson at Charleston (2ND BITE) | 1H total 96 cleared implied 1H line 74.75 by +21.2; pace proj 192.0 vs live total 181.5 -- take the Over again at the half | H1 96 | as of 14:48:02 ET
 ## 2026-12-06 14:48:24 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Rider at Niagara (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 141.5 (gap -11.5, bar 5) | H1 65 | as of 14:48:02 ET
+## 2026-12-06 14:49:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 144.5 — Sacred Heart at Saint Peter's (TRAILING FAVE) | pregame favorite Sacred Heart trails at half (Saint Peter's leads); pace is slow (proj 142.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 14:49:02 ET
