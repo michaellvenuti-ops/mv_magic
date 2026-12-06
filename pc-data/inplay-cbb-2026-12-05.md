@@ -179,3 +179,5 @@ NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Hampton at Howard (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Over 172.5 — Southern Miss at Oregon St (TRAILING FAVE) | pregame favorite Oregon St trails at half (Southern Miss leads); pace agrees (proj 174.0 vs live 172.5) — comeback-fave Over | H1 87 | as of 21:41:02 ET
 ## 2026-12-05 21:43:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 165.5 — Idaho St at Utah Tech (TRAILING FAVE) | pregame favorite Utah Tech trails at half (Idaho St leads); pace agrees (proj 168.0 vs live 165.5) — comeback-fave Over | H1 84 | as of 21:43:01 ET
+## 2026-12-05 21:45:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 — Cal Poly at Santa Barbara (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 139.5 (gap -27.5, bar 5) | H1 56 | as of 21:45:02 ET
