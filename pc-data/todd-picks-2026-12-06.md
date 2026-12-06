@@ -21,3 +21,5 @@ NEW TODD PLAY: Spread +3.5 -120 :: raw: "@everyone jags +3.5 -120" :: msg 157922
 NEW TODD PLAY: Total 47.5 -120 :: raw: "@everyone ov47.5 attempts burrow -120 bengals" :: msg 1579226377092337717 :: posted 2026-12-06T20:01:48.906Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 15:17:20 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 46.5 -115 :: raw: "@everyone ov46.5 -115 titans" :: msg 1579230225722507325 :: posted 2026-12-06T20:17:06.491Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 16:07:40 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 45.5 :: raw: "Tried to get burrow at ov45.5 and ended up w 47.5 and it’s gonna cost me" :: msg 1579242867984040109 :: posted 2026-12-06T21:07:20.641Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
