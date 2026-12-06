@@ -169,3 +169,5 @@ NEW IN-PLAY CBB: PLAY: Under 124.5 -114 — Purdue at Iowa State (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — FGCU at Pepperdine (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 149.5 (gap -9.5, bar 5) | H1 70 | as of 20:55:02 ET
 ## 2026-12-05 20:55:25 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 150.5 -115 — Montana St at N Arizona (TRAILING FAVE) | pregame favorite Montana St trails at half (N Arizona leads); pace is slow (proj 150.0 vs live 150.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 20:55:02 ET
+## 2026-12-05 21:04:13 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 165.5 — Santa Clara at Grand Canyon (TRAILING FAVE) | pregame favorite Grand Canyon trails at half (Santa Clara leads); pace is slow (proj 154.0 vs live 165.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 21:04:10 ET
