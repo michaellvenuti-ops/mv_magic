@@ -12518,6 +12518,20 @@
    "winner": "Utah Utes"
   },
   {
+   "date": "2026-12-05",
+   "away": "North Texas Mean Green",
+   "home": "UTSA Roadrunners",
+   "first": "UTSA Roadrunners",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 366,
+   "winner": "UTSA Roadrunners",
+   "seq": "0-7>7-7>10-7>10-14>17-14>17-21>20-21>28-21>28-28>31-28>31-31>38-31>38-39",
+   "lead_changes": 6,
+   "ties": 3,
+   "final": "38-39"
+  },
+  {
    "away": "Texas Longhorns",
    "date": "2026-12-05",
    "final": "17-34",
@@ -12546,18 +12560,18 @@
    "winner": "Toledo Rockets"
   },
   {
-   "date": "2026-12-05",
    "away": "UCLA Bruins",
-   "home": "Indiana Hoosiers",
+   "date": "2026-12-05",
+   "final": "21-31",
    "first": "UCLA Bruins",
-   "first_side": "away",
-   "first_kind": "TD",
    "first_elapsed_sec": 376,
-   "winner": "Indiana Hoosiers",
-   "seq": "7-0>7-3>7-10>7-17>14-17>14-24>21-24>21-31",
+   "first_kind": "TD",
+   "first_side": "away",
+   "home": "Indiana Hoosiers",
    "lead_changes": 1,
+   "seq": "7-0>7-3>7-10>7-17>14-17>14-24>21-24>21-31",
    "ties": 0,
-   "final": "21-31"
+   "winner": "Indiana Hoosiers"
   },
   {
    "away": "Wake Forest Demon Deacons",
@@ -14544,7 +14558,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "North Texas Mean Green": {
-   "gp": 12,
+   "gp": 13,
    "scored_first": 9,
    "kinds": {
     "FG": 6,
@@ -14554,7 +14568,7 @@
    "won_when_first": 8,
    "won_when_not_first": 0,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 75.0,
+   "scored_first_pct": 69.2,
    "win_pct_when_first": 88.9,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 11.1
@@ -15232,20 +15246,20 @@
    "won_by_one_when_first_pct": null
   },
   "UTSA Roadrunners": {
-   "gp": 12,
-   "scored_first": 6,
+   "gp": 13,
+   "scored_first": 7,
    "kinds": {
     "FG": 1,
-    "TD": 5,
+    "TD": 6,
     "Safety": 0
    },
-   "won_when_first": 6,
+   "won_when_first": 7,
    "won_when_not_first": 4,
-   "won_by_one_when_first": 0,
-   "scored_first_pct": 50.0,
+   "won_by_one_when_first": 1,
+   "scored_first_pct": 53.8,
    "win_pct_when_first": 100.0,
    "win_pct_when_not_first": 66.7,
-   "won_by_one_when_first_pct": 0.0
+   "won_by_one_when_first_pct": 14.3
   },
   "Utah Tech Trailblazers": {
    "gp": 1,
@@ -16385,19 +16399,19 @@
   }
  },
  "league": {
-  "games": 898,
-  "home_scored_first": 529,
-  "first_team_won": 624,
-  "first_team_won_by_one": 13,
-  "first_team_won_by_one_pct": 1.4,
+  "games": 899,
+  "home_scored_first": 530,
+  "first_team_won": 625,
+  "first_team_won_by_one": 14,
+  "first_team_won_by_one_pct": 1.6,
   "kinds": {
    "FG": 250,
-   "TD": 646,
+   "TD": 647,
    "Safety": 2
   },
   "avg_lead_changes": 0.99,
   "median_first_score_sec": 345,
-  "home_scored_first_pct": 58.9,
+  "home_scored_first_pct": 59.0,
   "first_team_win_pct": 69.5
  },
  "lead_change_team_avgs": {
@@ -17017,9 +17031,9 @@
    "avg_per_game": 0.42
   },
   "North Texas Mean Green": {
-   "games": 12,
-   "lead_changes": 5,
-   "avg_per_game": 0.42
+   "games": 13,
+   "lead_changes": 11,
+   "avg_per_game": 0.85
   },
   "Indiana Hoosiers": {
    "games": 13,
@@ -17232,9 +17246,9 @@
    "avg_per_game": 0.0
   },
   "UTSA Roadrunners": {
-   "games": 12,
-   "lead_changes": 16,
-   "avg_per_game": 1.33
+   "games": 13,
+   "lead_changes": 22,
+   "avg_per_game": 1.69
   },
   "Utah Tech Trailblazers": {
    "games": 1,
