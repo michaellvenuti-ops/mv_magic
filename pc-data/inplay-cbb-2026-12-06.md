@@ -19,3 +19,7 @@ NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Le Moyne at Clemson (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 132.5 -115 — Mount St Marys at Canisius (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 132.5 (gap -20.5, bar 5) | H1 56 | as of 13:55:05 ET
 ## 2026-12-06 13:55:27 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 159.5 — Wake Forest at UMass (2ND BITE) | 1H total 81 cleared implied 1H line 73.25 by +7.8; pace proj 162.0 vs live total 159.5 -- take the Over again at the half | H1 81 | as of 13:55:05 ET
+## 2026-12-06 14:48:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 181.5 — Davidson at Charleston (2ND BITE) | 1H total 96 cleared implied 1H line 74.75 by +21.2; pace proj 192.0 vs live total 181.5 -- take the Over again at the half | H1 96 | as of 14:48:02 ET
+## 2026-12-06 14:48:24 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Rider at Niagara (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 141.5 (gap -11.5, bar 5) | H1 65 | as of 14:48:02 ET
