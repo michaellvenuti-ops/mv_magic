@@ -1,0 +1,6 @@
+## 2026-12-06T00:45:19-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1938 + 0 rows parsed, qualifying only below — 2 NEW middles
+NEW MIDDLE: KEY 6: NFL BUF Bills NE Patriots Today 4:25 PM / Today 4:25 PM / table / 1st Half Spread BUF Bills -5.5 / 1st Half Spread NE Patriots +6.5 / table | Bally Bet | FanDuel margins [6] :: -108 $1,000 Bally Bet, Bally Bet, -108 / +100 $963 FanDuel, FanDuel, +100
+NEW MIDDLE: KEY 4: NFL JAX Jaguars CHI Bears Today 1:00 PM / Today 1:00 PM / table / Alt Spread JAX Jaguars +5 / Alt Spread CHI Bears -4 / table bar_chart | HardRock | ProphetX margins [4, 5] :: -140 $1,000 HardRock, HardRock, -140 / +129 [43.67%] $757.13 ProphetX, ProphetX, +129
+(end of new middles — full qualifying list below)
+KEY 6: NFL BUF Bills NE Patriots Today 4:25 PM / Today 4:25 PM / table / 1st Half Spread BUF Bills -5.5 / 1st Half Spread NE Patriots +6.5 / table | Bally Bet | FanDuel margins [6] :: -108 $1,000 Bally Bet, Bally Bet, -108 / +100 $963 FanDuel, FanDuel, +100
+KEY 4: NFL JAX Jaguars CHI Bears Today 1:00 PM / Today 1:00 PM / table / Alt Spread JAX Jaguars +5 / Alt Spread CHI Bears -4 / table bar_chart | HardRock | ProphetX margins [4, 5] :: -140 $1,000 HardRock, HardRock, -140 / +129 [43.67%] $757.13 ProphetX, ProphetX, +129
