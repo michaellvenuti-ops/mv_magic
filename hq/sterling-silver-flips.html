@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sterling Silver Flips — 925 Thrift Guide</title><style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background:#0f1420; color:#e8ecf1; font-family:-apple-system,'Segoe UI',Arial,sans-serif;
+       margin:0; padding:24px; }
+a { color:#6ea8fe; text-decoration:none; }
+a:hover { text-decoration:underline; }
+h1 { font-size:24px; margin:0 0 4px; }
+h2 { font-size:17px; margin:28px 0 10px; border-bottom:1px solid #2a3550; padding-bottom:6px; }
+h3 { font-size:15px; margin:20px 0 8px; }
+.sub { color:#8fa3bf; margin:0 0 16px; }
+.back { display:inline-block; margin-bottom:16px; }
+.wrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th, td { border:1px solid #2a3550; padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#1a2338; }
+tbody tr:nth-child(even) { background:#131a2a; }
+.callout { border:1px solid #8a5a00; background:#2a1f08; border-radius:8px; padding:14px 16px; margin:16px 0; }
+.callout.red { border-color:#8a2f2f; background:#2a1212; }
+.callout.green { border-color:#2f6b3a; background:#12241a; }
+.badge { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; font-weight:600; }
+.good { background:#1d4d2b; color:#9fe6b0; }
+.warn { background:#5a4a12; color:#f2d98c; }
+.bad { background:#5a1f1f; color:#f2a8a8; }
+ol.steps li, ul li { margin:6px 0; }
+p, li { line-height:1.55; }
+.calc { border:1px solid #2a3550; border-radius:8px; padding:16px; margin:16px 0; background:#131a2a; }
+.calc label { display:block; font-size:13px; color:#8fa3bf; margin:10px 0 4px; }
+.calc input, .calc select { background:#0f1420; color:#e8ecf1; border:1px solid #2a3550; border-radius:6px; padding:8px 10px; font-size:15px; width:220px; max-width:100%; }
+.calc .result { font-size:18px; margin-top:14px; }
+.calc .result b { color:#9fe6b0; }
+footer { margin-top:36px; padding-top:12px; border-top:1px solid #2a3550;
+         color:#8fa3bf; font-size:12px; }
+@media (max-width:800px) { body { padding:16px; } }
+</style></head><body>
+<a class="back" href="index.html">&larr; Back to HQ</a>
+<h1>Sterling Silver Flips — 925 Thrift Guide</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 7, 2026 by Chet — scanned daily each morning</p>
+<p class="sub">Buy solid sterling silver for less than the metal inside it is worth, then sell the metal (or the piece) for more. The whole game is one number: the melt value per gram.</p>
+
+<h2>The one number that matters</h2>
+<p>Silver spot was about <strong>$46 per troy ounce</strong> on the morning of Dec 7, 2026. That works out to:</p>
+<div class="wrap"><table>
+<tr><th>Metal</th><th>Per gram</th><th>Per troy oz</th></tr>
+<tr><td>Fine silver (.999)</td><td>$1.48</td><td>$46.06</td></tr>
+<tr><td><strong>Sterling silver (.925)</strong></td><td><strong>$1.37</strong></td><td><strong>$42.64</strong></td></tr>
+<tr><td>830 silver (.830)</td><td>$1.23</td><td>$38.24</td></tr>
+<tr><td>800 silver (.800)</td><td>$1.18</td><td>$36.85</td></tr>
+<tr><td>Coin silver (.900)</td><td>$1.33</td><td>$41.45</td></tr>
+</table></div>
+<p><strong>The rule: any solid sterling piece whose all-in cost (price + shipping) is under $1.37 per gram is below melt.</strong> Spot moves daily, so the page&rsquo;s daily scan re-checks it every morning. The calculator below uses the latest spot the scan recorded.</p>
+
+<div class="calc">
+<h3 style="margin-top:0">Melt calculator</h3>
+<label>Weight in grams</label>
+<input id="grams" type="number" min="0" step="any" value="380" oninput="calc()">
+<label>Purity</label>
+<select id="purity" onchange="calc()">
+<option value="0.925" selected>Sterling — 925 (92.5%)</option>
+<option value="0.830">830 (83%)</option>
+<option value="0.800">800 (80%)</option>
+<option value="0.900">Coin silver — 900 (90%)</option>
+<option value="0.958">Britannia — 958 (95.8%)</option>
+<option value="0.999">Fine — .999 (99.9%)</option>
+</select>
+<label>Silver spot, $ per troy ounce</label>
+<input id="spot" type="number" min="0" step="any" value="46.06" oninput="calc()">
+<div class="result">Melt value: <b id="melt">$520.19</b> &nbsp;(<span id="perg">$1.37</span>/g)</div>
+<p style="font-size:13px;color:#8fa3bf">A refinery typically pays 85–90% of melt. A pawn shop pays roughly 50% — see the reel that started this: a 380&nbsp;g gravy boat, $520 melt, pawned for $260.</p>
+</div>
+<script>
+function calc(){
+  var g = parseFloat(document.getElementById('grams').value) || 0;
+  var p = parseFloat(document.getElementById('purity').value) || 0.925;
+  var s = parseFloat(document.getElementById('spot').value) || 0;
+  var perGramFine = s / 31.1034768;
+  var perGram = perGramFine * p;
+  var melt = g * perGram;
+  document.getElementById('melt').textContent = '$' + melt.toFixed(2);
+  document.getElementById('perg').textContent = '$' + perGram.toFixed(2);
+}
+calc();
+</script>
+
+<h2>What the marks mean</h2>
+<div class="wrap"><table>
+<tr><th>Mark</th><th>Means</th><th>Worth chasing?</th></tr>
+<tr><td><strong>925 / .925 / Sterling</strong></td><td>92.5% pure silver</td><td><span class="badge good">Yes — the main target</span></td></tr>
+<tr><td>830 / 835</td><td>83–83.5% silver, European standard</td><td><span class="badge good">Yes — at its own melt ($1.23/g)</span></td></tr>
+<tr><td>800</td><td>80% silver, German/Scandinavian</td><td><span class="badge good">Yes — at $1.18/g</span></td></tr>
+<tr><td>900 / Coin</td><td>90% silver, old US coin silver</td><td><span class="badge good">Yes — at $1.33/g</span></td></tr>
+<tr><td>958 / Britannia</td><td>95.8% silver</td><td><span class="badge good">Yes — rare, worth more</span></td></tr>
+<tr><td>EPNS / EP / Silverplate / Quadruple plate</td><td>Thin silver coating over base metal</td><td><span class="badge bad">No — near-zero scrap value</span></td></tr>
+<tr><td>No mark at all</td><td>Unknown — test before paying</td><td><span class="badge warn">Test first</span></td></tr>
+</table></div>
+<p>Where to look for the mark: flatware on the back of the handle, jewelry on the clasp or inside the band, hollowware on the underside or base rim. A loupe or phone zoom helps — the stamp is often tiny.</p>
+
+<h2>How to scan — the daily routine</h2>
+<ol class="steps">
+<li><strong>eBay, newly listed first.</strong> Search sterling silver, sort by newly listed, and check the weight in the description. The deals come from estate sellers liquidating inherited collections, people using old prices, and plain bad arithmetic. <a href="https://www.ebay.com/sch/i.html?_nkw=sterling+silver+lot&amp;_sop=10">eBay: sterling silver lots, newly listed</a> &middot; <a href="https://www.ebay.com/sch/i.html?_nkw=sterling+silver&amp;_sop=10">eBay: all sterling silver, newly listed</a></li>
+<li><strong>Divide all-in cost by grams.</strong> (Price + shipping) &divide; weight. Under $1.37/g for sterling is below melt. Skip any listing with no stated weight — never guess it from photos.</li>
+<li><strong>ShopGoodwill auctions.</strong> <a href="https://shopgoodwill.com/">ShopGoodwill.com</a> — search &ldquo;sterling silver&rdquo;, sort by ending soonest, watch lots with 0–2 bids. Lots often open far below melt; Goodwill tests with XRF/acid, which helps. Shipping + handling can eat small lots, so do the all-in math.</li>
+<li><strong>Facebook Marketplace &amp; Mercari.</strong> Search &ldquo;sterling silver lot&rdquo; and &ldquo;estate silver&rdquo;. Pickup-only listings get fewer bidders. Local estate-clearing lots are the closest online equivalent to a thrift shelf.</li>
+<li><strong>Estate auction sites.</strong> <a href="https://www.hibid.com/">HiBid</a> and <a href="https://www.liveauctioneers.com/">LiveAuctioneers</a> run whole-estate silver lots, often poorly photographed — that&rsquo;s where the mispricing hides.</li>
+<li><strong>Set eBay saved searches.</strong> Save &ldquo;sterling silver lot&rdquo; and &ldquo;sterling silver scrap&rdquo; with email alerts on, so new listings come to you instead of you refreshing.</li>
+</ol>
+
+<h2>Today&rsquo;s finds — under melt</h2>
+<p style="font-size:13px;color:#8fa3bf">Scanned each morning. Melt line today: $1.37/g sterling. Prices are as-found, not live — verify before bidding.</p>
+<div class="wrap"><table id="finds">
+<tr><th>Item</th><th>Price + ship</th><th>Weight</th><th>$/g all-in</th><th>Melt value</th><th>Source</th></tr>
+<tr><td colspan="6" style="color:#8fa3bf">First scan running — finds land here shortly after 4:30 AM ET, Dec 7. Check back, or wait for the morning update.</td></tr>
+</table></div>
+
+<h2>The traps</h2>
+<div class="callout red"><strong>Weighted pieces are the #1 trap.</strong> Candlesticks, knife handles, and some gravy boats are hollow and filled with cement or resin. The scale weight is not the silver weight — a 330&nbsp;g candlestick can hold very little silver. Solid flatware and jewelry are safer. If a hollowware piece feels suspiciously heavy for its size, assume it is weighted and price it as if only the shell counts.</div>
+<ul>
+<li><strong>Silverplate is not sterling.</strong> &ldquo;Silverplate&rdquo;, EPNS, or &ldquo;quadruple plate&rdquo; is a thin coating over base metal — near-zero scrap value, no matter how heavy.</li>
+<li><strong>Stones and clasps add weight, not silver.</strong> Subtract them from your per-gram math, or demand a weight net of stones.</li>
+<li><strong>Fakes exist.</strong> 925 stamps can be faked. Silver is not magnetic (a magnet test weeds out plated steel), real silver tarnishes, and a $15 acid test kit settles it.</li>
+<li><strong>Shipping kills small lots.</strong> A 27&nbsp;g lot at $1.20/g is a bad buy once $8 shipping lands. Do the all-in math every time.</li>
+<li><strong>eBay buyer protection is the safety net.</strong> If a piece tests fake on arrival, the listing description + photos are your evidence. Never wire money to a stranger off-platform.</li>
+</ul>
+
+<h2>Selling — don&rsquo;t take the pawn price</h2>
+<div class="wrap"><table>
+<tr><th>Buyer</th><th>Typical payout</th><th>Notes</th></tr>
+<tr><td>Pawn shop</td><td>~50% of melt</td><td>Fast cash, worst price. The reel&rsquo;s $260 on $520 melt.</td></tr>
+<tr><td>Local refinery / coin dealer</td><td>85–90% of melt</td><td>Best for scrap-weight pieces. Call ahead — some want a minimum weight.</td></tr>
+<tr><td>eBay, sold intact</td><td>Often above melt</td><td>Best for recognizable patterns, Tiffany, Georg Jensen, or complete sets. Takes time and fees.</td></tr>
+<tr><td>Etsy / antique mall</td><td>Above melt</td><td>Best for pretty, usable pieces rather than scrap.</td></tr>
+</table></div>
+<p>The reel that started this page: @nannas.nuggets, Dec 5, 2026 — a 380&nbsp;g sterling gravy boat bought for $12, pawned for $260, plus an 830-marked candelabra bought for $2, pawned for $140. $14 in, $400 out — and about $260 left on the table by taking the pawn price instead of a refinery.</p>
+
+<h2>Scan log</h2>
+<ul>
+<li>Dec 7, 2026 — page built. Spot $46.06/oz, sterling melt $1.37/g. First daily scan running.</li>
+</ul>
+
+<footer>Paper math only — melt values use the spot price on the scan date and move daily. Verify any listing live before bidding; prices here are as-found, not live quotes. Not financial advice.</footer>
+</body></html>
