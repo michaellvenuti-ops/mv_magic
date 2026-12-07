@@ -18,3 +18,4 @@ KEY 4: NCAAF 8 Indiana 10 BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spre
 ## 2026-12-07T13:40:52-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1979 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-07T14:52:58-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1993 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-07T16:05:45-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1984 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-07T17:16:46-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 1982 + 0 rows parsed, qualifying only below — 0 NEW middles
