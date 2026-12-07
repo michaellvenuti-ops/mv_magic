@@ -11,3 +11,7 @@
 - 2026-12-06: Orlando Magic @ Cleveland Cavaliers — first: Cleveland Cavaliers (2PT, 0:18 in); lead changes 7; final 118-105
 - 2026-12-06: Washington Wizards @ New York Knicks — first: New York Knicks (FT, 0:35 in); lead changes 3; final 115-112
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-06T22:17:18-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 321 games through 2026-12-06
+- 2026-12-06: LA Clippers @ Minnesota Timberwolves — first: LA Clippers (2PT, 0:25 in); lead changes 13; final 104-105
+- 2026-12-06: Los Angeles Lakers @ Oklahoma City Thunder — first: Los Angeles Lakers (3PT, 0:24 in); lead changes 24; final 117-113
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
