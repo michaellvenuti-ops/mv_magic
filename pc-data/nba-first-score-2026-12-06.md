@@ -15,3 +15,6 @@
 - 2026-12-06: LA Clippers @ Minnesota Timberwolves — first: LA Clippers (2PT, 0:25 in); lead changes 13; final 104-105
 - 2026-12-06: Los Angeles Lakers @ Oklahoma City Thunder — first: Los Angeles Lakers (3PT, 0:24 in); lead changes 24; final 117-113
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-06T23:28:11-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 322 games through 2026-12-06
+- 2026-12-06: Sacramento Kings @ Denver Nuggets — first: Denver Nuggets (3PT, 0:20 in); lead changes 0; final 102-115
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
