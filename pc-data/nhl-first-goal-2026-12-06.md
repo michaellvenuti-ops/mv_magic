@@ -8,3 +8,6 @@
 ## 2026-12-06T22:17:19-05:00 -- NHL FIRST GOAL (PC): 2 new final(s) tallied; season 471 games through 2026-12-06
 - 2026-12-06: Ottawa Senators @ Montreal Canadiens — first goal: Montreal Canadiens (EV, Nick Suzuki, 3:18 in); lead changes 1; final 2-1
 - 2026-12-06: Edmonton Oilers @ Chicago Blackhawks — first goal: Chicago Blackhawks (EV, Frank Nazar, 5:58 in); lead changes 1; final 4-2
+## 2026-12-06T23:28:12-05:00 -- NHL FIRST GOAL (PC): 2 new final(s) tallied; season 473 games through 2026-12-06
+- 2026-12-06: Winnipeg Jets @ Anaheim Ducks — first goal: Winnipeg Jets (EV, Morgan Barron, 14:52 in); lead changes 1; final 3-4
+- 2026-12-06: Buffalo Sabres @ Seattle Kraken — first goal: Seattle Kraken (EV, Matty Beniers, 15:24 in); lead changes 0; final 3-5
