@@ -33,3 +33,13 @@
 - 2026-12-06: Little Rock Trojans @ Arkansas State Red Wolves — first: Arkansas State Red Wolves (3PT, 0:30 in); lead changes 12; final 77-88
 - 2026-12-06: Calumet St. Joseph Crimson Wave @ UIC Flames — first: Calumet St. Joseph Crimson Wave (3PT, 1:04 in); lead changes 1; final 47-131
 - 2026-12-06: Butler Bulldogs @ North Carolina Tar Heels — first: Butler Bulldogs (2PT, 0:53 in); lead changes 1; final 80-84
+## 2026-12-06T18:42:38-05:00 -- NCAAB FIRST SCORE (PC): 9 new final(s) tallied; season 1788 games through 2026-12-06
+- 2026-12-06: Medgar Evers Cougars @ New Haven Chargers — first: New Haven Chargers (3PT, 0:11 in); lead changes 0; final 45-88
+- 2026-12-06: Brown Bears @ Central Connecticut Blue Devils — first: Central Connecticut Blue Devils (2PT, 0:57 in); lead changes 10; final 65-76
+- 2026-12-06: North Dakota State Bison @ Washington State Cougars — first: North Dakota State Bison (3PT, 0:22 in); lead changes 2; final 95-86
+- 2026-12-06: Louisiana Tech Bulldogs @ Jacksonville State Gamecocks — first: Jacksonville State Gamecocks (2PT, 1:20 in); lead changes 5; final 74-55
+- 2026-12-06: Mississippi Valley State Delta Devils @ North Texas Mean Green — first: Mississippi Valley State Delta Devils (3PT, 0:21 in); lead changes 5; final 60-67
+- 2026-12-06: Longwood Lancers @ James Madison Dukes — first: Longwood Lancers (2PT, 0:49 in); lead changes 6; final 81-79
+- 2026-12-06: Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies — first: Arkansas-Pine Bluff Golden Lions (3PT, 0:33 in); lead changes 1; final 42-120
+- 2026-12-06: Murray State Racers @ Georgia Tech Yellow Jackets — first: Georgia Tech Yellow Jackets (3PT, 0:25 in); lead changes 3; final 88-77
+- 2026-12-06: Pacific Tigers @ Stanford Cardinal — first: Pacific Tigers (2PT, 0:58 in); lead changes 7; final 49-62
