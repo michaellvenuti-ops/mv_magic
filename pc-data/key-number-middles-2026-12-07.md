@@ -6,3 +6,5 @@ KEY 4: NCAAF 8 Indiana 10 BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spre
 KEY 4: NCAAF 8 Indiana 10 BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spread BYU +4.5 / Alt Spread Indiana -3.5 / table | theScore | DraftKings margins [4] :: -170 $1,000 theScore, theScore, -170 / +190 $548 DraftKings, DraftKings, +190
 ## 2026-12-07T02:57:50-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 2000 + 0 rows parsed, qualifying only below — 0 NEW middles
 KEY 4: NCAAF 8 Indiana 10 BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spread BYU +4.5 / Alt Spread Indiana -3.5 / table | theScore | DraftKings margins [4] :: -170 $1,000 theScore, theScore, -170 / +190 $548 DraftKings, DraftKings, +190
+## 2026-12-07T04:34:43-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only): 2000 + 0 rows parsed, qualifying only below — 0 NEW middles
+KEY 4: NCAAF 8 Indiana 10 BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spread BYU +4.5 / Alt Spread Indiana -3.5 / table | theScore | DraftKings margins [4] :: -170 $1,000 theScore, theScore, -170 / +190 $548 DraftKings, DraftKings, +190
