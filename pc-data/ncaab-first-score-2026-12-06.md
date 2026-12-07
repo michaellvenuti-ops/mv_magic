@@ -47,3 +47,7 @@
 - 2026-12-06: Life University Running Eagles @ West Georgia Wolves — first: West Georgia Wolves (2PT, 0:23 in); lead changes 0; final 56-92
 - 2026-12-06: Kansas Jayhawks @ Missouri Tigers — first: Missouri Tigers (2PT, 0:45 in); lead changes 1; final 97-64
 - 2026-12-06: Eastern Kentucky Colonels @ Auburn Tigers — first: Eastern Kentucky Colonels (2PT, 0:20 in); lead changes 3; final 60-95
+## 2026-12-06T22:17:22-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 1794 games through 2026-12-06
+- 2026-12-06: NC State Wolfpack @ Tennessee Volunteers — first: Tennessee Volunteers (2PT, 0:17 in); lead changes 1; final 79-78
+- 2026-12-06: Vanderbilt Commodores @ California Golden Bears — first: Vanderbilt Commodores (FT, 0:24 in); lead changes 4; final 87-70
+- 2026-12-06: Tulsa Golden Hurricane @ Missouri State Bears — first: Tulsa Golden Hurricane (3PT, 2:02 in); lead changes 4; final 75-50
