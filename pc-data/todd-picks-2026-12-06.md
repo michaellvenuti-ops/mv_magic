@@ -47,3 +47,5 @@ NEW TODD PLAY: Total 54.5 -130 :: raw: "@everyone un54.5 -130 pats game" :: msg 
 NEW TODD PLAY: Total 157.5 -114 :: raw: "@everyone un157.5 -114 Tenn cbb" :: msg 1579307553752481909 :: posted 2026-12-07T01:24:22.930Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-06 20:38:03 ET — 1 NEW Todd play
 NEW TODD PLAY: Todd play (in-play CBB) -105 :: raw: "@everyone tie 1q -105 Steelers risk .53 for .50" :: msg 1579310871417593877 :: posted 2026-12-07T01:37:33.923Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-06 21:46:19 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 28.5 -125 :: raw: "@everyone ov28.5 -125 Steelers game (at the half" :: msg 1579328158694383688 :: posted 2026-12-07T02:46:15.531Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
