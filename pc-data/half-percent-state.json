@@ -396,7 +396,14 @@
    }
   },
   "2026-12-04": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 76.5,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 79.18,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-03, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -409,6 +416,21 @@
     "ticker": "TTAN",
     "vol": 503465
    }
+  },
+  "2026-12-07": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Premarket momentum \u2014 +10.54% this morning on 2,446,533 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
+    "company": "SM Energy Company Common Stock",
+    "entry": 32.72,
+    "mcap": 7689831424,
+    "pct": 10.54,
+    "stop": 32.56,
+    "target": 32.88,
+    "ticker": "SM",
+    "vol": 2446533
+   }
   }
  },
  "meta": {
@@ -416,7 +438,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 14,
+   "no_trades": 15,
    "time_exits": 0,
    "wins": 2
   }
