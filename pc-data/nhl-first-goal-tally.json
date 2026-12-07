@@ -7475,19 +7475,35 @@
   },
   {
    "date": "2026-12-06",
+   "away": "Nashville Predators",
+   "home": "St. Louis Blues",
+   "first": "Nashville Predators",
+   "first_side": "away",
+   "first_strength": "PP",
+   "first_scorer": "Steven Stamkos",
+   "first_elapsed_sec": 712,
+   "winner": "St. Louis Blues",
+   "shootout": false,
+   "seq": "1-0>2-0>2-1>2-2>2-3>3-3>3-4>4-4>4-5",
+   "lead_changes": 1,
+   "ties": 3,
+   "final": "4-5"
+  },
+  {
    "away": "San Jose Sharks",
-   "home": "Pittsburgh Penguins",
+   "date": "2026-12-06",
+   "final": "2-3",
    "first": "Pittsburgh Penguins",
+   "first_elapsed_sec": 481,
+   "first_scorer": "Rutger McGroarty",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Rutger McGroarty",
-   "first_elapsed_sec": 481,
-   "winner": "Pittsburgh Penguins",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "home": "Pittsburgh Penguins",
    "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "shootout": false,
    "ties": 2,
-   "final": "2-3"
+   "winner": "Pittsburgh Penguins"
   }
  ],
  "tally": {
@@ -7636,20 +7652,20 @@
    "won_by_one_when_first_pct": 12.5
   },
   "Nashville Predators": {
-   "gp": 29,
-   "scored_first": 17,
+   "gp": 30,
+   "scored_first": 18,
    "strengths": {
     "EV": 13,
-    "PP": 4,
+    "PP": 5,
     "SH": 0
    },
    "won_when_first": 9,
    "won_when_not_first": 6,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 58.6,
-   "win_pct_when_first": 52.9,
+   "scored_first_pct": 60.0,
+   "win_pct_when_first": 50.0,
    "win_pct_when_not_first": 50.0,
-   "won_by_one_when_first_pct": 23.5
+   "won_by_one_when_first_pct": 22.2
   },
   "Philadelphia Flyers": {
    "gp": 31,
@@ -7828,7 +7844,7 @@
    "won_by_one_when_first_pct": 8.3
   },
   "St. Louis Blues": {
-   "gp": 29,
+   "gp": 30,
    "scored_first": 15,
    "strengths": {
     "EV": 11,
@@ -7836,11 +7852,11 @@
     "SH": 1
    },
    "won_when_first": 9,
-   "won_when_not_first": 6,
+   "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 51.7,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 60.0,
-   "win_pct_when_not_first": 42.9,
+   "win_pct_when_not_first": 46.7,
    "won_by_one_when_first_pct": 13.3
   },
   "Dallas Stars": {
@@ -8005,22 +8021,22 @@
   }
  },
  "league": {
-  "games": 468,
-  "games_with_goal": 466,
+  "games": 469,
+  "games_with_goal": 467,
   "shootouts": 37,
   "home_scored_first": 228,
   "first_team_won": 305,
   "first_team_won_by_one": 95,
-  "first_team_won_by_one_pct": 20.4,
+  "first_team_won_by_one_pct": 20.3,
   "strengths": {
    "EV": 366,
-   "PP": 94,
+   "PP": 95,
    "SH": 6
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 877,
-  "home_scored_first_pct": 48.9,
-  "first_team_win_pct": 65.5
+  "median_first_goal_sec": 875,
+  "home_scored_first_pct": 48.8,
+  "first_team_win_pct": 65.3
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8069,9 +8085,9 @@
    "avg_per_game": 0.34
   },
   "Nashville Predators": {
-   "games": 29,
-   "lead_changes": 16,
-   "avg_per_game": 0.55
+   "games": 30,
+   "lead_changes": 17,
+   "avg_per_game": 0.57
   },
   "Philadelphia Flyers": {
    "games": 31,
@@ -8129,9 +8145,9 @@
    "avg_per_game": 0.55
   },
   "St. Louis Blues": {
-   "games": 29,
-   "lead_changes": 15,
-   "avg_per_game": 0.52
+   "games": 30,
+   "lead_changes": 16,
+   "avg_per_game": 0.53
   },
   "Dallas Stars": {
    "games": 29,
