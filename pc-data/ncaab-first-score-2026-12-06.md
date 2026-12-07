@@ -43,3 +43,7 @@
 - 2026-12-06: Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies — first: Arkansas-Pine Bluff Golden Lions (3PT, 0:33 in); lead changes 1; final 42-120
 - 2026-12-06: Murray State Racers @ Georgia Tech Yellow Jackets — first: Georgia Tech Yellow Jackets (3PT, 0:25 in); lead changes 3; final 88-77
 - 2026-12-06: Pacific Tigers @ Stanford Cardinal — first: Pacific Tigers (2PT, 0:58 in); lead changes 7; final 49-62
+## 2026-12-06T19:54:24-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 1791 games through 2026-12-06
+- 2026-12-06: Life University Running Eagles @ West Georgia Wolves — first: West Georgia Wolves (2PT, 0:23 in); lead changes 0; final 56-92
+- 2026-12-06: Kansas Jayhawks @ Missouri Tigers — first: Missouri Tigers (2PT, 0:45 in); lead changes 1; final 97-64
+- 2026-12-06: Eastern Kentucky Colonels @ Auburn Tigers — first: Eastern Kentucky Colonels (2PT, 0:20 in); lead changes 3; final 60-95
