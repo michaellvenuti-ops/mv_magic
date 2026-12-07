@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Under 172.5 -118 — Murray St at Georgia Tech (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 174.5 — E Kentucky at Auburn (2ND BITE) | 1H total 93 cleared implied 1H line 76.75 by +16.2; pace proj 186.0 vs live total 174.5 -- take the Over again at the half | H1 93 | as of 17:38:03 ET
 ## 2026-12-06 19:52:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 115.5 -110 — Tulsa at Missouri St (PACE) | pace proj 76.0 (H1 38 x 2) vs live total 115.5 (gap -39.5, bar 5) | H1 38 | as of 19:52:07 ET
+## 2026-12-06 20:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -109 — Vanderbilt at California (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 20:47:02 ET
