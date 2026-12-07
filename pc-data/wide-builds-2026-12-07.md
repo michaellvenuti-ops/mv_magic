@@ -108,3 +108,23 @@ NCAAB North Carolina Central VCU Today 7:00 PM — Total — Over 141.5 theScore
 NFL KC Chiefs CIN Bengals Dec-13 1:00 PM — Total — Over 46.5 Bet365 -113 ($104) / Under 47 Fanatics-NJ +105 ($96) — win+push at 47 — push +$92.04, miss -3.20 / -3.96 on ~$200 balanced
 NCAAB Houston Christian SE Louisiana Today 7:00 PM — Total — Over 140 Bet365 +105 ($96) / Under 140.5 theScore -110 ($104) — win+push at 140 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
 NBA MIA Heat IND Pacers Today 7:15 PM — Total — Over 237 ProphetX +104 ($96) / Under 237.5 FanDuel -114 ($104) — win+push at 237 — push +$91.23, miss -4.77 / -4.16 on ~$200 balanced
+## 2026-12-07T10:15:18-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NCAAB William & Mary 23 Ole Miss Today 8:00 PM — Total — Over 154.5 theScore -115 ($102) / Under 158 Bet365 -105 ($98) — both win 155, 156, 157 — push at 158 — land +$182.03, miss -8.67 / -9.30 on ~$200 balanced
+(end of new builds — full list below)
+NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 229.5 HardRock -115 ($105) / Under 230 ProphetX +106 ($95) — win+push at 230 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 231 ProphetX +102 ($97) / Under 231.5 theScore -110 ($103) — win+push at 231 — push +$93.64, miss -3.36 / -4.06 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 209.5 theScore +105 ($96) / Under 210 ProphetX -113 ($104) — win+push at 210 — push +$100.80, miss -3.96 / -3.20 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 209 ProphetX +106 ($95) / Under 209.5 FanDuel -114 ($105) — win+push at 209 — push +$92.11, miss -2.89 / -4.30 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 210.5 theScore +100 ($98) / Under 211 ProphetX -109 ($102) — win+push at 211 — push +$98.00, miss -4.42 / -4.00 on ~$200 balanced
+NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 230.5 HardRock -115 ($105) / Under 231 ProphetX +106 ($95) — win+push at 231 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 231.5 Bet365 +100 ($98) / Under 232 ProphetX -108 ($102) — win+push at 232 — push +$98.00, miss -3.56 / -4.00 on ~$200 balanced
+NBA MIA Heat IND Pacers Today 7:15 PM — Total — Over 237 ProphetX +104 ($96) / Under 237.5 FanDuel -114 ($104) — win+push at 237 — push +$91.23, miss -4.77 / -4.16 on ~$200 balanced
+NBA SA Spurs MEM Grizzlies Dec-08 9:45 PM — Total — Over 221 Bet365 +105 ($96) / Under 221.5 BetMGM -112 ($104) — win+push at 221 — push +$92.86, miss -3.14 / -3.20 on ~$200 balanced
+NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 141 Bet365 +105 ($95) / Under 141.5 HardRock -115 ($105) — win+push at 141 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NCAAB East Texas A&M Lamar Today 7:00 PM — Total — Over 153 Bet365 +100 ($98) / Under 153.5 FanDuel -110 ($102) — win+push at 153 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Houston Christian SE Louisiana Today 7:00 PM — Total — Over 140 Bet365 +105 ($96) / Under 140.5 theScore -110 ($104) — win+push at 140 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
+NCAAB Incarnate Word McNeese Today 7:30 PM — Total — Over 142 Bet365 +100 ($99) / Under 142.5 FanDuel -105 ($101) — win+push at 142 — push +$96.19, miss -2.81 / -2.00 on ~$200 balanced
+NCAAB Mercyhurst Coppin St. Today 7:00 PM — Total — Over 129.5 DraftKings -110 ($100) / Under 131.5 Bet365 -110 ($100) — both win 130, 131 — land +$181.82, miss -9.09 / -9.09 on ~$200 balanced
+NCAAB North Carolina Central VCU Today 7:00 PM — Total — Over 141.5 theScore +100 ($98) / Under 142 Fanatics-NJ -110 ($102) — win+push at 142 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NFL KC Chiefs CIN Bengals Dec-13 1:00 PM — Total — Over 46.5 Bet365 -113 ($104) / Under 47 Fanatics-NJ +105 ($96) — win+push at 47 — push +$92.04, miss -3.20 / -3.96 on ~$200 balanced
+NCAAB William & Mary 23 Ole Miss Today 8:00 PM — Total — Over 154.5 theScore -115 ($102) / Under 158 Bet365 -105 ($98) — both win 155, 156, 157 — push at 158 — land +$182.03, miss -8.67 / -9.30 on ~$200 balanced
