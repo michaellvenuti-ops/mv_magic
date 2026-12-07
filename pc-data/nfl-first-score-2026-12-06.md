@@ -7,3 +7,8 @@
 - 2026-12-06: Los Angeles Chargers @ Tampa Bay Buccaneers — first: Tampa Bay Buccaneers; lead changes 0; final 12-20
 ## 2026-12-06T17:31:23-05:00 -- NFL FIRST SCORE (PC): 1 new final(s) tallied; season 186 games through 2026-12-06
 - 2026-12-06: Cincinnati Bengals @ Cleveland Browns — first: Cleveland Browns; lead changes 0; final 10-27
+## 2026-12-06T19:54:19-05:00 -- NFL FIRST SCORE (PC): 4 new final(s) tallied; season 190 games through 2026-12-06
+- 2026-12-06: Miami Dolphins @ Denver Broncos — first: Denver Broncos; lead changes 0; final 10-41
+- 2026-12-06: Philadelphia Eagles @ Arizona Cardinals — first: Arizona Cardinals; lead changes 2; final 38-39
+- 2026-12-06: Carolina Panthers @ Minnesota Vikings — first: Minnesota Vikings; lead changes 0; final 17-30
+- 2026-12-06: Buffalo Bills @ New England Patriots — first: New England Patriots; lead changes 2; final 24-26
