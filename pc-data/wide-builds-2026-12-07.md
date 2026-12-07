@@ -193,3 +193,36 @@ NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 138.5 Bally Bet -103 ($10
 NCAAF Liberty 25 New Mexico Dec-23 9:00 PM — Total — Over 41.5 FanDuel +100 ($99) / Under 42 Fanatics-NJ -105 ($101) — win+push at 42 — push +$99.00, miss -2.81 / -2.00 on ~$200 balanced
 NCAAF 21 Boise St. 5 Texas Dec-19 3:30 PM — Total — Over 52 Fanatics-NJ +100 ($98) / Under 52.5 theScore -110 ($102) — win+push at 52 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
 NHL NJ Devils NY Rangers Today 7:00 PM — Total — Over 6 BetMGM -115 ($103) / Under 6 Caesars +100 ($97) — win+push at 6 — push +$0.00, miss -6.00 / -7.43 on ~$200 balanced
+## 2026-12-07T14:18:20-05:00 — wide-builds: 5 NEW wide builds
+NEW BUILD: NCAAF Oklahoma St. Clemson Dec-29 5:30 PM — Total — Over 50 Bet365 -108 ($107) / Under 50.5 ProphetX +122 ($93) — win+push at 50 — push +$113.46, miss +6.46 / +6.07 on ~$200 balanced
+NEW BUILD: NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 137.5 Bet365 -109 ($100) / Under 140.5 ProphetX -108 ($100) — both win 138, 139, 140 — land +$184.34, miss -7.41 / -8.26 on ~$200 balanced
+NEW BUILD: NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 208 ProphetX -101 ($99) / Under 208.5 Bally Bet -105 ($101) — win+push at 208 — push +$96.19, miss -2.81 / -2.98 on ~$200 balanced
+NEW BUILD: NCAAF Louisville 23 Auburn Dec-30 11:30 AM — Total — Over 55 Bet365 +100 ($98) / Under 55.5 Caesars -110 ($102) — win+push at 55 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NEW BUILD: NHL PHI Flyers WPG Jets Dec-08 7:00 PM — Total — Over 6 Caesars -109 ($100) / Under 6 BetMGM -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -8.26 on ~$200 balanced
+(end of new builds — full list below)
+NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 229.5 HardRock -115 ($105) / Under 230 ProphetX +106 ($95) — win+push at 230 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 231 ProphetX +102 ($97) / Under 231.5 theScore -110 ($103) — win+push at 231 — push +$93.64, miss -3.36 / -4.06 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 209.5 theScore +105 ($96) / Under 210 ProphetX -113 ($104) — win+push at 210 — push +$100.80, miss -3.96 / -3.20 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 209 ProphetX +106 ($95) / Under 209.5 FanDuel -114 ($105) — win+push at 209 — push +$92.11, miss -2.89 / -4.30 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 210.5 theScore +100 ($98) / Under 211 ProphetX -109 ($102) — win+push at 211 — push +$98.00, miss -4.42 / -4.00 on ~$200 balanced
+NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 230.5 HardRock -115 ($105) / Under 231 ProphetX +106 ($95) — win+push at 231 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 231.5 Bet365 +100 ($98) / Under 232 ProphetX -108 ($102) — win+push at 232 — push +$98.00, miss -3.56 / -4.00 on ~$200 balanced
+NBA MIA Heat IND Pacers Today 7:15 PM — Total — Over 237 ProphetX +104 ($96) / Under 237.5 FanDuel -114 ($104) — win+push at 237 — push +$91.23, miss -4.77 / -4.16 on ~$200 balanced
+NBA SA Spurs MEM Grizzlies Dec-08 9:45 PM — Total — Over 221 Bet365 +105 ($96) / Under 221.5 BetMGM -112 ($104) — win+push at 221 — push +$92.86, miss -3.14 / -3.20 on ~$200 balanced
+NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 138.5 Bally Bet -103 ($101) / Under 139 ProphetX +102 ($99) — win+push at 139 — push +$98.06, miss -0.02 / -0.94 on ~$200 balanced
+NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 141 Bet365 +105 ($95) / Under 141.5 HardRock -115 ($105) — win+push at 141 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NCAAB East Texas A&M Lamar Today 7:00 PM — Total — Over 153 Bet365 +100 ($98) / Under 153.5 FanDuel -110 ($102) — win+push at 153 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Houston Christian SE Louisiana Today 7:00 PM — Total — Over 140 Bet365 +105 ($96) / Under 140.5 theScore -110 ($104) — win+push at 140 — push +$94.55, miss -1.45 / -3.20 on ~$200 balanced
+NCAAB Incarnate Word McNeese Today 7:30 PM — Total — Over 142 Bet365 +100 ($99) / Under 142.5 FanDuel -105 ($101) — win+push at 142 — push +$96.19, miss -2.81 / -2.00 on ~$200 balanced
+NCAAB Mercyhurst Coppin St. Today 7:00 PM — Total — Over 129.5 DraftKings -110 ($100) / Under 131.5 Bet365 -110 ($100) — both win 130, 131 — land +$181.82, miss -9.09 / -9.09 on ~$200 balanced
+NCAAB North Carolina Central VCU Today 7:00 PM — Total — Over 141.5 theScore +100 ($98) / Under 142 Fanatics-NJ -110 ($102) — win+push at 142 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB William & Mary 23 Ole Miss Today 8:00 PM — Total — Over 154.5 theScore -115 ($102) / Under 158 Bet365 -105 ($98) — both win 155, 156, 157 — push at 158 — land +$182.03, miss -8.67 / -9.30 on ~$200 balanced
+NCAAF 21 Boise St. 5 Texas Dec-19 3:30 PM — Total — Over 52 Fanatics-NJ +100 ($98) / Under 52.5 theScore -110 ($102) — win+push at 52 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAF Liberty 25 New Mexico Dec-23 9:00 PM — Total — Over 41.5 FanDuel +100 ($99) / Under 42 Fanatics-NJ -105 ($101) — win+push at 42 — push +$99.00, miss -2.81 / -2.00 on ~$200 balanced
+NFL KC Chiefs CIN Bengals Dec-13 1:00 PM — Total — Over 46.5 Bet365 -113 ($104) / Under 47 Fanatics-NJ +105 ($96) — win+push at 47 — push +$92.04, miss -3.20 / -3.96 on ~$200 balanced
+NHL NJ Devils NY Rangers Today 7:00 PM — Total — Over 6 BetMGM -115 ($103) / Under 6 Caesars +100 ($97) — win+push at 6 — push +$0.00, miss -6.00 / -7.43 on ~$200 balanced
+NCAAF Oklahoma St. Clemson Dec-29 5:30 PM — Total — Over 50 Bet365 -108 ($107) / Under 50.5 ProphetX +122 ($93) — win+push at 50 — push +$113.46, miss +6.46 / +6.07 on ~$200 balanced
+NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 137.5 Bet365 -109 ($100) / Under 140.5 ProphetX -108 ($100) — both win 138, 139, 140 — land +$184.34, miss -7.41 / -8.26 on ~$200 balanced
+NBA CHA Hornets TOR Raptors Today 7:45 PM — Total — Over 208 ProphetX -101 ($99) / Under 208.5 Bally Bet -105 ($101) — win+push at 208 — push +$96.19, miss -2.81 / -2.98 on ~$200 balanced
+NCAAF Louisville 23 Auburn Dec-30 11:30 AM — Total — Over 55 Bet365 +100 ($98) / Under 55.5 Caesars -110 ($102) — win+push at 55 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NHL PHI Flyers WPG Jets Dec-08 7:00 PM — Total — Over 6 Caesars -109 ($100) / Under 6 BetMGM -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -8.26 on ~$200 balanced
