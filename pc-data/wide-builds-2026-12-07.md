@@ -4,3 +4,13 @@ NEW BUILD: NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 231.5 Be
 (end of new builds — full list below)
 NBA SA Spurs MEM Grizzlies Dec-08 9:45 PM — Total — Over 221 Bet365 +105 ($96) / Under 221.5 BetMGM -112 ($104) — win+push at 221 — push +$92.86, miss -3.14 / -3.20 on ~$200 balanced
 NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 231.5 Bet365 +100 ($98) / Under 232 ProphetX -108 ($102) — win+push at 232 — push +$98.00, miss -3.56 / -4.00 on ~$200 balanced
+## 2026-12-07T02:22:58-05:00 — wide-builds: 3 NEW wide builds
+NEW BUILD: NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 141 Bet365 +105 ($95) / Under 141.5 HardRock -115 ($105) — win+push at 141 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NEW BUILD: NCAAB North Carolina Central VCU Today 7:00 PM — Total — Over 141.5 theScore +100 ($98) / Under 142 Fanatics-NJ -110 ($102) — win+push at 142 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NEW BUILD: NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 229.5 HardRock -115 ($105) / Under 230 ProphetX +106 ($95) — win+push at 230 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+(end of new builds — full list below)
+NBA GS Warriors NO Pelicans Today 8:15 PM — Total — Over 231.5 Bet365 +100 ($98) / Under 232 ProphetX -108 ($102) — win+push at 232 — push +$98.00, miss -3.56 / -4.00 on ~$200 balanced
+NBA SA Spurs MEM Grizzlies Dec-08 9:45 PM — Total — Over 221 Bet365 +105 ($96) / Under 221.5 BetMGM -112 ($104) — win+push at 221 — push +$92.86, miss -3.14 / -3.20 on ~$200 balanced
+NCAAB 19 Indiana Iowa Today 7:00 PM — Total — Over 141 Bet365 +105 ($95) / Under 141.5 HardRock -115 ($105) — win+push at 141 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+NCAAB North Carolina Central VCU Today 7:00 PM — Total — Over 141.5 theScore +100 ($98) / Under 142 Fanatics-NJ -110 ($102) — win+push at 142 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NBA BKN Nets CHI Bulls Today 8:15 PM — Total — Over 229.5 HardRock -115 ($105) / Under 230 ProphetX +106 ($95) — win+push at 230 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
