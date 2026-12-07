@@ -12,3 +12,5 @@
 - 2026-12-06: Philadelphia Eagles @ Arizona Cardinals — first: Arizona Cardinals; lead changes 2; final 38-39
 - 2026-12-06: Carolina Panthers @ Minnesota Vikings — first: Minnesota Vikings; lead changes 0; final 17-30
 - 2026-12-06: Buffalo Bills @ New England Patriots — first: New England Patriots; lead changes 2; final 24-26
+## 2026-12-06T23:28:10-05:00 -- NFL FIRST SCORE (PC): 1 new final(s) tallied; season 191 games through 2026-12-06
+- 2026-12-06: Houston Texans @ Pittsburgh Steelers — first: Houston Texans; lead changes 3; final 10-13
