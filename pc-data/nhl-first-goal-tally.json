@@ -1,5 +1,5 @@
 {
- "through": "2026-12-05",
+ "through": "2026-12-06",
  "games": [
   {
    "away": "Buffalo Sabres",
@@ -7314,20 +7314,20 @@
    "winner": "Columbus Blue Jackets"
   },
   {
-   "date": "2026-12-05",
    "away": "Dallas Stars",
-   "home": "Vancouver Canucks",
+   "date": "2026-12-05",
+   "final": "5-2",
    "first": "Dallas Stars",
+   "first_elapsed_sec": 816,
+   "first_scorer": "Miro Heiskanen",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Miro Heiskanen",
-   "first_elapsed_sec": 816,
-   "winner": "Dallas Stars",
-   "shootout": false,
-   "seq": "1-0>2-0>2-1>3-1>4-1>5-1>5-2",
+   "home": "Vancouver Canucks",
    "lead_changes": 0,
+   "seq": "1-0>2-0>2-1>3-1>4-1>5-1>5-2",
+   "shootout": false,
    "ties": 0,
-   "final": "5-2"
+   "winner": "Dallas Stars"
   },
   {
    "away": "Detroit Red Wings",
@@ -7426,20 +7426,20 @@
    "winner": "Carolina Hurricanes"
   },
   {
-   "date": "2026-12-05",
    "away": "Utah Mammoth",
-   "home": "Los Angeles Kings",
+   "date": "2026-12-05",
+   "final": "1-4",
    "first": "Los Angeles Kings",
+   "first_elapsed_sec": 1157,
+   "first_scorer": "Trevor Moore",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Trevor Moore",
-   "first_elapsed_sec": 1157,
-   "winner": "Los Angeles Kings",
-   "shootout": false,
-   "seq": "0-1>0-2>0-3>0-4>1-4",
+   "home": "Los Angeles Kings",
    "lead_changes": 0,
+   "seq": "0-1>0-2>0-3>0-4>1-4",
+   "shootout": false,
    "ties": 0,
-   "final": "1-4"
+   "winner": "Los Angeles Kings"
   },
   {
    "away": "Washington Capitals",
@@ -7472,6 +7472,22 @@
    "shootout": false,
    "ties": 1,
    "winner": "Vegas Golden Knights"
+  },
+  {
+   "date": "2026-12-06",
+   "away": "San Jose Sharks",
+   "home": "Pittsburgh Penguins",
+   "first": "Pittsburgh Penguins",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Rutger McGroarty",
+   "first_elapsed_sec": 481,
+   "winner": "Pittsburgh Penguins",
+   "shootout": false,
+   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "lead_changes": 2,
+   "ties": 2,
+   "final": "2-3"
   }
  ],
  "tally": {
@@ -7588,7 +7604,7 @@
    "won_by_one_when_first_pct": 21.4
   },
   "San Jose Sharks": {
-   "gp": 32,
+   "gp": 33,
    "scored_first": 8,
    "strengths": {
     "EV": 8,
@@ -7598,9 +7614,9 @@
    "won_when_first": 5,
    "won_when_not_first": 8,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 25.0,
+   "scored_first_pct": 24.2,
    "win_pct_when_first": 62.5,
-   "win_pct_when_not_first": 33.3,
+   "win_pct_when_not_first": 32.0,
    "won_by_one_when_first_pct": 37.5
   },
   "Minnesota Wild": {
@@ -7908,20 +7924,20 @@
    "won_by_one_when_first_pct": 10.0
   },
   "Pittsburgh Penguins": {
-   "gp": 28,
-   "scored_first": 15,
+   "gp": 29,
+   "scored_first": 16,
    "strengths": {
-    "EV": 13,
+    "EV": 14,
     "PP": 2,
     "SH": 0
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 4,
-   "won_by_one_when_first": 3,
-   "scored_first_pct": 53.6,
-   "win_pct_when_first": 33.3,
+   "won_by_one_when_first": 4,
+   "scored_first_pct": 55.2,
+   "win_pct_when_first": 37.5,
    "win_pct_when_not_first": 30.8,
-   "won_by_one_when_first_pct": 20.0
+   "won_by_one_when_first_pct": 25.0
   },
   "New York Islanders": {
    "gp": 28,
@@ -7989,22 +8005,22 @@
   }
  },
  "league": {
-  "games": 467,
-  "games_with_goal": 465,
+  "games": 468,
+  "games_with_goal": 466,
   "shootouts": 37,
-  "home_scored_first": 227,
-  "first_team_won": 304,
-  "first_team_won_by_one": 94,
-  "first_team_won_by_one_pct": 20.2,
+  "home_scored_first": 228,
+  "first_team_won": 305,
+  "first_team_won_by_one": 95,
+  "first_team_won_by_one_pct": 20.4,
   "strengths": {
-   "EV": 365,
+   "EV": 366,
    "PP": 94,
    "SH": 6
   },
-  "avg_lead_changes": 0.49,
-  "median_first_goal_sec": 880,
-  "home_scored_first_pct": 48.8,
-  "first_team_win_pct": 65.4
+  "avg_lead_changes": 0.5,
+  "median_first_goal_sec": 877,
+  "home_scored_first_pct": 48.9,
+  "first_team_win_pct": 65.5
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8043,9 +8059,9 @@
    "avg_per_game": 0.55
   },
   "San Jose Sharks": {
-   "games": 32,
-   "lead_changes": 17,
-   "avg_per_game": 0.53
+   "games": 33,
+   "lead_changes": 19,
+   "avg_per_game": 0.58
   },
   "Minnesota Wild": {
    "games": 32,
@@ -8143,9 +8159,9 @@
    "avg_per_game": 0.59
   },
   "Pittsburgh Penguins": {
-   "games": 28,
-   "lead_changes": 20,
-   "avg_per_game": 0.71
+   "games": 29,
+   "lead_changes": 22,
+   "avg_per_game": 0.76
   },
   "New York Islanders": {
    "games": 28,
