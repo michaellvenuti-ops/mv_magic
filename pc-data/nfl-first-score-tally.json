@@ -1792,24 +1792,24 @@
    "ties": 0
   },
   {
-   "date": "2026-12-06",
    "away": "Buffalo Bills",
-   "home": "New England Patriots",
+   "date": "2026-12-06",
+   "final": "24-26",
    "first": "New England Patriots",
-   "seq": "0-7>7-7>7-14>7-17>7-20>10-20>10-23>17-23>24-23>24-26",
+   "home": "New England Patriots",
    "lead_changes": 2,
-   "ties": 1,
-   "final": "24-26"
+   "seq": "0-7>7-7>7-14>7-17>7-20>10-20>10-23>17-23>24-23>24-26",
+   "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Carolina Panthers",
-   "home": "Minnesota Vikings",
+   "date": "2026-12-06",
+   "final": "17-30",
    "first": "Minnesota Vikings",
-   "seq": "0-3>0-10>0-17>0-20>3-20>3-27>11-27>11-30>17-30",
+   "home": "Minnesota Vikings",
    "lead_changes": 0,
-   "ties": 0,
-   "final": "17-30"
+   "seq": "0-3>0-10>0-17>0-20>3-20>3-27>11-27>11-30>17-30",
+   "ties": 0
   },
   {
    "away": "Cincinnati Bengals",
@@ -1842,6 +1842,16 @@
    "ties": 3
   },
   {
+   "date": "2026-12-06",
+   "away": "Houston Texans",
+   "home": "Pittsburgh Steelers",
+   "first": "Houston Texans",
+   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "lead_changes": 3,
+   "ties": 1,
+   "final": "10-13"
+  },
+  {
    "away": "Jacksonville Jaguars",
    "date": "2026-12-06",
    "final": "9-27",
@@ -1862,24 +1872,24 @@
    "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Miami Dolphins",
-   "home": "Denver Broncos",
+   "date": "2026-12-06",
+   "final": "10-41",
    "first": "Denver Broncos",
-   "seq": "0-3>3-3>3-6>3-13>3-20>3-27>3-34>3-41>10-41",
+   "home": "Denver Broncos",
    "lead_changes": 0,
-   "ties": 1,
-   "final": "10-41"
+   "seq": "0-3>3-3>3-6>3-13>3-20>3-27>3-34>3-41>10-41",
+   "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Philadelphia Eagles",
-   "home": "Arizona Cardinals",
+   "date": "2026-12-06",
+   "final": "38-39",
    "first": "Arizona Cardinals",
-   "seq": "0-7>7-7>7-14>14-14>21-14>28-14>28-17>28-20>35-20>35-27>38-27>38-30>38-36>38-39",
+   "home": "Arizona Cardinals",
    "lead_changes": 2,
-   "ties": 2,
-   "final": "38-39"
+   "seq": "0-7>7-7>7-14>14-14>21-14>28-14>28-17>28-20>35-20>35-27>38-27>38-30>38-36>38-39",
+   "ties": 2
   },
   {
    "away": "San Francisco 49ers",
@@ -1981,14 +1991,14 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Pittsburgh Steelers": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "won_when_first": 5,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 83.3,
-   "win_pct_when_not_first": 40.0,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Baltimore Ravens": {
@@ -2025,13 +2035,13 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Houston Texans": {
-   "gp": 11,
-   "scored_first": 6,
+   "gp": 12,
+   "scored_first": 7,
    "won_when_first": 3,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
-   "win_pct_when_first": 50.0,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 42.9,
    "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2257,15 +2267,15 @@
   }
  },
  "league": {
-  "games": 190,
-  "games_with_goal": 190,
+  "games": 191,
+  "games_with_goal": 191,
   "home_scored_first": 102,
   "first_team_won": 123,
   "first_team_won_by_one": 3,
   "first_team_won_by_one_pct": 1.6,
-  "avg_lead_changes": 1.21,
-  "home_scored_first_pct": 53.7,
-  "first_team_win_pct": 64.7
+  "avg_lead_changes": 1.22,
+  "home_scored_first_pct": 53.4,
+  "first_team_win_pct": 64.4
  },
  "lead_changes": [
   {
@@ -4059,24 +4069,24 @@
    "ties": 0
   },
   {
-   "date": "2026-12-06",
    "away": "Buffalo Bills",
-   "home": "New England Patriots",
+   "date": "2026-12-06",
+   "final": "24-26",
    "first": "New England Patriots",
-   "seq": "0-7>7-7>7-14>7-17>7-20>10-20>10-23>17-23>24-23>24-26",
+   "home": "New England Patriots",
    "lead_changes": 2,
-   "ties": 1,
-   "final": "24-26"
+   "seq": "0-7>7-7>7-14>7-17>7-20>10-20>10-23>17-23>24-23>24-26",
+   "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Carolina Panthers",
-   "home": "Minnesota Vikings",
+   "date": "2026-12-06",
+   "final": "17-30",
    "first": "Minnesota Vikings",
-   "seq": "0-3>0-10>0-17>0-20>3-20>3-27>11-27>11-30>17-30",
+   "home": "Minnesota Vikings",
    "lead_changes": 0,
-   "ties": 0,
-   "final": "17-30"
+   "seq": "0-3>0-10>0-17>0-20>3-20>3-27>11-27>11-30>17-30",
+   "ties": 0
   },
   {
    "away": "Cincinnati Bengals",
@@ -4109,6 +4119,16 @@
    "ties": 3
   },
   {
+   "date": "2026-12-06",
+   "away": "Houston Texans",
+   "home": "Pittsburgh Steelers",
+   "first": "Houston Texans",
+   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "lead_changes": 3,
+   "ties": 1,
+   "final": "10-13"
+  },
+  {
    "away": "Jacksonville Jaguars",
    "date": "2026-12-06",
    "final": "9-27",
@@ -4129,24 +4149,24 @@
    "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Miami Dolphins",
-   "home": "Denver Broncos",
+   "date": "2026-12-06",
+   "final": "10-41",
    "first": "Denver Broncos",
-   "seq": "0-3>3-3>3-6>3-13>3-20>3-27>3-34>3-41>10-41",
+   "home": "Denver Broncos",
    "lead_changes": 0,
-   "ties": 1,
-   "final": "10-41"
+   "seq": "0-3>3-3>3-6>3-13>3-20>3-27>3-34>3-41>10-41",
+   "ties": 1
   },
   {
-   "date": "2026-12-06",
    "away": "Philadelphia Eagles",
-   "home": "Arizona Cardinals",
+   "date": "2026-12-06",
+   "final": "38-39",
    "first": "Arizona Cardinals",
-   "seq": "0-7>7-7>7-14>14-14>21-14>28-14>28-17>28-20>35-20>35-27>38-27>38-30>38-36>38-39",
+   "home": "Arizona Cardinals",
    "lead_changes": 2,
-   "ties": 2,
-   "final": "38-39"
+   "seq": "0-7>7-7>7-14>14-14>21-14>28-14>28-17>28-20>35-20>35-27>38-27>38-30>38-36>38-39",
+   "ties": 2
   },
   {
    "away": "San Francisco 49ers",
@@ -4206,9 +4226,9 @@
    "avg_per_game": 0.58
   },
   "Pittsburgh Steelers": {
-   "games": 11,
-   "lead_changes": 9,
-   "avg_per_game": 0.82
+   "games": 12,
+   "lead_changes": 12,
+   "avg_per_game": 1.0
   },
   "Baltimore Ravens": {
    "games": 12,
@@ -4226,9 +4246,9 @@
    "avg_per_game": 2.27
   },
   "Houston Texans": {
-   "games": 11,
-   "lead_changes": 23,
-   "avg_per_game": 2.09
+   "games": 12,
+   "lead_changes": 26,
+   "avg_per_game": 2.17
   },
   "Chicago Bears": {
    "games": 12,
