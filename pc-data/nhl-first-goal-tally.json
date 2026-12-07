@@ -7475,19 +7475,35 @@
   },
   {
    "date": "2026-12-06",
-   "away": "Edmonton Oilers",
-   "home": "Chicago Blackhawks",
-   "first": "Chicago Blackhawks",
+   "away": "Buffalo Sabres",
+   "home": "Seattle Kraken",
+   "first": "Seattle Kraken",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Frank Nazar",
-   "first_elapsed_sec": 358,
-   "winner": "Edmonton Oilers",
+   "first_scorer": "Matty Beniers",
+   "first_elapsed_sec": 924,
+   "winner": "Seattle Kraken",
    "shootout": false,
-   "seq": "0-1>0-2>1-2>2-2>3-2>4-2",
+   "seq": "0-1>0-2>0-3>1-3>2-3>2-4>3-4>3-5",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "3-5"
+  },
+  {
+   "away": "Edmonton Oilers",
+   "date": "2026-12-06",
+   "final": "4-2",
+   "first": "Chicago Blackhawks",
+   "first_elapsed_sec": 358,
+   "first_scorer": "Frank Nazar",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Chicago Blackhawks",
    "lead_changes": 1,
+   "seq": "0-1>0-2>1-2>2-2>3-2>4-2",
+   "shootout": false,
    "ties": 1,
-   "final": "4-2"
+   "winner": "Edmonton Oilers"
   },
   {
    "away": "Nashville Predators",
@@ -7506,20 +7522,20 @@
    "winner": "St. Louis Blues"
   },
   {
-   "date": "2026-12-06",
    "away": "Ottawa Senators",
-   "home": "Montreal Canadiens",
+   "date": "2026-12-06",
+   "final": "2-1",
    "first": "Montreal Canadiens",
+   "first_elapsed_sec": 198,
+   "first_scorer": "Nick Suzuki",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Nick Suzuki",
-   "first_elapsed_sec": 198,
-   "winner": "Ottawa Senators",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1",
+   "home": "Montreal Canadiens",
    "lead_changes": 1,
+   "seq": "0-1>1-1>2-1",
+   "shootout": false,
    "ties": 1,
-   "final": "2-1"
+   "winner": "Ottawa Senators"
   },
   {
    "away": "San Jose Sharks",
@@ -7536,11 +7552,27 @@
    "shootout": false,
    "ties": 2,
    "winner": "Pittsburgh Penguins"
+  },
+  {
+   "date": "2026-12-06",
+   "away": "Winnipeg Jets",
+   "home": "Anaheim Ducks",
+   "first": "Winnipeg Jets",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Morgan Barron",
+   "first_elapsed_sec": 892,
+   "winner": "Anaheim Ducks",
+   "shootout": false,
+   "seq": "1-0>1-1>2-1>3-1>3-2>3-3>3-4",
+   "lead_changes": 1,
+   "ties": 2,
+   "final": "3-4"
   }
  ],
  "tally": {
   "Buffalo Sabres": {
-   "gp": 29,
+   "gp": 30,
    "scored_first": 19,
    "strengths": {
     "EV": 17,
@@ -7550,9 +7582,9 @@
    "won_when_first": 9,
    "won_when_not_first": 4,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 65.5,
+   "scored_first_pct": 63.3,
    "win_pct_when_first": 47.4,
-   "win_pct_when_not_first": 40.0,
+   "win_pct_when_not_first": 36.4,
    "won_by_one_when_first_pct": 5.3
   },
   "Columbus Blue Jackets": {
@@ -7732,20 +7764,20 @@
    "won_by_one_when_first_pct": 33.3
   },
   "Seattle Kraken": {
-   "gp": 27,
-   "scored_first": 14,
+   "gp": 28,
+   "scored_first": 15,
    "strengths": {
-    "EV": 10,
+    "EV": 11,
     "PP": 4,
     "SH": 0
    },
-   "won_when_first": 11,
+   "won_when_first": 12,
    "won_when_not_first": 2,
    "won_by_one_when_first": 5,
-   "scored_first_pct": 51.9,
-   "win_pct_when_first": 78.6,
+   "scored_first_pct": 53.6,
+   "win_pct_when_first": 80.0,
    "win_pct_when_not_first": 15.4,
-   "won_by_one_when_first_pct": 35.7
+   "won_by_one_when_first_pct": 33.3
   },
   "Calgary Flames": {
    "gp": 31,
@@ -7796,7 +7828,7 @@
    "won_by_one_when_first_pct": 21.4
   },
   "Anaheim Ducks": {
-   "gp": 30,
+   "gp": 31,
    "scored_first": 19,
    "strengths": {
     "EV": 11,
@@ -7804,11 +7836,11 @@
     "SH": 0
    },
    "won_when_first": 10,
-   "won_when_not_first": 3,
+   "won_when_not_first": 4,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 63.3,
+   "scored_first_pct": 61.3,
    "win_pct_when_first": 52.6,
-   "win_pct_when_not_first": 27.3,
+   "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 21.1
   },
   "Vegas Golden Knights": {
@@ -7844,20 +7876,20 @@
    "won_by_one_when_first_pct": 15.4
   },
   "Winnipeg Jets": {
-   "gp": 31,
-   "scored_first": 14,
+   "gp": 32,
+   "scored_first": 15,
    "strengths": {
-    "EV": 11,
+    "EV": 12,
     "PP": 3,
     "SH": 0
    },
    "won_when_first": 8,
    "won_when_not_first": 6,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 45.2,
-   "win_pct_when_first": 57.1,
+   "scored_first_pct": 46.9,
+   "win_pct_when_first": 53.3,
    "win_pct_when_not_first": 35.3,
-   "won_by_one_when_first_pct": 14.3
+   "won_by_one_when_first_pct": 13.3
   },
   "Detroit Red Wings": {
    "gp": 29,
@@ -8053,28 +8085,28 @@
   }
  },
  "league": {
-  "games": 471,
-  "games_with_goal": 469,
+  "games": 473,
+  "games_with_goal": 471,
   "shootouts": 37,
-  "home_scored_first": 230,
-  "first_team_won": 305,
+  "home_scored_first": 231,
+  "first_team_won": 306,
   "first_team_won_by_one": 95,
-  "first_team_won_by_one_pct": 20.3,
+  "first_team_won_by_one_pct": 20.2,
   "strengths": {
-   "EV": 368,
+   "EV": 370,
    "PP": 95,
    "SH": 6
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 874,
+  "median_first_goal_sec": 875,
   "home_scored_first_pct": 49.0,
   "first_team_win_pct": 65.0
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
-   "games": 29,
+   "games": 30,
    "lead_changes": 17,
-   "avg_per_game": 0.59
+   "avg_per_game": 0.57
   },
   "Columbus Blue Jackets": {
    "games": 27,
@@ -8132,9 +8164,9 @@
    "avg_per_game": 0.6
   },
   "Seattle Kraken": {
-   "games": 27,
+   "games": 28,
    "lead_changes": 9,
-   "avg_per_game": 0.33
+   "avg_per_game": 0.32
   },
   "Calgary Flames": {
    "games": 31,
@@ -8152,9 +8184,9 @@
    "avg_per_game": 0.32
   },
   "Anaheim Ducks": {
-   "games": 30,
-   "lead_changes": 16,
-   "avg_per_game": 0.53
+   "games": 31,
+   "lead_changes": 17,
+   "avg_per_game": 0.55
   },
   "Vegas Golden Knights": {
    "games": 30,
@@ -8167,9 +8199,9 @@
    "avg_per_game": 0.63
   },
   "Winnipeg Jets": {
-   "games": 31,
-   "lead_changes": 19,
-   "avg_per_game": 0.61
+   "games": 32,
+   "lead_changes": 20,
+   "avg_per_game": 0.62
   },
   "Detroit Red Wings": {
    "games": 29,
