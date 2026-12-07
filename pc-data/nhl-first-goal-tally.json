@@ -7475,19 +7475,51 @@
   },
   {
    "date": "2026-12-06",
+   "away": "Edmonton Oilers",
+   "home": "Chicago Blackhawks",
+   "first": "Chicago Blackhawks",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Frank Nazar",
+   "first_elapsed_sec": 358,
+   "winner": "Edmonton Oilers",
+   "shootout": false,
+   "seq": "0-1>0-2>1-2>2-2>3-2>4-2",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "4-2"
+  },
+  {
    "away": "Nashville Predators",
-   "home": "St. Louis Blues",
+   "date": "2026-12-06",
+   "final": "4-5",
    "first": "Nashville Predators",
+   "first_elapsed_sec": 712,
+   "first_scorer": "Steven Stamkos",
    "first_side": "away",
    "first_strength": "PP",
-   "first_scorer": "Steven Stamkos",
-   "first_elapsed_sec": 712,
-   "winner": "St. Louis Blues",
-   "shootout": false,
-   "seq": "1-0>2-0>2-1>2-2>2-3>3-3>3-4>4-4>4-5",
+   "home": "St. Louis Blues",
    "lead_changes": 1,
+   "seq": "1-0>2-0>2-1>2-2>2-3>3-3>3-4>4-4>4-5",
+   "shootout": false,
    "ties": 3,
-   "final": "4-5"
+   "winner": "St. Louis Blues"
+  },
+  {
+   "date": "2026-12-06",
+   "away": "Ottawa Senators",
+   "home": "Montreal Canadiens",
+   "first": "Montreal Canadiens",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Nick Suzuki",
+   "first_elapsed_sec": 198,
+   "winner": "Ottawa Senators",
+   "shootout": false,
+   "seq": "0-1>1-1>2-1",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "2-1"
   },
   {
    "away": "San Jose Sharks",
@@ -7540,20 +7572,20 @@
    "won_by_one_when_first_pct": 40.0
   },
   "Chicago Blackhawks": {
-   "gp": 29,
-   "scored_first": 13,
+   "gp": 30,
+   "scored_first": 14,
    "strengths": {
-    "EV": 10,
+    "EV": 11,
     "PP": 3,
     "SH": 0
    },
    "won_when_first": 6,
    "won_when_not_first": 6,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 44.8,
-   "win_pct_when_first": 46.2,
+   "scored_first_pct": 46.7,
+   "win_pct_when_first": 42.9,
    "win_pct_when_not_first": 37.5,
-   "won_by_one_when_first_pct": 23.1
+   "won_by_one_when_first_pct": 21.4
   },
   "Utah Mammoth": {
    "gp": 32,
@@ -7572,7 +7604,7 @@
    "won_by_one_when_first_pct": 38.5
   },
   "Edmonton Oilers": {
-   "gp": 30,
+   "gp": 31,
    "scored_first": 20,
    "strengths": {
     "EV": 17,
@@ -7580,11 +7612,11 @@
     "SH": 0
    },
    "won_when_first": 16,
-   "won_when_not_first": 4,
+   "won_when_not_first": 5,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 66.7,
+   "scored_first_pct": 64.5,
    "win_pct_when_first": 80.0,
-   "win_pct_when_not_first": 40.0,
+   "win_pct_when_not_first": 45.5,
    "won_by_one_when_first_pct": 15.0
   },
   "Vancouver Canucks": {
@@ -7924,20 +7956,20 @@
    "won_by_one_when_first_pct": 16.7
   },
   "Montreal Canadiens": {
-   "gp": 29,
-   "scored_first": 10,
+   "gp": 30,
+   "scored_first": 11,
    "strengths": {
-    "EV": 10,
+    "EV": 11,
     "PP": 0,
     "SH": 0
    },
    "won_when_first": 5,
    "won_when_not_first": 9,
    "won_by_one_when_first": 1,
-   "scored_first_pct": 34.5,
-   "win_pct_when_first": 50.0,
+   "scored_first_pct": 36.7,
+   "win_pct_when_first": 45.5,
    "win_pct_when_not_first": 47.4,
-   "won_by_one_when_first_pct": 10.0
+   "won_by_one_when_first_pct": 9.1
   },
   "Pittsburgh Penguins": {
    "gp": 29,
@@ -7972,7 +8004,7 @@
    "won_by_one_when_first_pct": 33.3
   },
   "Ottawa Senators": {
-   "gp": 31,
+   "gp": 32,
    "scored_first": 18,
    "strengths": {
     "EV": 15,
@@ -7980,11 +8012,11 @@
     "SH": 1
    },
    "won_when_first": 12,
-   "won_when_not_first": 7,
+   "won_when_not_first": 8,
    "won_by_one_when_first": 5,
-   "scored_first_pct": 58.1,
+   "scored_first_pct": 56.2,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 53.8,
+   "win_pct_when_not_first": 57.1,
    "won_by_one_when_first_pct": 27.8
   },
   "Toronto Maple Leafs": {
@@ -8021,22 +8053,22 @@
   }
  },
  "league": {
-  "games": 469,
-  "games_with_goal": 467,
+  "games": 471,
+  "games_with_goal": 469,
   "shootouts": 37,
-  "home_scored_first": 228,
+  "home_scored_first": 230,
   "first_team_won": 305,
   "first_team_won_by_one": 95,
   "first_team_won_by_one_pct": 20.3,
   "strengths": {
-   "EV": 366,
+   "EV": 368,
    "PP": 95,
    "SH": 6
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 875,
-  "home_scored_first_pct": 48.8,
-  "first_team_win_pct": 65.3
+  "median_first_goal_sec": 874,
+  "home_scored_first_pct": 49.0,
+  "first_team_win_pct": 65.0
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8050,9 +8082,9 @@
    "avg_per_game": 0.33
   },
   "Chicago Blackhawks": {
-   "games": 29,
-   "lead_changes": 12,
-   "avg_per_game": 0.41
+   "games": 30,
+   "lead_changes": 13,
+   "avg_per_game": 0.43
   },
   "Utah Mammoth": {
    "games": 32,
@@ -8060,9 +8092,9 @@
    "avg_per_game": 0.53
   },
   "Edmonton Oilers": {
-   "games": 30,
-   "lead_changes": 10,
-   "avg_per_game": 0.33
+   "games": 31,
+   "lead_changes": 11,
+   "avg_per_game": 0.35
   },
   "Vancouver Canucks": {
    "games": 31,
@@ -8170,9 +8202,9 @@
    "avg_per_game": 0.42
   },
   "Montreal Canadiens": {
-   "games": 29,
-   "lead_changes": 17,
-   "avg_per_game": 0.59
+   "games": 30,
+   "lead_changes": 18,
+   "avg_per_game": 0.6
   },
   "Pittsburgh Penguins": {
    "games": 29,
@@ -8185,9 +8217,9 @@
    "avg_per_game": 0.25
   },
   "Ottawa Senators": {
-   "games": 31,
-   "lead_changes": 19,
-   "avg_per_game": 0.61
+   "games": 32,
+   "lead_changes": 20,
+   "avg_per_game": 0.62
   },
   "Toronto Maple Leafs": {
    "games": 29,
