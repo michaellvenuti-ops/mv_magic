@@ -1,2 +1,3 @@
 ## 2026-12-07T00:36:47-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 2000 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-07T01:48:32-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 2000 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-07T03:00:33-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 2000 + 0 rows parsed, qualifying only below — 0 NEW middles
