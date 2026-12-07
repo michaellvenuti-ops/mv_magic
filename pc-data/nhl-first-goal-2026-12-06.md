@@ -5,3 +5,6 @@
 - 2026-12-06: San Jose Sharks @ Pittsburgh Penguins — first goal: Pittsburgh Penguins (EV, Rutger McGroarty, 8:01 in); lead changes 2; final 2-3
 ## 2026-12-06T19:54:22-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 469 games through 2026-12-06
 - 2026-12-06: Nashville Predators @ St. Louis Blues — first goal: Nashville Predators (PP, Steven Stamkos, 11:52 in); lead changes 1; final 4-5
+## 2026-12-06T22:17:19-05:00 -- NHL FIRST GOAL (PC): 2 new final(s) tallied; season 471 games through 2026-12-06
+- 2026-12-06: Ottawa Senators @ Montreal Canadiens — first goal: Montreal Canadiens (EV, Nick Suzuki, 3:18 in); lead changes 1; final 2-1
+- 2026-12-06: Edmonton Oilers @ Chicago Blackhawks — first goal: Chicago Blackhawks (EV, Frank Nazar, 5:58 in); lead changes 1; final 4-2
