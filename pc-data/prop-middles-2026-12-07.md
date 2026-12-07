@@ -64,3 +64,4 @@ NEW MIDDLE: CLEAN NBA MIA Heat IND Pacers Today 7:15 PM / Today 7:15 PM / table 
 (end of new/changed middles — full qualifying list below)
 CLEAN NBA MIA Heat IND Pacers Today 7:15 PM / Today 7:15 PM / table / Pts+Ast+Rebs B. Adebayo Under 35.5 / Pts+Ast+Rebs B. Adebayo 35+ / table | Bet365 | Fanatics-NJ w217.0 :: {'leg1': {'side': '-112 $1,000 Bet365', 'line': -112.0, 'price': '-112', 'book': 'Bet365', 'stake': 1000.0}, 'leg2': {'side': '+105 $923 Fanatics-NJ', 'line': 105.0, 'price': '+105', 'book': 'Fanatics-NJ', 'stake': 923.0}}
 ## 2026-12-07T12:30:11-05:00 — prop-middles: 26 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 957 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-07T13:44:42-05:00 — prop-middles: 20 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 977 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
