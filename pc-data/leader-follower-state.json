@@ -36813,7 +36813,7 @@
   "Navy @ Army | 2026-12-07": {
    "books": {
     "BetMGM": {
-     "spread": 1.5,
+     "spread": 2.0,
      "total": 37.5
     },
     "Caesars": {
@@ -36825,11 +36825,11 @@
      "total": 37.5
     },
     "FanDuel": {
-     "spread": 1.5,
+     "spread": 2.5,
      "total": 37.5
     },
     "Fanatics": {
-     "spread": 1.0,
+     "spread": 1.5,
      "total": 37.5
     },
     "Kalshi": {
@@ -36841,7 +36841,16 @@
      "total": 40.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "FanDuel",
+     "direction": 1,
+     "market": "spread",
+     "new": 2.5,
+     "old": 1.5,
+     "ts": "2026-12-07T23:35:08-05:00"
+    }
+   ]
   },
   "Navy @ Charlotte | 2026-11-23": {
    "books": {
