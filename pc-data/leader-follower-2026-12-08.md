@@ -6,3 +6,5 @@
 ## 2026-12-08T07:56:41-05:00 — 16 games, 0 leads credited
 ## 2026-12-08T09:21:25-05:00 — no-follow: Kalshi Falcons @ Browns | 2026-12-08 spread (only 0 followed)
 ## 2026-12-08T09:21:26-05:00 — 16 games, 0 leads credited
+## 2026-12-08T11:51:54-05:00 — pack move, never credited: Vikings @ Patriots | 2026-12-08 spread (Caesars, DraftKings, FanDuel, Kalshi, bet365)
+## 2026-12-08T11:51:55-05:00 — 16 games, 0 leads credited
