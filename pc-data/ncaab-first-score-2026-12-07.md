@@ -18,3 +18,5 @@
 - 2026-12-07: Texas A&M-Corpus Christi Islanders @ LSU New Orleans Privateers — first: Texas A&M-Corpus Christi Islanders (2PT, 0:14 in); lead changes 16; final 86-77
 - 2026-12-07: Incarnate Word Cardinals @ McNeese Cowboys — first: McNeese Cowboys (FT, 0:19 in); lead changes 12; final 64-70
 - 2026-12-07: Florida Gulf Coast Eagles @ Loyola Marymount Lions — first: Loyola Marymount Lions (FT, 0:51 in); lead changes 8; final 69-73
+## 2026-12-07T22:26:13-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1812 games through 2026-12-07
+- 2026-12-07: William & Mary Tribe @ Ole Miss Rebels — first: Ole Miss Rebels (2PT, 1:44 in); lead changes 2; final 72-93
