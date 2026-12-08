@@ -11,3 +11,5 @@ NEW TODD PLAY: Spread +10.5 -114 :: raw: "@everyone Iowa +10.5 -114 (at the half
 NEW TODD PLAY: Spread +8.5 -114 :: raw: "Hou Christian +8.5 -114" :: msg 1579665732751335608 :: posted 2026-12-08T01:07:39.458Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-07 20:10:48 ET — 1 NEW Todd play
 NEW TODD PLAY: Moneyline -115 :: raw: "@everyone parlay Mcneese ml cbb , Seahawks ml , -115" :: msg 1579666397296992268 :: posted 2026-12-08T01:10:17.898Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-07 20:21:54 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 150.5 -118 :: raw: "@everyone ov150.5 -118 Texas am Corpus Christi (at the half" :: msg 1579669221410087148 :: posted 2026-12-08T01:21:31.219Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
