@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Under 120.5 -115 — NJIT at Seton Hall (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 153.5 — NC Central at VCU (2ND BITE) | 1H total 77 cleared implied 1H line 70.25 by +6.8; pace proj 154.0 vs live total 153.5 -- take the Over again at the half | H1 77 | as of 19:55:01 ET
 ## 2026-12-07 20:20:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 130.5 -110 — Incarnate Word at McNeese (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 130.5 (gap -20.5, bar 5) | H1 55 | as of 20:20:02 ET
+## 2026-12-07 21:58:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -120 — Alabama St at Oklahoma (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 137.5 (gap -7.5, bar 5) | H1 65 | as of 21:58:02 ET
