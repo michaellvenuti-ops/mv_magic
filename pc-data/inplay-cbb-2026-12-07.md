@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Over 165.5 — Penn at Lafayette (2ND BITE) | 1H total 84
 NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — Alabama A&M at Mississippi St (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 145.5 (gap -11.5, bar 5) | H1 67 | as of 19:48:02 ET
 ## 2026-12-07 19:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 157.5 -120 — East Texas A&M at Lamar (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 19:49:01 ET
+## 2026-12-07 19:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 154.5 — Indiana at Iowa (TRAILING FAVE) | pregame favorite Iowa trails at half (Indiana leads); pace agrees (proj 160.0 vs live 154.5) — comeback-fave Over | H1 80 | as of 19:52:02 ET
