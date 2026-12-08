@@ -16,4 +16,3 @@ NEW TODD PLAY: Total 150.5 -118 :: raw: "@everyone ov150.5 -118 Texas am Corpus 
 ## 2026-12-07 20:25:38 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 73.5 -120 :: raw: "@everyone ov73.5 -120 1h ole miss" :: msg 1579670157050249300 :: posted 2026-12-08T01:25:14.293Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-07 21:44:57 ET — 1 NEW Todd play
-NEW TODD PLAY: 2nd Half Total 2 :: raw: "Too cautious not betting ole miss over 2h ugh" :: msg 1579690178862129153 :: posted 2026-12-08T02:44:47.865Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
