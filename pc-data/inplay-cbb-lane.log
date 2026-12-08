@@ -18142,3 +18142,47 @@
 [2026-12-07 19:34:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
 [2026-12-07 19:35:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
 [2026-12-07 19:36:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:37:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:38:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:39:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:40:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:41:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:42:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:43:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:44:23 ET] lane run: inplay_cbb_watch exit 0 in 22s -- 1 new alert(s) (Mercyhurst at Coppin St)
+[2026-12-07 19:44:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at edbc6c6b6568f9425fad7100e68edd6d16da3aaf but expected 0f1b3943055739668e798c9d0035f78b161dddfd","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:44:29 ET] fast push OK (attempt 2, commit 3df2fae1d225) for 1 new alert(s)
+[2026-12-07 19:45:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:46:23 ET] lane run: inplay_cbb_watch exit 0 in 22s -- 1 new alert(s) (Penn at Lafayette)
+[2026-12-07 19:46:25 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at ef13efe04b1c12d771e039196feec11cd14a9665 but expected 4bffc4b952022c88052dea6c8fa943ecef5e2c4d","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:46:29 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at c572d91de6276da3a34201e2c2d1f602d75f90e0 but expected 1a5d7ad5dae0d34f39330a5fb1683daea672fe9e","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:46:29 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-07 19:47:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:48:40 ET] lane run: inplay_cbb_watch exit 0 in 39s -- 1 new alert(s) (Alabama A&M at Mississippi St)
+[2026-12-07 19:48:42 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 3705fede4081c2a6ea6ae5609037d4c9c9c66c2f but expected de503b2c59c4aa0994c92386dad6655ac52ae6f1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:48:46 ET] fast push OK (attempt 2, commit 3f589780cdf9) for 1 new alert(s)
+[2026-12-07 19:49:24 ET] lane run: inplay_cbb_watch exit 0 in 23s -- 1 new alert(s) (East Texas A&M at Lamar)
+[2026-12-07 19:49:26 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 41d2eeb73ea3a71fd9aaf85a3fe55a3eceed87e9 but expected c093630bdbcbcc39f7c16ded90352db651bf933c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:49:30 ET] fast push OK (attempt 2, commit 5c31609b5cc4) for 1 new alert(s)
+[2026-12-07 19:50:02 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 19:51:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:53:01 ET] lane run: inplay_cbb_watch exit 0 in 59s -- 2 new alert(s) (Indiana at Iowa; NJIT at Seton Hall)
+[2026-12-07 19:53:02 ET] fast push FAILED (attempt 1): HTTP 409: {'error': '{"message":"is at 2f4fc681a3c80305781a75ab26c670c8fc14b957 but expected f716d9ba465bb2191f633462777c715fcf6a10e1","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:53:06 ET] fast push FAILED (attempt 2): HTTP 409: {'error': '{"message":"is at 887b7804cf8758c10d246408326449882624665a but expected 701f358cebde910ad751c4391803873f850a8e9c","documentation_url":"https://docs.github.com/rest/repos/contents#create-or-update-file-contents","status":"409"}'}
+[2026-12-07 19:53:06 ET] fast push gave up -- the regular 10-min sync is the backstop
+[2026-12-07 19:54:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 19:55:23 ET] lane run: inplay_cbb_watch exit 0 in 22s -- 1 new alert(s) (NC Central at VCU)
+[2026-12-07 19:55:25 ET] fast push OK (attempt 1, commit b515ee6d43cc) for 1 new alert(s)
+[2026-12-07 19:56:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:57:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 19:58:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 19:59:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 20:00:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 20:01:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 20:02:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 20:03:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 20:04:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
+[2026-12-07 20:05:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 20:06:03 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 20:07:02 ET] lane run: inplay_cbb_watch exit 0 in 1s -- 0 new alert(s)
+[2026-12-07 20:08:03 ET] lane run: inplay_cbb_watch exit 0 in 2s -- 0 new alert(s)
