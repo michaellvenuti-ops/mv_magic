@@ -166,3 +166,4 @@ more_vert NHL COL Avalanche STL Blues Today 8:00 PM / Today 8:00 PM / table / Po
 more_vert NHL COL Avalanche STL Blues Today 8:00 PM / Today 8:00 PM / table / PowerPlay Points M. Necas Under 0.5 / PowerPlay Points M. Necas 1+ / table | Bally Bet | BetMGM :: {'leg1': {'side': '-335 $1,000 Bally Bet', 'price': '-335', 'book': 'Bally Bet', 'stake': 1000.0}, 'leg2': {'side': '+400 $260 BetMGM', 'price': '+400', 'book': 'BetMGM', 'stake': 260.0}, 'arb_risk': False, 'first_reported': '2026-12-08T13:43:21-05:00', 'last_seen': '2026-12-08', 'profit_pct': 3.06}
 ## 2026-12-08T14:57:05-05:00 — arbitrage: 94 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-08T16:09:33-05:00 — arbitrage: 99 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-08T17:23:14-05:00 — arbitrage: 97 complete pairs read, 0 NEW/CHANGED delivered
