@@ -9,3 +9,4 @@
 ## 2026-12-07T17:19:49-05:00 — pack move, never credited: Navy @ Army | 2026-12-07 spread (BetMGM, Fanatics)
 ## 2026-12-07T17:19:49-05:00 — 15 games, 0 leads credited, 13 started games skipped
 ## 2026-12-07T19:17:19-05:00 — 15 games, 0 leads credited, 13 started games skipped
+## 2026-12-07T21:41:45-05:00 — 15 games, 0 leads credited, 14 started games skipped
