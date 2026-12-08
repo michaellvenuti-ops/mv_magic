@@ -20,3 +20,6 @@
 - 2026-12-07: Florida Gulf Coast Eagles @ Loyola Marymount Lions — first: Loyola Marymount Lions (FT, 0:51 in); lead changes 8; final 69-73
 ## 2026-12-07T22:26:13-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1812 games through 2026-12-07
 - 2026-12-07: William & Mary Tribe @ Ole Miss Rebels — first: Ole Miss Rebels (2PT, 1:44 in); lead changes 2; final 72-93
+## 2026-12-07T23:37:54-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 1814 games through 2026-12-07
+- 2026-12-07: West Coast Baptist Eagles @ Montana State Bobcats — first: West Coast Baptist Eagles (3PT, 0:34 in); lead changes 3; final 49-121
+- 2026-12-07: Alabama State Hornets @ Oklahoma Sooners — first: Oklahoma Sooners (FT, 0:41 in); lead changes 2; final 45-86
