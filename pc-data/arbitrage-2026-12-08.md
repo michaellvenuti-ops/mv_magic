@@ -167,3 +167,7 @@ more_vert NHL COL Avalanche STL Blues Today 8:00 PM / Today 8:00 PM / table / Po
 ## 2026-12-08T14:57:05-05:00 — arbitrage: 94 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-08T16:09:33-05:00 — arbitrage: 99 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-08T17:23:14-05:00 — arbitrage: 97 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-08T18:35:22-05:00 — arbitrage: 96 complete pairs read, 1 NEW/CHANGED delivered — 1 NEW/CHANGED pairs
+NEW PAIR: more_vert NFL MIN Vikings NE Patriots Dec-10 8:15 PM / Dec-10 8:15 PM / table / Receptions R. Stevenson Under 3.5 / Alt Receptions R. Stevenson 4+ / table | FanDuel | Bally Bet :: {'leg1': {'side': '-140 $1,000 FanDuel', 'price': '-140', 'book': 'FanDuel', 'stake': 1000.0}, 'leg2': {'side': '+165 $647 Bally Bet', 'price': '+165', 'book': 'Bally Bet', 'stake': 647.0}, 'arb_risk': False, 'first_reported': '2026-12-08T18:35:21-05:00', 'last_seen': '2026-12-08', 'profit_pct': 4.09}
+(end of new/changed pairs — deliverable list below)
+more_vert NFL MIN Vikings NE Patriots Dec-10 8:15 PM / Dec-10 8:15 PM / table / Receptions R. Stevenson Under 3.5 / Alt Receptions R. Stevenson 4+ / table | FanDuel | Bally Bet :: {'leg1': {'side': '-140 $1,000 FanDuel', 'price': '-140', 'book': 'FanDuel', 'stake': 1000.0}, 'leg2': {'side': '+165 $647 Bally Bet', 'price': '+165', 'book': 'Bally Bet', 'stake': 647.0}, 'arb_risk': False, 'first_reported': '2026-12-08T18:35:21-05:00', 'last_seen': '2026-12-08', 'profit_pct': 4.09}
