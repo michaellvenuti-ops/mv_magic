@@ -131,3 +131,23 @@ more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 41 Fana
 more_vert NHL EDM Oilers MIN Wild Today 8:00 PM — Total — Over 6 ProphetX -106 ($99) / Under 6 Caesars -109 ($101) — win+push at 6 — push +$0.00, miss -6.34 / -7.60 on ~$200 balanced
 more_vert NHL NSH Predators CGY Flames Today 8:00 PM — Total — Over 6 Caesars -102 ($98) / Under 6 BetMGM -110 ($102) — win+push at 6 — push +$0.00, miss -5.27 / -5.92 on ~$200 balanced
 more_vert NHL VGS Golden Knights MTL Canadiens Today 7:00 PM — Total — Over 6 BetMGM -115 ($102) / Under 6 BetMGM -105 ($98) — win+push at 6 — push +$0.00, miss -8.67 / -9.30 on ~$200 balanced
+## 2026-12-08T09:12:58-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NCAAB 2 Illinois Minnesota Dec-08 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+more_vert NBA BOS Celtics ATL Hawks Today 7:15 PM — Total — Over 214 ProphetX -117 ($106) / Under 214.5 FanDuel +108 ($94) — win+push at 214 — push +$101.52, miss -4.48 / -3.40 on ~$200 balanced
+more_vert NBA BOS Celtics ATL Hawks Today 7:15 PM — Total — Over 215 ProphetX -109 ($103) / Under 215 Fanatics-NJ +105 ($97) — win+push at 215 — push +$0.00, miss -1.15 / -2.50 on ~$200 balanced
+more_vert NCAAB 2 Illinois Minnesota Today 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+more_vert NCAAB Alabama 1 Houston Today 6:30 PM — Total — Over 158 Bet365 +106 ($96) / Under 158.5 Caesars -110 ($104) — win+push at 158 — push +$94.55, miss -1.45 / -2.24 on ~$200 balanced
+more_vert NCAAB Albany Cornell Today 7:00 PM — Total — Over 157.5 HardRock -105 ($101) / Under 158 Bet365 +100 ($99) — win+push at 158 — push +$96.19, miss -2.00 / -2.81 on ~$200 balanced
+more_vert NCAAB Evansville Ball St. Today 7:00 PM — Total — Over 137.5 HardRock -110 ($102) / Under 138 Bet365 -102 ($98) — win+push at 138 — push +$92.73, miss -5.92 / -5.27 on ~$200 balanced
+more_vert NCAAB Morgan St. George Mason Today 7:00 PM — Spread — George Mason -27.5 DraftKings -110 ($101) / Morgan St. +30.5 HardRock -105 ($99) — both win 28, 29, 30 — land +$186.10, miss -6.71 / -7.18 on ~$200 balanced
+more_vert NCAAB Queens NC Colorado St. Today 9:00 PM — Total — Over 164.5 Bally Bet -108 ($103) / Under 165 Bet365 +105 ($97) — win+push at 165 — push +$95.37, miss -1.15 / -1.63 on ~$200 balanced
+more_vert NCAAF Kennesaw St. Tulsa Dec-15 5:30 PM — Total — Over 52.5 HardRock -110 ($102) / Under 53 Fanatics-NJ +100 ($98) — win+push at 53 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NCAAF UConn Florida Atlantic Dec-18 11:00 AM — Total — Over 65 Fanatics-NJ -115 ($104) / Under 65.5 ProphetX +104 ($96) — win+push at 65 — push +$99.84, miss -4.16 / -5.57 on ~$200 balanced
+more_vert NFL BUF Bills GB Packers Dec-13 8:20 PM — Rush Yards J. Cook — Over 89.5 Bet365 +105 ($96) / Under 92.5 FanDuel -114 ($104) — both win 90, 91, 92 — land +$192.03, miss -4.77 / -3.20 on ~$200 balanced
+more_vert NFL BUF Bills GB Packers Dec-13 8:20 PM — Total — Over 49 Bally Bet -112 ($104) / Under 49.5 theScore +105 ($96) — win+push at 49 — push +$100.80, miss -3.20 / -3.14 on ~$200 balanced
+more_vert NFL BUF Bills GB Packers Dec-13 8:20 PM — Total — Over 50 Bally Bet +100 ($98) / Under 50.5 theScore -110 ($102) — win+push at 50 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 41 Fanatics-NJ +100 ($99) / Under 41.5 theScore -105 ($101) — win+push at 41 — push +$96.19, miss -2.81 / -2.00 on ~$200 balanced
+more_vert NHL EDM Oilers MIN Wild Today 8:00 PM — Total — Over 6 ProphetX -106 ($99) / Under 6 Caesars -109 ($101) — win+push at 6 — push +$0.00, miss -6.34 / -7.60 on ~$200 balanced
+more_vert NHL NSH Predators CGY Flames Today 8:00 PM — Total — Over 6 Caesars -102 ($98) / Under 6 BetMGM -110 ($102) — win+push at 6 — push +$0.00, miss -5.27 / -5.92 on ~$200 balanced
+more_vert NHL VGS Golden Knights MTL Canadiens Today 7:00 PM — Total — Over 6 BetMGM -115 ($102) / Under 6 BetMGM -105 ($98) — win+push at 6 — push +$0.00, miss -8.67 / -9.30 on ~$200 balanced
