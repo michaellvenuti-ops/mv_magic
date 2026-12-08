@@ -1,5 +1,5 @@
 {
- "through": "2026-12-06",
+ "through": "2026-12-07",
  "games": [
   {
    "away": "New England Patriots",
@@ -1842,14 +1842,14 @@
    "ties": 3
   },
   {
-   "date": "2026-12-06",
    "away": "Houston Texans",
-   "home": "Pittsburgh Steelers",
+   "date": "2026-12-06",
+   "final": "10-13",
    "first": "Houston Texans",
-   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "home": "Pittsburgh Steelers",
    "lead_changes": 3,
-   "ties": 1,
-   "final": "10-13"
+   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "ties": 1
   },
   {
    "away": "Jacksonville Jaguars",
@@ -1910,6 +1910,16 @@
    "lead_changes": 0,
    "seq": "0-7>0-10>0-13>3-13>10-13>10-20>17-20>17-27>20-27",
    "ties": 0
+  },
+  {
+   "date": "2026-12-07",
+   "away": "Dallas Cowboys",
+   "home": "Seattle Seahawks",
+   "first": "Dallas Cowboys",
+   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "10-36"
   }
  ],
  "tally": {
@@ -1925,14 +1935,14 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Seattle Seahawks": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 3,
    "won_when_first": 2,
-   "won_when_not_first": 4,
+   "won_when_not_first": 5,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 27.3,
+   "scored_first_pct": 25.0,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 55.6,
    "won_by_one_when_first_pct": 0.0
   },
   "San Francisco 49ers": {
@@ -2090,13 +2100,13 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Dallas Cowboys": {
-   "gp": 12,
-   "scored_first": 9,
+   "gp": 13,
+   "scored_first": 10,
    "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 75.0,
-   "win_pct_when_first": 44.4,
+   "scored_first_pct": 76.9,
+   "win_pct_when_first": 40.0,
    "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2267,15 +2277,15 @@
   }
  },
  "league": {
-  "games": 191,
-  "games_with_goal": 191,
+  "games": 192,
+  "games_with_goal": 192,
   "home_scored_first": 102,
   "first_team_won": 123,
   "first_team_won_by_one": 3,
   "first_team_won_by_one_pct": 1.6,
   "avg_lead_changes": 1.22,
-  "home_scored_first_pct": 53.4,
-  "first_team_win_pct": 64.4
+  "home_scored_first_pct": 53.1,
+  "first_team_win_pct": 64.1
  },
  "lead_changes": [
   {
@@ -4119,14 +4129,14 @@
    "ties": 3
   },
   {
-   "date": "2026-12-06",
    "away": "Houston Texans",
-   "home": "Pittsburgh Steelers",
+   "date": "2026-12-06",
+   "final": "10-13",
    "first": "Houston Texans",
-   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "home": "Pittsburgh Steelers",
    "lead_changes": 3,
-   "ties": 1,
-   "final": "10-13"
+   "seq": "3-0>3-7>10-7>10-10>10-13",
+   "ties": 1
   },
   {
    "away": "Jacksonville Jaguars",
@@ -4187,6 +4197,16 @@
    "lead_changes": 0,
    "seq": "0-7>0-10>0-13>3-13>10-13>10-20>17-20>17-27>20-27",
    "ties": 0
+  },
+  {
+   "date": "2026-12-07",
+   "away": "Dallas Cowboys",
+   "home": "Seattle Seahawks",
+   "first": "Dallas Cowboys",
+   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "10-36"
   }
  ],
  "lead_change_team_avgs": {
@@ -4196,8 +4216,8 @@
    "avg_per_game": 1.0
   },
   "Seattle Seahawks": {
-   "games": 11,
-   "lead_changes": 11,
+   "games": 12,
+   "lead_changes": 12,
    "avg_per_game": 1.0
   },
   "San Francisco 49ers": {
@@ -4271,9 +4291,9 @@
    "avg_per_game": 0.83
   },
   "Dallas Cowboys": {
-   "games": 12,
-   "lead_changes": 22,
-   "avg_per_game": 1.83
+   "games": 13,
+   "lead_changes": 23,
+   "avg_per_game": 1.77
   },
   "New York Giants": {
    "games": 12,
