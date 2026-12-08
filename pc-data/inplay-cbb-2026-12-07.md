@@ -1,0 +1,5 @@
+# In-play CBB (Todd mimic) — 2026-12-07 (PC watch, live NCAAB)
+## 2026-12-07 19:44:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 128.5 — Mercyhurst at Coppin St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Coppin St leads); pace is slow (proj 118.0 vs live 128.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 19:44:02 ET
+## 2026-12-07 19:46:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 165.5 — Penn at Lafayette (2ND BITE) | 1H total 84 cleared implied 1H line 76.25 by +7.8; pace proj 168.0 vs live total 165.5 -- take the Over again at the half | H1 84 | as of 19:46:02 ET
