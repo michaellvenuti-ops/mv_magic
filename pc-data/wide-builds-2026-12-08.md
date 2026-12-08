@@ -8,3 +8,26 @@ NCAAB 2 Illinois Minnesota Dec-08 7:00 PM — Total — Over 158 Bet365 -109 ($1
 ## 2026-12-08T02:08:36-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
 NCAAB 2 Illinois Minnesota Dec-08 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+## 2026-12-08T02:51:56-05:00 — wide-builds: 10 NEW wide builds
+NEW BUILD: more_vert NCAAB Albany Cornell Today 7:00 PM — Total — Over 157.5 HardRock -105 ($101) / Under 158 Bet365 +100 ($99) — win+push at 158 — push +$96.19, miss -2.00 / -2.81 on ~$200 balanced
+NEW BUILD: more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 41 Fanatics-NJ +100 ($99) / Under 41.5 theScore -105 ($101) — win+push at 41 — push +$96.19, miss -2.81 / -2.00 on ~$200 balanced
+NEW BUILD: more_vert NCAAB 2 Illinois Minnesota Today 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+NEW BUILD: more_vert NBA BOS Celtics ATL Hawks Today 7:15 PM — Total — Over 215 ProphetX -109 ($103) / Under 215 Fanatics-NJ +105 ($97) — win+push at 215 — push +$0.00, miss -1.15 / -2.50 on ~$200 balanced
+NEW BUILD: more_vert NCAAF Kennesaw St. Tulsa Dec-15 5:30 PM — Total — Over 52.5 HardRock -110 ($102) / Under 53 Fanatics-NJ +100 ($98) — win+push at 53 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+NEW BUILD: more_vert NFL BUF Bills GB Packers Dec-13 8:20 PM — Total — Over 50 Bally Bet +100 ($98) / Under 50.5 theScore -110 ($102) — win+push at 50 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Evansville Ball St. Today 7:00 PM — Total — Over 137.5 HardRock -110 ($102) / Under 138 Bet365 -102 ($98) — win+push at 138 — push +$92.73, miss -5.92 / -5.27 on ~$200 balanced
+NEW BUILD: more_vert NCAAF UConn Florida Atlantic Dec-18 11:00 AM — Total — Over 65 Fanatics-NJ -115 ($104) / Under 65.5 ProphetX +104 ($96) — win+push at 65 — push +$99.84, miss -4.16 / -5.57 on ~$200 balanced
+NEW BUILD: more_vert NHL VGS Golden Knights MTL Canadiens Today 7:00 PM — Total — Over 6 BetMGM -115 ($102) / Under 6 BetMGM -105 ($98) — win+push at 6 — push +$0.00, miss -8.67 / -9.30 on ~$200 balanced
+NEW BUILD: more_vert NHL EDM Oilers MIN Wild Today 8:00 PM — Total — Over 6 ProphetX -106 ($99) / Under 6 Caesars -109 ($101) — win+push at 6 — push +$0.00, miss -6.34 / -7.60 on ~$200 balanced
+(end of new builds — full list below)
+NCAAB 2 Illinois Minnesota Dec-08 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+more_vert NCAAB Albany Cornell Today 7:00 PM — Total — Over 157.5 HardRock -105 ($101) / Under 158 Bet365 +100 ($99) — win+push at 158 — push +$96.19, miss -2.00 / -2.81 on ~$200 balanced
+more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 41 Fanatics-NJ +100 ($99) / Under 41.5 theScore -105 ($101) — win+push at 41 — push +$96.19, miss -2.81 / -2.00 on ~$200 balanced
+more_vert NCAAB 2 Illinois Minnesota Today 7:00 PM — Total — Over 158 Bet365 -109 ($105) / Under 158.5 Polymarket US +110 ($95) — win+push at 158 — push +$104.50, miss -0.50 / +1.33 on ~$200 balanced
+more_vert NBA BOS Celtics ATL Hawks Today 7:15 PM — Total — Over 215 ProphetX -109 ($103) / Under 215 Fanatics-NJ +105 ($97) — win+push at 215 — push +$0.00, miss -1.15 / -2.50 on ~$200 balanced
+more_vert NCAAF Kennesaw St. Tulsa Dec-15 5:30 PM — Total — Over 52.5 HardRock -110 ($102) / Under 53 Fanatics-NJ +100 ($98) — win+push at 53 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NFL BUF Bills GB Packers Dec-13 8:20 PM — Total — Over 50 Bally Bet +100 ($98) / Under 50.5 theScore -110 ($102) — win+push at 50 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+more_vert NCAAB Evansville Ball St. Today 7:00 PM — Total — Over 137.5 HardRock -110 ($102) / Under 138 Bet365 -102 ($98) — win+push at 138 — push +$92.73, miss -5.92 / -5.27 on ~$200 balanced
+more_vert NCAAF UConn Florida Atlantic Dec-18 11:00 AM — Total — Over 65 Fanatics-NJ -115 ($104) / Under 65.5 ProphetX +104 ($96) — win+push at 65 — push +$99.84, miss -4.16 / -5.57 on ~$200 balanced
+more_vert NHL VGS Golden Knights MTL Canadiens Today 7:00 PM — Total — Over 6 BetMGM -115 ($102) / Under 6 BetMGM -105 ($98) — win+push at 6 — push +$0.00, miss -8.67 / -9.30 on ~$200 balanced
+more_vert NHL EDM Oilers MIN Wild Today 8:00 PM — Total — Over 6 ProphetX -106 ($99) / Under 6 Caesars -109 ($101) — win+push at 6 — push +$0.00, miss -6.34 / -7.60 on ~$200 balanced
