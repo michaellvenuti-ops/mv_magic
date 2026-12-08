@@ -9,3 +9,7 @@ NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — Alabama A&M at Mississippi St (PACE)
 NEW IN-PLAY CBB: PLAY: Under 157.5 -120 — East Texas A&M at Lamar (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 19:49:01 ET
 ## 2026-12-07 19:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 154.5 — Indiana at Iowa (TRAILING FAVE) | pregame favorite Iowa trails at half (Indiana leads); pace agrees (proj 160.0 vs live 154.5) — comeback-fave Over | H1 80 | as of 19:52:02 ET
+## 2026-12-07 19:52:24 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 120.5 -115 — NJIT at Seton Hall (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 120.5 (gap -22.5, bar 5) | H1 49 | as of 19:52:02 ET
+## 2026-12-07 19:55:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 153.5 — NC Central at VCU (2ND BITE) | 1H total 77 cleared implied 1H line 70.25 by +6.8; pace proj 154.0 vs live total 153.5 -- take the Over again at the half | H1 77 | as of 19:55:01 ET
