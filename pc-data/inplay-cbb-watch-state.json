@@ -541,7 +541,8 @@
    "pregame_total": 127.5,
    "alerted_at": "2026-12-07T19:44:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 128.5 \u2014 Mercyhurst at Coppin St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Coppin St leads); pace is slow (proj 118.0 vs live 128.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 19:44:02 ET"
+   "alert_detail": "PLAY: Over 128.5 \u2014 Mercyhurst at Coppin St (TRAILING FAVE) | pregame favorite Mercyhurst trails at half (Coppin St leads); pace is slow (proj 118.0 vs live 128.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 19:44:02 ET",
+   "final": true
   },
   "401911384": {
    "matchup": "Warren Wilson at Charleston So",
@@ -577,7 +578,8 @@
   "401926220": {
    "matchup": "Welch at Tennessee Tech",
    "date": "2026-12-08",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401925052": {
    "matchup": "Texas A&M-CC at LSU N Orleans",
@@ -587,7 +589,8 @@
    "spread": 4.5,
    "fav_team": "Texas A&M-CC",
    "dog_team": "LSU N Orleans",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "final": true
   },
   "401924994": {
    "matchup": "Incarnate Word at McNeese",
@@ -600,7 +603,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-07T20:20:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 130.5 -110 \u2014 Incarnate Word at McNeese (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 130.5 (gap -20.5, bar 5) | H1 55 | as of 20:20:02 ET"
+   "alert_detail": "PLAY: Under 130.5 -110 \u2014 Incarnate Word at McNeese (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 130.5 (gap -20.5, bar 5) | H1 55 | as of 20:20:02 ET",
+   "final": true
   },
   "401917562": {
    "matchup": "FGCU at LMU",
@@ -610,7 +614,8 @@
    "spread": 6.5,
    "fav_team": "LMU",
    "dog_team": "FGCU",
-   "pregame_total": 147.5
+   "pregame_total": 147.5,
+   "final": true
   },
   "401918458": {
    "matchup": "William & Mary at Ole Miss",
@@ -630,12 +635,15 @@
   "401906810": {
    "matchup": "Alabama St at Oklahoma",
    "date": "2026-12-08",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Oklahoma",
    "dog_team": "Alabama St",
-   "pregame_total": 135.5
+   "pregame_total": 135.5,
+   "alerted_at": "2026-12-07T21:58:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 137.5 -120 \u2014 Alabama St at Oklahoma (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 137.5 (gap -7.5, bar 5) | H1 65 | as of 21:58:02 ET"
   }
  }
 }
