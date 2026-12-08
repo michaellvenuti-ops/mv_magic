@@ -15,7 +15,7 @@ th{background:#161b22;color:#9da7b3}
 </style></head><body>
 <h1>Elo Ratings Tracker</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 8, 2026 by Mac</p>
-<div class="sub">Mack Elo team ratings — NBA, NFL, NHL, NCAAB, NCAAF. Paper only, $100 flat. Updated 2026-12-08 09:44 AM ET.</div>
+<div class="sub">Mack Elo team ratings — NBA, NFL, NHL, NCAAB, NCAAF. Paper only, $100 flat. Updated 2026-12-08 12:57 PM ET.</div>
 <div class="box"><b>How it works (Mack, Vol. 2 — Elo team ratings, in Python).</b>
 Every team starts at 1500. After each game: rating += K x (actual &minus; expected),
 expected = 1 / (1 + 10<sup>&minus;(gap + home edge)/400</sup>). K is sport-specific and
@@ -106,47 +106,87 @@ inflating favourites) and it was fixed 2026-11-23 before any board publish.</i><
 <tr><td>9</td><td>UTSA Roadrunners</td><td>1599</td></tr>
 <tr><td>10</td><td>Alabama Crimson Tide</td><td>1597</td></tr>
 </table></div>
-<h2>2026-12-07 — today's games</h2>
+<h2>2026-12-08 — today's games</h2>
 <div class="sub">Lines: HaterPicks NBA fallback; other sports unpriced</div>
 <h2>Flags today</h2><div class="wrap"><table><tr><th>Sport</th><th>Game</th><th>Market</th><th>Side</th><th>Line</th><th>Price / Book</th><th>Model prob</th><th>Edge</th><th>Source</th></tr>
-<tr><td>NBA</td><td>Miami Heat @ Indiana Pacers</td><td>ML</td><td class="flag">away</td><td></td><td>112 Bally Bet</td><td>55.2%</td><td>+8.0%</td><td>HaterPicks indiana-pacers-vs-miami-heat (best price per side, placeable books)</td></tr>
-<tr><td>NBA</td><td>Miami Heat @ Indiana Pacers</td><td>Spread</td><td class="flag">away</td><td>2.5</td><td>-114 DraftKings</td><td>62.1%</td><td>+8.9%</td><td>HaterPicks indiana-pacers-vs-miami-heat (best price per side, placeable books)</td></tr>
+<tr><td>NBA</td><td>Boston Celtics @ Atlanta Hawks</td><td>ML</td><td class="flag">home</td><td></td><td>170 Hard Rock</td><td>65.9%</td><td>+28.8%</td><td>HaterPicks atlanta-hawks-vs-boston-celtics (best price per side, placeable books)</td></tr>
+<tr><td>NBA</td><td>Boston Celtics @ Atlanta Hawks</td><td>Spread</td><td class="flag">home</td><td>5.5</td><td>-114 bet365</td><td>78.1%</td><td>+24.8%</td><td>HaterPicks atlanta-hawks-vs-boston-celtics (best price per side, placeable books)</td></tr>
+<tr><td>NBA</td><td>San Antonio Spurs @ Memphis Grizzlies</td><td>ML</td><td class="flag">home</td><td></td><td>290 FanDuel</td><td>57.3%</td><td>+31.7%</td><td>HaterPicks memphis-grizzlies-vs-san-antonio-spurs (best price per side, placeable books)</td></tr>
+<tr><td>NBA</td><td>San Antonio Spurs @ Memphis Grizzlies</td><td>Spread</td><td class="flag">home</td><td>8.5</td><td>-106 FanDuel</td><td>80.2%</td><td>+28.8%</td><td>HaterPicks memphis-grizzlies-vs-san-antonio-spurs (best price per side, placeable books)</td></tr>
 </table></div>
 <h2>NBA today</h2><div class="wrap"><table><tr><th>Away</th><th>Home</th><th>Elo A / H</th><th>P(home win)</th><th>Fair ML H / A</th><th>Model margin (H)</th><th>Edges</th></tr>
-<tr><td>Miami Heat</td><td>Indiana Pacers</td><td>1558.4 / 1422.2</td><td>44.8%</td><td>123 / -123</td><td>-1.2</td><td>ML home -8.7% / ML away +8.0% / spread home -13.1% / spread away +8.9%</td></tr>
-<tr><td>Charlotte Hornets</td><td>Toronto Raptors</td><td>1413.6 / 1442.9</td><td>67.8%</td><td>-211 / 211</td><td>4.3</td><td>ML home -1.9% / ML away -1.1% / spread home -8.2% / spread away +4.9%</td></tr>
-<tr><td>Brooklyn Nets</td><td>Chicago Bulls</td><td>1394.0 / 1422.2</td><td>67.7%</td><td>-209 / 209</td><td>4.3</td><td>ML home +6.9% / ML away -9.7% / spread home +1.4% / spread away -4.0%</td></tr>
-<tr><td>Golden State Warriors</td><td>New Orleans Pelicans</td><td>1514.8 / 1395.2</td><td>47.2%</td><td>112 / -112</td><td>-0.7</td><td>ML home +3.7% / ML away -6.9% / spread home +7.0% / spread away -10.6%</td></tr>
-</table></div>
-<h2>NFL today</h2><div class="wrap"><table><tr><th>Away</th><th>Home</th><th>Elo A / H</th><th>P(home win)</th><th>Fair ML H / A</th><th>Model margin (H)</th><th>Edges</th></tr>
-<tr><td>Dallas Cowboys</td><td>Seattle Seahawks</td><td>1480.2 / 1516.9</td><td>64.2%</td><td>-180 / 180</td><td>3.6</td><td>&mdash;</td></tr>
+<tr><td>Boston Celtics</td><td>Atlanta Hawks</td><td>1549.0 / 1563.2</td><td>65.9%</td><td>-193 / 193</td><td>3.8</td><td>ML home +28.8% / ML away -31.9% / spread home +24.8% / spread away -28.8%</td></tr>
+<tr><td>San Antonio Spurs</td><td>Memphis Grizzlies</td><td>1622.9 / 1574.1</td><td>57.3%</td><td>-134 / 134</td><td>1.7</td><td>ML home +31.7% / ML away -35.1% / spread home +28.8% / spread away -32.2%</td></tr>
 </table></div>
 <h2>NHL today</h2><div class="wrap"><table><tr><th>Away</th><th>Home</th><th>Elo A / H</th><th>P(home win)</th><th>Fair ML H / A</th><th>Model margin (H)</th><th>Edges</th></tr>
-<tr><td>Colorado Avalanche</td><td>New York Islanders</td><td>1512.7 / 1510.2</td><td>57.5%</td><td>-135 / 135</td><td>&mdash;</td><td>&mdash;</td></tr>
-<tr><td>Columbus Blue Jackets</td><td>Tampa Bay Lightning</td><td>1473.4 / 1540.2</td><td>66.8%</td><td>-202 / 202</td><td>&mdash;</td><td>&mdash;</td></tr>
-<tr><td>New Jersey Devils</td><td>New York Rangers</td><td>1560.3 / 1506.1</td><td>50.1%</td><td>-100 / 100</td><td>&mdash;</td><td>&mdash;</td></tr>
-<tr><td>Washington Capitals</td><td>Vancouver Canucks</td><td>1479.4 / 1404.1</td><td>47.1%</td><td>112 / -112</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Vegas Golden Knights</td><td>Montreal Canadiens</td><td>1498.6 / 1538.6</td><td>63.3%</td><td>-173 / 173</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Anaheim Ducks</td><td>Ottawa Senators</td><td>1467.5 / 1531.6</td><td>66.5%</td><td>-199 / 199</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Boston Bruins</td><td>Florida Panthers</td><td>1543.8 / 1515.9</td><td>53.9%</td><td>-117 / 117</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>New York Rangers</td><td>Carolina Hurricanes</td><td>1506.1 / 1594.5</td><td>69.5%</td><td>-228 / 228</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Philadelphia Flyers</td><td>Winnipeg Jets</td><td>1485.3 / 1485.4</td><td>57.9%</td><td>-137 / 137</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Chicago Blackhawks</td><td>Pittsburgh Penguins</td><td>1452.1 / 1428.7</td><td>54.5%</td><td>-120 / 120</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Colorado Avalanche</td><td>St. Louis Blues</td><td>1512.7 / 1531.0</td><td>60.4%</td><td>-152 / 152</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Nashville Predators</td><td>Calgary Flames</td><td>1525.5 / 1483.8</td><td>51.9%</td><td>-108 / 108</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Edmonton Oilers</td><td>Minnesota Wild</td><td>1550.0 / 1574.3</td><td>61.2%</td><td>-158 / 158</td><td>&mdash;</td><td>&mdash;</td></tr>
+<tr><td>Seattle Kraken</td><td>San Jose Sharks</td><td>1493.9 / 1470.4</td><td>54.5%</td><td>-120 / 120</td><td>&mdash;</td><td>&mdash;</td></tr>
 </table></div>
 <h2>NCAAB today</h2><div class="wrap"><table><tr><th>Away</th><th>Home</th><th>Elo A / H</th><th>P(home win)</th><th>Fair ML H / A</th><th>Model margin (H)</th><th>Edges</th></tr>
-<tr><td>Christendom Crusaders</td><td>VMI Keydets</td><td>1488.5 / 1500.6</td><td>65.6%</td><td>-191 / 191</td><td>3.7</td><td>&mdash;</td></tr>
-<tr><td>York (NY) Cardinals</td><td>Army Black Knights</td><td>1500.0 / 1481.0</td><td>61.5%</td><td>-159 / 159</td><td>2.7</td><td>&mdash;</td></tr>
-<tr><td>Indiana Hoosiers</td><td>Iowa Hawkeyes</td><td>1568.6 / 1513.1</td><td>56.4%</td><td>-129 / 129</td><td>1.5</td><td>&mdash;</td></tr>
-<tr><td>Pennsylvania Quakers</td><td>Lafayette Leopards</td><td>1513.7 / 1501.7</td><td>62.4%</td><td>-166 / 166</td><td>2.9</td><td>&mdash;</td></tr>
-<tr><td>East Texas A&amp;M Lions</td><td>Lamar Cardinals</td><td>1497.0 / 1504.3</td><td>65.0%</td><td>-185 / 185</td><td>3.6</td><td>&mdash;</td></tr>
-<tr><td>NJIT Highlanders</td><td>Seton Hall Pirates</td><td>1449.0 / 1549.7</td><td>76.1%</td><td>-318 / 318</td><td>6.7</td><td>&mdash;</td></tr>
-<tr><td>Houston Christian Huskies</td><td>SE Louisiana Lions</td><td>1528.2 / 1494.8</td><td>59.5%</td><td>-147 / 147</td><td>2.2</td><td>&mdash;</td></tr>
-<tr><td>North Carolina Central Eagles</td><td>VCU Rams</td><td>1466.6 / 1522.6</td><td>71.1%</td><td>-246 / 246</td><td>5.2</td><td>&mdash;</td></tr>
-<tr><td>Mercyhurst Lakers</td><td>Coppin State Eagles</td><td>1499.7 / 1442.7</td><td>56.2%</td><td>-128 / 128</td><td>1.4</td><td>&mdash;</td></tr>
-<tr><td>Warren Wilson Owls</td><td>Charleston Southern Buccaneers</td><td>1488.5 / 1475.9</td><td>62.3%</td><td>-165 / 165</td><td>2.9</td><td>&mdash;</td></tr>
-<tr><td>Fairleigh Dickinson Knights</td><td>Fordham Rams</td><td>1530.2 / 1557.0</td><td>67.5%</td><td>-207 / 207</td><td>4.2</td><td>&mdash;</td></tr>
-<tr><td>Alabama A&amp;M Bulldogs</td><td>Mississippi State Bulldogs</td><td>1503.6 / 1545.1</td><td>69.3%</td><td>-226 / 226</td><td>4.7</td><td>&mdash;</td></tr>
-<tr><td>Welch Flames</td><td>Tennessee Tech Golden Eagles</td><td>1500.0 / 1551.7</td><td>70.5%</td><td>-239 / 239</td><td>5.1</td><td>&mdash;</td></tr>
-<tr><td>Texas A&amp;M-Corpus Christi Islanders</td><td>LSU New Orleans Privateers</td><td>1493.5 / 1520.0</td><td>67.4%</td><td>-207 / 207</td><td>4.2</td><td>&mdash;</td></tr>
-<tr><td>Incarnate Word Cardinals</td><td>McNeese Cowboys</td><td>1465.1 / 1491.3</td><td>67.4%</td><td>-207 / 207</td><td>4.2</td><td>&mdash;</td></tr>
-<tr><td>Florida Gulf Coast Eagles</td><td>Loyola Marymount Lions</td><td>1466.4 / 1509.4</td><td>69.5%</td><td>-228 / 228</td><td>4.8</td><td>&mdash;</td></tr>
-<tr><td>William &amp; Mary Tribe</td><td>Ole Miss Rebels</td><td>1531.3 / 1548.3</td><td>66.2%</td><td>-196 / 196</td><td>3.9</td><td>&mdash;</td></tr>
-<tr><td>West Coast Baptist Eagles</td><td>Montana State Bobcats</td><td>1477.0 / 1490.3</td><td>65.7%</td><td>-192 / 192</td><td>3.8</td><td>&mdash;</td></tr>
-<tr><td>Alabama State Hornets</td><td>Oklahoma Sooners</td><td>1481.5 / 1545.2</td><td>72.0%</td><td>-257 / 257</td><td>5.5</td><td>&mdash;</td></tr>
+<tr><td>Bucknell Bison</td><td>UMBC Retrievers</td><td>1449.4 / 1532.5</td><td>74.2%</td><td>-287 / 287</td><td>6.1</td><td>&mdash;</td></tr>
+<tr><td>Alabama Crimson Tide</td><td>Houston Cougars</td><td>1554.6 / 1575.8</td><td>53.0%</td><td>-113 / 113</td><td>0.7</td><td>&mdash;</td></tr>
+<tr><td>Wagner Seahawks</td><td>St. John's Red Storm</td><td>1460.5 / 1544.8</td><td>74.3%</td><td>-289 / 289</td><td>6.1</td><td>&mdash;</td></tr>
+<tr><td>SUNY Canton Roos</td><td>Stony Brook Seawolves</td><td>1500.0 / 1519.2</td><td>66.5%</td><td>-199 / 199</td><td>4.0</td><td>&mdash;</td></tr>
+<tr><td>Bob Jones Bruins</td><td>Winthrop Eagles</td><td>1463.8 / 1424.2</td><td>58.6%</td><td>-142 / 142</td><td>2.0</td><td>&mdash;</td></tr>
+<tr><td>Denver Pioneers</td><td>Kansas City Roos</td><td>1471.5 / 1495.3</td><td>67.1%</td><td>-204 / 204</td><td>4.1</td><td>&mdash;</td></tr>
+<tr><td>Illinois Fighting Illini</td><td>Minnesota Golden Gophers</td><td>1541.0 / 1576.5</td><td>68.6%</td><td>-218 / 218</td><td>4.5</td><td>&mdash;</td></tr>
+<tr><td>Bethune-Cookman Wildcats</td><td>Virginia Cavaliers</td><td>1470.8 / 1596.6</td><td>78.6%</td><td>-367 / 367</td><td>7.5</td><td>&mdash;</td></tr>
+<tr><td>Mississippi Valley State Delta Devils</td><td>UConn Huskies</td><td>1448.3 / 1526.0</td><td>73.5%</td><td>-278 / 278</td><td>5.9</td><td>&mdash;</td></tr>
+<tr><td>St. Ambrose Fighting Bees</td><td>Western Illinois Leathernecks</td><td>1500.0 / 1462.1</td><td>58.8%</td><td>-143 / 143</td><td>2.1</td><td>&mdash;</td></tr>
+<tr><td>Mission Patriots</td><td>Lindenwood Lions</td><td>1500.0 / 1475.4</td><td>60.7%</td><td>-154 / 154</td><td>2.5</td><td>&mdash;</td></tr>
+<tr><td>Defiance Yellow Jackets</td><td>Northern Kentucky Norse</td><td>1489.8 / 1490.5</td><td>64.1%</td><td>-179 / 179</td><td>3.4</td><td>&mdash;</td></tr>
+<tr><td>Evansville Purple Aces</td><td>Ball State Cardinals</td><td>1481.7 / 1471.1</td><td>62.6%</td><td>-167 / 167</td><td>3.0</td><td>&mdash;</td></tr>
+<tr><td>Presbyterian Blue Hose</td><td>East Tennessee State Buccaneers</td><td>1480.5 / 1499.3</td><td>66.5%</td><td>-198 / 198</td><td>4.0</td><td>&mdash;</td></tr>
+<tr><td>La Salle Explorers</td><td>Monmouth Hawks</td><td>1468.2 / 1484.4</td><td>66.1%</td><td>-195 / 195</td><td>3.9</td><td>&mdash;</td></tr>
+<tr><td>Bryant &amp; Stratton-Albany Bobcats</td><td>Princeton Tigers</td><td>1487.1 / 1511.8</td><td>67.2%</td><td>-205 / 205</td><td>4.2</td><td>&mdash;</td></tr>
+<tr><td>Hofstra Pride</td><td>Columbia Lions</td><td>1475.8 / 1579.2</td><td>76.3%</td><td>-323 / 323</td><td>6.8</td><td>&mdash;</td></tr>
+<tr><td>UAlbany Great Danes</td><td>Cornell Big Red</td><td>1483.1 / 1500.3</td><td>66.2%</td><td>-196 / 196</td><td>3.9</td><td>&mdash;</td></tr>
+<tr><td>Johnson &amp; Wales Griffins</td><td>Holy Cross Crusaders</td><td>1476.9 / 1401.8</td><td>53.6%</td><td>-115 / 115</td><td>0.8</td><td>&mdash;</td></tr>
+<tr><td>Loyola Maryland Greyhounds</td><td>Manhattan Jaspers</td><td>1466.7 / 1453.4</td><td>62.2%</td><td>-165 / 165</td><td>2.9</td><td>&mdash;</td></tr>
+<tr><td>Point Skyhawks</td><td>Chattanooga Mocs</td><td>1500.0 / 1515.2</td><td>66.0%</td><td>-194 / 194</td><td>3.8</td><td>&mdash;</td></tr>
+<tr><td>Boston University Terriers</td><td>Saint Joseph's Hawks</td><td>1529.6 / 1551.8</td><td>66.9%</td><td>-202 / 202</td><td>4.1</td><td>&mdash;</td></tr>
+<tr><td>Morgan State Bears</td><td>George Mason Patriots</td><td>1498.0 / 1530.1</td><td>68.1%</td><td>-214 / 214</td><td>4.4</td><td>&mdash;</td></tr>
+<tr><td>Long Island University Sharks</td><td>Notre Dame Fighting Irish</td><td>1435.5 / 1549.3</td><td>77.4%</td><td>-342 / 342</td><td>7.1</td><td>&mdash;</td></tr>
+<tr><td>Belmont Bruins</td><td>UAB Blazers</td><td>1494.5 / 1522.0</td><td>67.6%</td><td>-208 / 208</td><td>4.2</td><td>&mdash;</td></tr>
+<tr><td>Hampton Pirates</td><td>Wake Forest Demon Deacons</td><td>1480.2 / 1534.5</td><td>70.9%</td><td>-243 / 243</td><td>5.1</td><td>&mdash;</td></tr>
+<tr><td>Colgate Raiders</td><td>Syracuse Orange</td><td>1491.0 / 1509.1</td><td>66.4%</td><td>-197 / 197</td><td>3.9</td><td>&mdash;</td></tr>
+<tr><td>Fairfield Stags</td><td>Providence Friars</td><td>1529.7 / 1516.9</td><td>62.3%</td><td>-165 / 165</td><td>2.9</td><td>&mdash;</td></tr>
+<tr><td>Omaha Mavericks</td><td>Texas Tech Red Raiders</td><td>1481.8 / 1543.3</td><td>71.7%</td><td>-253 / 253</td><td>5.4</td><td>&mdash;</td></tr>
+<tr><td>Bryant Bulldogs</td><td>Kentucky Wildcats</td><td>1483.2 / 1511.6</td><td>67.7%</td><td>-209 / 209</td><td>4.3</td><td>&mdash;</td></tr>
+<tr><td>Binghamton Bearcats</td><td>Delaware State Hornets</td><td>1534.2 / 1457.2</td><td>53.3%</td><td>-114 / 114</td><td>0.8</td><td>&mdash;</td></tr>
+<tr><td>Jackson State Tigers</td><td>Texas Longhorns</td><td>1503.6 / 1557.3</td><td>70.8%</td><td>-242 / 242</td><td>5.1</td><td>&mdash;</td></tr>
+<tr><td>Nebraska Cornhuskers</td><td>Penn State Nittany Lions</td><td>1565.7 / 1529.7</td><td>59.1%</td><td>-145 / 145</td><td>2.1</td><td>&mdash;</td></tr>
+<tr><td>UNT Dallas Trailblazers</td><td>Tarleton State Texans</td><td>1500.0 / 1521.0</td><td>66.7%</td><td>-201 / 201</td><td>4.0</td><td>&mdash;</td></tr>
+<tr><td>Saint Xavier Cougars</td><td>Valparaiso Beacons</td><td>1500.0 / 1517.9</td><td>66.3%</td><td>-197 / 197</td><td>3.9</td><td>&mdash;</td></tr>
+<tr><td>Green Bay Phoenix</td><td>Bradley Braves</td><td>1484.9 / 1474.7</td><td>62.6%</td><td>-168 / 168</td><td>3.0</td><td>&mdash;</td></tr>
+<tr><td>Milwaukee Panthers</td><td>South Dakota State Jackrabbits</td><td>1489.5 / 1549.6</td><td>71.5%</td><td>-251 / 251</td><td>5.3</td><td>&mdash;</td></tr>
+<tr><td>UT Rio Grande Valley Vaqueros</td><td>Texas State Bobcats</td><td>1512.5 / 1578.6</td><td>72.2%</td><td>-260 / 260</td><td>5.5</td><td>&mdash;</td></tr>
+<tr><td>Alabama State Hornets</td><td>TCU Horned Frogs</td><td>1481.5 / 1514.5</td><td>68.3%</td><td>-215 / 215</td><td>4.4</td><td>&mdash;</td></tr>
+<tr><td>UTSA Roadrunners</td><td>SMU Mustangs</td><td>1509.3 / 1553.7</td><td>69.7%</td><td>-230 / 230</td><td>4.8</td><td>&mdash;</td></tr>
+<tr><td>Georgia Bulldogs</td><td>Duke Blue Devils</td><td>1555.9 / 1503.4</td><td>42.5%</td><td>135 / -135</td><td>-1.7</td><td>&mdash;</td></tr>
+<tr><td>Oakland Golden Grizzlies</td><td>Arkansas Razorbacks</td><td>1453.5 / 1513.1</td><td>71.5%</td><td>-251 / 251</td><td>5.3</td><td>&mdash;</td></tr>
+<tr><td>North Dakota State Bison</td><td>Idaho Vandals</td><td>1452.5 / 1482.9</td><td>67.9%</td><td>-212 / 212</td><td>4.3</td><td>&mdash;</td></tr>
+<tr><td>Queens University Royals</td><td>Colorado State Rams</td><td>1499.1 / 1511.1</td><td>65.6%</td><td>-191 / 191</td><td>3.7</td><td>&mdash;</td></tr>
+<tr><td>South Dakota Coyotes</td><td>Montana Grizzlies</td><td>1457.9 / 1508.6</td><td>70.4%</td><td>-238 / 238</td><td>5.0</td><td>&mdash;</td></tr>
+<tr><td>Purdue Boilermakers</td><td>Wisconsin Badgers</td><td>1511.0 / 1501.3</td><td>62.7%</td><td>-168 / 168</td><td>3.0</td><td>&mdash;</td></tr>
+<tr><td>Northwest University Eagles</td><td>Eastern Washington Eagles</td><td>1487.6 / 1512.1</td><td>67.2%</td><td>-205 / 205</td><td>4.2</td><td>&mdash;</td></tr>
+<tr><td>Northwestern State Demons</td><td>Grand Canyon Lopes</td><td>1460.1 / 1531.4</td><td>72.8%</td><td>-268 / 268</td><td>5.7</td><td>&mdash;</td></tr>
+<tr><td>IU Indianapolis Jaguars</td><td>Kansas State Wildcats</td><td>1514.2 / 1494.1</td><td>61.3%</td><td>-158 / 158</td><td>2.7</td><td>&mdash;</td></tr>
+<tr><td>Maine Black Bears</td><td>DePaul Blue Demons</td><td>1476.5 / 1552.5</td><td>73.4%</td><td>-275 / 275</td><td>5.9</td><td>&mdash;</td></tr>
+<tr><td>USC Trojans</td><td>San Diego Toreros</td><td>1564.0 / 1556.1</td><td>62.9%</td><td>-170 / 170</td><td>3.1</td><td>&mdash;</td></tr>
+<tr><td>Grace (CA) Talons</td><td>San Francisco Dons</td><td>1465.9 / 1511.8</td><td>69.8%</td><td>-232 / 232</td><td>4.9</td><td>&mdash;</td></tr>
+<tr><td>Southern Utah Thunderbirds</td><td>Washington Huskies</td><td>1462.3 / 1532.2</td><td>72.7%</td><td>-266 / 266</td><td>5.7</td><td>&mdash;</td></tr>
+<tr><td>Evergreen State Geoducks</td><td>Portland State Vikings</td><td>1500.0 / 1489.7</td><td>62.6%</td><td>-168 / 168</td><td>3.0</td><td>&mdash;</td></tr>
+<tr><td>Mercer Bears</td><td>Arizona State Sun Devils</td><td>1487.9 / 1541.3</td><td>70.7%</td><td>-242 / 242</td><td>5.1</td><td>&mdash;</td></tr>
+<tr><td>Long Beach State Beach</td><td>San José State Spartans</td><td>1496.7 / 1478.7</td><td>61.6%</td><td>-160 / 160</td><td>2.7</td><td>&mdash;</td></tr>
 </table></div>
 <h2>Graded flags</h2><div class="wrap"><table><tr><th>Date</th><th>Sport</th><th>Game</th><th>Market</th><th>Side</th><th>Line</th><th>Price</th><th>Result</th><th>Money</th></tr>
 <tr><td>2026-12-07</td><td>NBA</td><td>Miami Heat @ Indiana Pacers</td><td>Spread</td><td>away</td><td>2.5</td><td>-114 DraftKings</td><td class="loss">L</td><td>$-100.00</td></tr>
