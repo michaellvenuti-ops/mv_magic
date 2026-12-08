@@ -440,7 +440,8 @@
   "401926204": {
    "matchup": "Christendom at VMI",
    "date": "2026-12-07",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401912235": {
    "matchup": "York (NY) at Army",
@@ -451,12 +452,15 @@
   "401921882": {
    "matchup": "Indiana at Iowa",
    "date": "2026-12-08",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Iowa",
    "dog_team": "Indiana",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-07T19:52:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 154.5 \u2014 Indiana at Iowa (TRAILING FAVE) | pregame favorite Iowa trails at half (Indiana leads); pace agrees (proj 160.0 vs live 154.5) \u2014 comeback-fave Over | H1 80 | as of 19:52:02 ET"
   },
   "401921188": {
    "matchup": "Penn at Lafayette",
@@ -487,12 +491,15 @@
   "401920871": {
    "matchup": "NJIT at Seton Hall",
    "date": "2026-12-08",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Seton Hall",
    "dog_team": "NJIT",
-   "pregame_total": 135.5
+   "pregame_total": 135.5,
+   "alerted_at": "2026-12-07T19:52:24",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 120.5 -115 \u2014 NJIT at Seton Hall (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 120.5 (gap -22.5, bar 5) | H1 49 | as of 19:52:02 ET"
   },
   "401920821": {
    "matchup": "Hou Christian at SE Louisiana",
@@ -507,12 +514,15 @@
   "401920204": {
    "matchup": "NC Central at VCU",
    "date": "2026-12-08",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 29.5,
    "fav_team": "VCU",
    "dog_team": "NC Central",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "alerted_at": "2026-12-07T19:55:03",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 153.5 \u2014 NC Central at VCU (2ND BITE) | 1H total 77 cleared implied 1H line 70.25 by +6.8; pace proj 154.0 vs live total 153.5 -- take the Over again at the half | H1 77 | as of 19:55:01 ET"
   },
   "401919832": {
    "matchup": "Mercyhurst at Coppin St",
