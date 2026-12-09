@@ -19456,3 +19456,5 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 10:44:28 ET] correlated_parlay.py: OK in 2s — correlated-parlay: 3 candidates banked; no priced flags (SGP pricing unavailable or below fair).
 [2026-12-09 10:44:47 ET] dh_derivative_ev.py: OK in 19s — derivative-ev: 0 new derivative plays (shared +EV state; cap 8/day).
 [2026-12-09 10:44:47 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 10:45:42 ET] sync_to_github.py: FAILED (exit 1) in 55s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 10:46:12 ET] syncing to GitHub (regular 10-minute sync)
