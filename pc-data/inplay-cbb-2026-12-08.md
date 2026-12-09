@@ -49,3 +49,5 @@ NEW IN-PLAY CBB: PLAY: Under 124.5 -110 — UT Rio Grande at Texas St (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 121.5 -110 — Green Bay at Bradley (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 121.5 (gap -21.5, bar 5) | H1 50 | as of 20:52:02 ET
 ## 2026-12-08 20:52:25 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 146.5 -115 — Milwaukee at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (Milwaukee leads); pace is slow (proj 136.0 vs live 146.5) — the comeback-fave rule bets Over anyway | H1 68 | as of 20:52:02 ET
+## 2026-12-08 20:57:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Jackson St at Texas (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 141.5 (gap -19.5, bar 5) | H1 61 | as of 20:57:01 ET
