@@ -57,3 +57,7 @@ NEW IN-PLAY CBB: PLAY: Under 130.5 -109 — Purdue at Wisconsin (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 168.5 -110 — Queens at Colorado St (PACE) | pace proj 162.0 (H1 81 x 2) vs live total 168.5 (gap -6.5, bar 5) | H1 81 | as of 21:48:03 ET
 ## 2026-12-08 21:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 131.5 -110 — South Dakota at Montana (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 131.5 (gap -21.5, bar 5) | H1 55 | as of 21:49:02 ET
+## 2026-12-08 21:51:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — IU Indy at Kansas St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 21:51:01 ET
+## 2026-12-08 21:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 164.5 — N Dakota St at Idaho (2ND BITE) | 1H total 89 cleared implied 1H line 75.25 by +13.8; pace proj 178.0 vs live total 164.5 -- take the Over again at the half | H1 89 | as of 21:52:02 ET
