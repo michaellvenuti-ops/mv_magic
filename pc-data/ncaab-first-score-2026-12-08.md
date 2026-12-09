@@ -2,3 +2,33 @@
 - 2026-12-08: Bob Jones Bruins @ Winthrop Eagles — first: Winthrop Eagles (2PT, 0:27 in); lead changes 2; final 66-118
 - 2026-12-08: Bucknell Bison @ UMBC Retrievers — first: Bucknell Bison (2PT, 0:26 in); lead changes 2; final 51-49
 - 2026-12-08: SUNY Canton Roos @ Stony Brook Seawolves — first: Stony Brook Seawolves (2PT, 0:35 in); lead changes 0; final 45-95
+## 2026-12-08T21:49:36-05:00 -- NCAAB FIRST SCORE (PC): 28 new final(s) tallied; season 1845 games through 2026-12-08
+- 2026-12-08: Alabama Crimson Tide @ Houston Cougars — first: Houston Cougars (2PT, 0:57 in); lead changes 10; final 78-84
+- 2026-12-08: Illinois Fighting Illini @ Minnesota Golden Gophers — first: Illinois Fighting Illini (2PT, 0:21 in); lead changes 0; final 91-77
+- 2026-12-08: Wagner Seahawks @ St. John's Red Storm — first: St. John's Red Storm (2PT, 0:10 in); lead changes 4; final 55-85
+- 2026-12-08: Omaha Mavericks @ Texas Tech Red Raiders — first: Texas Tech Red Raiders (2PT, 2:06 in); lead changes 2; final 38-79
+- 2026-12-08: Bethune-Cookman Wildcats @ Virginia Cavaliers — first: Virginia Cavaliers (3PT, 0:15 in); lead changes 2; final 42-70
+- 2026-12-08: Denver Pioneers @ Kansas City Roos — first: Kansas City Roos (2PT, 0:27 in); lead changes 7; final 77-74
+- 2026-12-08: St. Ambrose Fighting Bees @ Western Illinois Leathernecks — first: Western Illinois Leathernecks (2PT, 0:21 in); lead changes 0; final 61-96
+- 2026-12-08: Mission Patriots @ Lindenwood Lions — first: Lindenwood Lions (3PT, 0:13 in); lead changes 0; final 60-109
+- 2026-12-08: Defiance Yellow Jackets @ Northern Kentucky Norse — first: Northern Kentucky Norse (2PT, 0:16 in); lead changes 2; final 54-97
+- 2026-12-08: Evansville Purple Aces @ Ball State Cardinals — first: Ball State Cardinals (3PT, 0:25 in); lead changes 9; final 76-67
+- 2026-12-08: Presbyterian Blue Hose @ East Tennessee State Buccaneers — first: East Tennessee State Buccaneers (2PT, 1:31 in); lead changes 8; final 82-88
+- 2026-12-08: La Salle Explorers @ Monmouth Hawks — first: La Salle Explorers (3PT, 1:22 in); lead changes 12; final 73-68
+- 2026-12-08: Bryant & Stratton-Albany Bobcats @ Princeton Tigers — first: Princeton Tigers (FT, 0:14 in); lead changes 0; final 66-103
+- 2026-12-08: Hofstra Pride @ Columbia Lions — first: Columbia Lions (2PT, 0:37 in); lead changes 5; final 69-59
+- 2026-12-08: UAlbany Great Danes @ Cornell Big Red — first: UAlbany Great Danes (3PT, 0:36 in); lead changes 1; final 70-89
+- 2026-12-08: Johnson & Wales Griffins @ Holy Cross Crusaders — first: Johnson & Wales Griffins (3PT, 0:29 in); lead changes 1; final 67-89
+- 2026-12-08: Loyola Maryland Greyhounds @ Manhattan Jaspers — first: Loyola Maryland Greyhounds (2PT, 0:21 in); lead changes 1; final 63-74
+- 2026-12-08: Point Skyhawks @ Chattanooga Mocs — first: Chattanooga Mocs (2PT, 1:40 in); lead changes 0; final 53-108
+- 2026-12-08: Boston University Terriers @ Saint Joseph's Hawks — first: Saint Joseph's Hawks (3PT, 0:33 in); lead changes 2; final 63-74
+- 2026-12-08: Morgan State Bears @ George Mason Patriots — first: George Mason Patriots (FT, 0:54 in); lead changes 0; final 64-93
+- 2026-12-08: Long Island University Sharks @ Notre Dame Fighting Irish — first: Notre Dame Fighting Irish (FT, 0:59 in); lead changes 2; final 46-80
+- 2026-12-08: Belmont Bruins @ UAB Blazers — first: Belmont Bruins (2PT, 0:17 in); lead changes 10; final 68-62
+- 2026-12-08: Hampton Pirates @ Wake Forest Demon Deacons — first: Wake Forest Demon Deacons (2PT, 0:14 in); lead changes 0; final 64-106
+- 2026-12-08: Colgate Raiders @ Syracuse Orange — first: Syracuse Orange (3PT, 0:18 in); lead changes 0; final 57-81
+- 2026-12-08: Fairfield Stags @ Providence Friars — first: Providence Friars (2PT, 0:18 in); lead changes 0; final 56-93
+- 2026-12-08: Bryant Bulldogs @ Kentucky Wildcats — first: Kentucky Wildcats (2PT, 1:34 in); lead changes 2; final 42-75
+- 2026-12-08: Binghamton Bearcats @ Delaware State Hornets — first: Delaware State Hornets (FT, 0:46 in); lead changes 2; final 57-74
+- 2026-12-08: Saint Xavier Cougars @ Valparaiso Beacons — first: Valparaiso Beacons (2PT, 0:47 in); lead changes 0; final 53-96
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
