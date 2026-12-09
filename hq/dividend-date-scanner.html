@@ -22,7 +22,7 @@ footer{color:#666;font-size:.85rem;margin-top:24px}
 <p class="sub">Dividend-capture scanner &amp; paper grading — from the
 <a href="https://www.instagram.com/reel/DdE2o20jwjK/">@the_10_minute_trader reel</a>
 (James Gaudino, Sep 9, 2026). Paper only &mdash; no real money, no orders.
-Updated 2026-12-08 (data through 2026-12-07). Next ex-dates marked
+Updated 2026-12-09 (data through 2026-12-08). Next ex-dates marked
 &ldquo;est.&rdquo; are estimated from each stock&rsquo;s dividend cadence — Yahoo no
 longer publishes next ex-dates without a login.</p>
 
@@ -30,9 +30,9 @@ longer publishes next ex-dates without a login.</p>
 <table>
 <tr><th>Ticker</th><th>Next ex-date</th><th>Days to ex</th><th>Price</th>
 <th>Dividend</th><th>Yield</th><th>Run-up so far</th><th>Run-up window</th></tr>
-<tr><td><b>MO</b></td><td>2026-12-13 (est.)</td><td>5</td><td>$79.22</td><td>$1.11</td><td>+5.60%</td><td>+3.65%</td><td>2026-11-30 → 2026-12-07</td></tr>
-<tr><td><b>MRK</b></td><td>2026-12-15 (est.)</td><td>7</td><td>$143.05</td><td>$0.85</td><td>+2.38%</td><td>+1.38%</td><td>2026-12-01 → 2026-12-07</td></tr>
-<tr><td><b>AVGO</b></td><td>2026-12-21 (est.)</td><td>13</td><td>$310.22</td><td>$0.65</td><td>+0.84%</td><td>+0.00%</td><td>2026-12-07 → 2026-12-07</td></tr>
+<tr><td><b>MO</b></td><td>2026-12-13 (est.)</td><td>4</td><td>$78.95</td><td>$1.11</td><td>+5.62%</td><td>+3.30%</td><td>2026-11-30 → 2026-12-08</td></tr>
+<tr><td><b>MRK</b></td><td>2026-12-15 (est.)</td><td>6</td><td>$143.85</td><td>$0.85</td><td>+2.36%</td><td>+1.95%</td><td>2026-12-01 → 2026-12-08</td></tr>
+<tr><td><b>AVGO</b></td><td>2026-12-21 (est.)</td><td>12</td><td>$312.04</td><td>$0.65</td><td>+0.83%</td><td>+0.59%</td><td>2026-12-07 → 2026-12-08</td></tr>
 
 </table>
 <p style="font-size:.9rem;color:#555">Run-up so far = price change from the
@@ -40,15 +40,16 @@ close 10 trading days before the ex-date to the latest close. The full
 claim window ends 1 trading day before the ex-date.</p>
 
 <h2>Paper-trade record — $100 flat per flag, graded vs his 1% target</h2>
-<p class="stat">Settled: <b>172 trades</b> &mdash;
-<b>71 hit the 1% target</b> (41.3%) &mdash;
-total P/L <b>$0.32</b> (avg +0.00% per trade).
-Live paper trades: 1 open. Backtest trades are labeled
+<p class="stat">Settled: <b>173 trades</b> &mdash;
+<b>72 hit the 1% target</b> (41.6%) &mdash;
+total P/L <b>$2.79</b> (avg +0.02% per trade).
+Live paper trades: 2 open. Backtest trades are labeled
 &ldquo;backtest&rdquo;; live ones &ldquo;live&rdquo;.</p>
 <table>
 <tr><th>Ex-date</th><th>Ticker</th><th>Kind</th><th>Entry close</th>
 <th>Exit close</th><th>Dividend $</th><th>Return</th><th>P/L</th>
 <th>Hit 1%?</th></tr>
+<tr><td>2026-12-07</td><td>UNH</td><td>backtest</td><td>$355.13</td><td>$361.58</td><td>$0.65</td><td>+2.47%</td><td class="pos">$2.47</td><td>YES</td></tr>
 <tr><td>2026-12-04</td><td>PEP</td><td>backtest</td><td>$144.60</td><td>$137.65</td><td>$1.02</td><td>-3.78%</td><td class="neg">$-3.78</td><td>no</td></tr>
 <tr><td>2026-12-04</td><td>BAC</td><td>backtest</td><td>$49.07</td><td>$46.54</td><td>$0.65</td><td>-4.50%</td><td class="neg">$-4.50</td><td>no</td></tr>
 <tr><td>2026-12-04</td><td>D</td><td>backtest</td><td>$67.94</td><td>$68.82</td><td>$0.98</td><td>+2.28%</td><td class="pos">$2.28</td><td>YES</td></tr>
@@ -227,16 +228,18 @@ Live paper trades: 1 open. Backtest trades are labeled
 <table>
 <tr><th>Ex-date</th><th>Ticker</th><th>Entry</th><th>Exit due</th><th>Dividend</th></tr>
 <tr><td>2026-12-13</td><td>MO</td><td>2026-12-07 @ $79.22</td><td>2026-12-14</td><td>$1.11</td></tr>
+<tr><td>2026-12-15</td><td>MRK</td><td>2026-12-08 @ $143.85</td><td>2026-12-16</td><td>$0.85</td></tr>
 </table>
 
 
 <h2>The claim, tested — &ldquo;stocks go up just before the dividend date&rdquo;</h2>
 <p class="stat">Price change, 10 trading days before the ex-date to 1 trading
-day before it: <b>172 windows</b> &mdash; up 89 times
-(51.7%), down 83 times &mdash; average
-<b>+0.45%</b>, median <b>+0.09%</b>.</p>
+day before it: <b>173 windows</b> &mdash; up 90 times
+(52.0%), down 83 times &mdash; average
+<b>+0.48%</b>, median <b>+0.10%</b>.</p>
 <table>
 <tr><th>Ex-date</th><th>Ticker</th><th>Window</th><th>Run-up</th><th>Direction</th></tr>
+<tr><td>2026-12-07</td><td>UNH</td><td>2026-11-20 → 2026-12-04</td><td class="pos">+6.56%</td><td>up</td></tr>
 <tr><td>2026-12-04</td><td>PEP</td><td>2026-11-19 → 2026-12-03</td><td class="pos">+0.37%</td><td>up</td></tr>
 <tr><td>2026-12-04</td><td>BAC</td><td>2026-11-19 → 2026-12-03</td><td class="neg">-2.22%</td><td>down</td></tr>
 <tr><td>2026-12-04</td><td>D</td><td>2026-11-19 → 2026-12-03</td><td class="pos">+4.77%</td><td>up</td></tr>
@@ -266,7 +269,6 @@ day before it: <b>172 windows</b> &mdash; up 89 times
 <tr><td>2026-10-23</td><td>PG</td><td>2026-10-09 → 2026-10-22</td><td class="pos">+9.50%</td><td>up</td></tr>
 <tr><td>2026-10-20</td><td>CL</td><td>2026-10-06 → 2026-10-19</td><td class="pos">+7.04%</td><td>up</td></tr>
 <tr><td>2026-10-15</td><td>ABBV</td><td>2026-10-01 → 2026-10-14</td><td class="pos">+9.06%</td><td>up</td></tr>
-<tr><td>2026-10-15</td><td>ABT</td><td>2026-10-01 → 2026-10-14</td><td class="pos">+6.49%</td><td>up</td></tr>
 
 </table>
 
@@ -274,46 +276,46 @@ day before it: <b>172 windows</b> &mdash; up 89 times
 <table>
 <tr><th>Ticker</th><th>Next ex-date</th><th>Days to ex</th><th>Price</th>
 <th>Dividend</th><th>Yield</th><th>Flagged</th></tr>
-<tr><td><b>MO</b></td><td>2026-12-13 (est.)</td><td>5</td><td>$79.22</td><td>$1.11</td><td>+5.60%</td><td>YES</td></tr>
-<tr><td><b>MRK</b></td><td>2026-12-15 (est.)</td><td>7</td><td>$143.05</td><td>$0.85</td><td>+2.38%</td><td>YES</td></tr>
-<tr><td><b>AVGO</b></td><td>2026-12-21 (est.)</td><td>13</td><td>$310.22</td><td>$0.65</td><td>+0.84%</td><td>YES</td></tr>
-<tr><td><b>O</b></td><td>2026-12-30 (est.)</td><td>22</td><td>$59.83</td><td>$0.27</td><td>+5.50%</td><td>—</td></tr>
-<tr><td><b>CSCO</b></td><td>2027-01-01 (est.)</td><td>24</td><td>$110.64</td><td>$0.42</td><td>+1.52%</td><td>—</td></tr>
-<tr><td><b>JPM</b></td><td>2027-01-05 (est.)</td><td>28</td><td>$314.78</td><td>$1.65</td><td>+2.10%</td><td>—</td></tr>
-<tr><td><b>VZ</b></td><td>2027-01-08 (est.)</td><td>31</td><td>$48.72</td><td>$0.71</td><td>+5.81%</td><td>—</td></tr>
-<tr><td><b>T</b></td><td>2027-01-08 (est.)</td><td>31</td><td>$22.98</td><td>$0.28</td><td>+4.84%</td><td>—</td></tr>
-<tr><td><b>PM</b></td><td>2027-01-08 (est.)</td><td>31</td><td>$188.94</td><td>$1.60</td><td>+3.39%</td><td>—</td></tr>
-<tr><td><b>GIS</b></td><td>2027-01-12 (est.)</td><td>35</td><td>$33.20</td><td>$0.61</td><td>+7.35%</td><td>—</td></tr>
-<tr><td><b>ABBV</b></td><td>2027-01-14 (est.)</td><td>37</td><td>$289.37</td><td>$1.73</td><td>+2.39%</td><td>—</td></tr>
-<tr><td><b>ABT</b></td><td>2027-01-14 (est.)</td><td>37</td><td>$106.47</td><td>$0.63</td><td>+2.37%</td><td>—</td></tr>
-<tr><td><b>CL</b></td><td>2027-01-19 (est.)</td><td>42</td><td>$98.69</td><td>$0.53</td><td>+2.15%</td><td>—</td></tr>
-<tr><td><b>PG</b></td><td>2027-01-22 (est.)</td><td>45</td><td>$176.77</td><td>$1.09</td><td>+2.46%</td><td>—</td></tr>
-<tr><td><b>CAT</b></td><td>2027-01-25 (est.)</td><td>48</td><td>$563.69</td><td>$1.63</td><td>+1.16%</td><td>—</td></tr>
-<tr><td><b>IBM</b></td><td>2027-02-10 (est.)</td><td>64</td><td>$268.08</td><td>$1.69</td><td>+2.52%</td><td>—</td></tr>
-<tr><td><b>AAPL</b></td><td>2027-02-11 (est.)</td><td>65</td><td>$349.46</td><td>$0.27</td><td>+0.31%</td><td>—</td></tr>
-<tr><td><b>HON</b></td><td>2027-02-12 (est.)</td><td>66</td><td>$230.25</td><td>$0.70</td><td>+1.22%</td><td>—</td></tr>
-<tr><td><b>DUK</b></td><td>2027-02-12 (est.)</td><td>66</td><td>$132.09</td><td>$1.08</td><td>+3.29%</td><td>—</td></tr>
-<tr><td><b>SBUX</b></td><td>2027-02-12 (est.)</td><td>66</td><td>$109.24</td><td>$0.63</td><td>+2.31%</td><td>—</td></tr>
-<tr><td><b>LLY</b></td><td>2027-02-12 (est.)</td><td>66</td><td>$1,428.54</td><td>$1.73</td><td>+0.48%</td><td>—</td></tr>
-<tr><td><b>SO</b></td><td>2027-02-15 (est.)</td><td>69</td><td>$95.52</td><td>$0.76</td><td>+3.18%</td><td>—</td></tr>
-<tr><td><b>MMM</b></td><td>2027-02-15 (est.)</td><td>69</td><td>$191.08</td><td>$0.78</td><td>+1.63%</td><td>—</td></tr>
-<tr><td><b>XOM</b></td><td>2027-02-16 (est.)</td><td>70</td><td>$162.15</td><td>$1.07</td><td>+2.64%</td><td>—</td></tr>
-<tr><td><b>CVX</b></td><td>2027-02-17 (est.)</td><td>71</td><td>$212.02</td><td>$1.78</td><td>+3.36%</td><td>—</td></tr>
-<tr><td><b>ED</b></td><td>2027-02-17 (est.)</td><td>71</td><td>$121.15</td><td>$0.89</td><td>+2.93%</td><td>—</td></tr>
-<tr><td><b>MSFT</b></td><td>2027-02-18 (est.)</td><td>72</td><td>$458.57</td><td>$0.98</td><td>+0.85%</td><td>—</td></tr>
-<tr><td><b>PFE</b></td><td>2027-02-19 (est.)</td><td>73</td><td>$28.92</td><td>$0.43</td><td>+4.46%</td><td>—</td></tr>
-<tr><td><b>AMGN</b></td><td>2027-02-19 (est.)</td><td>73</td><td>$481.26</td><td>$2.52</td><td>+2.09%</td><td>—</td></tr>
-<tr><td><b>JNJ</b></td><td>2027-02-23 (est.)</td><td>77</td><td>$267.91</td><td>$1.34</td><td>+2.00%</td><td>—</td></tr>
-<tr><td><b>NEE</b></td><td>2027-02-26 (est.)</td><td>80</td><td>$87.03</td><td>$0.62</td><td>+2.86%</td><td>—</td></tr>
-<tr><td><b>MCD</b></td><td>2027-03-02 (est.)</td><td>84</td><td>$284.07</td><td>$1.93</td><td>+2.72%</td><td>—</td></tr>
-<tr><td><b>KO</b></td><td>2027-03-03 (est.)</td><td>85</td><td>$96.34</td><td>$0.53</td><td>+2.20%</td><td>—</td></tr>
-<tr><td><b>HD</b></td><td>2027-03-04 (est.)</td><td>86</td><td>$352.20</td><td>$2.33</td><td>+2.65%</td><td>—</td></tr>
-<tr><td><b>PEP</b></td><td>2027-03-05 (est.)</td><td>87</td><td>$137.65</td><td>$1.48</td><td>+4.30%</td><td>—</td></tr>
-<tr><td><b>BAC</b></td><td>2027-03-05 (est.)</td><td>87</td><td>$46.54</td><td>$0.32</td><td>+2.75%</td><td>—</td></tr>
-<tr><td><b>WMT</b></td><td>2027-03-05 (est.)</td><td>87</td><td>$125.72</td><td>$0.25</td><td>+0.79%</td><td>—</td></tr>
-<tr><td><b>D</b></td><td>2027-03-05 (est.)</td><td>87</td><td>$68.82</td><td>$0.67</td><td>+3.88%</td><td>—</td></tr>
-<tr><td><b>KMB</b></td><td>2027-03-05 (est.)</td><td>87</td><td>$109.40</td><td>$1.28</td><td>+4.68%</td><td>—</td></tr>
-<tr><td><b>UNH</b></td><td>2027-03-08 (est.)</td><td>90</td><td>$358.60</td><td>$2.32</td><td>+2.59%</td><td>—</td></tr>
+<tr><td><b>MO</b></td><td>2026-12-13 (est.)</td><td>4</td><td>$78.95</td><td>$1.11</td><td>+5.62%</td><td>YES</td></tr>
+<tr><td><b>MRK</b></td><td>2026-12-15 (est.)</td><td>6</td><td>$143.85</td><td>$0.85</td><td>+2.36%</td><td>YES</td></tr>
+<tr><td><b>AVGO</b></td><td>2026-12-21 (est.)</td><td>12</td><td>$312.04</td><td>$0.65</td><td>+0.83%</td><td>YES</td></tr>
+<tr><td><b>O</b></td><td>2026-12-30 (est.)</td><td>21</td><td>$59.26</td><td>$0.27</td><td>+5.55%</td><td>—</td></tr>
+<tr><td><b>CSCO</b></td><td>2027-01-01 (est.)</td><td>23</td><td>$117.01</td><td>$0.42</td><td>+1.44%</td><td>—</td></tr>
+<tr><td><b>JPM</b></td><td>2027-01-05 (est.)</td><td>27</td><td>$311.53</td><td>$1.65</td><td>+2.12%</td><td>—</td></tr>
+<tr><td><b>VZ</b></td><td>2027-01-08 (est.)</td><td>30</td><td>$49.03</td><td>$0.71</td><td>+5.78%</td><td>—</td></tr>
+<tr><td><b>T</b></td><td>2027-01-08 (est.)</td><td>30</td><td>$22.89</td><td>$0.28</td><td>+4.86%</td><td>—</td></tr>
+<tr><td><b>PM</b></td><td>2027-01-08 (est.)</td><td>30</td><td>$188.61</td><td>$1.60</td><td>+3.39%</td><td>—</td></tr>
+<tr><td><b>GIS</b></td><td>2027-01-12 (est.)</td><td>34</td><td>$32.72</td><td>$0.61</td><td>+7.46%</td><td>—</td></tr>
+<tr><td><b>ABBV</b></td><td>2027-01-14 (est.)</td><td>36</td><td>$290.91</td><td>$1.73</td><td>+2.38%</td><td>—</td></tr>
+<tr><td><b>ABT</b></td><td>2027-01-14 (est.)</td><td>36</td><td>$107.67</td><td>$0.63</td><td>+2.34%</td><td>—</td></tr>
+<tr><td><b>CL</b></td><td>2027-01-19 (est.)</td><td>41</td><td>$99.05</td><td>$0.53</td><td>+2.14%</td><td>—</td></tr>
+<tr><td><b>PG</b></td><td>2027-01-22 (est.)</td><td>44</td><td>$177.08</td><td>$1.09</td><td>+2.46%</td><td>—</td></tr>
+<tr><td><b>CAT</b></td><td>2027-01-25 (est.)</td><td>47</td><td>$563.40</td><td>$1.63</td><td>+1.16%</td><td>—</td></tr>
+<tr><td><b>IBM</b></td><td>2027-02-10 (est.)</td><td>63</td><td>$286.19</td><td>$1.69</td><td>+2.36%</td><td>—</td></tr>
+<tr><td><b>AAPL</b></td><td>2027-02-11 (est.)</td><td>64</td><td>$354.05</td><td>$0.27</td><td>+0.31%</td><td>—</td></tr>
+<tr><td><b>HON</b></td><td>2027-02-12 (est.)</td><td>65</td><td>$231.70</td><td>$0.70</td><td>+1.21%</td><td>—</td></tr>
+<tr><td><b>DUK</b></td><td>2027-02-12 (est.)</td><td>65</td><td>$130.67</td><td>$1.08</td><td>+3.32%</td><td>—</td></tr>
+<tr><td><b>SBUX</b></td><td>2027-02-12 (est.)</td><td>65</td><td>$108.55</td><td>$0.63</td><td>+2.32%</td><td>—</td></tr>
+<tr><td><b>LLY</b></td><td>2027-02-12 (est.)</td><td>65</td><td>$1,424.10</td><td>$1.73</td><td>+0.49%</td><td>—</td></tr>
+<tr><td><b>SO</b></td><td>2027-02-15 (est.)</td><td>68</td><td>$95.31</td><td>$0.76</td><td>+3.19%</td><td>—</td></tr>
+<tr><td><b>MMM</b></td><td>2027-02-15 (est.)</td><td>68</td><td>$191.49</td><td>$0.78</td><td>+1.63%</td><td>—</td></tr>
+<tr><td><b>XOM</b></td><td>2027-02-16 (est.)</td><td>69</td><td>$162.74</td><td>$1.07</td><td>+2.63%</td><td>—</td></tr>
+<tr><td><b>CVX</b></td><td>2027-02-17 (est.)</td><td>70</td><td>$212.45</td><td>$1.78</td><td>+3.35%</td><td>—</td></tr>
+<tr><td><b>ED</b></td><td>2027-02-17 (est.)</td><td>70</td><td>$119.95</td><td>$0.89</td><td>+2.96%</td><td>—</td></tr>
+<tr><td><b>MSFT</b></td><td>2027-02-18 (est.)</td><td>71</td><td>$476.88</td><td>$0.98</td><td>+0.82%</td><td>—</td></tr>
+<tr><td><b>PFE</b></td><td>2027-02-19 (est.)</td><td>72</td><td>$28.73</td><td>$0.43</td><td>+4.49%</td><td>—</td></tr>
+<tr><td><b>AMGN</b></td><td>2027-02-19 (est.)</td><td>72</td><td>$481.12</td><td>$2.52</td><td>+2.10%</td><td>—</td></tr>
+<tr><td><b>JNJ</b></td><td>2027-02-23 (est.)</td><td>76</td><td>$267.84</td><td>$1.34</td><td>+2.00%</td><td>—</td></tr>
+<tr><td><b>NEE</b></td><td>2027-02-26 (est.)</td><td>79</td><td>$85.39</td><td>$0.62</td><td>+2.92%</td><td>—</td></tr>
+<tr><td><b>MCD</b></td><td>2027-03-02 (est.)</td><td>83</td><td>$283.35</td><td>$1.93</td><td>+2.72%</td><td>—</td></tr>
+<tr><td><b>KO</b></td><td>2027-03-03 (est.)</td><td>84</td><td>$97.05</td><td>$0.53</td><td>+2.18%</td><td>—</td></tr>
+<tr><td><b>HD</b></td><td>2027-03-04 (est.)</td><td>85</td><td>$348.43</td><td>$2.33</td><td>+2.67%</td><td>—</td></tr>
+<tr><td><b>PEP</b></td><td>2027-03-05 (est.)</td><td>86</td><td>$137.10</td><td>$1.48</td><td>+4.32%</td><td>—</td></tr>
+<tr><td><b>BAC</b></td><td>2027-03-05 (est.)</td><td>86</td><td>$46.54</td><td>$0.32</td><td>+2.75%</td><td>—</td></tr>
+<tr><td><b>WMT</b></td><td>2027-03-05 (est.)</td><td>86</td><td>$126.31</td><td>$0.25</td><td>+0.79%</td><td>—</td></tr>
+<tr><td><b>D</b></td><td>2027-03-05 (est.)</td><td>86</td><td>$67.79</td><td>$0.67</td><td>+3.94%</td><td>—</td></tr>
+<tr><td><b>KMB</b></td><td>2027-03-05 (est.)</td><td>86</td><td>$108.21</td><td>$1.28</td><td>+4.73%</td><td>—</td></tr>
+<tr><td><b>UNH</b></td><td>2027-03-08 (est.)</td><td>89</td><td>$361.58</td><td>$2.32</td><td>+2.57%</td><td>—</td></tr>
 
 </table>
 
