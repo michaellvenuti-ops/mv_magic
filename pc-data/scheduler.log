@@ -19297,3 +19297,7 @@
 [2026-12-09 09:23:28 ET] total_projectors_scan.py: FAILED (exit 2) in 1s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
 [2026-12-09 09:23:31 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 0, 'NCAAB': 38}, new 0, moved 0, baselines 38.
 [2026-12-09 09:23:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 09:31:38 ET] sync_to_github.py: FAILED (exit 1) in 487s —   FAILED: pc-data/sync-live2.log (HTTP 422: {'error': '{"message":"Invalid request.\\n\\n\\"sha\\" wasn\'t supplied.","documentation_url":"https://docs.github.c
+[2026-12-09 09:32:36 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 88 events (16 with odds), db total 360073 snapshots / 2749 events, feeds ok 6 fail 0
+[2026-12-09 09:32:38 ET] wide_builds.py: OK in 2s — NEW BUILD: more_vert NCAAB Prairie View A&M Pepperdine Today 9:30 PM — Total — Over 148 Bet365 +135 ($83) / Under 148.5 Fanatics-NJ -150 ($117) — win+push at 14
+[2026-12-09 09:32:39 ET] syncing to GitHub (wide-builds banked new builds)
