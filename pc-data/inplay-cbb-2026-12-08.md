@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Under 160.5 -115 — UAlbany at Cornell (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 141.5 — Loyola MD at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Loyola MD leads); pace is slow (proj 132.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 19:54:02 ET
 ## 2026-12-08 19:54:11 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -112 — Belmont at UAB (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 19:54:02 ET
+## 2026-12-08 19:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -110 — Bethune at Virginia (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 138.5 (gap -22.5, bar 5) | H1 58 | as of 19:56:02 ET
