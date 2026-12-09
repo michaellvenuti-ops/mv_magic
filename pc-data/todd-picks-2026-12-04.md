@@ -17,3 +17,15 @@ NEW TODD PLAY: 1st Half Total 29.5 -105 :: raw: "@everyone un29.5 -105 1h Utah c
 NEW TODD PLAY: 1st Half Total 7.5 -145 :: raw: "@everyone un7.5 1h team tot San Diego st CFB -145 ..risk 1 for .69" :: msg 1578583044124708895 :: posted 2026-12-05T01:25:26.374Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-04 20:53:12 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 137.5 -114 :: raw: "@everyone un137.5 -114 Iona" :: msg 1578589937371062283 :: posted 2026-12-05T01:52:49.852Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 21:22:45 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) -155 :: raw: "@everyone Geo sou 3q -155 ..risk 1 for .65 cfb (edited) Friday, December 4, 2026 at 9:18 PM" :: msg 1578596464811057243 :: posted 2026-12-05T02:18:46.115Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 21:27:55 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 74.5 -106 :: raw: "@everyone ov74.5 -106 Norfolk st team tot" :: msg 1578598765307101245 :: posted 2026-12-05T02:27:54.596Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 21:51:22 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -121 :: raw: "@everyone parlay Boise 3q cfb ml , Georgia ml tomorrow cfb , -121 ..risk .90 for .74" :: msg 1578604439508492311 :: posted 2026-12-05T02:50:27.431Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 22:18:52 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 14 -132 :: raw: "@everyone un14 3q Utah CFB -132 ..risk 1 for .76" :: msg 1578611395413672011 :: posted 2026-12-05T03:18:05.848Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 22:19:08 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 14.5 :: raw: "Did this by blending un14.5 w un13.5" :: msg 1578611451772276758 :: posted 2026-12-05T03:18:19.285Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-04 23:04:17 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 39.5 -130 :: raw: "@everyone ov39.5 -130 cfb n mex..risk 1 for .77" :: msg 1578622984913166368 :: posted 2026-12-05T04:04:09.000Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
