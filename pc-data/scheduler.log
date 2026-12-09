@@ -19388,3 +19388,9 @@
 [2026-12-09 10:35:56 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 88 events (16 with odds), db total 360689 snapshots / 2749 events, feeds ok 6 fail 0
 [2026-12-09 10:35:57 ET] wide_builds.py: OK in 1s — NEW BUILD: more_vert NCAAB 4 Michigan St. Maryland Today 8:30 PM — Total — Over 145 ProphetX -102 ($99) / Under 145.5 Bally Bet -108 ($101) — win+push at 145 — 
 [2026-12-09 10:35:57 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-09 10:36:33 ET] sync_to_github.py: FAILED (exit 1) in 36s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 10:36:55 ET] dh_low_holds.py: OK in 22s — LOW-HOLDS: more_vert UFC J. Tafa Q. Pasley Dec-12 7:15 PM / Dec-12 7:15 PM / table / Moneyline Q. Pasley / Moneyline J. Tafa / table | Fanatics-NJ | BetMGM
+[2026-12-09 10:37:34 ET] hung_number.py: FAILED (exit 2) in 39s — write state. Re-run with --dump and send the dump file.
+[2026-12-09 10:37:36 ET] rlm.py: OK in 2s
+[2026-12-09 10:37:38 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-09 10:37:38 ET] syncing to GitHub (regular 10-minute sync)
