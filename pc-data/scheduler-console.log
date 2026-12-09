@@ -19509,3 +19509,6 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 11:16:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-09; skipping.
 [2026-12-09 11:16:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-09 11:16:05 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 11:16:56 ET] sync_to_github.py: FAILED (exit 1) in 51s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 11:18:33 ET] odds_recorder.py: OK in 67s — SUMMARY: recorded 90 events (61 with odds), db total 361230 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 11:18:33 ET] syncing to GitHub (regular 10-minute sync)
