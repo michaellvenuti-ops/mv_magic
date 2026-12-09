@@ -440,7 +440,14 @@
    }
   },
   "2026-12-08": {
-   "grade": null,
+   "grade": {
+    "note": "9:30 AM open printed below the plan stop - v2 no-trade rule (excluded from the record, no modeled position)",
+    "open": 25.350000381469727,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 25.52,
+    "reason": "open_below_stop"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for today (2026-12-08, pre-market) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -453,6 +460,21 @@
     "ticker": "SAIL",
     "vol": 742971
    }
+  },
+  "2026-12-09": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-08, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "Synopsys, Inc. Common Stock",
+    "entry": 439.31,
+    "mcap": 80450978000.0,
+    "pct": 4.65,
+    "stop": 437.11,
+    "target": 441.51,
+    "ticker": "SNPS",
+    "vol": 668175
+   }
   }
  },
  "meta": {
@@ -460,7 +482,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 16,
+   "no_trades": 17,
    "time_exits": 0,
    "wins": 2
   }
