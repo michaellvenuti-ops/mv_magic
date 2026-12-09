@@ -967,7 +967,8 @@
    "spread": 8.5,
    "fav_team": "Nebraska",
    "dog_team": "Penn State",
-   "pregame_total": 154.5
+   "pregame_total": 154.5,
+   "final": true
   },
   "401929369": {
    "matchup": "UNT Dallas at Tarleton St",
@@ -992,7 +993,8 @@
    "pregame_total": 136.5,
    "alerted_at": "2026-12-08T20:52:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 121.5 -110 \u2014 Green Bay at Bradley (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 121.5 (gap -21.5, bar 5) | H1 50 | as of 20:52:02 ET"
+   "alert_detail": "PLAY: Under 121.5 -110 \u2014 Green Bay at Bradley (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 121.5 (gap -21.5, bar 5) | H1 50 | as of 20:52:02 ET",
+   "final": true
   },
   "401926870": {
    "matchup": "Milwaukee at S Dakota St",
@@ -1005,7 +1007,8 @@
    "pregame_total": 147.5,
    "alerted_at": "2026-12-08T20:52:25",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 146.5 -115 \u2014 Milwaukee at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (Milwaukee leads); pace is slow (proj 136.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 68 | as of 20:52:02 ET"
+   "alert_detail": "PLAY: Over 146.5 -115 \u2014 Milwaukee at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (Milwaukee leads); pace is slow (proj 136.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 68 | as of 20:52:02 ET",
+   "final": true
   },
   "401925110": {
    "matchup": "UT Rio Grande at Texas St",
@@ -1028,7 +1031,8 @@
    "spread": 32.5,
    "fav_team": "TCU",
    "dog_team": "Alabama St",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "final": true
   },
   "401918974": {
    "matchup": "UTSA at SMU",
@@ -1041,7 +1045,8 @@
    "pregame_total": 160.5,
    "alerted_at": "2026-12-08T20:49:06",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 149.5 -117 \u2014 UTSA at SMU (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 149.5 (gap -21.5, bar 5) | H1 64 | as of 20:49:05 ET"
+   "alert_detail": "PLAY: Under 149.5 -117 \u2014 UTSA at SMU (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 149.5 (gap -21.5, bar 5) | H1 64 | as of 20:49:05 ET",
+   "final": true
   },
   "401906786": {
    "matchup": "Georgia at Duke",
@@ -1123,12 +1128,15 @@
   "401911351": {
    "matchup": "N'Western St at Grand Canyon",
    "date": "2026-12-09",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Grand Canyon",
    "dog_team": "N'Western St",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-12-08T21:54:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 131.5 -115 \u2014 N'Western St at Grand Canyon (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 131.5 (gap -23.5, bar 5) | H1 54 | as of 21:54:02 ET"
   },
   "401909802": {
    "matchup": "IU Indy at Kansas St",
@@ -1191,7 +1199,7 @@
    "date": "2026-12-09",
    "alerted": false,
    "fav": "home",
-   "spread": 19.5,
+   "spread": 20.5,
    "fav_team": "Arizona St",
    "dog_team": "Mercer",
    "pregame_total": 151.5
