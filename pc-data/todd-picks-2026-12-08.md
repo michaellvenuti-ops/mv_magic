@@ -17,3 +17,5 @@ NEW TODD PLAY: Total 66.5 -114 :: raw: "@everyone un66.5 tt Colgate -114 (at the
 NEW TODD PLAY: Total 141.5 -125 :: raw: "@everyone ov141.5 ball at -125 (at the half" :: msg 1580026684063883426 :: posted 2026-12-09T01:01:56.957Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-08 20:25:42 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread -8.5 -120 :: raw: "@everyone Uab -8.5 -120" :: msg 1580032516381876338 :: posted 2026-12-09T01:25:07.490Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-08 20:28:55 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone un139.5 -125 Kentucky (at the half" :: msg 1580033452298739738 :: posted 2026-12-09T01:28:50.630Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
