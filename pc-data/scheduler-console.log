@@ -19638,3 +19638,21 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 12:52:56 ET] steam_side.py: OK in 2s — steam-side: 1 games, no new flags (silent).
 [2026-12-09 12:54:09 ET] dh_prop_middles.py: FAILED (exit 2) in 73s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
 [2026-12-09 12:54:09 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 12:55:16 ET] sync_to_github.py: OK in 68s —   ok: team-total-middles-board-pc.html
+[2026-12-09 12:55:17 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-09 12:55:49 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 362580 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 12:57:03 ET] dh_arbitrage.py: FAILED (exit 2) in 74s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-09 12:58:16 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 73s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-09 12:59:54 ET] dh_sog_middles.py: FAILED (exit 2) in 98s — sog-middles: Market Type switch did not flip — relying on the in-code market check.
+[2026-12-09 12:59:55 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Seattle 23.5/24.5 sits at -3.5c vs +EV.
+[2026-12-09 12:59:56 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-09 12:59:57 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-09 12:59:58 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 487 total tallied.
+[2026-12-09 13:00:00 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 1869 total tallied.
+[2026-12-09 13:00:01 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-09 13:00:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-09; skipping.
+[2026-12-09 13:00:04 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-09 13:01:06 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 362670 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 13:02:50 ET] dh_game_middles.py: FAILED (exit 2) in 73s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-09 13:05:14 ET] dh_nhl_totals_middles.py: OK in 85s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-09 13:05:44 ET] syncing to GitHub (regular 10-minute sync)
