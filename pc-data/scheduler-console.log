@@ -19549,3 +19549,6 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 11:43:01 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 361590 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-09 11:43:03 ET] wide_builds.py: OK in 2s — NEW BUILD: more_vert NCAAB 25 Utah St. 19 BYU Today 10:00 PM — Total — Over 163.5 BetMGM -110 ($103) / Under 164 ProphetX +102 ($97) — win+push at 164 — push +$
 [2026-12-09 11:43:03 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-09 11:43:33 ET] sync_to_github.py: FAILED (exit 1) in 30s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 11:43:36 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-09 11:43:36 ET] syncing to GitHub (regular 10-minute sync)
