@@ -25,3 +25,12 @@
 - Eastern Illinois vs Kansas City — Today 6:30 PM | Alt Total Under 140 | Bet365 +105 | EV 5.13%
 ## 2026-12-09T09:02:28-05:00 -- sleeping-book sweep: 1 new plays logged; CSV rows: 1 -> C:\Users\venut\pc-scans\data\positive-ev-sweep-2026-12-09.csv
 - Eastern Illinois vs Kansas City — Today 6:30 PM | Alt Total Under 139.5 | Bet365 +110 | EV 5.0%
+## 2026-12-09T09:23:18-05:00 -- sleeping-book sweep: 8 new plays logged; CSV rows: 8 -> C:\Users\venut\pc-scans\data\positive-ev-sweep-2026-12-09.csv
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Alt Total Under 146.5 | Bet365 +150 | EV 10.37%
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Alt Total Under 147.5 | Bet365 +130 | EV 6.59%
+- The Citadel vs Georgia Tech — Today 7:00 PM | 1st Half Moneyline The Citadel | FanDuel +490 | EV 6.41%
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Alt Total Under 150 | Bet365 +102 | EV 6.16%
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Alt Total Under 149.5 | Bet365 +107 | EV 6.16%
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Alt Total Under 147 | Bet365 +135 | EV 5.9%
+- Kent St. Golden vs Central Michigan — Today 7:00 PM | Total Under 150.5 | Bet365 -103 | EV 5.79%
+- St. Bonaventure vs Siena — Today 7:00 PM | Alt Total Over 165.5 | Bet365 +135 | EV 5.41%
