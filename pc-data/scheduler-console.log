@@ -19534,3 +19534,6 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 11:29:45 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 90 events (61 with odds), db total 361410 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-09 11:31:25 ET] dh_nhl_totals_middles.py: OK in 100s — nhl-totals-middles: no new qualifying middles.
 [2026-12-09 11:31:25 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 11:32:31 ET] sync_to_github.py: FAILED (exit 1) in 66s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 11:35:43 ET] dh_key_number_middles.py: OK in 163s — key-number-middles: 0 basketball rows excluded (football-only rule).
+[2026-12-09 11:35:43 ET] syncing to GitHub (regular 10-minute sync)
