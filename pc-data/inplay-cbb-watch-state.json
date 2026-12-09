@@ -602,7 +602,8 @@
    "pregame_total": 140.5,
    "alerted_at": "2026-12-08T18:47:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 110.5 -110 \u2014 Bucknell at UMBC (PACE) | pace proj 76.0 (H1 38 x 2) vs live total 110.5 (gap -34.5, bar 5) | H1 38 | as of 18:47:02 ET"
+   "alert_detail": "PLAY: Under 110.5 -110 \u2014 Bucknell at UMBC (PACE) | pace proj 76.0 (H1 38 x 2) vs live total 110.5 (gap -34.5, bar 5) | H1 38 | as of 18:47:02 ET",
+   "final": true
   },
   "401906764": {
    "matchup": "Alabama at Houston",
@@ -630,7 +631,8 @@
   "401926836": {
    "matchup": "SUNY Canton at Stony Brook",
    "date": "2026-12-08",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401925713": {
    "matchup": "Bob Jones at Winthrop",
@@ -889,12 +891,15 @@
   "401921806": {
    "matchup": "Bryant at Kentucky",
    "date": "2026-12-09",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Kentucky",
    "dog_team": "Bryant",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-08T20:14:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 141.5 -120 \u2014 Bryant at Kentucky (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 20:14:02 ET"
   },
   "401911283": {
    "matchup": "Binghamton at Delaware St",
