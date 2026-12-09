@@ -664,7 +664,8 @@
    "spread": 11.5,
    "fav_team": "Illinois",
    "dog_team": "Minnesota",
-   "pregame_total": 162.5
+   "pregame_total": 162.5,
+   "final": true
   },
   "401920431": {
    "matchup": "Bethune at Virginia",
@@ -793,7 +794,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-08T19:54:07",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 141.5 \u2014 Loyola MD at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Loyola MD leads); pace is slow (proj 132.0 vs live 141.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 19:54:02 ET"
+   "alert_detail": "PLAY: Over 141.5 \u2014 Loyola MD at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Loyola MD leads); pace is slow (proj 132.0 vs live 141.5) \u2014 the comeback-fave rule bets Over anyway | H1 66 | as of 19:54:02 ET",
+   "final": true
   },
   "401920980": {
    "matchup": "Point at Chattanooga",
@@ -874,7 +876,8 @@
    "spread": 13.5,
    "fav_team": "Syracuse",
    "dog_team": "Colgate",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "final": true
   },
   "401909539": {
    "matchup": "Fairfield at Providence",
@@ -958,22 +961,28 @@
   "401927359": {
    "matchup": "Green Bay at Bradley",
    "date": "2026-12-09",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Bradley",
    "dog_team": "Green Bay",
-   "pregame_total": 136.5
+   "pregame_total": 136.5,
+   "alerted_at": "2026-12-08T20:52:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 121.5 -110 \u2014 Green Bay at Bradley (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 121.5 (gap -21.5, bar 5) | H1 50 | as of 20:52:02 ET"
   },
   "401926870": {
    "matchup": "Milwaukee at S Dakota St",
    "date": "2026-12-09",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 6.5,
    "fav_team": "S Dakota St",
    "dog_team": "Milwaukee",
-   "pregame_total": 147.5
+   "pregame_total": 147.5,
+   "alerted_at": "2026-12-08T20:52:25",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 146.5 -115 \u2014 Milwaukee at S Dakota St (TRAILING FAVE) | pregame favorite S Dakota St trails at half (Milwaukee leads); pace is slow (proj 136.0 vs live 146.5) \u2014 the comeback-fave rule bets Over anyway | H1 68 | as of 20:52:02 ET"
   },
   "401925110": {
    "matchup": "UT Rio Grande at Texas St",
