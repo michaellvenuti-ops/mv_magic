@@ -19583,3 +19583,16 @@
 [2026-12-09 12:35:27 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=148, limit=1)
 [2026-12-09 12:40:57 ET] odds_recorder.py: OK in 180s — SUMMARY: recorded 90 events (61 with odds), db total 362400 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-09 12:40:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 12:43:09 ET] sync_to_github.py: OK in 132s —   ok: team-total-middles-board-pc.html
+[2026-12-09 12:43:09 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-09 12:45:06 ET] dh_low_holds.py: FAILED (exit 2) in 86s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-09 12:48:20 ET] dh_key_number_middles.py: FAILED (exit 2) in 194s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-09 12:49:01 ET] hung_number.py: FAILED (exit 2) in 41s — write state. Re-run with --dump and send the dump file.
+[2026-12-09 12:49:04 ET] rlm.py: OK in 3s
+[2026-12-09 12:49:07 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-09 12:49:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 362490 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 12:49:41 ET] wide_builds.py: OK in 1s — wide_builds: 13 qualifying builds, 0 NEW (banked wide-builds-2026-12-09.md)
+[2026-12-09 12:52:54 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 193s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-09 12:52:56 ET] steam_side.py: OK in 2s — steam-side: 1 games, no new flags (silent).
+[2026-12-09 12:54:09 ET] dh_prop_middles.py: FAILED (exit 2) in 73s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-09 12:54:09 ET] syncing to GitHub (regular 10-minute sync)
