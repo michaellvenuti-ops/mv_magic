@@ -19819,3 +19819,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 15:46:13 ET] dh_low_holds.py: OK in 20s — LOW-HOLDS: more_vert NCAAB Georgia Southern Wofford Today 6:00 PM / Today 6:00 PM / table / Alt Spread Georgia Southern +11.5 / Alt Spread Wofford -11.5 / table
 [2026-12-09 15:47:31 ET] dh_nhl_totals_middles.py: OK in 48s — NHL TOTAL MIDDLE: more_vert NHL CHI Blackhawks WPG Jets Dec-10 7:00 PM / Dec-10 7:00 PM / table / Total Under 6.5 / Total Over 6 / table | FanDuel | Caesars — w
 [2026-12-09 15:47:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 15:49:19 ET] sync_to_github.py: OK in 108s —   ok: team-total-middles-board-pc.html
+[2026-12-09 15:49:40 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-09 15:50:12 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (66 with odds), db total 365010 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 15:51:32 ET] hung_number.py: FAILED (exit 2) in 50s — write state. Re-run with --dump and send the dump file.
+[2026-12-09 15:51:34 ET] rlm.py: OK in 2s
+[2026-12-09 15:51:36 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-09 15:55:38 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (66 with odds), db total 365100 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 15:59:38 ET] syncing to GitHub (regular 10-minute sync)
