@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 145.5 -110 — Denver at Kansas City (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Under 146.5 — Alabama at Houston (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 146.5 (gap -16.5, bar 5) | H1 65 | as of 19:25:01 ET
 ## 2026-12-08 19:45:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Miss Valley St at UConn (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 138.5 (gap -12.5, bar 5) | H1 63 | as of 19:45:02 ET
+## 2026-12-08 19:46:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Long Island at Notre Dame (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 137.5 (gap -19.5, bar 5) | H1 59 | as of 19:46:03 ET
