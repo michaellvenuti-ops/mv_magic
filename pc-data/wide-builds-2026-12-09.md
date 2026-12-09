@@ -1,0 +1,10 @@
+## 2026-12-09T00:47:41-05:00 — wide-builds: 4 NEW wide builds
+NEW BUILD: more_vert NCAAB Eastern Illinois Kansas City Today 6:30 PM — Total — Over 140.5 Caesars -110 ($104) / Under 141 Bet365 +105 ($96) — win+push at 141 — push +$94.55, miss -3.20 / -1.45 on ~$200 balanced
+NEW BUILD: more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 39 BetMGM -110 ($103) / Under 39.5 Bally Bet +102 ($97) — win+push at 39 — push +$98.94, miss -4.06 / -3.36 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Queens NC Baylor Today 8:00 PM — Total — Over 162.5 FanDuel -110 ($102) / Under 163 Bet365 +100 ($98) — win+push at 163 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+NEW BUILD: more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM — Total — Over 149 Bet365 +100 ($98) / Under 149.5 FanDuel -110 ($102) — win+push at 149 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+(end of new builds — full list below)
+more_vert NCAAB Eastern Illinois Kansas City Today 6:30 PM — Total — Over 140.5 Caesars -110 ($104) / Under 141 Bet365 +105 ($96) — win+push at 141 — push +$94.55, miss -3.20 / -1.45 on ~$200 balanced
+more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 39 BetMGM -110 ($103) / Under 39.5 Bally Bet +102 ($97) — win+push at 39 — push +$98.94, miss -4.06 / -3.36 on ~$200 balanced
+more_vert NCAAB Queens NC Baylor Today 8:00 PM — Total — Over 162.5 FanDuel -110 ($102) / Under 163 Bet365 +100 ($98) — win+push at 163 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM — Total — Over 149 Bet365 +100 ($98) / Under 149.5 FanDuel -110 ($102) — win+push at 149 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
