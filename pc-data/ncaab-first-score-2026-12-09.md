@@ -17,3 +17,6 @@
 ## 2026-12-09T16:18:27-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1871 games through 2026-12-09
 - 2026-12-09: Washington State Cougars @ Weber State Wildcats — first: Weber State Wildcats (2PT, 2:03 in); lead changes 6; final 75-76
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T17:57:59-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1872 games through 2026-12-09
+- 2026-12-09: Sam Houston Bearkats @ Denver Pioneers — first: Denver Pioneers (FT, 1:33 in); lead changes 7; final 77-64
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
