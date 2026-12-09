@@ -1,0 +1,22 @@
+## 2026-12-03T00:15:31-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T00:56:22-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T02:07:30-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T03:32:37-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T04:45:09-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T05:57:51-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T07:09:13-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T08:22:16-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T09:34:50-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T10:52:29-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T12:06:32-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T12:55:11-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T14:08:45-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T15:21:19-05:00 — 10 games, 1 steam events, 0 NEW flags
+## 2026-12-03T16:32:38-05:00 — 10 games, 1 steam events, 1 NEW flags
+NEW FLAG: FBS Jacksonville State @ Liberty | 2026-12-03 — Kalshi still dealing spread -13.5 on Jacksonville State (pre-move median -13.5, now -12.5)
+## 2026-12-03T17:44:32-05:00 — 10 games, 1 steam events, 0 NEW flags
+## 2026-12-03T18:55:55-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T20:09:15-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T20:50:38-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T22:01:55-05:00 — 10 games, 0 steam events, 0 NEW flags
+## 2026-12-03T23:25:27-05:00 — 10 games, 0 steam events, 0 NEW flags
