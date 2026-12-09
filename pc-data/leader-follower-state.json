@@ -5035,14 +5035,14 @@
    "books": {
     "BetMGM": {
      "spread": 16.0,
-     "total": 41.5
+     "total": 41.0
     },
     "Caesars": {
      "spread": 15.5,
-     "total": 41.0
+     "total": 41.5
     },
     "DraftKings": {
-     "spread": 15.5,
+     "spread": 16.5,
      "total": 41.5
     },
     "FanDuel": {
@@ -5050,7 +5050,7 @@
      "total": 41.5
     },
     "Fanatics": {
-     "spread": 16.5,
+     "spread": 16.0,
      "total": 41.5
     },
     "Hard Rock": {
@@ -5062,11 +5062,20 @@
      "total": 41.5
     },
     "bet365": {
-     "spread": 16.5,
+     "spread": 15.5,
      "total": 41.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "bet365",
+     "direction": -1,
+     "market": "spread",
+     "new": 15.5,
+     "old": 16.5,
+     "ts": "2026-12-09T13:49:48-05:00"
+    }
+   ]
   },
   "Bears @ Lions | 2026-11-24": {
    "books": {
@@ -11334,7 +11343,7 @@
     },
     "Fanatics": {
      "spread": 3.0,
-     "total": 47.0
+     "total": 46.5
     },
     "Hard Rock": {
      "spread": 2.5,
@@ -14054,7 +14063,7 @@
      "total": 41.5
     },
     "Hard Rock": {
-     "spread": -3.0,
+     "spread": -2.5,
      "total": 41.0
     },
     "Kalshi": {
@@ -17848,7 +17857,7 @@
     },
     "Fanatics": {
      "spread": -3.5,
-     "total": 36.0
+     "total": 35.5
     },
     "Hard Rock": {
      "spread": -3.5,
@@ -56094,7 +56103,7 @@
    "books": {
     "BetMGM": {
      "spread": -6.5,
-     "total": 39.0
+     "total": 38.5
     },
     "Caesars": {
      "spread": -6.5,
@@ -56114,7 +56123,7 @@
     },
     "Hard Rock": {
      "spread": -6.5,
-     "total": 39.5
+     "total": 38.5
     },
     "Kalshi": {
      "spread": -6.5,
@@ -58215,11 +58224,11 @@
   "Texans @ Commanders | 2026-12-09": {
    "books": {
     "BetMGM": {
-     "spread": 3.0,
+     "spread": 2.5,
      "total": 45.0
     },
     "Caesars": {
-     "spread": 2.5,
+     "spread": 3.0,
      "total": 45.0
     },
     "DraftKings": {
