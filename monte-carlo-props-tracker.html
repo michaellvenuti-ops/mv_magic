@@ -14,8 +14,8 @@ th{background:#161b22;color:#9da7b3}
 .box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
 </style></head><body>
 <h1>Monte Carlo Props Tracker</h1>
-<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 8, 2026 by Mac</p>
-<div class="sub">Mack player-prop Monte Carlo sims — NBA live, NFL blocked, MLB out of season. Paper only, $100 flat. Updated 2026-12-08 01:10 PM ET.</div>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 9, 2026 by Mac</p>
+<div class="sub">Mack player-prop Monte Carlo sims — NBA live, NFL blocked, MLB out of season. Paper only, $100 flat. Updated 2026-12-09 09:44 AM ET.</div>
 <div class="box"><b>How it works (Mack, Vol. 2 — player-prop Monte Carlo sims, in Python).</b>
 A SECOND OPINION on props, not a copy of the Sixers Normal model. For each player and each of
 points / rebounds / assists (plus PRA where posted), the sim draws 10,000 versions of tonight:
@@ -36,7 +36,7 @@ DNP grades as a void. <i>Stability note: the sim is deliberately simpler than a 
 hierarchical model — no regression of rate on usage. A per-player OLS regression on 13–17
 games was rejected in the Sixers build (it projected Embiid at 15.8 vs a 20.0 last-10 mean);
 the same rejection applies here — the last-10 rate is the flagger.</i></div>
-<h2>Paper record</h2><p><b>110-111-0</b> (9 void) &nbsp;·&nbsp; <b>$-1388.47</b> over 221 settled &nbsp;·&nbsp; ROI -6.3%</p>
+<h2>Paper record</h2><p><b>114-120-0</b> (9 void) &nbsp;·&nbsp; <b>$-1977.40</b> over 234 settled &nbsp;·&nbsp; ROI -8.5%</p>
 <h2>Coverage</h2><div class="wrap"><table><tr><th>Sport</th><th>Status</th></tr>
 <tr><td>NBA</td><td class="qual">Live — BRef game logs + HaterPicks lines</td></tr>
 <tr><td>NFL</td><td>PFR 403 / ESPN gamelog API 404 / ESPN HTML gamelog empty — no proven game-log source (2026-11-23)</td></tr>
@@ -100,6 +100,19 @@ the same rejection applies here — the last-10 rate is the flagger.</i></div>
 <tr><td>Cedric Coward <span class="tag">QUESTIONABLE</span></td><td>PRA</td><td>26.7</td><td>4.6</td><td>27.6</td><td>27.5</td><td>Over -114 FanDuel / Under -114 FanDuel</td><td>41.6%</td><td>-11.6% / +5.1%</td><td><span class="flag">Under</span></td></tr>
 </table></div>
 <h2>Graded flags</h2><div class="wrap"><table><tr><th>Date</th><th>Player</th><th>Prop</th><th>Side</th><th>Line</th><th>Price</th><th>Actual</th><th>Result</th><th>Money</th></tr>
+<tr><td>2026-12-08</td><td>Cedric Coward</td><td>PRA</td><td>Under</td><td>27.5</td><td>-114 FanDuel</td><td>29.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Stephon Castle</td><td>PRA</td><td>Over</td><td>28.5</td><td>-102 FanDuel</td><td>28.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Stephon Castle</td><td>AST</td><td>Over</td><td>6.5</td><td>-106 FanDuel</td><td>4.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Stephon Castle</td><td>PTS</td><td>Over</td><td>15.5</td><td>-137 BetRivers</td><td>20.0</td><td class="win">W</td><td>$+72.99</td></tr>
+<tr><td>2026-12-08</td><td>Dylan Harper</td><td>REB</td><td>Over</td><td>4.5</td><td>-106 FanDuel</td><td>1.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Victor Wembanyama</td><td>AST</td><td>Over</td><td>3.5</td><td>130 FanDuel</td><td>1.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Nickeil Alexander-Walker</td><td>PRA</td><td>Under</td><td>25.5</td><td>-122 Sleeper</td><td>30.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Nickeil Alexander-Walker</td><td>AST</td><td>Over</td><td>2.5</td><td>108 BetRivers</td><td>4.0</td><td class="win">W</td><td>$+108.00</td></tr>
+<tr><td>2026-12-08</td><td>Nickeil Alexander-Walker</td><td>REB</td><td>Over</td><td>2.5</td><td>-172 BetRivers</td><td>6.0</td><td class="win">W</td><td>$+58.14</td></tr>
+<tr><td>2026-12-08</td><td>Nickeil Alexander-Walker</td><td>PTS</td><td>Under</td><td>19.5</td><td>-104 FanDuel</td><td>20.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Paul George</td><td>AST</td><td>Over</td><td>3.5</td><td>104 FanDuel</td><td>3.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Jayson Tatum</td><td>PRA</td><td>Under</td><td>41.5</td><td>-118 FanDuel</td><td>46.0</td><td class="loss">L</td><td>$-100.00</td></tr>
+<tr><td>2026-12-08</td><td>Jayson Tatum</td><td>REB</td><td>Over</td><td>7.5</td><td>-139 BetRivers</td><td>10.0</td><td class="win">W</td><td>$+71.94</td></tr>
 <tr><td>2026-12-07</td><td>Jeremiah Fears</td><td>REB</td><td>Over</td><td>4.5</td><td>102 FanDuel and 1 other</td><td>4.0</td><td class="loss">L</td><td>$-100.00</td></tr>
 <tr><td>2026-12-07</td><td>Trey Murphy III</td><td>PRA</td><td>Over</td><td>24.5</td><td>-118 FanDuel</td><td>16.0</td><td class="loss">L</td><td>$-100.00</td></tr>
 <tr><td>2026-12-07</td><td>Trey Murphy III</td><td>REB</td><td>Over</td><td>4.5</td><td>-114 BetRivers</td><td>2.0</td><td class="loss">L</td><td>$-100.00</td></tr>
