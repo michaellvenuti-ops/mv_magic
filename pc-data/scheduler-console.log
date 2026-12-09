@@ -19343,3 +19343,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 09:32:36 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 88 events (16 with odds), db total 360073 snapshots / 2749 events, feeds ok 6 fail 0
 [2026-12-09 09:32:38 ET] wide_builds.py: OK in 2s — NEW BUILD: more_vert NCAAB Prairie View A&M Pepperdine Today 9:30 PM — Total — Over 148 Bet365 +135 ($83) / Under 148.5 Fanatics-NJ -150 ($117) — win+push at 14
 [2026-12-09 09:32:39 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-09 09:34:11 ET] sync_to_github.py: OK in 93s —   ok: team-total-middles-board-pc.html
+[2026-12-09 09:34:32 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-09 09:34:35 ET] dh_low_holds.py: FAILED (exit 1) in 3s —   - [pid=11228] <gracefully close end>
+[2026-12-09 09:34:59 ET] hung_number.py: FAILED (exit 2) in 24s — write state. Re-run with --dump and send the dump file.
+[2026-12-09 09:35:01 ET] rlm.py: OK in 2s
+[2026-12-09 09:35:04 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-09 09:35:05 ET] nba_overs_grade_run.py: OK in 1s — }
+[2026-12-09 09:35:06 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 8-15-0, $-632.71 (inverse money only where an opposite price was recorded)
+[2026-12-09 09:35:07 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-09 09:35:14 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-09.json (5 markets).
+[2026-12-09 09:47:09 ET] yahoo_brief.py: OK in 716s — SUMMARY: signed_in=True, rows=170, matched=41, lanes={'miles_earn_and_burn': 4, 'doctor_of_credit': 4, 'gift_cards': 27, 'sportsbook': 6}, errors=41
+[2026-12-09 09:47:18 ET] half_percent.py: OK in 9s — half-percent: PICK SNPS ref $439.31 target $441.51 stop $437.11
+[2026-12-09 09:47:19 ET] half_percent.py: OK in 1s — half-percent recheck: 09:47 ET is outside the 09:28-09:35 ET validity window — no-op, nothing touched.
+[2026-12-09 09:47:22 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
+[2026-12-09 09:47:22 ET] syncing to GitHub (regular 10-minute sync)
