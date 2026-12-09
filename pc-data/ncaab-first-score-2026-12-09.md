@@ -14,3 +14,6 @@
 ## 2026-12-09T13:33:21-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1870 games through 2026-12-09
 - 2026-12-09: UMass Lowell River Hawks @ Sacred Heart Pioneers — first: Sacred Heart Pioneers (2PT, 1:34 in); lead changes 11; final 63-62
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T16:18:27-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1871 games through 2026-12-09
+- 2026-12-09: Washington State Cougars @ Weber State Wildcats — first: Weber State Wildcats (2PT, 2:03 in); lead changes 6; final 75-76
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
