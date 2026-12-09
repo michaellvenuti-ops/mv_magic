@@ -18,3 +18,5 @@
 ## 2026-12-08T19:13:41-05:00 — 16 games, 0 leads credited
 ## 2026-12-08T21:07:44-05:00 — pack move, never credited: Falcons @ Browns | 2026-12-08 spread (DraftKings, Kalshi)
 ## 2026-12-08T21:07:45-05:00 — 16 games, 0 leads credited
+## 2026-12-08T22:59:32-05:00 — pack move, never credited: Navy @ Army | 2026-12-08 spread (FanDuel, Kalshi)
+## 2026-12-08T22:59:33-05:00 — 16 games, 0 leads credited
