@@ -7,3 +7,5 @@ NEW TODD PLAY: 1st Half Total 51.5 -130 :: raw: "@everyone ov51.5 -130 1h tt stj
 NEW TODD PLAY: Spread -9.5 -110 :: raw: "@everyone hou -9.5 -110" :: msg 1580012875651751976 :: posted 2026-12-09T00:07:04.775Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-08 19:31:14 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 81.5 -105 :: raw: "@everyone ov81.5 -105 Albany 1h" :: msg 1580018906289016833 :: posted 2026-12-09T00:31:02.591Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-08 19:32:50 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 70.5 -115 :: raw: "@everyone Ov70.5 -115 1h Boston u" :: msg 1580019309848174633 :: posted 2026-12-09T00:32:38.807Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
