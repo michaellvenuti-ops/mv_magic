@@ -27,30 +27,30 @@ details summary{cursor:pointer;font-weight:700;font-size:16px}
 </style></head><body>
 <h1>Futures Pairs (Arb Watch) (Chet)</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 9, 2026 by Chet</p>
-<div class="sub">Latest scan list: futures-pairs-2026-12-08.md · page built 2026-12-09 08:50 ET</div>
+<div class="sub">Latest scan list: futures-pairs-2026-12-09.md · page built 2026-12-09 09:50 ET</div>
 
-<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Tuesday, December 8, 2026</h2>
-<p>Read time: board pull ~08:59 ET; pairs scan ~09:24–09:27 ET. One live No read taken (Kalshi Hurricanes, 09:26 ET).</p>
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Wednesday, December 9, 2026</h2>
+<p>Read time: board pull ~09:08 ET; pairs scan ~09:24–09:28 ET. One live No read taken (Kalshi Hurricanes, 09:27–09:28 ET).</p>
 <h3>Input</h3>
 <ul>
-<li>Today&#x27;s board JSON (<code>futures-board-2026-12-08.json</code>) exists, written by this morning&#x27;s 08:44 board run (pulled ~08:59 ET). Same 5 markets, 83 rows, no fallback needed.</li>
-<li>All 5 markets live, none concluded. Stale cells excluded per the board&#x27;s stale flags (Lawrence DK +5,000; Goff/Love/Cousins BetMGM +25,000/+50,000; Etienne/Murray/Walker BetMGM +50,000; Thunder Caesars +1,000; Timberwolves/Raptors/Cavaliers/Nuggets Caesars; Lightning DK/Caesars/Hard Rock; Oilers/Golden Knights/Wild/Stars/Senators Caesars; Mammoth BetMGM +3,000; Heisman DK-only rows). Heisman DraftKings column excluded (board note: systematically off-market — Mensah +600, Carr +1,100, Stockton +2,400, Russell +2,400 are far shorter than the field).</li>
+<li>Today&#x27;s board JSON (<code>futures-board-2026-12-09.json</code>) exists, written by this morning&#x27;s 08:44 board run (pulled ~09:08 ET). Same 5 markets, 80 rows, no fallback needed.</li>
+<li>All 5 markets live, none concluded. Stale cells excluded per the board&#x27;s stale flags (Super Bowl: Giants/Cmdrs/Bucs/Cowboys FanDuel; MVP: Mahomes FanDuel +1,500, Lawrence DK +5,000; NBA: Thunder/Raptors/Cavaliers/Nuggets/Timberwolves Caesars; Stanley Cup: Lightning DK/Caesars/Hard Rock, Oilers/Golden Knights/Wild/Stars/Senators Caesars, Mammoth BetMGM/Caesars, Canadiens Caesars/FanDuel; Heisman: all DraftKings-only rows incl. Toney/Chambliss/Leavitt/Maiava/Hoover/Stockton/Russell/Mateer/Reed/Sellers/Brandon/Moore/Jennings/Bachmeier/Becht, Dampier DK +7,200, Gio Lopez DK +40,000).</li>
 <li>Dedupe check: zero Hurricanes / Stanley Cup entries in <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code> — nothing to skip (moot: no deliverables).</li>
 </ul>
 <h3>Deliverables</h3>
 <p>None. No new or materially changed pairs — run ends silently (no message, no voice note).</p>
-<h3>Arb check — one screen cleared, live No killed it</h3>
+<h3>Arb check — one screen cleared, live No killed it again</h3>
 <ul>
-<li><b>Hurricanes, Stanley Cup — Caesars +550 (15.38% implied) vs Kalshi Yes 19¢:</b> the only team to clear the arb screen (Yes − book implied +3.62). Live Kalshi read (https://kalshi.com/markets/kxnhl/stanley-cup, market KXNHL-27-CAR, 09:26 ET): Yes ask 19¢ (50,591.97 contracts; top bid 18¢, last 19¢), <b>No ask 82¢</b> (786.29 contracts; top bid 81¢, last 81¢) — read directly from the page, not derived. Combined cost 15.38% + 82% = 97.38% → profit 2.62%, BELOW the 3% bar. No pair banked. Note the thin No book: only ~786 contracts at the 82¢ ask, so even a qualifying print would have been partial-fill prone.</li>
-<li>Polymarket US side of the same team does not clear the screen (Yes 17%, screen +1.62; No ask ≥ 83%) — no read taken.</li>
-<li>Next nearest screens: 49ers/Polymarket +2.27, Heat +2.06 both exchanges, Oilers +1.91, Dampier/Polymarket +1.75. All mathematically unable to clear the bar (No ask ≥ 100 − Yes).</li>
+<li><b>Hurricanes, Stanley Cup — Caesars +550 (15.38% implied) vs Kalshi Yes 19¢:</b> the only team to clear the arb screen (Yes − book implied +3.62). Live Kalshi read (https://kalshi.com/markets/kxnhl/stanley-cup, market KXNHL-27-CAR, 09:27–09:28 ET): Yes ask 19¢ (76,066.99 contracts; bid 18¢, last 19¢), <b>No ask 82¢</b> (491.34 contracts, $402.90; bid 81¢, last 81¢) — read directly from the page, not derived. Combined cost 15.38% + 82% = 97.38% → profit 2.62%, BELOW the 3% bar. No pair banked. Second straight day at exactly 82¢ / 97.38%. Note the thin No book: only ~491 contracts at the 82¢ ask, so even a qualifying print would have been partial-fill prone.</li>
+<li>Polymarket US side of the same team does not clear the screen (Yes 18%, screen +2.62; No ask ≥ 82% → combined ≥ 97.38%) — no read taken.</li>
+<li>Next nearest screens: Oilers/Kalshi +2.91 (book +1,000, 9.09% vs Yes 12% — No ask ≥ 88¢ → combined ≥ 97.09%, mathematically unable to clear), 49ers/Polymarket +1.74, Heat +1.77 both exchanges, Timberwolves +1.67 both exchanges. All mathematically unable to clear the bar (No ask ≥ 100 − Yes ask).</li>
 </ul>
 <h3>Other gaps</h3>
 <ul>
-<li>No team cleared the ≥5-point price-gap bar on either exchange. Nearest: Burrow (NFL MVP) +4.22 both exchanges (best FanDuel +350, 22.22% implied vs Yes 18%/18%); Knicks +3.09 both exchanges; Spurs +3.03 Kalshi / +2.03 Poly; Purdy +2.75 Kalshi / +1.75 Poly.</li>
+<li>No team cleared the ≥5-point price-gap bar on either exchange. Nearest: Burrow (NFL MVP) +4.22 vs Polymarket US (+1.22 vs Kalshi) — best FanDuel +350, 22.22% implied vs Yes 18%; Hurricanes −3.62 vs Kalshi (−2.62 vs Poly); Knicks +3.09 both exchanges; Purdy +2.75 Kalshi / +1.75 Poly; Spurs +2.40 both exchanges.</li>
 <li>Yesterday&#x27;s DEAD pairs stay dead, confirmed today:</li>
 </ul>
-<p>  - <b>Joe Burrow, NFL MVP — FanDuel −110 (52.38%) vs Kalshi/Poly Yes 42%:</b> best book now FanDuel +350 (22.22%); gap +4.22 both exchanges — below the 5pt bar.</p>
+<p>  - <b>Joe Burrow, NFL MVP — FanDuel −110 (52.38%) vs Kalshi/Poly Yes 42%:</b> best book now FanDuel +350 (22.22%); gap +4.22 vs Poly — below the 5pt bar.</p>
 <p>  - <b>Brock Purdy, NFL MVP — Bet365 +275 vs Kalshi No 66¢ / Poly No 69.2¢:</b> books now −220 to −250 (best Bet365 −220, 68.75% implied); exchanges Yes 66%/67% — gap +2.75/+1.75, below the bar.</p>
 <h3>State</h3>
 <ul>
