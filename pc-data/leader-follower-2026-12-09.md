@@ -7,3 +7,8 @@
 ## 2026-12-09T10:37:38-05:00 — 16 games, 0 leads credited
 ## 2026-12-09T11:43:35-05:00 — pack move, never credited: Titans @ Lions | 2026-12-09 spread (BetMGM, Caesars, DraftKings, bet365)
 ## 2026-12-09T11:43:36-05:00 — 16 games, 0 leads credited
+## 2026-12-09T12:49:07-05:00 — pack move, never credited: Falcons @ Browns | 2026-12-09 spread (BetMGM, FanDuel)
+## 2026-12-09T12:49:07-05:00 — no-follow: Caesars Bears @ Dolphins | 2026-12-09 total (only 0 followed)
+## 2026-12-09T12:49:07-05:00 — pack move, never credited: Bears @ Dolphins | 2026-12-09 spread (Caesars, DraftKings, FanDuel)
+## 2026-12-09T12:49:07-05:00 — pack move, never credited: Titans @ Lions | 2026-12-09 spread (FanDuel, Fanatics)
+## 2026-12-09T12:49:07-05:00 — 16 games, 0 leads credited
