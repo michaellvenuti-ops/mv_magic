@@ -1,0 +1,30 @@
+[diag     0.0s] token present: True
+[diag     4.7s] build_pc_boards.build_all: 20 boards in 4.7s
+[diag     5.4s] local plan: 2211 files enumerated in 0.7s
+[diag    69.0s] blob SHAs for 2211 files, 246.3 MB, in 63.6s
+[diag    70.1s] git-trees GET: HTTP 200 in 1.0s
+[diag    70.1s]   remote blobs: 5679; truncated=False
+[diag    70.1s]   would-PUT (changed/new): 333 (278 new, 55 changed)
+[diag    70.1s]   would-SKIP (unchanged): 1878
+[diag    70.1s]   OLD code calls/run: 4422 (GET+PUT per file); NEW code: ~334 (1 tree + 1 PUT per changed file)
+[diag    70.1s]   big changed: pc-data/nhl-totals-middles-state.json 4.2 MB
+[diag    70.1s]   big changed: pc-data/inplay-cbb-lane-console.log 4.0 MB
+[diag    70.1s]   big changed: pc-data/upset-lane-console.log 3.5 MB
+[diag    70.1s]   big changed: pc-data/scheduler.log 2.7 MB
+[diag    70.1s]   big changed: pc-data/scheduler-console.log 2.6 MB
+[diag    70.1s] TOTAL diag time: 70.1s
+[diag     0.0s] token present: True
+[diag     2.0s] build_pc_boards.build_all: 20 boards in 1.8s
+[diag     2.6s] local plan: 2216 files enumerated in 0.7s
+[diag    13.1s] blob SHAs for 2216 files, 246.3 MB, in 10.5s
+[diag    13.9s] git-trees GET: HTTP 200 in 0.8s
+[diag    13.9s]   remote blobs: 5704; truncated=False
+[diag    13.9s]   would-PUT (changed/new): 304 (258 new, 46 changed)
+[diag    13.9s]   would-SKIP (unchanged): 1912
+[diag    13.9s]   OLD code calls/run: 4432 (GET+PUT per file); NEW code: ~305 (1 tree + 1 PUT per changed file)
+[diag    13.9s]   big changed: pc-data/inplay-cbb-lane-console.log 4.0 MB
+[diag    13.9s]   big changed: pc-data/upset-lane-console.log 3.5 MB
+[diag    13.9s]   big changed: pc-data/scheduler-console.log 2.6 MB
+[diag    13.9s]   big changed: pc-data/upset-lane.log 2.0 MB
+[diag    13.9s]   big changed: pc-data/inplay-cbb-lane.log 1.8 MB
+[diag    13.9s] TOTAL diag time: 13.9s
