@@ -1,0 +1,14 @@
+## 2026-12-09T00:15:42-05:00 — sog-middles: 988 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T01:31:34-05:00 — sog-middles: 988 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T02:44:32-05:00 — sog-middles: 990 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T04:22:32-05:00 — sog-middles: 993 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T05:34:13-05:00 — sog-middles: 985 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T06:53:29-05:00 — sog-middles: 986 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
+## 2026-12-09T08:05:57-05:00 — sog-middles: 991 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
