@@ -14,3 +14,5 @@
 ## 2026-12-08T16:49:06-05:00 — pack move, never credited: Titans @ Lions | 2026-12-08 spread (BetMGM, Caesars, DraftKings, Fanatics)
 ## 2026-12-08T16:49:06-05:00 — pack move, never credited: Chargers @ Raiders | 2026-12-08 spread (FanDuel, Kalshi, bet365)
 ## 2026-12-08T16:49:06-05:00 — 16 games, 0 leads credited
+## 2026-12-08T19:13:40-05:00 — pack move, never credited: Colts @ Eagles | 2026-12-08 spread (Kalshi, bet365)
+## 2026-12-08T19:13:41-05:00 — 16 games, 0 leads credited
