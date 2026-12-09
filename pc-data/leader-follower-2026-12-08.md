@@ -16,3 +16,5 @@
 ## 2026-12-08T16:49:06-05:00 — 16 games, 0 leads credited
 ## 2026-12-08T19:13:40-05:00 — pack move, never credited: Colts @ Eagles | 2026-12-08 spread (Kalshi, bet365)
 ## 2026-12-08T19:13:41-05:00 — 16 games, 0 leads credited
+## 2026-12-08T21:07:44-05:00 — pack move, never credited: Falcons @ Browns | 2026-12-08 spread (DraftKings, Kalshi)
+## 2026-12-08T21:07:45-05:00 — 16 games, 0 leads credited
