@@ -32,3 +32,18 @@
 - 2026-12-08: Binghamton Bearcats @ Delaware State Hornets — first: Delaware State Hornets (FT, 0:46 in); lead changes 2; final 57-74
 - 2026-12-08: Saint Xavier Cougars @ Valparaiso Beacons — first: Valparaiso Beacons (2PT, 0:47 in); lead changes 0; final 53-96
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-08T23:02:20-05:00 -- NCAAB FIRST SCORE (PC): 13 new final(s) tallied; season 1858 games through 2026-12-08
+- 2026-12-08: Oakland Golden Grizzlies @ Arkansas Razorbacks — first: Arkansas Razorbacks (2PT, 0:22 in); lead changes 6; final 64-91
+- 2026-12-08: North Dakota State Bison @ Idaho Vandals — first: Idaho Vandals (2PT, 0:20 in); lead changes 2; final 68-93
+- 2026-12-08: South Dakota Coyotes @ Montana Grizzlies — first: Montana Grizzlies (2PT, 0:38 in); lead changes 7; final 65-58
+- 2026-12-08: Northwest University Eagles @ Eastern Washington Eagles — first: Northwest University Eagles (2PT, 0:15 in); lead changes 3; final 84-111
+- 2026-12-08: Maine Black Bears @ DePaul Blue Demons — first: DePaul Blue Demons (3PT, 0:13 in); lead changes 4; final 52-74
+- 2026-12-08: Jackson State Tigers @ Texas Longhorns — first: Texas Longhorns (2PT, 1:03 in); lead changes 0; final 41-83
+- 2026-12-08: Nebraska Cornhuskers @ Penn State Nittany Lions — first: Nebraska Cornhuskers (3PT, 1:25 in); lead changes 0; final 98-69
+- 2026-12-08: UNT Dallas Trailblazers @ Tarleton State Texans — first: UNT Dallas Trailblazers (2PT, 0:43 in); lead changes 5; final 64-81
+- 2026-12-08: Green Bay Phoenix @ Bradley Braves — first: Green Bay Phoenix (3PT, 1:22 in); lead changes 4; final 70-60
+- 2026-12-08: Milwaukee Panthers @ South Dakota State Jackrabbits — first: Milwaukee Panthers (3PT, 0:29 in); lead changes 7; final 76-84
+- 2026-12-08: UT Rio Grande Valley Vaqueros @ Texas State Bobcats — first: Texas State Bobcats (2PT, 0:29 in); lead changes 8; final 51-57
+- 2026-12-08: Alabama State Hornets @ TCU Horned Frogs — first: TCU Horned Frogs (2PT, 0:18 in); lead changes 2; final 51-88
+- 2026-12-08: UTSA Roadrunners @ SMU Mustangs — first: UTSA Roadrunners (2PT, 0:43 in); lead changes 1; final 46-103
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
