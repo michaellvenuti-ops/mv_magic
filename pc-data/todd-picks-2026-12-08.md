@@ -23,3 +23,5 @@ NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone un139.5 -125 Kentucky (at the
 NEW TODD PLAY: Spread -3.5 -108 :: raw: "@everyone Texas st -3.5 -108" :: msg 1580035322429837343 :: posted 2026-12-09T01:36:16.504Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-08 20:54:14 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread +3.5 -106 :: raw: "@everyone South Dakota st +3.5 -106 (at the half" :: msg 1580039831373877319 :: posted 2026-12-09T01:54:11.520Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-08 20:58:30 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 144.5 -118 :: raw: "@everyone un144.5 -118 Texas (at the half" :: msg 1580040873197047901 :: posted 2026-12-09T01:58:19.910Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
