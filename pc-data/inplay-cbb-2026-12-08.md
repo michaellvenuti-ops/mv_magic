@@ -65,3 +65,7 @@ NEW IN-PLAY CBB: PLAY: Over 164.5 — N Dakota St at Idaho (2ND BITE) | 1H total
 NEW IN-PLAY CBB: PLAY: Over 120.5 — Maine at DePaul (TRAILING FAVE) | pregame favorite DePaul trails at half (Maine leads); pace is slow (proj 102.0 vs live 120.5) — the comeback-fave rule bets Over anyway | H1 51 | as of 21:53:02 ET
 ## 2026-12-08 21:54:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 131.5 -115 — N'Western St at Grand Canyon (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 131.5 (gap -23.5, bar 5) | H1 54 | as of 21:54:02 ET
+## 2026-12-08 22:12:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 -114 — Georgia at Duke (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 154.5 (gap -12.5, bar 5) | H1 71 | as of 22:12:02 ET
+## 2026-12-08 22:24:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 128.5 -119 — USC at San Diego (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 128.5 (gap -30.5, bar 5) | H1 49 | as of 22:24:03 ET
