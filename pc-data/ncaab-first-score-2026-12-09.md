@@ -11,3 +11,6 @@
 - 2026-12-08: Evergreen State Geoducks @ Portland State Vikings — first: Portland State Vikings (2PT, 0:20 in); lead changes 0; final 48-102
 - 2026-12-08: Mercer Bears @ Arizona State Sun Devils — first: Mercer Bears (FT, 1:09 in); lead changes 5; final 63-88
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T13:33:21-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1870 games through 2026-12-09
+- 2026-12-09: UMass Lowell River Hawks @ Sacred Heart Pioneers — first: Sacred Heart Pioneers (2PT, 1:34 in); lead changes 11; final 63-62
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
