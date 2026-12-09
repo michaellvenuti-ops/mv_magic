@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 -115 — Milwaukee at S Dakota St (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Jackson St at Texas (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 141.5 (gap -19.5, bar 5) | H1 61 | as of 20:57:01 ET
 ## 2026-12-08 21:47:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 130.5 -109 — Purdue at Wisconsin (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 130.5 (gap -14.5, bar 5) | H1 58 | as of 21:47:03 ET
+## 2026-12-08 21:48:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 168.5 -110 — Queens at Colorado St (PACE) | pace proj 162.0 (H1 81 x 2) vs live total 168.5 (gap -6.5, bar 5) | H1 81 | as of 21:48:03 ET
