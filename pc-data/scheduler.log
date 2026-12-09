@@ -19316,3 +19316,13 @@
 [2026-12-09 09:47:19 ET] half_percent.py: OK in 1s — half-percent recheck: 09:47 ET is outside the 09:28-09:35 ET validity window — no-op, nothing touched.
 [2026-12-09 09:47:22 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
 [2026-12-09 09:47:22 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 09:49:43 ET] sync_to_github.py: FAILED (exit 1) in 141s — AssertionError: refusing non-pc-data path: score-board.html
+[2026-12-09 09:50:40 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 88 events (16 with odds), db total 360161 snapshots / 2749 events, feeds ok 6 fail 0
+[2026-12-09 09:50:59 ET] dh_arbitrage.py: OK in 19s — arbitrage: no new qualifying pairs (silent).
+[2026-12-09 09:51:16 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-09 09:52:20 ET] dh_game_middles.py: OK in 64s — GAME MIDDLE: more_vert NCAAB NJIT New Haven Today 7:00 PM / Today 7:00 PM / table / Spread New Haven -1.5 / Alt Spread NJIT +2 / table | BetMGM | Bet365 — windo
+[2026-12-09 09:53:05 ET] dh_nhl_totals_middles.py: OK in 45s — nhl-totals-middles: no new qualifying middles.
+[2026-12-09 09:55:43 ET] dh_key_number_middles.py: OK in 158s — key-number-middles: 0 basketball rows excluded (football-only rule).
+[2026-12-09 09:58:14 ET] dh_basketball_key_middles.py: OK in 151s — basketball-key-middles: no new basketball middles.
+[2026-12-09 09:58:16 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-09 09:58:16 ET] syncing to GitHub (regular 10-minute sync)
