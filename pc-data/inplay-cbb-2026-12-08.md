@@ -73,3 +73,5 @@ NEW IN-PLAY CBB: PLAY: Under 128.5 -119 — USC at San Diego (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Over 155.5 -110 — Long Beach St at San José St (2ND BITE) | 1H total 78 cleared implied 1H line 72.75 by +5.2; pace proj 156.0 vs live total 155.5 -- take the Over again at the half | H1 78 | as of 22:54:02 ET
 ## 2026-12-08 22:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Southern Utah at Washington (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 148.5 (gap -8.5, bar 5) | H1 70 | as of 22:55:02 ET
+## 2026-12-08 22:57:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -120 — Mercer at Arizona St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 150.5 (gap -8.5, bar 5) | H1 71 | as of 22:57:02 ET
