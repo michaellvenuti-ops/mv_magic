@@ -19574,3 +19574,12 @@
 [2026-12-09 12:23:55 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-09 12:27:27 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 362220 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-09 12:27:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 12:29:50 ET] sync_to_github.py: OK in 112s —   ok: team-total-middles-board-pc.html
+[2026-12-09 12:29:50 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-09 12:31:33 ET] dh_game_middles.py: FAILED (exit 2) in 73s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-09 12:31:35 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=5 queued_total=148
+[2026-12-09 12:32:38 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (61 with odds), db total 362310 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 12:33:26 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-09 12:35:27 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=148, limit=1)
+[2026-12-09 12:40:57 ET] odds_recorder.py: OK in 180s — SUMMARY: recorded 90 events (61 with odds), db total 362400 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 12:40:57 ET] syncing to GitHub (regular 10-minute sync)
