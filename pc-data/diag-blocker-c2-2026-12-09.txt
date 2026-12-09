@@ -1,0 +1,35 @@
+playwright_stealth: not installed
+playwright import issue: module 'playwright' has no attribute '__version__'
+== 1. PFR rushing.htm, 30s title poll (does CF clear?) ==
+  t+ 2s title='Just a moment...' table_present=False
+  t+ 4s title='Just a moment...' table_present=False
+  t+ 6s title='Just a moment...' table_present=False
+  t+ 8s title='Just a moment...' table_present=False
+  t+10s title='Just a moment...' table_present=False
+  t+12s title='Just a moment...' table_present=False
+  t+14s title='Just a moment...' table_present=False
+  t+16s title='Just a moment...' table_present=False
+  t+18s title='Just a moment...' table_present=False
+  t+20s title='Just a moment...' table_present=False
+  t+22s title='Just a moment...' table_present=False
+  t+24s title='Just a moment...' table_present=False
+  t+26s title='Just a moment...' table_present=False
+  t+28s title='Just a moment...' table_present=False
+  t+30s title='Just a moment...' table_present=False
+  final html_len=45868
+== 2. Ourlads QB depth chart rows (anon table) ==
+  named=0 anon=1
+  header=['Team', 'Pos', 'No.', 'Player 1', 'No', 'Player 2', 'No', 'Player 3', 'No', 'Player 4', 'No', 'Player 5']
+  row=['AFC East']
+  row=['AFC East', '', '', '', '', '', '', '', '', '', '', '']
+  row=['', 'QB', '17', 'ALLEN, JOSH 18/1', '11', 'ALLEN, KYLE U/Det', '', '', '', '', '', '']
+  row=['', 'QB', '14', 'McCord, Kyle T/GB', '15', 'Cook, Brady W/NYJ', '', '', '', '', '', '']
+  row=['', 'QB', '10', 'Maye, Drake 24/1', '16', 'DeVito, Tommy W/NYG', '15', 'Morton, Behren 26/7', '', '', '', '']
+  row=['', 'QB', '7', 'SMITH, GENO T/LV', '10', 'Klubnik, Cade 26/4', '', '', '', '', '', '']
+  total rows=49
+== 3. ESPN site API via requests (PC) ==
+  teams API: HTTP 200 bytes 148848 json_ok=True
+  scoreboard 20261206: HTTP 200 bytes 108091
+  events=12 first=[('Detroit Lions at Atlanta Falcons', '2026-12-06T18:00Z'), ('Jacksonville Jaguars at Chicago Bears', '2026-12-06T18:00Z'), ('Cincinnati Bengals at Cleveland Browns', '2026-12-06T18:00Z')]
+== 4. nflverse player_stats_2026.csv via requests (PC) ==
+  HTTP 404 bytes 14
