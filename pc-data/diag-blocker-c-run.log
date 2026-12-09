@@ -1,1 +1,24 @@
 == 1. PFR /years/2026/ (score_pred team stats) ==
+  years/2026: html_len=45830 title='Just a moment...'
+    named tables: 0 ids=[] anon=0
+== 2. PFR /years/2026/rushing.htm (rb rushers) ==
+  html_len=45134 title='Just a moment...' tables=0 rushers=0
+== 3. PFR /years/2026/passing.htm + opp.htm (qb comp B) ==
+  passing.htm: html_len=45128 title='Just a moment...'
+    named tables: 0 ids=[] anon=0
+  opp.htm: html_len=45114 title='Just a moment...'
+    named tables: 0 ids=[] anon=0
+== 4. Ourlads QB depth chart (qb starters) ==
+  ourlads QB: html_len=92911 title='2026 NFL Depth Charts By Position  | Ourlads.com'
+    named tables: 0 ids=[] anon=1
+    [anon0] rows=49 header=['Team', 'Pos', 'No.', 'Player 1', 'No', 'Player 2', 'No', 'Player 3', 'No', 'Player 4', 'No', 'Player 5']
+== 5. ScoresAndOdds /nfl/odds DOM tables (slate source) ==
+  title='NFL Odds, Spreads, and Betting Lines' url=https://www.scoresandodds.com/nfl/odds
+  DOM tables: 1
+  table 0: no parse; rows=91 row0=['BET TYPE\nSPREAD', '›', '›', '›', '›', '›', '›', '›'] row1=['12/10 8:15PM', '101\nVikings\n9-3-0', '-4.5\n-113\n+', '-4.5\n-110\n+', '-4.5\n-119\n+', '-4.5\n-115\n+', '-4.5\n-115\n+', '-4.5\n-110\n+']
+  parse_table_grid games: 0
+== 6. PFR search 'Josh Allen' (qb pfr_search_id) ==
+  html_len=45191 title='Just a moment...' player_id=None
+== 7. so_board.load_board('NFL') via requests ==
+  games=15 first={'away': 'Vikings', 'home': 'Patriots', 'books': {'bet365': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -235.0, 'home_ml': 190.0}, 'BetMGM': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -235.0, 'home_ml': 195.0}, 'DraftKings': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -224.0, 'home_ml': 186.0}, 'Caesars': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -235.0, 'home_ml': 193.0}, 'FanDuel': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -235.0, 'home_ml': 194.0}, 'Hard Rock': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -240.0, 'home_ml': 195.0}, 'Fanatics': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -235.0, 'home_ml': 190.0}, 'Kalshi': {'away_spread': -4.5, 'home_spread': 4.5, 'total': 39.5, 'away_ml': -223.0, 'home_ml': 203.0}}, 'open': {}, 'splits': None, 'kickoff': '', 'date': '', 'league': 'NFL'}
+DIAG WROTE C:\Users\venut\pc-scans\data\diag-blocker-c-2026-12-09.txt
