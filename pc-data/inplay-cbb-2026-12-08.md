@@ -11,3 +11,7 @@ NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Miss Valley St at UConn (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Long Island at Notre Dame (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 137.5 (gap -19.5, bar 5) | H1 59 | as of 19:46:03 ET
 ## 2026-12-08 19:48:10 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — La Salle at Monmouth (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 133.5 (gap -17.5, bar 5) | H1 58 | as of 19:48:09 ET
+## 2026-12-08 19:50:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 142.5 — Evansville at Ball State (TRAILING FAVE) | pregame favorite Ball State trails at half (Evansville leads); pace is slow (proj 134.0 vs live 142.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 19:50:02 ET
+## 2026-12-08 19:50:41 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — Morgan St at George Mason (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 19:50:02 ET
