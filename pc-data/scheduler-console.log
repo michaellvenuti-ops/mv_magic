@@ -19372,3 +19372,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 10:04:06 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 88 events (16 with odds), db total 360249 snapshots / 2749 events, feeds ok 6 fail 0
 [2026-12-09 10:04:07 ET] wide_builds.py: OK in 1s — NEW BUILD: more_vert NFL NO Saints CAR Panthers Dec-13 1:00 PM — Total — Over 46 ProphetX +105 ($95) / Under 46.5 theScore -115 ($105) — win+push at 46 — push +
 [2026-12-09 10:04:07 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-09 10:04:42 ET] sync_to_github.py: FAILED (exit 1) in 35s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 10:05:42 ET] dh_prop_middles.py: OK in 60s — PROP MIDDLE CLEAN : more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM / Today 7:30 PM / table / Spread Stephen F. Austin -6 / Spread UT Arlington +6.
+[2026-12-09 10:07:23 ET] dh_sog_middles.py: OK in 100s — - 0 deliverables this run
+[2026-12-09 10:07:24 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Seattle 23.5/24.5 sits at -4.5c vs +EV.
+[2026-12-09 10:07:24 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-09 10:07:25 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-09 10:07:26 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 487 total tallied.
+[2026-12-09 10:07:28 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 1 unverified, 1869 total tallied.
+[2026-12-09 10:07:29 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-09 10:07:29 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-09; skipping.
+[2026-12-09 10:07:30 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-09 10:08:29 ET] promo_watch.py: OK in 59s — promo-watch: 13 listed, 0 new, 0 converter attempt(s).
+[2026-12-09 10:08:29 ET] syncing to GitHub (regular 10-minute sync)
