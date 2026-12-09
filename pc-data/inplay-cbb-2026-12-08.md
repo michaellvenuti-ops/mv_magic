@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Over 142.5 — Evansville at Ball State (TRAILING FAVE) |
 NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — Morgan St at George Mason (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 19:50:02 ET
 ## 2026-12-08 19:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 160.5 -115 — UAlbany at Cornell (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 160.5 (gap -14.5, bar 5) | H1 73 | as of 19:52:02 ET
+## 2026-12-08 19:52:42 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 141.5 — Loyola MD at Manhattan (TRAILING FAVE) | pregame favorite Manhattan trails at half (Loyola MD leads); pace is slow (proj 132.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 19:52:02 ET
