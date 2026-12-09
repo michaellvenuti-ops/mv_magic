@@ -145,3 +145,35 @@ more_vert NCAAB Kent St. Golden Central Michigan Today 7:00 PM — Total — Ove
 more_vert NCAAB West Virginia 23 Pittsburgh Today 6:00 PM — Total — Over 138 Bet365 +100 ($98) / Under 138.5 Caesars -110 ($102) — win+push at 138 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
 more_vert NFL LA Rams SF 49ers Dec-13 4:25 PM — Total — Over 45.5 Bally Bet -114 ($105) / Under 46 ProphetX +106 ($95) — win+push at 46 — push +$92.11, miss -4.30 / -2.89 on ~$200 balanced
 more_vert NCAAB Prairie View A&M Pepperdine Today 9:30 PM — Total — Over 148 Bet365 +135 ($83) / Under 148.5 Fanatics-NJ -150 ($117) — win+push at 148 — push +$78.00, miss -5.00 / -4.95 on ~$200 balanced
+## 2026-12-09T10:04:07-05:00 — wide-builds: 5 NEW wide builds
+NEW BUILD: more_vert NCAAB 4 Michigan St. Maryland Today 8:30 PM — Total — Over 146 ProphetX +108 ($95) / Under 146.5 Bally Bet -112 ($105) — win+push at 146 — push +$93.75, miss -1.25 / -2.40 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Washington St. Weber St. Today 2:00 PM — Total — Over 158.5 Bally Bet -110 ($103) / Under 159 ProphetX +104 ($97) — win+push at 159 — push +$93.64, miss -2.12 / -3.36 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Loyola Marymount Nevada Today 10:00 PM — Total — Over 148 Bet365 +100 ($98) / Under 148.5 ProphetX -109 ($102) — win+push at 148 — push +$93.58, miss -4.42 / -4.00 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Queens NC Baylor Today 8:00 PM — Total — Over 163.5 Bally Bet -117 ($105) / Under 164 Bet365 +105 ($95) — win+push at 164 — push +$89.74, miss -5.25 / -5.26 on ~$200 balanced
+NEW BUILD: more_vert NFL NO Saints CAR Panthers Dec-13 1:00 PM — Total — Over 46 ProphetX +105 ($95) / Under 46.5 theScore -115 ($105) — win+push at 46 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
+(end of new builds — full list below)
+more_vert NCAAB Eastern Illinois Kansas City Today 6:30 PM — Total — Over 140.5 Caesars -110 ($104) / Under 141 Bet365 +105 ($96) — win+push at 141 — push +$94.55, miss -3.20 / -1.45 on ~$200 balanced
+more_vert NCAAB Kent St. Golden Central Michigan Today 7:00 PM — Total — Over 149.5 FanDuel -106 ($99) / Under 151.5 Bet365 -109 ($101) — both win 150, 151 — land +$186.06, miss -6.34 / -7.60 on ~$200 balanced
+more_vert NCAAB NJIT New Haven Today 7:00 PM — Total — Over 126.5 DraftKings -188 ($125) / Under 129.5 Bet365 +155 ($75) — both win 127, 128, 129 — land +$182.74, miss -8.75 / -8.51 on ~$200 balanced
+more_vert NCAAB NJIT New Haven Today 7:00 PM — Total — Over 131.5 Bally Bet -110 ($102) / Under 132 Bet365 +100 ($98) — win+push at 132 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NCAAB New Hampshire Marquette Today 7:30 PM — Total — Over 134.5 FanDuel -110 ($104) / Under 135 Bet365 +105 ($96) — win+push at 135 — push +$94.55, miss -3.20 / -1.45 on ~$200 balanced
+more_vert NCAAB New Hampshire Marquette Today 7:30 PM — Total — Over 136 Bet365 +100 ($98) / Under 136.5 Bally Bet -108 ($102) — win+push at 136 — push +$94.44, miss -3.56 / -4.00 on ~$200 balanced
+more_vert NCAAB Prairie View A&M Pepperdine Today 9:30 PM — Total — Over 148 Bet365 +135 ($83) / Under 148.5 Fanatics-NJ -150 ($117) — win+push at 148 — push +$78.00, miss -5.00 / -4.95 on ~$200 balanced
+more_vert NCAAB Prairie View A&M Pepperdine Today 9:30 PM — Total — Over 149 Bet365 +150 ($78) / Under 149.5 Fanatics-NJ -165 ($122) — win+push at 149 — push +$73.94, miss -4.06 / -5.00 on ~$200 balanced
+more_vert NCAAB Queens NC Baylor Today 8:00 PM — Total — Over 162.5 FanDuel -110 ($102) / Under 163 Bet365 +100 ($98) — win+push at 163 — push +$92.73, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NCAAB UMass Lowell Sacred Heart Today 11:00 AM — Total — Over 149 Bet365 -105 ($104) / Under 149.5 ProphetX +111 ($96) — win+push at 149 — push +$106.56, miss +2.56 / +3.05 on ~$200 balanced
+more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM — Total — Over 148 Bet365 -110 ($102) / Under 148.5 HardRock +100 ($98) — win+push at 148 — push +$98.00, miss -4.00 / -5.27 on ~$200 balanced
+more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM — Total — Over 149 Bet365 +100 ($98) / Under 149.5 FanDuel -110 ($102) — win+push at 149 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+more_vert NCAAB UT Arlington Stephen F. Austin Today 7:30 PM — Total — Over 153 Bet365 +160 ($75) / Under 153.5 DraftKings -180 ($125) — win+push at 153 — push +$69.44, miss -5.56 / -5.00 on ~$200 balanced
+more_vert NCAAB West Virginia 23 Pittsburgh Today 6:00 PM — Total — Over 138 Bet365 +100 ($98) / Under 138.5 Caesars -110 ($102) — win+push at 138 — push +$92.73, miss -5.27 / -4.00 on ~$200 balanced
+more_vert NCAAF Western Michigan Texas St. Dec-21 2:30 PM — Total — Over 55.5 BetRivers -108 ($101) / Under 56 Fanatics-NJ -105 ($99) — win+push at 56 — push +$93.52, miss -6.71 / -5.48 on ~$200 balanced
+more_vert NFL CHI Bears BUF Bills Dec-19 8:20 PM — Total — Over 51.5 Bally Bet -104 ($99) / Under 52 Caesars -109 ($101) — win+push at 52 — push +$95.19, miss -6.34 / -5.81 on ~$200 balanced
+more_vert NFL CHI Bears MIA Dolphins Dec-13 1:00 PM — Total — Over 43 ProphetX +107 ($95) / Under 43.5 Fanatics-NJ -115 ($105) — win+push at 43 — push +$91.30, miss -3.70 / -3.35 on ~$200 balanced
+more_vert NFL IND Colts PHI Eagles Dec-13 1:00 PM — Total — Over 40.5 HardRock -115 ($105) / Under 41 ProphetX +106 ($95) — win+push at 41 — push +$91.30, miss -4.30 / -3.70 on ~$200 balanced
+more_vert NFL LA Rams SF 49ers Dec-13 4:25 PM — Total — Over 45.5 Bally Bet -114 ($105) / Under 46 ProphetX +106 ($95) — win+push at 46 — push +$92.11, miss -4.30 / -2.89 on ~$200 balanced
+more_vert NFL PIT Steelers JAX Jaguars Dec-14 8:15 PM — Total — Over 39 BetMGM -110 ($103) / Under 39.5 Bally Bet +102 ($97) — win+push at 39 — push +$98.94, miss -4.06 / -3.36 on ~$200 balanced
+more_vert NCAAB 4 Michigan St. Maryland Today 8:30 PM — Total — Over 146 ProphetX +108 ($95) / Under 146.5 Bally Bet -112 ($105) — win+push at 146 — push +$93.75, miss -1.25 / -2.40 on ~$200 balanced
+more_vert NCAAB Washington St. Weber St. Today 2:00 PM — Total — Over 158.5 Bally Bet -110 ($103) / Under 159 ProphetX +104 ($97) — win+push at 159 — push +$93.64, miss -2.12 / -3.36 on ~$200 balanced
+more_vert NCAAB Loyola Marymount Nevada Today 10:00 PM — Total — Over 148 Bet365 +100 ($98) / Under 148.5 ProphetX -109 ($102) — win+push at 148 — push +$93.58, miss -4.42 / -4.00 on ~$200 balanced
+more_vert NCAAB Queens NC Baylor Today 8:00 PM — Total — Over 163.5 Bally Bet -117 ($105) / Under 164 Bet365 +105 ($95) — win+push at 164 — push +$89.74, miss -5.25 / -5.26 on ~$200 balanced
+more_vert NFL NO Saints CAR Panthers Dec-13 1:00 PM — Total — Over 46 ProphetX +105 ($95) / Under 46.5 theScore -115 ($105) — win+push at 46 — push +$91.30, miss -3.70 / -5.25 on ~$200 balanced
