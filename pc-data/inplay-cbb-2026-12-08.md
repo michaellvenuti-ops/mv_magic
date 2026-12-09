@@ -61,3 +61,5 @@ NEW IN-PLAY CBB: PLAY: Under 131.5 -110 — South Dakota at Montana (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Under 150.5 -110 — IU Indy at Kansas St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 21:51:01 ET
 ## 2026-12-08 21:52:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 164.5 — N Dakota St at Idaho (2ND BITE) | 1H total 89 cleared implied 1H line 75.25 by +13.8; pace proj 178.0 vs live total 164.5 -- take the Over again at the half | H1 89 | as of 21:52:02 ET
+## 2026-12-08 21:53:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 120.5 — Maine at DePaul (TRAILING FAVE) | pregame favorite DePaul trails at half (Maine leads); pace is slow (proj 102.0 vs live 120.5) — the comeback-fave rule bets Over anyway | H1 51 | as of 21:53:02 ET
