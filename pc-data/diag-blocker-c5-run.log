@@ -1,0 +1,23 @@
+== TR off PPP ==
+  HTTP 200 bytes 340765
+  named=0 anon=1
+  [anon0] rows=33 header=['Rank', 'Team', '2026', 'Last 3', 'Last 1', 'Home', 'Away', '2025']
+    first 3: [{'Rank': '1', 'Team': 'San Francisco', '2026': '0.513', 'Last 3': '0.489', 'Last 1': '0.516', 'Home': '0.494', 'Away': '0.530', '2025': '0.388'}, {'Rank': '2', 'Team': 'Buffalo', '2026': '0.456', 'Last 3': '0.317', 'Last 1': '0.421', 'Home': '0.411', 'Away': '0.507', '2025': '0.440'}, {'Rank': '3', 'Team': 'Jacksonville', '2026': '0.456', 'Last 3': '0.340', 'Last 1': '0.141', 'Home': '0.658', 'Away': '0.366', '2025': '0.434'}]
+== TR opp PPP ==
+  HTTP 200 bytes 340897
+  named=0 anon=1
+  [anon0] rows=33 header=['Rank', 'Team', '2026', 'Last 3', 'Last 1', 'Home', 'Away', '2025']
+    first 3: [{'Rank': '1', 'Team': 'Kansas City', '2026': '0.250', 'Last 3': '0.173', 'Last 1': '0.192', 'Home': '0.224', 'Away': '0.267', '2025': '0.331'}, {'Rank': '2', 'Team': 'Minnesota', '2026': '0.270', 'Last 3': '0.391', 'Last 1': '0.315', 'Home': '0.268', 'Away': '0.273', '2025': '0.325'}, {'Rank': '3', 'Team': 'Seattle', '2026': '0.289', 'Last 3': '0.242', 'Last 1': '0.179', 'Home': '0.275', 'Away': '0.309', '2025': '0.270'}]
+== TR plays/game ==
+  HTTP 200 bytes 339285
+  named=0 anon=1
+  [anon0] rows=33 header=['Rank', 'Team', '2026', 'Last 3', 'Last 1', 'Home', 'Away', '2025']
+    first 3: [{'Rank': '1', 'Team': 'Chicago', '2026': '68.9', 'Last 3': '64.0', 'Last 1': '62.0', 'Home': '67.7', 'Away': '70.6', '2025': '66.4'}, {'Rank': '2', 'Team': 'LA Rams', '2026': '66.8', 'Last 3': '65.7', 'Last 1': '52.0', 'Home': '61.7', 'Away': '71.8', '2025': '64.7'}, {'Rank': '3', 'Team': 'New Orleans', '2026': '66.6', 'Last 3': '69.0', 'Last 1': '69.0', 'Home': '64.3', 'Away': '68.8', '2025': '63.2'}]
+== nflverse CSVs from PC ==
+  week 2026: HTTP 200 bytes 5960057
+    header: player_id,player_name,player_display_name,position,position_group,headshot_url,season,week,season_type,game_id,team,opponent_team,completions,attempts,passing_yards,passing_tds,passing_interceptions,sacks_suffered,sack_y
+    lines: 13387
+  reg 2026: HTTP 200 bytes 825886
+    header: player_id,player_name,player_display_name,position,position_group,headshot_url,season,season_type,recent_team,games,completions,attempts,passing_yards,passing_tds,passing_interceptions,sacks_suffered,sack_yards_lost,sack
+    lines: 1895
+DIAG5 WROTE C:\Users\venut\pc-scans\data\diag-blocker-c5-2026-12-09.txt
