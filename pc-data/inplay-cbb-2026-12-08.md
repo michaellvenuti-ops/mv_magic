@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Under 138.5 -110 — Bethune at Virginia (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Over 153.5 -115 — Presbyterian at ETSU (2ND BITE) | 1H total 81 cleared implied 1H line 66.75 by +14.2; pace proj 162.0 vs live total 153.5 -- take the Over again at the half | H1 81 | as of 19:56:02 ET
 ## 2026-12-08 19:58:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -120 — Boston U at Saint Joseph's (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 138.5 (gap -16.5, bar 5) | H1 61 | as of 19:58:02 ET
+## 2026-12-08 19:58:25 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 180.5 — Hampton at Wake Forest (2ND BITE) | 1H total 103 cleared implied 1H line 71.75 by +31.2; pace proj 206.0 vs live total 180.5 -- take the Over again at the half | H1 103 | as of 19:58:02 ET
