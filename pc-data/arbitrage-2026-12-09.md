@@ -22,3 +22,7 @@ more_vert NCAAB NJIT New Haven Today 7:00 PM / Today 7:00 PM / table / Total Ove
 ## 2026-12-09T08:37:53-05:00 — arbitrage: 64 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-09T09:50:57-05:00 — arbitrage: 71 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-09T10:51:21-05:00 — arbitrage: 62 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-09T11:53:36-05:00 — arbitrage: 52 complete pairs read, 1 NEW/CHANGED delivered — 1 NEW/CHANGED pairs
+NEW PAIR: more_vert NBA NY Knicks CHA Hornets Dec-10 7:15 PM / Dec-10 7:15 PM / table / Ast+Rebs O. Anunoby Under 7.5 / Ast+Rebs O. Anunoby 8+ / table | FanDuel | Bet365 :: {'leg1': {'side': '-136 $1,000 FanDuel', 'price': '-136', 'book': 'FanDuel', 'stake': 1000.0}, 'leg2': {'side': '+182 $615 Bet365', 'price': '+182', 'book': 'Bet365', 'stake': 615.0}, 'arb_risk': False, 'first_reported': '2026-12-09T11:53:35-05:00', 'last_seen': '2026-12-09', 'profit_pct': 7.39}
+(end of new/changed pairs — deliverable list below)
+more_vert NBA NY Knicks CHA Hornets Dec-10 7:15 PM / Dec-10 7:15 PM / table / Ast+Rebs O. Anunoby Under 7.5 / Ast+Rebs O. Anunoby 8+ / table | FanDuel | Bet365 :: {'leg1': {'side': '-136 $1,000 FanDuel', 'price': '-136', 'book': 'FanDuel', 'stake': 1000.0}, 'leg2': {'side': '+182 $615 Bet365', 'price': '+182', 'book': 'Bet365', 'stake': 615.0}, 'arb_risk': False, 'first_reported': '2026-12-09T11:53:35-05:00', 'last_seen': '2026-12-09', 'profit_pct': 7.39}
