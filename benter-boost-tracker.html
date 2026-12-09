@@ -14,8 +14,8 @@ th{background:#161b22;color:#9da7b3}
 .box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
 </style></head><body>
 <h1>Benter Boost Tracker</h1>
-<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 8, 2026 by Mac</p>
-<div class="sub">Mack, Vol. 1 model 1.5 — Benter logit blend (w=0.5 prior). Paper only, $100 flat. Updated 2026-12-08 01:40 PM ET.</div>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 9, 2026 by Mac</p>
+<div class="sub">Mack, Vol. 1 model 1.5 — Benter logit blend (w=0.5 prior). Paper only, $100 flat. Updated 2026-12-09 09:44 AM ET.</div>
 <div class="box"><b>How it works (Mack, Vol. 1 — model 1.5, Benter boost).</b>
 Every live model's flag is re-priced against the market: the model's
 probability is blended with the market's vig-free implied probability in
@@ -35,8 +35,8 @@ models the blend helps, and which it hurts.
 <i>v1 limits: derivatives / stale props / synthetic hold have no priced
 flags to blend yet; props grade from the ESPN summary API, not
 Basketball-Reference.</i></div>
-<h2>Paper record</h2><p><b>111-118-0</b> (0 void) &nbsp;·&nbsp; <b>$+1551.48</b> over 229 settled &nbsp;·&nbsp; ROI +6.8%</p>
-<h2>Per-model — raw edge vs blended edge</h2><div class="wrap"><table><tr><th>Model</th><th>Candidates</th><th>Mean raw edge</th><th>Mean blended edge</th><th>Raw-rule flags</th><th>Blended-rule flags</th><th>Verdict</th></tr><tr><td>Sixers props (Mack)</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Elo ratings</td><td>4</td><td>+30.2%</td><td>+13.8%</td><td>4</td><td>4</td><td>blend kept 4 of 4 raw flags</td></tr><tr><td>NBA BPM team model</td><td>6</td><td>+31.6%</td><td>+18.1%</td><td>6</td><td>6</td><td>blend kept 6 of 6 raw flags</td></tr><tr><td>NHL xG</td><td>4</td><td>+10.8%</td><td>+3.7%</td><td>4</td><td>1</td><td>blend kept 1 of 4 raw flags</td></tr><tr><td>Derivative pricing</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Stale props</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Synthetic hold</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr></table></div><p>Blend weight w=0.5 is a prior, not a fit: no out-of-sample (model prob, market prob, outcome) sample exists yet. The Elo backtest (2,605 games) validates the Elo model alone, not the blend weight. Settled counts accumulate in each model's own record for a future fit.</p>
+<h2>Paper record</h2><p><b>111-129-0</b> (0 void) &nbsp;·&nbsp; <b>$+451.48</b> over 240 settled &nbsp;·&nbsp; ROI +1.9%</p>
+<h2>Per-model — raw edge vs blended edge</h2><div class="wrap"><table><tr><th>Model</th><th>Candidates</th><th>Mean raw edge</th><th>Mean blended edge</th><th>Raw-rule flags</th><th>Blended-rule flags</th><th>Verdict</th></tr><tr><td>Sixers props (Mack)</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Elo ratings</td><td>4</td><td>+30.2%</td><td>+13.8%</td><td>4</td><td>4</td><td>blend kept 4 of 4 raw flags</td></tr><tr><td>NBA BPM team model</td><td>6</td><td>+31.6%</td><td>+18.1%</td><td>6</td><td>6</td><td>blend kept 6 of 6 raw flags</td></tr><tr><td>NHL xG</td><td>4</td><td>+10.8%</td><td>+3.7%</td><td>4</td><td>1</td><td>blend kept 1 of 4 raw flags</td></tr><tr><td>Derivative pricing</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Stale props</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr><tr><td>Synthetic hold</td><td>0</td><td>—</td><td>—</td><td>0</td><td>0</td><td>no flags today</td></tr></table></div><p>Blend weight w=0.5 is a prior, not a fit: no out-of-sample (model prob, market prob, outcome) sample exists yet. Settled counts accumulate in each model's own record for a future fit.</p>
 <h2>Latest day — 2026-12-08</h2>
 <p class="sub">Lines: HaterPicks san-jose-sharks-vs-seattle-kraken (best price per side, placeable books)</p>
 <p>Benter logit blend, w=0.5 prior (not fitted). 14 candidate(s) from 3 model(s), 11 blended flag(s). Measured holds: game 0.038, prop None.</p>
