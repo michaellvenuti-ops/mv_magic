@@ -19569,3 +19569,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 11:52:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-09; skipping.
 [2026-12-09 11:52:04 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-09 11:52:04 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 11:52:49 ET] sync_to_github.py: FAILED (exit 1) in 45s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 11:53:37 ET] dh_arbitrage.py: OK in 19s — ARBITRAGE: more_vert NBA NY Knicks CHA Hornets Dec-10 7:15 PM / Dec-10 7:15 PM / table / Ast+Rebs O. Anunoby Under 7.5 / Ast+Rebs O. Anunoby 8+ / table | FanDue
+[2026-12-09 11:53:53 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-09 11:53:53 ET] syncing to GitHub (regular 10-minute sync)
