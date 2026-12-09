@@ -43,3 +43,7 @@ NEW IN-PLAY CBB: PLAY: Under 126.5 -115 — Binghamton at Delaware St (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 125.5 -115 — Omaha at Texas Tech (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 125.5 (gap -27.5, bar 5) | H1 49 | as of 20:27:01 ET
 ## 2026-12-08 20:49:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 149.5 -117 — UTSA at SMU (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 149.5 (gap -21.5, bar 5) | H1 64 | as of 20:49:05 ET
+## 2026-12-08 20:50:08 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 124.5 -110 — UT Rio Grande at Texas St (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 124.5 (gap -20.5, bar 5) | H1 52 | as of 20:50:06 ET
+## 2026-12-08 20:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 121.5 -110 — Green Bay at Bradley (PACE) | pace proj 100.0 (H1 50 x 2) vs live total 121.5 (gap -21.5, bar 5) | H1 50 | as of 20:52:02 ET
