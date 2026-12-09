@@ -19515,3 +19515,15 @@
 [2026-12-09 11:45:26 ET] public_fade.py: OK in 3s
 [2026-12-09 11:48:30 ET] dh_positive_ev.py: OK in 184s — positive-ev: 9 new plays (0 game-total UNDERs retired, inverse still tracked); 9 CSV rows (regular + inverse) in C:\Users\venut\pc-scans\data\positive-ev-2026-1
 [2026-12-09 11:48:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 11:49:19 ET] sync_to_github.py: FAILED (exit 1) in 49s — AssertionError: refusing non-pc-data path: first-half-board.html
+[2026-12-09 11:50:18 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 90 events (61 with odds), db total 361680 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 11:51:55 ET] dh_sog_middles.py: OK in 97s — - 0 deliverables this run
+[2026-12-09 11:51:56 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Seattle 23.5/24.5 sits at -3.5c vs +EV.
+[2026-12-09 11:51:56 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-09 11:51:57 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-09 11:51:58 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 487 total tallied.
+[2026-12-09 11:52:00 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 1869 total tallied.
+[2026-12-09 11:52:01 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-09 11:52:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-09; skipping.
+[2026-12-09 11:52:04 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-09 11:52:04 ET] syncing to GitHub (regular 10-minute sync)
