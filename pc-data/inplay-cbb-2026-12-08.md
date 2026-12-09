@@ -3,3 +3,5 @@
 NEW IN-PLAY CBB: PLAY: Under 110.5 -110 — Bucknell at UMBC (PACE) | pace proj 76.0 (H1 38 x 2) vs live total 110.5 (gap -34.5, bar 5) | H1 38 | as of 18:47:02 ET
 ## 2026-12-08 19:24:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -110 — Denver at Kansas City (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 145.5 (gap -5.5, bar 5) | H1 70 | as of 19:24:02 ET
+## 2026-12-08 19:25:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 146.5 — Alabama at Houston (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 146.5 (gap -16.5, bar 5) | H1 65 | as of 19:25:01 ET
