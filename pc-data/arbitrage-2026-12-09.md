@@ -20,3 +20,4 @@ more_vert NFL TEN Titans DET Lions Dec-13 1:00 PM / Dec-13 1:00 PM / table / Rus
 more_vert NCAAB NJIT New Haven Today 7:00 PM / Today 7:00 PM / table / Total Over 131.5 / Alt Total Under 131.5 / table | BetMGM | Bet365 :: {'leg1': {'side': '-105 $1,000 BetMGM', 'price': '-105', 'book': 'BetMGM', 'stake': 1000.0}, 'leg2': {'side': '+120 $887 Bet365', 'price': '+120', 'book': 'Bet365', 'stake': 887.0}, 'arb_risk': False, 'first_reported': '2026-12-09T04:53:52-05:00', 'last_seen': '2026-12-09', 'profit_pct': 3.41}
 ## 2026-12-09T06:43:34-05:00 — arbitrage: 48 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-09T08:37:53-05:00 — arbitrage: 64 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-09T09:50:57-05:00 — arbitrage: 71 complete pairs read, 0 NEW/CHANGED delivered
