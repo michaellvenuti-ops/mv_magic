@@ -1,0 +1,23 @@
+pip install playwright-stealth: rc=0 tail=
+[notice] A new release of pip is available: 23.1.2 -> 26.3
+[notice] To update, run: C:\Users\venut\AppData\Local\Programs\Python\Python312\python.exe -m pip install --upgrade pip
+
+playwright_stealth: import FAILED cannot import name 'stealth_sync' from 'playwright_stealth' (C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright_stealth\__init__.py)
+== 1. PFR rushing.htm with stealth, 30s poll ==
+  t+ 2s title='Just a moment...' table_present=False
+  t+ 4s title='Just a moment...' table_present=False
+  t+ 6s title='Just a moment...' table_present=False
+  t+ 8s title='Just a moment...' table_present=False
+  t+10s title='Just a moment...' table_present=False
+  t+12s title='Just a moment...' table_present=False
+  t+14s title='Just a moment...' table_present=False
+  t+16s title='Just a moment...' table_present=False
+  t+18s title='Just a moment...' table_present=False
+  t+20s title='Just a moment...' table_present=False
+  t+22s title='Just a moment...' table_present=False
+  t+24s title='Just a moment...' table_present=False
+  t+26s title='Just a moment...' table_present=False
+  t+28s title='Just a moment...' table_present=False
+  t+30s title='Just a moment...' table_present=False
+  STEALTH CLEARED CF: False
+== 2. Ourlads QB depth chart: all rows + cell HTML ==
