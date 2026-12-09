@@ -19589,3 +19589,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-09 12:02:05 ET] odds_recorder.py: OK in 29s — SUMMARY: recorded 90 events (61 with odds), db total 361860 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-09 12:02:53 ET] dh_nhl_totals_middles.py: OK in 48s — NHL TOTAL MIDDLE: more_vert NHL CGY Flames NY Islanders Dec-10 7:00 PM / Dec-10 7:00 PM / table / Total Over 5.5 / Total Under 6 / table | Fliff | BetMGM — wind
 [2026-12-09 12:02:53 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 12:04:11 ET] sync_to_github.py: OK in 78s —   ok: team-total-middles-board-pc.html
+[2026-12-09 12:04:36 ET] notify.py: OK in 25s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-09 12:08:48 ET] dh_key_number_middles.py: OK in 162s — key-number-middles: 0 basketball rows excluded (football-only rule).
+[2026-12-09 12:09:46 ET] odds_recorder.py: OK in 28s — SUMMARY: recorded 90 events (61 with odds), db total 361950 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 12:14:30 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 194s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-09 12:14:30 ET] syncing to GitHub (regular 10-minute sync)
