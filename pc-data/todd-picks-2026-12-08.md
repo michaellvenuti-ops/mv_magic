@@ -15,3 +15,5 @@ NEW TODD PLAY: Moneyline -130 :: raw: "@everyone umkc -130 ml" :: msg 1580022048
 NEW TODD PLAY: Total 66.5 -114 :: raw: "@everyone un66.5 tt Colgate -114 (at the half" :: msg 1580024970904600789 :: posted 2026-12-09T00:55:08.508Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-08 20:02:25 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 141.5 -125 :: raw: "@everyone ov141.5 ball at -125 (at the half" :: msg 1580026684063883426 :: posted 2026-12-09T01:01:56.957Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-08 20:25:42 ET — 1 NEW Todd play
+NEW TODD PLAY: Spread -8.5 -120 :: raw: "@everyone Uab -8.5 -120" :: msg 1580032516381876338 :: posted 2026-12-09T01:25:07.490Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
