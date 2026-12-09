@@ -29,3 +29,7 @@ NEW IN-PLAY CBB: PLAY: Over 141.5 — Loyola MD at Manhattan (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Under 144.5 -112 — Belmont at UAB (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 19:54:02 ET
 ## 2026-12-08 19:56:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -110 — Bethune at Virginia (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 138.5 (gap -22.5, bar 5) | H1 58 | as of 19:56:02 ET
+## 2026-12-08 19:56:40 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 153.5 -115 — Presbyterian at ETSU (2ND BITE) | 1H total 81 cleared implied 1H line 66.75 by +14.2; pace proj 162.0 vs live total 153.5 -- take the Over again at the half | H1 81 | as of 19:56:02 ET
+## 2026-12-08 19:58:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -120 — Boston U at Saint Joseph's (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 138.5 (gap -16.5, bar 5) | H1 61 | as of 19:58:02 ET
