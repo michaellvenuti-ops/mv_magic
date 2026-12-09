@@ -637,7 +637,8 @@
   "401925713": {
    "matchup": "Bob Jones at Winthrop",
    "date": "2026-12-08",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921012": {
    "matchup": "Denver at Kansas City",
@@ -881,12 +882,15 @@
   "401921135": {
    "matchup": "Omaha at Texas Tech",
    "date": "2026-12-09",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 32.5,
    "fav_team": "Texas Tech",
    "dog_team": "Omaha",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-08T20:27:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 125.5 -115 \u2014 Omaha at Texas Tech (PACE) | pace proj 98.0 (H1 49 x 2) vs live total 125.5 (gap -27.5, bar 5) | H1 49 | as of 20:27:01 ET"
   },
   "401921806": {
    "matchup": "Bryant at Kentucky",
