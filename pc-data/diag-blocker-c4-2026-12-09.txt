@@ -1,0 +1,28 @@
+Stealth methods: ['_STEALTH_APPLIED_KEY', 'apply_stealth_async', 'apply_stealth_sync', 'warn_if_stealth_applied']
+== 1. PFR rushing.htm with Stealth().apply_stealth_sync, 30s poll ==
+  t+ 2s title='Just a moment...' table_present=False
+  t+ 4s title='Just a moment...' table_present=False
+  t+ 6s title='Just a moment...' table_present=False
+  t+ 8s title='Just a moment...' table_present=False
+  t+10s title='Just a moment...' table_present=False
+  t+12s title='Just a moment...' table_present=False
+  t+14s title='Just a moment...' table_present=False
+  t+16s title='Just a moment...' table_present=False
+  t+18s title='Just a moment...' table_present=False
+  t+20s title='Just a moment...' table_present=False
+  t+22s title='Just a moment...' table_present=False
+  t+24s title='Just a moment...' table_present=False
+  t+26s title='Just a moment...' table_present=False
+  t+28s title='Just a moment...' table_present=False
+  t+30s title='Just a moment...' table_present=False
+  STEALTH CLEARED CF: False
+== 2. Ourlads team-row first-cell innerHTML ==
+  team rows: 32
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_BUF.gif">' text='' P1='ALLEN, JOSH 18/1'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_MIA.gif">' text='' P1='McCord, Kyle T/GB'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_NE.gif">' text='' P1='Maye, Drake 24/1'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_NYJ.gif">' text='' P1='SMITH, GENO T/LV'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_BAL.gif">' text='' P1='BRISSETT, JACOBY T/Arz'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_CIN.gif">' text='' P1='BURROW, JOE 20/1'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_CLE.gif">' text='' P1='Sanders, Shedeur 25/5'
+  cell0_html='<img src="https://www.ourlads.com/images/logo_thumb_PIT.gif">' text='' P1='RUDOLPH, MASON U/Ten'
