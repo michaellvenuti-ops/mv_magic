@@ -20951,3 +20951,21 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 10:58:08 ET] steam_side.py: OK in 4s — steam-side: 1 games, no new flags (silent).
 [2026-12-10 10:58:41 ET] wide_builds.py: OK in 2s — NEW BUILD: more_vert NBA TOR Raptors MIL Bucks Today 8:15 PM — Total — Over 227.5 HardRock +100 ($98) / Under 228 ProphetX -108 ($102) — win+push at 228 — push 
 [2026-12-10 10:58:41 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-10 11:01:06 ET] sync_to_github.py: OK in 145s —   ok: team-total-middles-board-pc.html
+[2026-12-10 11:01:26 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-10 11:02:30 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 90 events (33 with odds), db total 380040 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-10 11:03:32 ET] dh_nhl_totals_middles.py: OK in 62s — NHL TOTAL MIDDLE: more_vert NHL CGY Flames NY Islanders Today 7:00 PM / Today 7:00 PM / table / Total Over 5.5 / Total Under 6 / table | FanDuel | BetMGM — wind
+[2026-12-10 11:04:37 ET] dh_prop_middles.py: OK in 64s — PROP MIDDLE CLEAN : more_vert NFL DEN Broncos NY Jets Dec-13 1:00 PM / Dec-13 1:00 PM / table / Passing Yards G. Smith Under 200.5 / Alt Pass Yards G. Smith 200
+[2026-12-10 11:06:47 ET] dh_sog_middles.py: OK in 101s — - 0 deliverables this run
+[2026-12-10 11:06:50 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New England 17.5/20.5 sits at -2.9c vs +
+[2026-12-10 11:06:51 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
+[2026-12-10 11:06:52 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-10 11:06:53 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 490 total tallied.
+[2026-12-10 11:06:55 ET] ncaab_first_score.py: FAILED (exit 1) in 2s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 11:06:56 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 11:06:57 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 11:06:57 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-10 11:09:57 ET] costco_gold.py: OK in 180s — SUMMARY: 8 items, prices 0/8, in-stock flags: 0, rate_limited: [], errors: 0
+[2026-12-10 11:10:59 ET] odds_recorder.py: OK in 32s — SUMMARY: recorded 55 events (48 with odds), db total 380095 snapshots / 2838 events, feeds ok 6 fail 0
+[2026-12-10 11:11:24 ET] dh_kalshi_poly_arb.py: OK in 25s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-10 11:11:24 ET] syncing to GitHub (regular 10-minute sync)
