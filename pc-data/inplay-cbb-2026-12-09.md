@@ -41,3 +41,5 @@ NEW IN-PLAY CBB: PLAY: Under 141.5 -115 — The Citadel at Georgia Tech (PACE) |
 NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — W Michigan at UMass (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 137.5 (gap -19.5, bar 5) | H1 59 | as of 19:57:02 ET
 ## 2026-12-09 20:19:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 136.5 -120 — New Hampshire at Marquette (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 136.5 (gap -14.5, bar 5) | H1 61 | as of 20:19:01 ET
+## 2026-12-09 20:21:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 — UT Arlington at SF Austin (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 20:21:01 ET
