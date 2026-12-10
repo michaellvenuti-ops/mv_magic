@@ -63,3 +63,5 @@ NEW IN-PLAY CBB: PLAY: Under 132.5 -115 — Northeastern at Boston College (PACE
 NEW IN-PLAY CBB: PLAY: Under 164.5 -115 — CSU Northridge at Fresno St (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 164.5 (gap -10.5, bar 5) | H1 77 | as of 21:52:04 ET
 ## 2026-12-09 21:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 154.5 -120 — Incarnate Word at Gonzaga (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 21:55:02 ET
+## 2026-12-09 22:48:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -110 — New Mexico St at Saint Mary's (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 22:48:04 ET
