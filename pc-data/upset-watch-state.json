@@ -13577,7 +13577,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 3.5,
+   "spread": 3.0,
    "fav_team": "Browns",
    "dog_team": "Falcons"
   },
@@ -14158,7 +14158,8 @@
    "fav": "home",
    "spread": 7.5,
    "fav_team": "SF Austin",
-   "dog_team": "UT Arlington"
+   "dog_team": "UT Arlington",
+   "final": true
   },
   "401920745": {
    "sport": "NCAAB",
@@ -14178,7 +14179,8 @@
    "alert_fav_score": 39,
    "alert_dog_score": 44,
    "alert_ml": -195,
-   "ml_read_at": "2026-12-09T20:44:03"
+   "ml_read_at": "2026-12-09T20:44:03",
+   "final": true
   },
   "401909530": {
    "sport": "NCAAB",
@@ -14325,7 +14327,9 @@
    "fav": "home",
    "spread": 19.5,
    "fav_team": "Pepperdine",
-   "dog_team": "Prairie View"
+   "dog_team": "Prairie View",
+   "live_ml": -6500,
+   "ml_bucket": "strong"
   },
   "401921743": {
    "sport": "NCAAB",
@@ -14333,7 +14337,7 @@
    "date": "2026-12-10",
    "alerted": false,
    "fav": "home",
-   "spread": 3.5,
+   "spread": 4.5,
    "fav_team": "BYU",
    "dog_team": "Utah State"
   },
