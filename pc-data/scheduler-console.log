@@ -21173,3 +21173,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 14:42:23 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 63 events (59 with odds), db total 381796 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 14:47:25 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 381859 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 14:48:25 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 14:50:10 ET] sync_to_github.py: OK in 105s —   ok: team-total-middles-board-pc.html
+[2026-12-10 14:50:11 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 14:52:43 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 381922 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 14:54:24 ET] dh_low_holds.py: FAILED (exit 2) in 101s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 14:58:40 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 63 events (59 with odds), db total 381985 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 14:59:50 ET] dh_key_number_middles.py: OK in 39s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-10 15:00:20 ET] syncing to GitHub (regular 10-minute sync)
