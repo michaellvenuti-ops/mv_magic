@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Absence-Adjusted Props Tracker</title><style>body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.flag{color:#f778ba;font-weight:700}.qual{color:#3fb950;font-weight:700}
+.win{color:#3fb950;font-weight:700}.loss{color:#f85149;font-weight:700}
+.tag{background:#f7ecd9;color:#9a5b00;border-radius:4px;padding:0 6px;font-size:12px;font-weight:700}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+</style></head><body>
+<h1>Absence-Adjusted Props Tracker</h1>
+<div class="sub">Mack Normal model on on/off splits — when a starter sits, price the teammates off the games he missed. Paper only, $100 flat. Updated 2026-12-10 01:51 AM ET.</div>
+<div class="box"><b>How it works (paper trial — Thon Misser, Risk Takers Ep 183 [33:32]).</b>
+When a starter sits out, the teammates who absorb the work outperform their season averages —
+e.g. a backup point guard's assist rate roughly doubles when the starter PG is out. AI models
+price off season averages and call it small-sample noise; this trial prices off the games the
+OUT player actually missed. For each NBA game with HaterPicks prop lines: confirmed-OUT
+rotation players (ESPN injuries API; &ge; 10 min/game and &ge; 5 games played) trigger an
+adjustment. For each teammate with a PTS/REB/AST line, his Basketball-Reference game log is
+split into games the OUT player missed (teammate played, OUT player has no game-log row that
+date) vs the rest — only games before the target game count. Split projection = split
+per-game mean x the same opponent factors as the Sixers model (points scale by opponent
+DRtg / league DRtg; every stat scales by opponent pace / league pace; points get a +1% home
+bump). Sigma = sample SD of the split games' stat, floored (PTS 4.0, REB 2.0, AST 1.5).
+Probability is the Mack Normal math: P(Over) = 1 &minus; Phi((line &minus; proj) / sigma).
+A prop <b>flags</b> when the split edge over the book's implied probability is <b>&ge; 5%</b>
+AND the flagged side hit in at least half of the split games. If several OUT players trigger
+for the same teammate/stat, the best edge wins. <b>Small-sample guard:</b> fewer than 3
+split games = no flag, recorded as a skip. Only confirmed OUT triggers an adjustment —
+Questionable does not. A player listed OUT is skipped; a questionable player is flagged with
+a QUESTIONABLE tag and a DNP grades as a void. Paper only — $100 flat per flag at the posted
+price, graded the next morning. <b>Falsify rule (Thon's own):</b> after 20 graded cases, if
+the record does not beat the book, drop the angle. This tracker runs ALONGSIDE the existing
+Mack models and does not change them.</div>
+<h2>Paper record</h2><p><b>0-0-0</b> (0 void) &nbsp;·&nbsp; <b>$0.00</b> over 0 settled &nbsp;·&nbsp; ROI +0.0%</p>
+<p><b>Trial progress: 0 / 20 graded cases</b> toward the falsify check — After 20 graded cases, if the record does not beat the book, drop the angle.</p>
+<div class="foot">Absence-Adjusted Props Tracker — Mack Normal model on on/off splits (Thon Misser, Risk Takers Ep 183). Paper trading only; nothing here is a bet recommendation. A morning price is never the placing price — verify live before placing. Game logs via Basketball-Reference; team ratings via the NBA Overs snapshot; injuries via ESPN; lines via HaterPicks public pages.</div>
+</body></html>
