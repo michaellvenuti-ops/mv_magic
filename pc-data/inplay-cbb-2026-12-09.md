@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 — West Virginia at Pitt (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Over 176.5 — Rider at Georgetown (2ND BITE) | 1H total 97 cleared implied 1H line 72.75 by +24.2; pace proj 194.0 vs live total 176.5 -- take the Over again at the half | H1 97 | as of 19:16:02 ET
 ## 2026-12-09 19:22:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 165.5 -119 — Michigan at Rutgers (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 165.5 (gap -9.5, bar 5) | H1 78 | as of 19:22:03 ET
+## 2026-12-09 19:42:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 147.5 — Kent State at C Michigan (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 19:42:02 ET
