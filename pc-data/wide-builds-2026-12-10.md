@@ -272,3 +272,34 @@ more_vert NBA UTA Jazz LA Lakers Today 10:15 PM — Total — Over 221 ProphetX 
 more_vert NBA UTA Jazz LA Lakers Today 10:15 PM — Total — Over 223 ProphetX +103 ($98) / Under 223.5 Bally Bet -107 ($102) — win+push at 223 — push +$95.33, miss -2.67 / -1.06 on ~$200 balanced
 more_vert NHL CGY Flames NY Islanders Today 7:00 PM — Total — Over 6 BetMGM -110 ($100) / Under 6 Caesars -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -9.09 on ~$200 balanced
 more_vert NHL CHI Blackhawks WPG Jets Today 7:00 PM — Total — Over 6 ProphetX -107 ($100) / Under 6 Caesars -106 ($100) — win+push at 6 — push +$0.00, miss -5.66 / -6.54 on ~$200 balanced
+## 2026-12-10T10:26:35-05:00 — wide-builds: 5 NEW wide builds
+NEW BUILD: more_vert NFL ATL Falcons CLE Browns Dec-13 1:00 PM — Total — Over 35 HardRock -115 ($106) / Under 35.5 ProphetX +109 ($94) — win+push at 35 — push +$102.46, miss -3.54 / -1.83 on ~$200 balanced
+NEW BUILD: more_vert NBA HOU Rockets LA Clippers Today 10:45 PM — Total — Over 221 Fanatics-NJ -110 ($100) / Under 222 ProphetX -108 ($100) — win+push at 221 and 222 — push +$92.59 / +$90.91, miss -7.41 / -9.09 on ~$200 balanced
+NEW BUILD: more_vert NCAAB Bryant Fordham Today 7:00 PM — Total — Over 138.5 HardRock +100 ($98) / Under 139 Caesars -110 ($102) — win+push at 139 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+NEW BUILD: more_vert NBA MIN Timberwolves SAC Kings Today 10:15 PM — Total — Over 216 ProphetX +107 ($95) / Under 216.5 theScore -115 ($105) — win+push at 216 — push +$91.30, miss -3.70 / -3.35 on ~$200 balanced
+NEW BUILD: more_vert NBA CLE Cavaliers MIA Heat Today 7:45 PM — Total — Over 235 ProphetX +101 ($98) / Under 235.5 Bally Bet -109 ($102) — win+push at 235 — push +$93.58, miss -4.42 / -3.02 on ~$200 balanced
+(end of new builds — full list below)
+more_vert NBA CHI Bulls ORL Magic Dec-10 7:15 PM — Total — Over 221 ProphetX +110 ($95) / Under 221.5 Bet365 -110 ($105) — win+push at 221 — push +$95.45, miss +0.45 / -0.50 on ~$200 balanced
+more_vert NBA CHI Bulls ORL Magic Today 7:15 PM — Total — Over 218.5 ProphetX -115 ($103) / Under 221 Bet365 -103 ($97) — both win 219, 220 — push at 221 — land +$183.74, miss -8.83 / -7.43 on ~$200 balanced
+more_vert NBA CHI Bulls ORL Magic Today 7:15 PM — Total — Over 219 ProphetX -115 ($105) / Under 219.5 DraftKings +106 ($95) — win+push at 219 — push +$100.70, miss -4.30 / -3.70 on ~$200 balanced
+more_vert NBA CLE Cavaliers MIA Heat Today 7:45 PM — Total — Over 234 ProphetX -117 ($106) / Under 234.5 FanDuel +108 ($94) — win+push at 234 — push +$101.52, miss -4.48 / -3.40 on ~$200 balanced
+more_vert NBA CLE Cavaliers MIA Heat Today 7:45 PM — Total — Over 236 ProphetX +103 ($97) / Under 236.5 FanDuel -110 ($103) — win+push at 236 — push +$93.64, miss -3.36 / -3.09 on ~$200 balanced
+more_vert NBA DEN Nuggets GS Warriors Today 10:15 PM — Total — Over 229.5 Bally Bet -117 ($105) / Under 230 Fanatics-NJ +105 ($95) — win+push at 230 — push +$89.74, miss -5.25 / -5.26 on ~$200 balanced
+more_vert NBA DEN Nuggets GS Warriors Today 10:15 PM — Total — Over 229.5 Bally Bet -115 ($103) / Under 231.5 Caesars -102 ($97) — both win 230, 231 — land +$184.66, miss -7.90 / -7.43 on ~$200 balanced
+more_vert NBA DEN Nuggets GS Warriors Today 10:15 PM — Total — Over 231 ProphetX -105 ($99) / Under 232 ProphetX -110 ($101) — win+push at 231 and 232 — push +$91.82 / +$94.29, miss -7.18 / -6.71 on ~$200 balanced
+more_vert NBA DET Pistons PHI 76ers Today 7:15 PM — Total — Over 214 ProphetX +102 ($98) / Under 214.5 Bet365 -107 ($102) — win+push at 214 — push +$95.33, miss -2.67 / -2.04 on ~$200 balanced
+more_vert NBA DET Pistons PHI 76ers Today 7:15 PM — Total — Over 214 ProphetX -101 ($98) / Under 215 Fanatics-NJ -110 ($102) — win+push at 214 and 215 — push +$92.73 / +$97.03, miss -5.27 / -4.97 on ~$200 balanced
+more_vert NBA HOU Rockets LA Clippers Today 10:45 PM — Total — Over 221 ProphetX +100 ($98) / Under 221.5 Bally Bet -109 ($102) — win+push at 221 — push +$93.58, miss -4.42 / -4.00 on ~$200 balanced
+more_vert NBA MIN Timberwolves SAC Kings Today 10:15 PM — Total — Over 216.5 BetMGM -110 ($103) / Under 217 ProphetX +101 ($97) — win+push at 217 — push +$93.64, miss -5.03 / -3.36 on ~$200 balanced
+more_vert NBA NY Knicks CHA Hornets Today 7:15 PM — Total — Over 209 ProphetX +107 ($95) / Under 209.5 Bally Bet -115 ($105) — win+push at 209 — push +$91.30, miss -3.70 / -3.35 on ~$200 balanced
+more_vert NBA TOR Raptors MIL Bucks Today 8:15 PM — Total — Over 225.5 Bally Bet -110 ($100) / Under 227.5 ProphetX -111 ($100) — both win 226, 227 — land +$181.00, miss -9.91 / -9.09 on ~$200 balanced
+more_vert NBA TOR Raptors MIL Bucks Today 8:15 PM — Total — Over 226.5 Bally Bet -106 ($101) / Under 227 ProphetX -101 ($99) — win+push at 227 — push +$95.28, miss -2.98 / -3.72 on ~$200 balanced
+more_vert NBA UTA Jazz LA Lakers Today 10:15 PM — Total — Over 221 ProphetX -115 ($105) / Under 221.5 Bally Bet +106 ($95) — win+push at 221 — push +$100.70, miss -4.30 / -3.70 on ~$200 balanced
+more_vert NBA UTA Jazz LA Lakers Today 10:15 PM — Total — Over 223 ProphetX +103 ($98) / Under 223.5 Bally Bet -107 ($102) — win+push at 223 — push +$95.33, miss -2.67 / -1.06 on ~$200 balanced
+more_vert NHL CGY Flames NY Islanders Today 7:00 PM — Total — Over 6 BetMGM -110 ($100) / Under 6 Caesars -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -9.09 on ~$200 balanced
+more_vert NHL CHI Blackhawks WPG Jets Today 7:00 PM — Total — Over 6 ProphetX -107 ($100) / Under 6 Caesars -106 ($100) — win+push at 6 — push +$0.00, miss -5.66 / -6.54 on ~$200 balanced
+more_vert NFL ATL Falcons CLE Browns Dec-13 1:00 PM — Total — Over 35 HardRock -115 ($106) / Under 35.5 ProphetX +109 ($94) — win+push at 35 — push +$102.46, miss -3.54 / -1.83 on ~$200 balanced
+more_vert NBA HOU Rockets LA Clippers Today 10:45 PM — Total — Over 221 Fanatics-NJ -110 ($100) / Under 222 ProphetX -108 ($100) — win+push at 221 and 222 — push +$92.59 / +$90.91, miss -7.41 / -9.09 on ~$200 balanced
+more_vert NCAAB Bryant Fordham Today 7:00 PM — Total — Over 138.5 HardRock +100 ($98) / Under 139 Caesars -110 ($102) — win+push at 139 — push +$98.00, miss -5.27 / -4.00 on ~$200 balanced
+more_vert NBA MIN Timberwolves SAC Kings Today 10:15 PM — Total — Over 216 ProphetX +107 ($95) / Under 216.5 theScore -115 ($105) — win+push at 216 — push +$91.30, miss -3.70 / -3.35 on ~$200 balanced
+more_vert NBA CLE Cavaliers MIA Heat Today 7:45 PM — Total — Over 235 ProphetX +101 ($98) / Under 235.5 Bally Bet -109 ($102) — win+push at 235 — push +$93.58, miss -4.42 / -3.02 on ~$200 balanced
