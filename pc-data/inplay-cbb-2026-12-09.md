@@ -49,3 +49,5 @@ NEW IN-PLAY CBB: PLAY: Under 135.5 -110 — Campbell at Davidson (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 136.5 -115 — UT Martin at North Alabama (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 20:33:02 ET
 ## 2026-12-09 20:57:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 156.5 -120 — AR-Pine Bluff at Murray St (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 156.5 (gap -8.5, bar 5) | H1 74 | as of 20:57:02 ET
+## 2026-12-09 20:57:29 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 155.5 -120 — Queens at Baylor (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 155.5 (gap -15.5, bar 5) | H1 70 | as of 20:57:02 ET
