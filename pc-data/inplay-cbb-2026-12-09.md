@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Under 165.5 -119 — Michigan at Rutgers (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 147.5 — Kent State at C Michigan (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 147.5 (gap -7.5, bar 5) | H1 70 | as of 19:42:02 ET
 ## 2026-12-09 19:44:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 147.5 -105 — Purdue FW at Xavier (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 147.5 (gap -5.5, bar 5) | H1 71 | as of 19:44:02 ET
+## 2026-12-09 19:46:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 131.5 — North Dakota at SIUE (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 131.5 (gap -15.5, bar 5) | H1 58 | as of 19:46:02 ET
