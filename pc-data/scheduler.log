@@ -21171,3 +21171,26 @@
 [2026-12-10 15:33:16 ET] odds_recorder.py: OK in 38s — SUMMARY: recorded 63 events (59 with odds), db total 382363 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 15:37:07 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 81s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-10 15:37:07 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 15:38:47 ET] sync_to_github.py: OK in 100s —   ok: team-total-middles-board-pc.html
+[2026-12-10 15:38:48 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 15:39:21 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 63 events (59 with odds), db total 382426 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 15:39:23 ET] wide_builds.py: OK in 2s — wide_builds: 7 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 15:40:24 ET] dh_game_middles.py: OK in 31s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 15:41:12 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-10 15:41:31 ET] dh_basketball_key_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-10 15:42:09 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 15:42:12 ET] rlm.py: OK in 3s
+[2026-12-10 15:42:15 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 15:42:46 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-10 15:43:04 ET] dh_prop_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-10 15:43:22 ET] dh_sog_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-10 15:43:23 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Minnesota 22.5/24.5 sits at -4.0c vs +EV
+[2026-12-10 15:43:24 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
+[2026-12-10 15:43:25 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-10 15:43:26 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 490 total tallied.
+[2026-12-10 15:43:28 ET] ncaab_first_score.py: FAILED (exit 1) in 2s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 15:43:29 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 15:44:31 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 382489 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 15:45:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 15:45:03 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-10 15:49:03 ET] syncing to GitHub (regular 10-minute sync)
