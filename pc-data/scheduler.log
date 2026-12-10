@@ -21296,3 +21296,16 @@
 [2026-12-10 17:28:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 383623 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 17:33:24 ET] dh_key_number_middles.py: OK in 30s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
 [2026-12-10 17:33:24 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 17:34:21 ET] sync_to_github.py: OK in 57s —   ok: team-total-middles-board-pc.html
+[2026-12-10 17:34:21 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-10 17:34:53 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 383686 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 17:40:40 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 77s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 17:41:12 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 383749 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 17:41:14 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 17:43:05 ET] dh_game_middles.py: OK in 21s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 17:43:22 ET] dh_nhl_totals_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-10 17:44:13 ET] dh_basketball_key_middles.py: OK in 20s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-10 17:44:45 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 17:44:49 ET] rlm.py: OK in 3s
+[2026-12-10 17:44:51 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 17:44:51 ET] syncing to GitHub (regular 10-minute sync)
