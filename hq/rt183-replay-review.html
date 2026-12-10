@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — Replay-Review Live Spots (Edge #8)</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+code{background:#161b22;padding:1px 5px;border-radius:4px}
+</style></head><body>
+<h1>Risk Takers Ep. 183 — Replay-Review Live Spots</h1>
+<div class="sub">Edge #8 [36:26] from &ldquo;Confidence in Weird Markets &amp; Person of The
+Year Touting w/ Thon Misser&rdquo;, Dec 9, 2026. Paper only. Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">HUMAN WATCH &mdash; NO SCANNER</span>
+<span class="tag">NO AUTO-FLAGGING</span><span class="tag">FEEDS VERIFIED DEC 9</span></div>
+
+<div class="box"><b>What this page is.</b> The episode&rsquo;s live-trading claim,
+paraphrased: in football, reviews make odds trade wide and bounce violently;
+one look at a replay can give very high confidence a fumble call is overturned,
+and the market keeps bouncing for a while after, so make orders placed high get
+taken. This page turns that into a watch spec with a paper-track log: the exact
+trigger, what the human judge checks on the replay, how a paper order is
+recorded and graded, and the rule that would kill the idea. Nothing here is a
+bet, no scanner has been built, and no money has been risked. Edge #6
+(absence-adjusted props) is a separate build and is not covered here.</div>
+
+<h2>Feasibility verdict: watchable by a human, feeds exist, automation unproven</h2>
+<p>Both halves of the watch have a real, reachable feed — verified Dec 9, 2026
+from the Mac, no new sign-up, no new credential, no payment. What does
+<b>not</b> exist is a structured &ldquo;review in progress&rdquo; signal, and the two
+things that would decide whether a machine could help at all — whether the
+review flag appears before the outcome, and whether the odds actually bounce
+wide during a review — could not be tested live, because no NFL or college
+game was running during verification. The watch below is therefore
+<b>human-only</b>: the human watches the broadcast, the log does the judging.</p>
+
+<div class="wrap"><table>
+<tr><th>Feed</th><th>What it gives</th><th>How it was verified</th><th>Limit</th></tr>
+<tr><td>ESPN public summary API<br><code>site.api.espn.com/.../summary?event=</code></td>
+<td>Play-by-play text. Review plays carry the trigger
+(<i>challenged the ruling</i>, <i>Replay Official reviewed</i>,
+<i>under automatic review</i>) and the outcome
+(<i>REVERSED</i> / <i>Upheld</i>) in the same play entry.</td>
+<td>Dec 9: 18 games, Dec 5&ndash;7 (12 NFL Dec 6, 1 NFL Dec 7, 5 CFB Dec 5).
+36 review plays found; 15 of 18 games had at least one. The fumble case in
+the episode is directly attested: LAC@TB had two fumble reviews, both
+REVERSED.</td>
+<td>Text only, no structured flag. The outcome is appended to the same play
+entry — whether an intermediate &ldquo;under review&rdquo; state is observable
+<i>before</i> the outcome lands is <b>untested live</b>.</td></tr>
+<tr><td>Kalshi public orderbook<br><code>/markets/&#123;ticker&#125;/orderbook</code></td>
+<td>Live prices for in-progress game markets. The markets-list endpoint
+returns null ask/bid for live markets, so the orderbook is the only live
+price source. No key, no signing.</td>
+<td>Already in production use: the Mac live pilot loop reads it
+(<code>kalshi_live_loop.py</code>, running Dec 9), and the scanner has a
+<code>--live</code> mode for in-progress games&rsquo; main markets.</td>
+<td>Pilot polls every 5 minutes — far too slow for a review window. A review
+poller would need ~10&ndash;15s cadence, which is untested against Kalshi&rsquo;s
+rate limits (the scanner already handles 429s with backoff). Whether the
+book actually goes wide during a review is <b>untested live</b>.</td></tr>
+<tr><td>Novig public catalog<br><code>/v3/public/catalog/...</code></td>
+<td>Live prices, keyless. The paper taker bot already re-checks live asks
+from it.</td>
+<td>In production use on the Mac (<code>novig_taker.py</code>).</td>
+<td>Same untested-during-a-review caveat as Kalshi. Backup venue, not the
+primary: the episode&rsquo;s make-order logic is a prediction-market maker
+play, and Kalshi is the venue with the live pilot.</td></tr>
+<tr><td>Sportsbook live lines</td>
+<td>None available to a machine.</td>
+<td>DarkHorse is PC-browser only and session-bound; there is no live-lines
+API in the existing tooling.</td>
+<td>Human-only: check the book app by hand if you want a second venue.</td></tr>
+</table></div>
+
+<h2>Measured base rates (Dec 5&ndash;7, 2026 — 18 games, 36 review plays)</h2>
+<ul>
+<li><b>Reviews are common:</b> 36 review plays across 18 games — 2.0 per game.
+15 of 18 games had at least one.</li>
+<li><b>Base overturn rate is a coin flip, not a layup:</b> of the 36 review
+plays, 14 were REVERSED, 17 Upheld, 5 carried no outcome in the text. Among
+the 31 with a stated outcome, <b>14/31 (45%) overturned</b>. That is the base
+rate for <i>all</i> reviews — the episode&rsquo;s high-confidence claim is only
+about <i>clear</i> replays, which is exactly why the log below grades the
+clear subset separately. If clear reads overturn at the base rate, the claim
+is dead.</li>
+<li><b>The window is minutes, not seconds — usually:</b> play-to-next-play gap
+(a ceiling on review + reset time) median 197s, range 9&ndash;548s. The ruling
+lands partway through that gap, so the actionable window is shorter than the
+gap, by an amount that is unmeasured. The 9-second minimum means some
+reviews resolve before a human can do anything at all.</li>
+</ul>
+
+<h2>The exact trigger</h2>
+<p>All three conditions must hold before anything is logged as a paper order.
+A flag with no clear read, or a clear read with no width, is logged as a
+flag only — it still counts in the base-rate columns, never as a paper
+order.</p>
+<ol>
+<li><b>Review flag.</b> During a live CFB or NFL game, the ESPN summary
+play-by-play (polled every 10&ndash;15s while games are in progress) shows a new
+play whose text contains <i>challenged the</i>, <i>Replay Official
+reviewed</i>, or <i>under review</i>, on a play that affects possession,
+score, or field position: fumble, catch/completion, touchdown, first down,
+or spot. Record the flag time.</li>
+<li><b>Width.</b> At flag time, the Kalshi GAME (moneyline) market for that
+game shows an orderbook spread (best ask &minus; best bid, on the side that
+benefits from the overturn) of <b>&ge; 10&cent;</b>. This threshold is an
+<b>uncalibrated starting value</b> — a liquid game market usually sits at
+1&ndash;3&cent;, so 10&cent; is wide by that standard, but no review-window spread
+has ever been measured. Log the spread on <i>every</i> flag so the threshold
+can be revised after 20 logged flags. If the spread is under 10&cent;, log
+the flag, take no paper order.</li>
+<li><b>Clear human read.</b> The human watches the broadcast replay and the
+read passes every item on the checklist below. If any item fails, log
+<code>not-clear</code> and take no paper order.</li>
+</ol>
+
+<h2>What the human judge checks on the replay</h2>
+<p>Log a <code>clear</code> read only if <b>all</b> of these pass. This is the
+whole skill being tested — the checklist is the definition of &ldquo;clear&rdquo;,
+and the 80% rule below grades it.</p>
+<ul>
+<li>The element under review is visible in at least one replay angle shown
+on the broadcast (e.g. for a fumble: the ball coming out, and the
+runner&rsquo;s knee/elbow relative to the ground).</li>
+<li>The replay shows the on-field call wrong on that element — not a 50/50
+judgment call, but an unambiguous miss (ball clearly out before the knee
+is down; a clear recovery by the other team).</li>
+<li>No replay angle shown contradicts the read.</li>
+<li>The ruling being reviewed is the one the replay addresses — if the
+review is about the spot and the replay only shows the catch, that is not
+a clear read on the spot.</li>
+<li>The read is written down <i>before</i> the ruling is announced. A read
+logged after the ruling is not a read; mark it <code>late</code> and exclude
+it from the hit-rate count.</li>
+</ul>
+
+<h2>Paper order convention</h2>
+<ul>
+<li><b>Venue:</b> Kalshi GAME (moneyline) market for that game, the side that
+benefits from the overturn. Novig is the backup venue if Kalshi has no live
+game market for that game.</li>
+<li><b>Paper limit:</b> a high make — best bid at flag time + 5&cent;, $100
+paper notional. (The episode&rsquo;s point is that a make order placed high gets
+taken while the market bounces; the +5&cent; is the paper stand-in for
+&ldquo;high&rdquo;, and is itself uncalibrated — log the bid so it can be
+revised.)</li>
+<li><b>Paper fill:</b> taken if, at any poll from the flag until 2 minutes
+after the ruling, the orderbook best ask is at or below the paper limit.
+This is a paper convention, not a fill guarantee — a real order could be
+queue-jumped or never reached.</li>
+<li><b>Paper exit and grading:</b> if filled, exit at the orderbook mid-price
+5 minutes after the ruling (first poll at or after ruling + 5 min). Paper
+P&amp;L per contract = exit mid &minus; fill price. Grading is
+mark-to-market after the ruling, <b>not</b> the final game result — the read
+being tested is the overturn, not the rest of the game.</li>
+<li><b>Log every flag</b>, whether or not it becomes a paper order. A log
+that only records the good ones proves nothing.</li>
+</ul>
+
+<h2>Paper-track log shape</h2>
+<p>Log file: <code>rt183-replay-review-log.csv</code> (template + live log in
+the tracker&rsquo;s hidden files). One row per review flag.</p>
+<div class="wrap"><table>
+<tr><th>Column</th><th>Meaning</th></tr>
+<tr><td><code>date</code></td><td>Game date (ET)</td></tr>
+<tr><td><code>game</code></td><td>Away @ Home</td></tr>
+<tr><td><code>league</code></td><td>NFL / CFB</td></tr>
+<tr><td><code>play_desc</code></td><td>Short description of the reviewed play</td></tr>
+<tr><td><code>review_type</code></td><td>fumble / catch / TD / first-down / spot / other</td></tr>
+<tr><td><code>flag_time_et</code></td><td>When the flag was first seen (ET)</td></tr>
+<tr><td><code>ruling_time_et</code></td><td>When the ruling appeared in the feed (ET)</td></tr>
+<tr><td><code>read</code></td><td><code>clear</code> / <code>not-clear</code> / <code>late</code> / <code>no-read</code></td></tr>
+<tr><td><code>overturned</code></td><td>Y / N (from the feed&rsquo;s REVERSED / Upheld)</td></tr>
+<tr><td><code>spread_at_flag_c</code></td><td>Kalshi GAME orderbook spread at flag time, cents</td></tr>
+<tr><td><code>paper_limit_c</code></td><td>Paper limit price, cents (blank if no paper order)</td></tr>
+<tr><td><code>paper_filled</code></td><td>Y / N (blank if no paper order)</td></tr>
+<tr><td><code>fill_price_c</code></td><td>Fill price if taken, cents</td></tr>
+<tr><td><code>exit_mid_c</code></td><td>Orderbook mid 5 min after ruling, cents</td></tr>
+<tr><td><code>paper_pnl_c</code></td><td>Exit mid &minus; fill price, cents per contract</td></tr>
+<tr><td><code>notes</code></td><td>Anything that made the read easy or hard</td></tr>
+</table></div>
+
+<h2>The falsify rule</h2>
+<p><span class="falsify">After 20 logged <code>clear</code> reads: if fewer
+than 80% overturned, the read is worse than claimed — stop logging new paper
+orders and re-examine the checklist before continuing.</span> The 80% bar is
+the episode&rsquo;s own standard for &ldquo;very high confidence&rdquo;, applied to
+the clear subset only. Two secondary checks ride along: if the paper P&amp;L
+is negative over 20 fills, the width/price rule fails even if the reads are
+right; and if the clear-read overturn rate is not clearly above the 45% base
+rate measured Dec 5&ndash;7, the checklist is not separating clear from
+unclear at all. Do not judge the idea on fewer than 20 clear reads — at that
+sample size a single miss moves the rate 5 points.</p>
+
+<h2>Latency limits — the honest section</h2>
+<ul>
+<li><b>The window is real but short.</b> Measured play-to-next-play gap:
+median ~3.3 minutes, minimum 9 seconds (n=36, Dec 5&ndash;7). The ruling
+comes partway through, so the time a human actually has to act is less
+than the gap — how much less is unmeasured.</li>
+<li><b>The flag may arrive late or already decided.</b> ESPN&rsquo;s feed
+carries the outcome in the same play entry as the trigger. If the feed only
+publishes the play once the outcome is known, the flag is useless for
+acting and only good for logging. Whether a two-stage update exists
+(&ldquo;under review&rdquo; first, outcome appended later) is the single most
+important untested fact about this watch — it decides whether even a
+machine assist is possible.</li>
+<li><b>Broadcast delay stacks on feed delay.</b> The human judges from the
+broadcast replay, which lags live play, while the market moves on the
+fastest feed. Both lags are unmeasured here; the first live test must time
+them (flag-seen time vs ruling time vs broadcast replay time).</li>
+<li><b>The human chain is the bottleneck.</b> Notice the flag, find the
+replay, judge it against five checklist items, and type a limit order —
+that is tens of seconds of human time at best, against a window that can be
+as short as seconds. Expect to miss the fast reviews entirely; the watch
+is only plausible on the median-length ones.</li>
+<li><b>The bounce is assumed, not measured.</b> Nobody has yet watched a
+Kalshi orderbook through a review and recorded the spread path. Until
+someone does, &ldquo;odds trade wide&rdquo; during reviews is the episode&rsquo;s
+claim, not a measured fact.</li>
+</ul>
+
+<h2>What would unblock a machine assist (next live test)</h2>
+<p>One live game window, no orders, observation only:</p>
+<ol>
+<li>Poll the ESPN summary for each live game every 10s; record the exact
+poll when a review text first appears and the exact poll when its outcome
+appears. That settles the two-stage question.</li>
+<li>Poll the Kalshi GAME orderbook for the same games every 10s through
+each review; record the spread path from flag to ruling + 5 min. That
+settles whether the market goes wide and for how long, and calibrates the
+10&cent; threshold.</li>
+<li>Time the human chain once: flag seen &rarr; replay judged &rarr; order
+typed. Compare against the measured window.</li>
+</ol>
+<p>If the two-stage flag does not exist, the assist is dead and the watch
+stays human-only permanently — the page and log should be updated to say so.
+If it does exist and the spread path shows a real wide window, a poller that
+<i>alerts</i> (never places) becomes worth building. No auto-flagging for
+betting under any outcome of that test.</p>
+
+<div class="warn"><b>Honest labels.</b> Paper only — nothing here is a bet and
+no money has been risked. Every claim about the edge is the episode&rsquo;s
+claim, paraphrased, not a verified winner. The feeds were verified Dec 9,
+2026 from the Mac; the review-window numbers on this page (36 review plays,
+45% base overturn rate, median 197s gap) are measured from Dec 5&ndash;7 games
+and are the only numbers here that come from data. The 10&cent; width
+threshold and the +5&cent; paper limit are uncalibrated starting values,
+labeled as such. No scanner, no auto-flagging, no orders.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript [36:26] &mdash;
+edges-extracted.md in the project folder; ESPN public summary API checks and
+Kalshi/Novig client inspection on the Mac, Dec 9, 2026. Log template:
+<code>rt183-replay-review-log.csv</code> in the tracker&rsquo;s hidden files.
+Built 2026-12-10 by build_rt183_replay_review.py. Paper only. No scanner.</div>
+</body></html>
