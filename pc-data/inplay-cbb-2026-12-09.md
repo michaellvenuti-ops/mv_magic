@@ -59,3 +59,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -109 — Michigan St at Maryland (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Over 150.5 — CA Baptist at Utah (TRAILING FAVE) | pregame favorite Utah trails at half (CA Baptist leads); pace agrees (proj 162.0 vs live 150.5) — comeback-fave Over | H1 81 | as of 21:45:02 ET
 ## 2026-12-09 21:48:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 132.5 -115 — Northeastern at Boston College (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 132.5 (gap -18.5, bar 5) | H1 57 | as of 21:48:05 ET
+## 2026-12-09 21:52:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 164.5 -115 — CSU Northridge at Fresno St (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 164.5 (gap -10.5, bar 5) | H1 77 | as of 21:52:04 ET
