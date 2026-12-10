@@ -1,5 +1,5 @@
 {
- "through": "2026-12-09",
+ "through": "2026-12-10",
  "games": [
   {
    "away": "Alabama State Hornets",
@@ -26922,6 +26922,20 @@
    "seq": "0-2>2-2>5-2>5-4>5-6>7-6>7-9>7-11>7-12>7-15>10-15>10-18>10-20>10-23>12-23>12-25>14-25>14-27>14-28>14-31>16-31>16-33>19-33>19-36>20-36>23-36>23-38>26-38>26-41>27-41>28-41>28-44>28-45>28-46>30-46>31-46>31-48>31-50>31-52>31-54>31-55>32-55>33-55>33-57>35-57>35-60>37-60>37-62>39-62>40-62>42-62>44-62>45-62>45-64>45-67>46-67>47-67>47-69>47-72>47-75>49-75>49-76>49-77>49-79>49-81>51-81>52-81>52-84>53-84>53-85>53-86>56-86>56-88>57-88>57-89>57-90>59-90>59-91",
    "ties": 1,
    "winner": "Brown Bears"
+  },
+  {
+   "date": "2026-12-10",
+   "away": "Lamar Cardinals",
+   "home": "Portland Pilots",
+   "first": "Portland Pilots",
+   "first_side": "home",
+   "first_kind": "FT",
+   "first_elapsed_sec": 113,
+   "winner": "Portland Pilots",
+   "seq": "0-1>3-1>3-4>3-7>6-7>6-9>7-9>8-9>10-9>10-10>10-11>10-14>10-16>12-16>12-19>14-19>16-19>18-19>18-20>18-21>20-21>20-23>23-23>23-25>23-26>25-26>27-26>27-28>27-31>27-33>27-36>27-37>27-38>29-38>31-38>31-39>31-40>34-40>34-41>34-42>36-42>36-44>37-44>38-44>38-46>38-48>38-50>40-50>42-50>44-50>47-50>47-51>47-52>49-52>50-52>50-54>50-56>50-57>50-58>50-59>52-59>52-60>52-61>54-61>56-61>56-63>59-63>59-66>61-66>64-66>64-68>64-69>66-69>66-70>67-70>69-70>69-73>69-75>70-75>71-75>73-75>73-78>73-79>76-79>76-81>76-84>76-86>77-86>77-88>79-88",
+   "lead_changes": 6,
+   "ties": 2,
+   "final": "79-88"
   }
  ],
  "tally": {
@@ -32286,18 +32300,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Portland Pilots": {
-   "gp": 9,
-   "scored_first": 5,
+   "gp": 10,
+   "scored_first": 6,
    "kinds": {
     "3PT": 1,
     "2PT": 3,
-    "FT": 1
+    "FT": 2
    },
-   "won_when_first": 3,
+   "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 55.6,
-   "win_pct_when_first": 60.0,
+   "scored_first_pct": 60.0,
+   "win_pct_when_first": 66.7,
    "win_pct_when_not_first": 25.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -32702,7 +32716,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Lamar Cardinals": {
-   "gp": 8,
+   "gp": 9,
    "scored_first": 6,
    "kinds": {
     "3PT": 1,
@@ -32712,9 +32726,9 @@
    "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 75.0,
+   "scored_first_pct": 66.7,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 33.3,
    "won_by_one_when_first_pct": 0.0
   },
   "Abilene Christian Wildcats": {
@@ -36927,15 +36941,15 @@
   }
  },
  "league": {
-  "games": 1923,
-  "home_scored_first": 1137,
-  "first_team_won": 1213,
+  "games": 1924,
+  "home_scored_first": 1138,
+  "first_team_won": 1214,
   "first_team_won_by_one": 19,
   "first_team_won_by_one_pct": 1.0,
   "kinds": {
    "3PT": 574,
    "2PT": 1150,
-   "FT": 199
+   "FT": 200
   },
   "avg_lead_changes": 3.8,
   "median_first_score_sec": 32,
@@ -38619,9 +38633,9 @@
    "avg_per_game": 2.67
   },
   "Portland Pilots": {
-   "games": 9,
-   "lead_changes": 47,
-   "avg_per_game": 5.22
+   "games": 10,
+   "lead_changes": 53,
+   "avg_per_game": 5.3
   },
   "Valparaiso Beacons": {
    "games": 8,
@@ -38749,9 +38763,9 @@
    "avg_per_game": 3.09
   },
   "Lamar Cardinals": {
-   "games": 8,
-   "lead_changes": 17,
-   "avg_per_game": 2.12
+   "games": 9,
+   "lead_changes": 23,
+   "avg_per_game": 2.56
   },
   "Abilene Christian Wildcats": {
    "games": 10,
