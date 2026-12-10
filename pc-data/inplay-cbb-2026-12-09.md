@@ -21,3 +21,5 @@ NEW IN-PLAY CBB: PLAY: Under 131.5 — North Dakota at SIUE (PACE) | pace proj 1
 NEW IN-PLAY CBB: PLAY: Over 163.5 — Jacksonville at South Florida (TRAILING FAVE) | pregame favorite South Florida trails at half (Jacksonville leads); pace is slow (proj 162.0 vs live 163.5) — the comeback-fave rule bets Over anyway | H1 81 | as of 19:46:02 ET
 ## 2026-12-09 19:48:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 143.5 — James Madison at NC A&T (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 143.5 (gap -15.5, bar 5) | H1 64 | as of 19:48:02 ET
+## 2026-12-09 19:49:19 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 130.5 — NJIT at New Haven (TRAILING FAVE) | pregame favorite New Haven trails at half (NJIT leads); pace is slow (proj 120.0 vs live 130.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 19:48:02 ET
