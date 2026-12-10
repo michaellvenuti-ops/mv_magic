@@ -26169,17 +26169,31 @@
   },
   {
    "date": "2026-12-09",
+   "away": "Dillard Blue Devils",
+   "home": "Tulane Green Wave",
+   "first": "Dillard Blue Devils",
+   "first_side": "away",
+   "first_kind": "2PT",
+   "first_elapsed_sec": 73,
+   "winner": "Tulane Green Wave",
+   "seq": "2-0>2-2>5-2>5-3>5-4>5-6>5-7>5-8>7-8>7-10>7-11>7-14>7-16>9-16>9-19>11-19>11-22>11-24>11-26>14-26>14-29>16-29>18-29>18-31>18-32>18-33>18-35>18-36>18-38>18-40>18-41>20-41>21-41>22-41>22-43>22-46>22-48>22-51>24-51>24-54>24-55>24-56>26-56>26-57>26-58>26-59>26-60>26-61>26-62>29-62>30-62>31-62>33-62>33-64>36-64>36-66>36-68>39-68>39-71>41-71>41-73>44-73>44-74>46-74>46-76>46-78",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "46-78"
+  },
+  {
    "away": "Sam Houston Bearkats",
-   "home": "Denver Pioneers",
+   "date": "2026-12-09",
+   "final": "77-64",
    "first": "Denver Pioneers",
-   "first_side": "home",
-   "first_kind": "FT",
    "first_elapsed_sec": 93,
-   "winner": "Sam Houston Bearkats",
-   "seq": "0-1>0-2>0-5>1-5>1-7>3-7>3-10>5-10>5-12>8-12>9-12>9-15>10-15>11-15>12-15>12-17>14-17>14-20>16-20>16-23>19-23>21-23>20-23>21-26>24-26>24-29>27-29>29-29>29-31>31-31>32-31>32-32>32-33>34-33>36-33>38-33>38-35>38-37>38-38>40-38>40-40>40-41>40-42>43-42>43-45>46-45>49-45>52-45>52-46>53-46>54-46>54-48>54-50>54-51>56-51>59-51>59-52>59-53>61-53>61-55>64-55>67-55>67-56>67-57>68-57>69-57>70-57>70-58>71-58>71-59>71-60>73-60>75-60>75-62>75-63>75-64>77-64",
+   "first_kind": "FT",
+   "first_side": "home",
+   "home": "Denver Pioneers",
    "lead_changes": 7,
+   "seq": "0-1>0-2>0-5>1-5>1-7>3-7>3-10>5-10>5-12>8-12>9-12>9-15>10-15>11-15>12-15>12-17>14-17>14-20>16-20>16-23>19-23>21-23>20-23>21-26>24-26>24-29>27-29>29-29>29-31>31-31>32-31>32-32>32-33>34-33>36-33>38-33>38-35>38-37>38-38>40-38>40-40>40-41>40-42>43-42>43-45>46-45>49-45>52-45>52-46>53-46>54-46>54-48>54-50>54-51>56-51>59-51>59-52>59-53>61-53>61-55>64-55>67-55>67-56>67-57>68-57>69-57>70-57>70-58>71-58>71-59>71-60>73-60>75-60>75-62>75-63>75-64>77-64",
    "ties": 5,
-   "final": "77-64"
+   "winner": "Sam Houston Bearkats"
   },
   {
    "away": "UMass Lowell River Hawks",
@@ -28836,7 +28850,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Tulane Green Wave": {
-   "gp": 9,
+   "gp": 10,
    "scored_first": 5,
    "kinds": {
     "3PT": 1,
@@ -28844,11 +28858,11 @@
     "FT": 0
    },
    "won_when_first": 2,
-   "won_when_not_first": 1,
+   "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 55.6,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 40.0,
-   "win_pct_when_not_first": 25.0,
+   "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Jacksonville Dolphins": {
@@ -33860,20 +33874,20 @@
    "won_by_one_when_first_pct": null
   },
   "Dillard Blue Devils": {
-   "gp": 1,
-   "scored_first": 0,
+   "gp": 2,
+   "scored_first": 1,
    "kinds": {
     "3PT": 0,
-    "2PT": 0,
+    "2PT": 1,
     "FT": 0
    },
    "won_when_first": 0,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 0.0,
-   "win_pct_when_first": null,
+   "scored_first_pct": 50.0,
+   "win_pct_when_first": 0.0,
    "win_pct_when_not_first": 0.0,
-   "won_by_one_when_first_pct": null
+   "won_by_one_when_first_pct": 0.0
   },
   "Earlham Quakers": {
    "gp": 1,
@@ -36069,19 +36083,19 @@
   }
  },
  "league": {
-  "games": 1872,
+  "games": 1873,
   "home_scored_first": 1106,
   "first_team_won": 1181,
   "first_team_won_by_one": 19,
   "first_team_won_by_one_pct": 1.0,
   "kinds": {
    "3PT": 558,
-   "2PT": 1117,
+   "2PT": 1118,
    "FT": 197
   },
   "avg_lead_changes": 3.82,
   "median_first_score_sec": 32,
-  "home_scored_first_pct": 59.1,
+  "home_scored_first_pct": 59.0,
   "first_team_win_pct": 63.1
  },
  "lead_change_team_avgs": {
@@ -36906,9 +36920,9 @@
    "avg_per_game": 2.75
   },
   "Tulane Green Wave": {
-   "games": 9,
-   "lead_changes": 22,
-   "avg_per_game": 2.44
+   "games": 10,
+   "lead_changes": 23,
+   "avg_per_game": 2.3
   },
   "Jacksonville Dolphins": {
    "games": 9,
@@ -38476,9 +38490,9 @@
    "avg_per_game": 2.0
   },
   "Dillard Blue Devils": {
-   "games": 1,
-   "lead_changes": 2,
-   "avg_per_game": 2.0
+   "games": 2,
+   "lead_changes": 3,
+   "avg_per_game": 1.5
   },
   "Earlham Quakers": {
    "games": 1,
