@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — Youth Rest Rules &amp; ITF Tennis: Data Check</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.tag.amber{background:#9e6a03}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+</style></head><body>
+<h1>Risk Takers Ep. 183 — Youth Rest Rules &amp; ITF Tennis</h1>
+<div class="sub">Edges #32 (youth-tournament rest rules) [11:57] and #34 (ITF tennis niche
+leagues) [96:12] &mdash; data-availability check and framework page. Paper only.
+Built 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">NO SCANNER &mdash; REVIEW ONLY</span>
+<span class="tag amber">YOUTH: SEASONAL BACKLOG</span><span class="tag">ITF: DATA EXISTS, FORWARD TRACK ONLY</span></div>
+
+<div class="box"><b>Verdict up front.</b> The two legs split. <b>Youth rest rules:</b>
+the rules are public, stable, and verified &mdash; but the tournament is over
+for the year, no US-regulated venue lists these games at all, and no historical
+odds archive exists to backtest against, so this leg is a <b>spec in the
+backlog</b> until August 2027. <b>ITF tennis:</b> the markets are real and
+listed daily on Polymarket with real volume &mdash; but pre-match prices cannot
+be retrieved after the fact, so there is <b>no historical backtest</b>; the only
+honest build is a forward paper-track that snapshots prices live before each
+match. Nothing on this page is a bet and no money has been risked.</div>
+
+<h2>Leg 1 — Youth-tournament rest rules (edge #32) [11:57]</h2>
+<p><b>The episode&rsquo;s claim, paraphrased:</b> in the COVID year of the Little
+League World Series, the published pitch-count rules told you who could pitch
+on a given day while the books were still hanging team-rating lines. One ace
+had struck out about 50 of his last 55 batters, and totals in his games moved
+from 6 down to 2.5. The transferable idea: for any youth or amateur tournament
+with published rest rules, map who is eligible before the books do.</p>
+
+<h3>The rules are public, stable, and verified</h3>
+<p>Little League&rsquo;s pitch-count and rest rules come from the Official Little
+League Rulebook and apply the same way in Williamsport as anywhere else. For
+league ages 11&ndash;12 (the World Series division) the cap is <b>85 pitches per
+day</b>; a pitcher may finish the batter he is facing when he reaches the cap.
+Rest runs on calendar days starting the day after the game:</p>
+<div class="wrap"><table>
+<tr><th>Pitches thrown in a day</th><th>Calendar days of rest required</th></tr>
+<tr><td>1&ndash;20</td><td class="num">0 (can pitch next day)</td></tr>
+<tr><td>21&ndash;35</td><td class="num">1</td></tr>
+<tr><td>36&ndash;50</td><td class="num">2</td></tr>
+<tr><td>51&ndash;65</td><td class="num">3</td></tr>
+<tr><td>66&ndash;85</td><td class="num">4</td></tr>
+</table></div>
+<p>Two more rules matter for an eligibility map: a pitcher who throws 41 or
+more pitches cannot catch for the rest of that day, and a player who has caught
+four or more innings cannot pitch that day. Every game has an official
+pitch-count recorder whose count is authoritative. <b>Correction to the
+extraction:</b> the episode discussion as paraphrased in the notes gave the
+bands as 0&ndash;19 / 19&ndash;35 / 35&ndash;50; the published bands are 1&ndash;20 /
+21&ndash;35 / 36&ndash;50. The one-pitch boundary difference matters at the edge
+(a 20-pitch outing needs no rest; a 21-pitch outing needs a day), so the
+published table above is the one the framework uses.</p>
+
+<h3>Why this leg cannot run now — three separate blocks</h3>
+<ul>
+<li><b>Seasonal.</b> The Little League World Series is held every August in
+South Williamsport, Pennsylvania. The 2026 edition ran August 19&ndash;30, 2026
+and is over. The next window is August 2027.</li>
+<li><b>No legal venue.</b> No US-regulated sportsbook or federally regulated
+prediction market offers LLWS markets &mdash; state regulations prohibit
+wagering on youth sports, and licensed operators follow suit. Kalshi has never
+listed LLWS markets; Polymarket offered limited LLWS odds in 2024 and has not
+since. The only books posting LLWS lines are offshore operators (BetOnline,
+Bovada, MyBookie). Little League International&rsquo;s stated position is that
+there is no place for betting on youth sports, and one offshore operator has
+publicly offered to pull LLWS lines in 2027. A paper framework can still be
+built, but there is no venue the user can legally use.</li>
+<li><b>No retrievable price history.</b> A backtest needs historical LLWS game
+lines (moneyline and total) plus per-pitcher pitch counts per game. Offshore
+odds history is not in any public API or free archive found in this check, and
+no machine-readable archive of per-game pitch counts was found either (counts
+are recorded by the official recorder, but publishing is in box-score form).
+Hand-logging during the tournament is the only route.</li>
+</ul>
+
+<h3>Transferable framework (spec, unbuilt)</h3>
+<p><span class="sketch">For any youth/amateur tournament with published rest
+rules: (1) pull the rulebook rest table before the tournament; (2) log every
+pitcher&rsquo;s pitch count after every game from the official box score;
+(3) compute the eligible-pitcher set for each upcoming game, flagging aces who
+are rested vs forced to sit; (4) compare the implied total from the
+eligibility map against the posted total; (5) paper-log the line at open and at
+close. Other youth organisations (Perfect Game, USSSA) publish pitch rules too,
+but no book lists their games at all, so LLWS is the only tournament where
+step (4) has ever had a price to compare against.</span></p>
+<p><span class="falsify">Falsify (proposed by the builder — the extraction
+states no falsify rule for this edge): over one full tournament, if the
+eligibility map never moves with the closing total, or a paper record of 20+
+plays is at or below breakeven, drop the angle. A single ace&rsquo;s hot streak
+is not evidence; the map has to beat the close.</span></p>
+
+<div class="warn"><b>SEASONAL BACKLOG — youth leg.</b> Exact missing data:
+(1) a venue legally listing the tournament — none exists under current US
+regulation; (2) a historical LLWS odds archive (offshore moneylines/totals by
+game) — not retrievable from any public source found; (3) a machine-readable
+per-pitcher pitch-count feed — counts exist in box scores only. What would
+unblock it: the August 2027 LLWS plus hand-logged pitch counts from official
+box scores and hand-logged offshore lines, paper only. Earliest runnable:
+August 2027. Do not build a scanner for this leg.</div>
+
+<h2>Leg 2 — ITF tennis niche leagues (edge #34) [96:12]</h2>
+<p><b>The episode&rsquo;s claim, paraphrased:</b> use originating skills on tennis;
+there are effectively infinite tennis leagues with big volume, and the niche ITF
+leagues are the starting point. The easy top-down plays are gone.</p>
+
+<h3>What exists — verified live, Dec 9, 2026</h3>
+<ul>
+<li><b>Polymarket lists ITF match markets daily.</b> Public Gamma API (no auth,
+no sign-up): of the 100 most recently closed tennis events pulled Dec 9,
+<b>90 were ITF matches</b>; the live snapshot the same evening showed 25 open
+ITF events in the first 100 tennis events. Tiers seen: M15, W15, M25, W35,
+W50; singles and doubles. Resolution source is official information from the
+International Tennis Federation; a cancelled match or no winner within 14 days
+resolves 50-50.</li>
+<li><b>Real volume, thin at the edges.</b> Closed Dec 9 ITF matches ran from
+about $300 to about $67,000 in volume (largest seen: M15 Hamilton, Oscar Brown
+vs Haruto Ishikawa, $66,977; next: $33,012 and $28,795). The 25 live markets
+in the evening snapshot totalled $31,866 — but 10 of the 25 had no trades yet
+and many sit at 0.50 / 0.50, i.e. unpriced. Liquidity is real on the bigger
+matches and near-zero on the rest.</li>
+<li><b>Kalshi has no ITF at all.</b> Kalshi tennis is ATP / WTA / Grand Slam
+only (series such as KXATPMATCH), and dormant between events — a scan of 400
+open Kalshi events on Dec 9 found zero tennis markets. The ITF venue is
+Polymarket, not Kalshi.</li>
+<li><b>US caveat:</b> Polymarket is close-only for US residents. Paper tracking
+of its public prices is fine; trading is not available to a US user in any
+case. Paper only, regardless.</li>
+</ul>
+
+<h3>Live snapshot — Polymarket ITF, Dec 9, 2026 ~20:55 ET</h3>
+<p>Top open ITF markets by volume at snapshot time (prices are the last traded
+price then, not pre-match closes — several of these matches had already started
+days earlier and the markets were still awaiting resolution; see the
+resolution-lag note below):</p>
+<div class="wrap"><table>
+<tr><th>Match</th><th>Volume</th><th>Last price (player 1 / player 2)</th></tr>
+<tr><td>M15 Tallahassee, FL: Kevin Edengren vs Taym Al Azmeh</td><td class="num">$8,410</td><td class="num">0.255 / 0.745</td></tr>
+<tr><td>W50 Selva Gardena: Linda Klimovicova vs Aneta Laboutkova</td><td class="num">$7,389</td><td class="num">0.505 / 0.495</td></tr>
+<tr><td>M15 Monastir: Niklas Schell vs Mahmoud Chetouane</td><td class="num">$3,685</td><td class="num">0.655 / 0.345</td></tr>
+<tr><td>M25 Port St. Lucie, FL: Gavin Goode vs Evan Bynoe</td><td class="num">$3,394</td><td class="num">0.495 / 0.505</td></tr>
+<tr><td>M15 San Diego, CA: Henry Lieberman vs Ryan Seggerman</td><td class="num">$3,337</td><td class="num">0.80 / 0.20</td></tr>
+<tr><td>W15 Paris: Justine Fuchs vs Zoe Ulrich</td><td class="num">$2,441</td><td class="num">0.495 / 0.505</td></tr>
+<tr><td>M15 Monastir: Bozo Barun vs Nazim Makhlouf</td><td class="num">$1,557</td><td class="num">0.24 / 0.76</td></tr>
+<tr><td>M15 Naples, FL: Joao Portugal vs Anuj Watane</td><td class="num">$558</td><td class="num">0.495 / 0.505</td></tr>
+</table></div>
+<p>Full 25-market snapshot is in the state log. Note the 0.495 / 0.505 and
+0.50 / 0.50 rows: those markets have effectively no price — the market is
+listed but nobody has traded it into shape.</p>
+
+<h3>What does NOT exist — the backtest blocker (verified, not assumed)</h3>
+<p>A historical backtest needs pre-match close prices plus results. Results
+are retrievable (Gamma gives the winner for every closed market, resolved from
+official ITF information). <b>Pre-match prices are not.</b> Tested Dec 9 on a
+high-volume closed match (M15 Hamilton, Brown vs Ishikawa, $66,977 volume):
+the Polymarket CLOB price-history endpoint returns points starting <i>after</i>
+the scheduled start (first point 04:20 UTC vs a 03:59 start; same result at
+1-day interval, 1,239 points), and the public trades endpoint returns HTTP
+410 Gone. The price series for these markets only begins once play is under
+way — there is no retrievable pre-match close. Any claimed ITF backtest built
+from public Polymarket data would be using live or post-match prices, which is
+not a backtest. <b>This was tested, not guessed: 90 closed ITF events were
+pulled and the history probe was run on the highest-volume one.</b></p>
+
+<h3>Forward paper-track spec (the only honest build)</h3>
+<p><span class="sketch">Snapshotting, not backtesting: (1) pull the Gamma
+tennis feed before each day&rsquo;s ITF matches; (2) for every ITF match,
+record the market price (outcomePrices) and best bid/ask <i>before</i> the
+scheduled start, timestamped — after the start the price is live and useless
+for a pre-match record; (3) grade against the Gamma outcome when the market
+resolves (resolution source: official ITF); (4) log every market, not just the
+traded ones — the unpriced 0.50 rows are data too; (5) paper $1 flat on the
+model pick, and carry the market favourite as the baseline leg. Originating
+inputs a model would need, none of them verified as a feed in this check: ITF
+rankings, surface, recent form, travel and fatigue, withdrawals — the ITF site
+publishes rankings and results on the public web, but no API feed for them was
+verified here, so the model itself is unbuilt and the first job is the price
+snapshot, not the pick.</span></p>
+<p><span class="falsify">Falsify (proposed by the builder — the extraction
+states no falsify rule for this edge): after 50 graded forward paper picks, if
+the model&rsquo;s paper ROI is at or below the market-favourite baseline ROI,
+drop the angle. The first 50 picks <i>are</i> the baseline measurement — there
+is no historical favourite win rate to compare against, because the pre-match
+prices that would compute it do not exist.</span></p>
+
+<div class="box"><b>Data-quality notes for the tracker.</b> (1) Gamma
+&ldquo;active&rdquo; does not mean pre-match: markets linger open for days past
+their scheduled start while awaiting resolution, so every snapshot row must
+carry its own timestamp and the scheduled start, and only rows snapshotted
+before the start count as pre-match. (2) Many ITF markets never trade pre-match
+— a 0.50 / 0.50 price is an unpriced market, not a coin flip. (3) Volume is
+concentrated: a handful of matches carry most of the dollars; the long tail is
+near-zero. (4) Doubles markets are listed alongside singles and resolve the
+same way.</div>
+
+<h2>Cannot-backtest summary</h2>
+<div class="wrap"><table>
+<tr><th>Leg</th><th>Backtest possible?</th><th>Blocker</th><th>What runs instead</th></tr>
+<tr><td>Youth rest rules (#32)</td><td class="bad"><b>No</b></td><td>Tournament over until Aug 2027; no legal US venue lists it; no historical offshore odds archive retrievable</td><td>Spec + rule table, logged as seasonal backlog</td></tr>
+<tr><td>ITF tennis (#34)</td><td class="bad"><b>No (historical)</b></td><td>Pre-match close prices not retrievable after the fact (CLOB history starts at/after start; trades endpoint 410)</td><td>Forward paper-track: live pre-start price snapshots, graded on resolution</td></tr>
+</table></div>
+
+<div class="warn"><b>Honest labels.</b> Paper only — nothing here is a bet and
+no money has been risked. Every episode claim on this page is paraphrased, not
+quoted, and is the episode&rsquo;s claim, not a verified winner. The LLWS
+figures (totals 6 to 2.5, ~50 of 55 strikeouts) are the episode&rsquo;s account
+of the COVID-year tournament, not independently verified results. The ITF
+volumes and prices are live public data as of Dec 9, 2026 ~20:55 ET and will
+have moved since. No scanner has been built from these two edges; the ITF
+forward track needs a snapshot job that does not exist yet, and the youth leg
+needs August 2027. Edge #6 (absence-adjusted props) is owned by a separate
+builder and is not touched here.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript via
+edges-extracted.md (edges #32 [11:57], #34 [96:12]); Little League Official
+Rulebook pitch-count/rest table via USA Today / FanSided summaries of the
+rulebook, Dec 9, 2026; LLWS venue/legality reporting via Action Network and
+LegalSportsBetting, Dec 9, 2026; Polymarket public Gamma API
+(gamma-api.polymarket.com/events) and CLOB price-history endpoint
+(clob.polymarket.com/prices-history), Dec 9, 2026; Kalshi public trade API
+(api.elections.kalshi.com/trade-api/v2/events), Dec 9, 2026. Built 2026-12-10 by
+build_rt183_youth_itf.py. Paper only. No scanner.</div>
+</body></html>
