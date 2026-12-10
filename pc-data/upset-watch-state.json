@@ -13795,7 +13795,11 @@
    "sport": "NBA",
    "matchup": "Nuggets at Warriors",
    "date": "2026-12-11",
-   "alerted": false
+   "alerted": false,
+   "fav": "away",
+   "spread": 1.5,
+   "fav_team": "Nuggets",
+   "dog_team": "Warriors"
   },
   "401937115": {
    "sport": "NBA",
@@ -13919,7 +13923,8 @@
    "fav": "home",
    "spread": 28.5,
    "fav_team": "Georgetown",
-   "dog_team": "Rider"
+   "dog_team": "Rider",
+   "final": true
   },
   "401937694": {
    "sport": "NCAAB",
@@ -14016,7 +14021,7 @@
    "spread": 17.5,
    "fav_team": "South Florida",
    "dog_team": "Jacksonville",
-   "live_ml": -850,
+   "live_ml": -375,
    "ml_bucket": "strong"
   },
   "401918982": {
@@ -14125,7 +14130,9 @@
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Davidson",
-   "dog_team": "Campbell"
+   "dog_team": "Campbell",
+   "live_ml": -445,
+   "ml_bucket": "strong"
   },
   "401909530": {
    "sport": "NCAAB",
@@ -14183,7 +14190,9 @@
    "fav": "home",
    "spread": 23.5,
    "fav_team": "Baylor",
-   "dog_team": "Queens"
+   "dog_team": "Queens",
+   "live_ml": -8500,
+   "ml_bucket": "strong"
   },
   "401921886": {
    "sport": "NCAAB",
