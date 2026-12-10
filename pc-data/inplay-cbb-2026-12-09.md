@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Under 143.5 — James Madison at NC A&T (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 131.5 — NJIT at New Haven (TRAILING FAVE) | pregame favorite New Haven trails at half (NJIT leads); pace is slow (proj 120.0 vs live 131.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 19:50:02 ET
 ## 2026-12-09 19:51:17 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 165.5 -115 — St Bonaventure at Siena (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 165.5 (gap -5.5, bar 5) | H1 80 | as of 19:50:02 ET
+## 2026-12-09 19:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 135.5 — Coastal at East Carolina (TRAILING FAVE) | pregame favorite East Carolina trails at half (Coastal leads); pace is slow (proj 118.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 19:52:03 ET
