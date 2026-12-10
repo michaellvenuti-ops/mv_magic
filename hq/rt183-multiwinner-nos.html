@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — Multi-Winner Nos &amp; Correlated Pairs</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+</style></head><body>
+<h1>Risk Takers Ep. 183 — Multi-Winner Nos &amp; Correlated Pairs</h1>
+<div class="sub">Edges #22 [66:03] and #24 [73:46], guest Thon Misser, Dec 9, 2026.
+Paper only. Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">NO SCANNER &mdash; REVIEW ONLY</span>
+<span class="tag">EDGES #22 + #24</span></div>
+
+<div class="box"><b>What this page is.</b> Two of Thon&rsquo;s culture-market rules,
+backtested where the data exists and marked honestly where it does not. Edge
+#22: in a market where several names can win at once, add up the field&rsquo;s Yes
+prices — a sum far above 100% means the Nos are structurally cheap, so buy Nos
+on the most overpriced names and size for settlement ambiguity. Edge #24: if
+one candidate&rsquo;s inclusion implies another&rsquo;s, their prices have to reflect
+that — trade the inconsistency. The case study is TIME Person of the Year, which
+settles around Dec 10, 2026. Nothing here is a bet and no money has been
+risked. The full extraction notes are in
+<code>risk-takers-ep183/edges-extracted.md</code>. No scanner has been built
+from this episode — that decision waits for review together.</div>
+
+<h2>The two rules, paraphrased</h2>
+<ul>
+<li><b>#22 — Buy the Nos in multi-winner markets.</b> [66:03] His stated
+strategy on Person of the Year: sell Yeses / buy Nos. The field&rsquo;s prices
+summed around 300% because multiple winners are possible. The AI contract sat
+at 91 cents to repeat: nobody has ever won back-to-back as the same concept,
+and voter fatigue is real. Group-settlement risk needs a buffer.
+<span class="sketch">Sketch: in multi-winner markets, sum the field — over 200%
+means the Nos are structurally cheap; buy Nos on the most overpriced names;
+size for settlement ambiguity.</span></li>
+<li><b>#24 — Correlated pairs that do not make sense.</b> [73:46] Talarico vs
+Annie Andrews: if Talarico is on the list, Andrews is too — buy Andrews, sell
+Talarico. <span class="sketch">Sketch: in multi-winner markets, check pairwise
+consistency — if A&rsquo;s inclusion implies B&rsquo;s, the prices must reflect it;
+trade the inconsistency.</span> <span class="falsify">Falsify (episode&rsquo;s
+own): if the committee picks one without the other, the correlation assumption
+was wrong.</span></li>
+</ul>
+
+<h2>The arithmetic</h2>
+<p>Buy a $1-face No on every name at No cost (1 &minus; Yes price). A losing name
+pays its Yes price as profit; a winning name costs its No price. So for a field
+with Yes-price sum <i>S</i> and <i>W</i> winners, the all-Nos book makes
+<b>P&amp;L = <i>S</i> &minus; <i>W</i></b> dollars per $1 face per name, before
+fees. That is the whole rule in one line — and it is also the warning: the
+strategy wins only if the field sum exceeds the number of names that actually
+win. A group pick can settle many names Yes at once, and then <i>W</i> eats
+<i>S</i> alive. The 200% bar is the filter: below it, the sum does not even
+clear two winners, so the rule does not fire at all.</p>
+<p>Two venue facts decide whether the rule can even apply. Kalshi&rsquo;s 2026
+Person of the Year event is flagged <b>mutually_exclusive: false</b> — several
+names can settle Yes. Polymarket&rsquo;s 2025 event said the opposite in every
+market&rsquo;s rules (mutually exclusive), while its 2026 event dropped that
+language and its rules now say that if several people are explicitly named,
+each of them counts — a structural flip between years. A field-sum rule means
+nothing until you have read which of those two worlds you are in.</p>
+
+<h2>Case-study status: Person of the Year 2026 — live, settles imminently</h2>
+<p>TIME is scheduled to announce its 2026 Person of the Year on <b>Thursday,
+Dec 10, 2026</b> (TIME&rsquo;s editorial calendar; recent announcements landed
+early in the US morning — Dec 11, 2025 at about 7:40 AM ET, Dec 12, 2024 at
+about 7:20 AM ET). Verified live Dec 9, 2026 at 20:57 ET — the market is still
+trading and moving fast (the Kalshi field sum moved 13 points in the three
+minutes between two pulls that evening). <b>Do not chase it:</b> this is a case
+study of a stated Dec 9 position, and the announcement is hours away.</p>
+<div class="wrap"><table>
+<tr><th>Venue, Dec 9 20:57 ET</th><th>Markets</th><th>Field sum (Yes)</th><th>Top names</th></tr>
+<tr><td>Kalshi KXTIME-26 (multi-winner)</td><td class="num">58</td>
+<td class="num"><b>485%</b> last / 438% bid</td>
+<td>Zohran Mamdani 89%, Abdul El-Sayed 44%, James Talarico 43%, Scott Colom 41%, Annie Andrews 39%</td></tr>
+<tr><td>Polymarket 2026 (multi-winner)</td><td class="num">53</td>
+<td class="num"><b>456%</b></td>
+<td>Zohran Mamdani 90%, Abdul El-Sayed 44%, James Talarico 42%, Scott Colom 42%, Annie Andrews 41%</td></tr>
+</table></div>
+<p>Both venues clear the 200% bar by a wide margin — the 2026 field is the
+~300% case from the episode, only bigger. Two extra readings: a pull two minutes
+earlier (20:55 ET) priced Kalshi&rsquo;s separate single-outcome contract on
+whether a <i>single person</i> wins at all at 47&cent; — the market itself puts
+the group-vs-single question near a coin flip, which is the settlement ambiguity
+the rule says to size for. (A re-pull of that series at 20:57 ET was
+rate-limited, so the 47&cent; figure stands as of 20:55 ET.) And one press account that afternoon put Talarico
+and El-Sayed at 7% each; the API pulls that evening show them at 42&ndash;47&cent;
+on Kalshi — either the market swung violently that afternoon (Mamdani did jump
+from 31% to about 90% within an hour that day) or the account was reading a
+different market. The page&rsquo;s numbers are the API pulls, timestamped; the
+7% figures are not used.</p>
+
+<h2>Backtest A — Kalshi 2025: the rule did NOT trigger, and naive Nos lost</h2>
+<p><b>Decision point:</b> Dec 10, 2025, 12:21 UTC (07:21 ET, about 24 hours
+before TIME announced &ldquo;The Architects of AI&rdquo; on Dec 11). Source: a
+Wayback snapshot of Kalshi&rsquo;s public KXTIME-25 page — the live Kalshi API
+no longer serves these settled markets at all (see &ldquo;Cannot backtest&rdquo;).
+<b>Field: 37 markets, Yes-price sum 159%.</b> AI 70&cent;, Jensen Huang
+18&cent;, Sam Altman 7&cent;, Pope Leo XIV 6&cent;, ChatGPT 5&cent;, then five
+names at 3&cent; and a long 1&ndash;2&cent; tail. <b>159% is below the 200% bar,
+so the rule as stated does not fire.</b></p>
+<p><b>Settlement:</b> TIME named the eight-person Architects of AI group. On
+Kalshi, seven contracts settled Yes — Altman, Musk, Huang, Amodei, Zuckerberg,
+Su, Hassabis. The AI concept itself resolved No: the rules required a person
+to be explicitly named, and &ldquo;AI&rdquo; was not a name.</p>
+<div class="wrap"><table>
+<tr><th>Kalshi 2025, $1 face per name, paper, before fees</th><th>Staked</th><th>P&amp;L</th><th>ROI</th></tr>
+<tr><td>Buy No on all 37 names (No cost = 1 &minus; last Yes price)</td><td class="num">$35.41</td><td class="num bad">&minus;$5.41</td><td class="num bad">&minus;15.3%</td></tr>
+<tr><td>Same book, executable basis (No cost = 1 &minus; Yes bid)</td><td class="num">$35.56</td><td class="num bad">&minus;$5.56</td><td class="num bad">&minus;15.6%</td></tr>
+<tr><td>Buy No on the 5 priciest names only (AI, Huang, Altman, Pope, ChatGPT)</td><td class="num">$3.94</td><td class="num bad">&minus;$0.94</td><td class="num bad">&minus;23.9%</td></tr>
+<tr><td>Buy No on AI only (the 70&cent; favourite) — illustrative, see note</td><td class="num">$0.30</td><td class="num good">+$0.70</td><td class="num good">+233%</td></tr>
+</table></div>
+<p>Why the loss: the seven winners cost $6.63 of No stakes (93&cent; on Altman,
+98&cent; on Musk, 82&cent; on Huang, 97&cent; on Amodei, 98&cent; on
+Zuckerberg, 98&cent; on Su, 97&cent; on Hassabis) while the thirty losers paid
+back only $1.22 in Yes prices — P&amp;L = 1.59 &minus; 7 = &minus;$5.41. Kalshi
+fees would take about another $0.39 across the 37 legs. The AI-only No is the
+one leg that paid, and it paid because the settlement rules drew a line the
+market blurred: the <i>concept</i> at 70&cent; was never going to be
+&ldquo;explicitly named&rdquo; as a person. That distinction was readable in
+the rules before the announcement — but picking it after the fact is
+cherry-picking, so it is shown as an illustration of the rules-reading point,
+not as the rule&rsquo;s output. The rule&rsquo;s output is the &minus;15.3%:
+<b>the group-settlement risk Thon warned about is exactly what happened, and
+the 200% bar is what would have kept you out.</b></p>
+<div class="warn"><b>Correction.</b> The episode&rsquo;s extraction says five
+winners settled Yes on Kalshi last year. Kalshi&rsquo;s own published
+settlement list names <b>seven</b> (Altman, Musk, Huang, Amodei, Zuckerberg,
+Su, Hassabis). TIME&rsquo;s group had eight people; Fei-Fei Li had no Kalshi
+contract in the retrieved 37-market field, so Kalshi paid seven of the eight
+group members. The page uses seven.</div>
+<div class="wrap"><table>
+<tr><th>Kalshi 2025 field, Dec 10 12:21 UTC (last / bid / ask, &cent;)</th><th class="num">Last</th><th class="num">Bid</th><th class="num">Ask</th><th class="num">Volume</th><th>Settled</th></tr>
+<tr><td>Will AI be Time Person of the Year in 2025?</td><td class="num">0.70</td><td class="num">0.69</td><td class="num">0.71</td><td class="num">2976794</td><td>No</td></tr>
+<tr><td>Will Jensen Huang be Time Person of the Year in 2025?</td><td class="num">0.18</td><td class="num">0.18</td><td class="num">0.19</td><td class="num">1460448</td><td>YES</td></tr>
+<tr><td>Will Sam Altman be Time Person of the Year in 2025?</td><td class="num">0.07</td><td class="num">0.07</td><td class="num">0.08</td><td class="num">837228</td><td>YES</td></tr>
+<tr><td>Will Pope Leo XIV be Time Person of the Year in 2025?</td><td class="num">0.06</td><td class="num">0.05</td><td class="num">0.06</td><td class="num">2130956</td><td>No</td></tr>
+<tr><td>Will ChatGPT be Time Person of the Year in 2025?</td><td class="num">0.05</td><td class="num">0.02</td><td class="num">0.05</td><td class="num">223146</td><td>No</td></tr>
+<tr><td>Will Vladimir Putin be Time Person of the Year in 2025?</td><td class="num">0.03</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">32230</td><td>No</td></tr>
+<tr><td>Will Zohran Mamdani be Time Person of the Year in 2025?</td><td class="num">0.03</td><td class="num">0.02</td><td class="num">0.03</td><td class="num">1137384</td><td>No</td></tr>
+<tr><td>Will Dario Amodei be Time Person of the Year in 2025?</td><td class="num">0.03</td><td class="num">0.02</td><td class="num">0.03</td><td class="num">78604</td><td>YES</td></tr>
+<tr><td>Will Geoffrey Hinton be Time Person of the Year in 2025?</td><td class="num">0.03</td><td class="num">0.01</td><td class="num">0.03</td><td class="num">25696</td><td>No</td></tr>
+<tr><td>Will Demis Hassabis be Time Person of the Year in 2025?</td><td class="num">0.03</td><td class="num">0.02</td><td class="num">0.03</td><td class="num">33776</td><td>YES</td></tr>
+<tr><td>Will Donald Trump be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">2847058</td><td>No</td></tr>
+<tr><td>Will Elon Musk be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">554990</td><td>YES</td></tr>
+<tr><td>Will Charlie Kirk be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">1591742</td><td>No</td></tr>
+<tr><td>Will Xi Jinping be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">265762</td><td>No</td></tr>
+<tr><td>Will María Corina Machado be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">14646</td><td>No</td></tr>
+<tr><td>Will Bad Bunny be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">55556</td><td>No</td></tr>
+<tr><td>Will Alex Karp be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.02</td><td class="num">0.03</td><td class="num">12902</td><td>No</td></tr>
+<tr><td>Will Mark Zuckerberg be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">64874</td><td>YES</td></tr>
+<tr><td>Will Lisa Su be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">49006</td><td>YES</td></tr>
+<tr><td>Will Yoshua Bengio be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">4386</td><td>No</td></tr>
+<tr><td>Will Yann LeCun be Time Person of the Year in 2025?</td><td class="num">0.02</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">18516</td><td>No</td></tr>
+<tr><td>Will Taylor Swift be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">280254</td><td>No</td></tr>
+<tr><td>Will Jerome Powell be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">391620</td><td>No</td></tr>
+<tr><td>Will Benjamin Netanyahu be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.01</td><td class="num">0.03</td><td class="num">725858</td><td>No</td></tr>
+<tr><td>Will Volodymyr Zelenskyy be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">221302</td><td>No</td></tr>
+<tr><td>Will Jared Kushner be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">8574</td><td>No</td></tr>
+<tr><td>Will Joe Rogan be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">29506</td><td>No</td></tr>
+<tr><td>Will Scott Bessent be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">286</td><td>No</td></tr>
+<tr><td>Will LeBron James be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">372</td><td>No</td></tr>
+<tr><td>Will Javier Milei be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">12970</td><td>No</td></tr>
+<tr><td>Will Yulia Navalnaya be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">1042</td><td>No</td></tr>
+<tr><td>Will Claudia Sheinbaum Pardo be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">27996</td><td>No</td></tr>
+<tr><td>Will Peter Thiel be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">5588</td><td>No</td></tr>
+<tr><td>Will Ahmed al-Sharaa be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">34984</td><td>No</td></tr>
+<tr><td>Will Ilya Sutskever be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.01</td><td class="num">0.02</td><td class="num">8052</td><td>No</td></tr>
+<tr><td>Will Ryan Coogler be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.02</td><td class="num">934</td><td>No</td></tr>
+<tr><td>Will Marjorie Taylor Greene be Time Person of the Year in 2025?</td><td class="num">0.01</td><td class="num">0.00</td><td class="num">0.01</td><td class="num">26094</td><td>No</td></tr>
+</table></div>
+
+<h2>Backtest B — Polymarket 2025: Nos won, but the rule could not apply</h2>
+<p><b>Decision points:</b> Dec 6, 2025, 20:23 UTC and Dec 10, 2025, 01:35 UTC
+(Dec 9, 20:35 ET) — Wayback snapshots of Polymarket&rsquo;s public event page.
+<b>Field: 15 named markets, Yes-price sum 97.0% (Dec 6) and 97.1% (Dec 10).</b>
+AI 39.5% &rarr; 71.5% across the four days; Huang 22.5% &rarr; 9.0%; Altman
+12.0% &rarr; 8.0%. The market consolidated onto the concept and away from the
+individuals — and then the concept resolved No while the individuals&rsquo;
+group won through a different contract.</p>
+<div class="wrap"><table>
+<tr><th>Polymarket 2025, $1 face per named market, paper, no fees</th><th>Staked</th><th>P&amp;L</th><th>ROI</th></tr>
+<tr><td>Buy No on all 15 named (Dec 10 snapshot)</td><td class="num">$14.03</td><td class="num good">+$0.97</td><td class="num good">+6.9%</td></tr>
+<tr><td>Buy No on all 15 named (Dec 6 snapshot)</td><td class="num">$14.03</td><td class="num good">+$0.97</td><td class="num good">+6.9%</td></tr>
+</table></div>
+<p>Every named market resolved No, so each No paid its Yes price and the book
+made the field sum, $0.97. Two honest limits. <b>First, the rule could not
+have fired here:</b> Polymarket&rsquo;s 2025 event was mutually exclusive by
+its own rules, so the field sum was ~97% by construction — under 200% on any
+day, and the &ldquo;multi-winner&rdquo; premise fails. <b>Second, the book is
+partial:</b> the 16th contract, &ldquo;another person/thing&rdquo;, is the one
+that resolved Yes, and its price at either decision point is not in the
+retrieved snapshots. Including it subtracts (1 &minus; its Yes price) from the
+profit — the 15-name profit survives only if that contract&rsquo;s Yes price
+was above 2.9% at entry. The episode&rsquo;s &ldquo;zero on Polymarket&rdquo;
+line holds for named individuals (all 15 resolved No), but the group outcome
+did pay on Polymarket — through the catch-all contract, not through any name.
+That is a venue-mapping lesson, not a market-mispricing one.</p>
+<div class="wrap"><table>
+<tr><th>Polymarket 2025 field, Dec 10 01:35 UTC</th><th class="num">Yes</th><th class="num">No</th></tr>
+<tr><td>Will Artificial Intelligence be TIME's Person of the Year for 2025?</td><td class="num">0.7150</td><td class="num">0.2850</td></tr>
+<tr><td>Will Jensen Huang be TIME's Person of the Year for 2025? </td><td class="num">0.0900</td><td class="num">0.9100</td></tr>
+<tr><td>Will Sam Altman be TIME's Person of the Year for 2025?</td><td class="num">0.0800</td><td class="num">0.9200</td></tr>
+<tr><td>Will Pope Leo XIV be TIME's Person of the Year for 2025?</td><td class="num">0.0245</td><td class="num">0.9755</td></tr>
+<tr><td>Will Donald Trump be TIME's Person of the Year for 2025?</td><td class="num">0.0120</td><td class="num">0.9880</td></tr>
+<tr><td>Will Jerome Powell be TIME's Person of the Year for 2025?</td><td class="num">0.0100</td><td class="num">0.9900</td></tr>
+<tr><td>Will Zohran Mamdani be TIME's Person of the Year for 2025?</td><td class="num">0.0085</td><td class="num">0.9915</td></tr>
+<tr><td>Will Charlie Kirk be TIME's Person of the Year for 2025?</td><td class="num">0.0080</td><td class="num">0.9920</td></tr>
+<tr><td>Will Benjamin Netanyahu be TIME's Person of the Year for 2025?</td><td class="num">0.0075</td><td class="num">0.9925</td></tr>
+<tr><td>Will Elon Musk be TIME's Person of the Year for 2025?</td><td class="num">0.0050</td><td class="num">0.9950</td></tr>
+<tr><td>Will Xi Jinping be TIME's Person of the Year for 2025?</td><td class="num">0.0050</td><td class="num">0.9950</td></tr>
+<tr><td>Will Volodymyr Zelenskyy be TIME's Person of the Year for 2025?</td><td class="num">0.0040</td><td class="num">0.9960</td></tr>
+<tr><td>Will Pope Francis be TIME's Person of the Year for 2025?</td><td class="num">0.0005</td><td class="num">0.9995</td></tr>
+<tr><td>Will Taylor Swift be TIME's Person of the Year for 2025?</td><td class="num">0.0005</td><td class="num">0.9995</td></tr>
+<tr><td>Will LeBron James be TIME's Person of the Year for 2025?</td><td class="num">0.0005</td><td class="num">0.9995</td></tr>
+</table></div>
+<div class="wrap"><table>
+<tr><th>Polymarket 2025 field, Dec 6 20:23 UTC</th><th class="num">Yes</th><th class="num">No</th></tr>
+<tr><td>Will Artificial Intelligence be TIME's Person of the Year for 2025?</td><td class="num">0.3950</td><td class="num">0.6050</td></tr>
+<tr><td>Will Jensen Huang be TIME's Person of the Year for 2025? </td><td class="num">0.2250</td><td class="num">0.7750</td></tr>
+<tr><td>Will Sam Altman be TIME's Person of the Year for 2025?</td><td class="num">0.1200</td><td class="num">0.8800</td></tr>
+<tr><td>Will Pope Leo XIV be TIME's Person of the Year for 2025?</td><td class="num">0.0650</td><td class="num">0.9350</td></tr>
+<tr><td>Will Donald Trump be TIME's Person of the Year for 2025?</td><td class="num">0.0550</td><td class="num">0.9450</td></tr>
+<tr><td>Will Benjamin Netanyahu be TIME's Person of the Year for 2025?</td><td class="num">0.0210</td><td class="num">0.9790</td></tr>
+<tr><td>Will Zohran Mamdani be TIME's Person of the Year for 2025?</td><td class="num">0.0205</td><td class="num">0.9795</td></tr>
+<tr><td>Will Charlie Kirk be TIME's Person of the Year for 2025?</td><td class="num">0.0170</td><td class="num">0.9830</td></tr>
+<tr><td>Will Xi Jinping be TIME's Person of the Year for 2025?</td><td class="num">0.0155</td><td class="num">0.9845</td></tr>
+<tr><td>Will Jerome Powell be TIME's Person of the Year for 2025?</td><td class="num">0.0145</td><td class="num">0.9855</td></tr>
+<tr><td>Will Elon Musk be TIME's Person of the Year for 2025?</td><td class="num">0.0120</td><td class="num">0.9880</td></tr>
+<tr><td>Will Volodymyr Zelenskyy be TIME's Person of the Year for 2025?</td><td class="num">0.0060</td><td class="num">0.9940</td></tr>
+<tr><td>Will Taylor Swift be TIME's Person of the Year for 2025?</td><td class="num">0.0020</td><td class="num">0.9980</td></tr>
+<tr><td>Will Pope Francis be TIME's Person of the Year for 2025?</td><td class="num">0.0010</td><td class="num">0.9990</td></tr>
+<tr><td>Will LeBron James be TIME's Person of the Year for 2025?</td><td class="num">0.0005</td><td class="num">0.9995</td></tr>
+</table></div>
+
+<h2>Edge #24 — the pair: converged live, and one worked illustration</h2>
+<p><b>Live, Dec 9 20:57 ET.</b> Talarico vs Andrews: Kalshi
+43&cent; vs 39&cent;
+(gap 4&cent;); Polymarket 42.0% vs
+41.0% (gap 1.0 point). The
+inconsistency the episode flagged — Talarico far above Andrews — has narrowed
+to a small gap on both venues; there is no wide pair gap to trade in the
+snapshot, and the market settles in hours.</p>
+<p><b>Worked illustration, Kalshi 2025 (n = 1, not a backtest record).</b> At
+the Dec 10 snapshot, Jensen Huang sat at 18&cent; and Sam Altman at 7&cent; —
+an 11&cent; gap between two men who were equally members of the group TIME
+ended up naming. Buy Altman Yes at 7&cent; and buy Huang No at 82&cent;:</p>
+<div class="wrap"><table>
+<tr><th>Outcome</th><th>P&amp;L per $1 face</th></tr>
+<tr><td>Both named (what happened)</td><td class="num good">+$0.11</td></tr>
+<tr><td>Neither named</td><td class="num good">+$0.11</td></tr>
+<tr><td>Only Altman named</td><td class="num good">+$1.11</td></tr>
+<tr><td>Only Huang named</td><td class="num bad">&minus;$0.89</td></tr>
+</table></div>
+<p>The pair pays the entry gap whenever the two agree and loses badly when
+they disagree in the expensive direction — it is a bet on the correlation, not
+a hedge. The Polymarket version of the same pair shows the venue trap: on Poly
+2025, Huang and Altman <i>both</i> resolved No even though both were in the
+winning group, because Poly settled the group through its catch-all contract.
+The real-world correlation held; the venue&rsquo;s settlement unit broke the
+pair. Pair consistency has to be checked against the settlement rules, not
+just against the names.</p>
+
+<h2>Falsify rules</h2>
+<ul>
+<li><b>#24 (episode&rsquo;s own):</b> if the committee picks one of a pair
+without the other, the correlation assumption was wrong — drop that pair.
+<span class="falsify">Applies as written.</span></li>
+<li><b>#22 (pre-registered here, mine — not the episode&rsquo;s):</b> the
+episode states no numeric falsify threshold for the field-sum rule, so one is
+set now and labelled as mine. After five settled multi-winner events entered
+at field sum over 200%, if the all-Nos book is negative after fees, or if the
+realised winner count exceeds the field sum in two or more of the five, drop
+the mechanical all-Nos and require a per-name fair price before buying any No.
+A venue changing its settlement unit (single- vs multi-winner) between entry
+and settlement voids that event. <span class="falsify">Pre-registered Dec 9,
+2026; zero events scored yet.</span></li>
+</ul>
+
+<h2>Cannot backtest — what is missing and what would unblock it</h2>
+<ul>
+<li><b>Kalshi price history for settled markets.</b> The public Trade API
+prunes them: the KXTIME-25 event returns an empty market list and the 2025
+tickers 404. The 2025 backtest above was rescued only by Wayback snapshots of
+Kalshi&rsquo;s public market page. Unblocker: an archived or licensed Kalshi
+trade/price feed, or a standing snapshot job that records each live field
+before it settles.</li>
+<li><b>Polymarket price history for settled markets.</b> The CLOB
+prices-history endpoint returns zero points for closed 2025 tokens (it serves
+live markets only). Same rescue as above. Unblocker: the same standing
+snapshot job on Polymarket events.</li>
+<li><b>The 2025 Polymarket catch-all leg.</b> The &ldquo;another
+person/thing&rdquo; contract&rsquo;s price at the Dec 6 / Dec 10 decision
+points is not in the retrieved snapshots, so the full-field Poly backtest is a
+partial 15-name book with a stated 2.9% breakeven. Unblocker: a snapshot that
+captures the catch-all market, or a per-market page snapshot for it.</li>
+<li><b>2024 and 2023 Person of the Year fields.</b> Not retrieved — the 2025
+sample is n = 1 per venue. (2024 settled on a single name, Trump; 2023 on
+Taylor Swift.) Unblocker: Wayback snapshots of those years&rsquo; event pages,
+parsed the same way.</li>
+<li><b>&ldquo;Most overpriced names&rdquo; selection.</b> The rule says buy Nos
+on the most overpriced names but supplies no fair-price model, so the
+backtest can only run the mechanical versions (all names, top-5 by price).
+Unblocker: a per-name fair model (voting-share, media, or scenario-based) to
+rank names before buying.</li>
+<li><b>Kalshi fees in the live book.</b> Estimated only (~$0.39 across the 37
+Kalshi legs at $1 face); real fills would also pay spread. The bid-basis
+numbers are the closer executable read.</li>
+</ul>
+
+<div class="warn"><b>Honest labels.</b> Paper only — nothing here is a bet and
+no money has been risked. The 2025 backtests are one event per venue (n = 1);
+the Kalshi one loses money and the rule did not even trigger there. The 2026
+Person of the Year market settles imminently (announced ~Dec 10, 2026) — do not
+chase it; this page should be re-graded after settlement. Every price on this
+page carries its timestamp and source; nothing is invented.</div>
+
+<div class="foot">Sources: Kalshi public Trade API (live KXTIME-26, KXPOYTYPE-26;
+2025 markets pruned — see text); Polymarket Gamma API (2025/2026 events and
+settlements); Wayback Machine snapshots — Kalshi KXTIME-25 page 2025-12-10
+12:21:56 UTC, Polymarket time-2025-person-of-the-year page 2025-12-06 20:23:01
+UTC and 2025-12-10 01:35:26 UTC; Kalshi&rsquo;s Person of the Year FAQ page
+for the 2025 settlement list. Built 2026-12-10 by build_multiwinner_nos.py. State:
+<code>rt183-multiwinner-nos-state.json</code>. Paper only. No scanner.</div>
+</body></html>
