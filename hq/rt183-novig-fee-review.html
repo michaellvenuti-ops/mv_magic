@@ -189,14 +189,16 @@ untestable from the Kalshi paper log, and the Novig paper log does not exist (se
 drop) are likewise untestable from our state &mdash; we track no Novig volume series.</p>
 
 <h2>8. What would need to change if a rebuild were tapped</h2>
-<p>Review only &mdash; nothing below has been done. If tapped, in order:</p>
+<p>Review only &mdash; except item 1, which was <b>done Dec 9, 2026</b> on Michael&rsquo;s tap (see below). Items 2&ndash;3 remain undone.</p>
 <ol>
-<li><b>Arb checker (<code>novig_kalshi_arb.py</code>):</b> replace the fixed
-<code>BAR = 0.98</code> with a per-pair net-edge test: flag only when
-<code>(1 &minus; sum) &gt; novig_fee(leg) + kalshi_fee(leg)</code> in cents, using each
-leg&rsquo;s own price (Novig 0.03, Kalshi 0.07, each &times; P &times; (1&minus;P)). At even
-money that raises the effective bar to ~0.975. Rewrite the docstring lines 17&ndash;19
-($0 Novig fee premise) and re-verify against a live flag before it alerts again.</li>
+<li><b>Arb checker (<code>novig_kalshi_arb.py</code>): DONE Dec 9, 2026.</b> The fixed
+<code>BAR = 0.98</code> is replaced with a per-pair net-edge test: flag only when
+<code>(1 &minus; sum) &minus; novig_fee(leg) &minus; kalshi_fee(leg) &ge; 0.5&cent;</code>,
+using each leg&rsquo;s own price (Novig 0.03, Kalshi 0.07, each &times; P &times; (1&minus;P)).
+At even money that raises the effective bar to ~0.975. Docstring rewritten, backup
+<code>novig_kalshi_arb.py.bak-20261209</code> kept. Verified with 7 synthetic pairs
+(the old 0.98 case now stays quiet; a 0.97 sum flags at the 0.5&cent; floor) and a live
+run (62 games, 662 pairs, best net &minus;1.45&cent;, 0 flags).</li>
 <li><b>Novig taker + live client fee functions</b>
 (<code>novig_taker.py</code> lines 467&ndash;480,
 <code>novig_client_live.py</code> lines 302&ndash;315): read
@@ -235,6 +237,8 @@ only), <code>taker-state.json</code>, <code>taker.log</code>;
 <code>~/workspace/goals/kalshi-price-gap-scanner-and-dashboard/hidden_files/novig_kalshi_arb.py</code>
 + <code>novig-kalshi-arb-state.json</code>; live Novig paper API fee object read Dec 9,
 2026; marketmath.io and rg.org Novig Dec 1 fee coverage. Episode content on this
-page is paraphrase only &mdash; no direct quotes, 50-word cap untouched. Review only:
-no code or state file was modified; edge #6 (absence-adjusted props) was not touched.</div>
+page is paraphrase only &mdash; no direct quotes, 50-word cap untouched. Update Dec 9,
+2026: the arb checker fix in &sect;8 item 1 was applied and verified that evening;
+items 2&ndash;3 remain undone. Edge #6 (absence-adjusted props) was not touched by
+this review.</div>
 </body></html>
