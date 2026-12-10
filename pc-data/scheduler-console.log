@@ -20989,3 +20989,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 11:35:52 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 63 events (59 with odds), db total 380284 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 11:35:54 ET] wide_builds.py: OK in 1s — NEW BUILD: more_vert NCAAB Iowa St. Iowa Today 7:00 PM — Total — Over 132.5 BetMGM +100 ($99) / Under 133 Bet365 -106 ($101) — win+push at 133 — push +$99.00, m
 [2026-12-10 11:35:54 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-10 11:37:10 ET] sync_to_github.py: OK in 76s —   ok: team-total-middles-board-pc.html
+[2026-12-10 11:37:28 ET] notify.py: OK in 18s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-10 11:38:30 ET] dh_nhl_totals_middles.py: OK in 62s — NHL TOTAL MIDDLE: more_vert NHL ANA Ducks MTL Canadiens Today 7:00 PM / Today 7:00 PM / table / 2nd Period Total Under 2.5 / 2nd Period Total Over 2 / table | F
+[2026-12-10 11:39:35 ET] dh_prop_middles.py: OK in 66s — PROP MIDDLE CLEAN : more_vert NFL ATL Falcons CLE Browns Dec-13 1:00 PM / Dec-13 1:00 PM / table / Passing Yards A. Dalton Under 175.5 / Alt Pass Yards A. Dalto
+[2026-12-10 11:41:47 ET] dh_sog_middles.py: OK in 102s — - 0 deliverables this run
+[2026-12-10 11:41:49 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New England 17.5/20.5 sits at -2.9c vs +
+[2026-12-10 11:41:50 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
+[2026-12-10 11:41:51 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-10 11:41:52 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 490 total tallied.
+[2026-12-10 11:41:54 ET] ncaab_first_score.py: FAILED (exit 1) in 2s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 11:41:55 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 11:41:55 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 11:41:56 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-10 11:42:28 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 380347 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 11:44:30 ET] public_fade.py: OK in 2s
+[2026-12-10 11:47:35 ET] dh_positive_ev.py: OK in 185s — positive-ev: 52 new plays (2 game-total UNDERs retired, inverse still tracked); 52 CSV rows (regular + inverse) in C:\Users\venut\pc-scans\data\positive-ev-2026
+[2026-12-10 11:47:35 ET] syncing to GitHub (regular 10-minute sync)
