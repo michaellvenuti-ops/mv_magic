@@ -73,3 +73,12 @@
 ## 2026-12-09T22:55:44-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1911 games through 2026-12-09
 - 2026-12-09: Robert Morris Colonials @ Duquesne Dukes — first: Robert Morris Colonials (2PT, 1:04 in); lead changes 3; final 43-66
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T23:30:41-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 1918 games through 2026-12-09
+- 2026-12-09: Michigan State Spartans @ Maryland Terrapins — first: Maryland Terrapins (2PT, 2:06 in); lead changes 3; final 76-66
+- 2026-12-09: Western Oregon Wolves @ Oregon Ducks — first: Oregon Ducks (2PT, 0:22 in); lead changes 0; final 59-92
+- 2026-12-09: Incarnate Word Cardinals @ Gonzaga Bulldogs — first: Gonzaga Bulldogs (2PT, 0:52 in); lead changes 0; final 55-88
+- 2026-12-09: California Baptist Lancers @ Utah Utes — first: California Baptist Lancers (3PT, 0:18 in); lead changes 0; final 80-77
+- 2026-12-09: Cal State Northridge Matadors @ Fresno State Bulldogs — first: Cal State Northridge Matadors (2PT, 0:50 in); lead changes 3; final 75-89
+- 2026-12-09: Northeastern Huskies @ Boston College Eagles — first: Boston College Eagles (FT, 1:50 in); lead changes 0; final 58-80
+- 2026-12-09: Prairie View A&M Panthers @ Pepperdine Waves — first: Prairie View A&M Panthers (2PT, 0:49 in); lead changes 1; final 68-75
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
