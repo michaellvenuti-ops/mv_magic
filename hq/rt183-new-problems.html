@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — Net-New Problems: The Weekly Routine</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+</style></head><body>
+<h1>Risk Takers Ep. 183 — Net-New Problems: The Weekly Routine</h1>
+<div class="sub">Edge #2 [18:50] &mdash; finding a relatively unsolved problem beats 100 more
+hours improving NBA props. Paper only. Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">ROUTINE, NOT A SCANNER</span>
+<span class="tag">WEEKLY</span></div>
+
+<div class="box"><b>What this page is.</b> The weekly routine that sits on top of the
+existing <a href="https://michaellvenuti-ops.github.io/mv_magic/new-program-watch.html">New
+Program Watch</a> (built from Ep. 181; it scans new Kalshi listings every 2 hours and
+publishes the candidates). This page scans nothing and duplicates nothing: once a week
+it takes the watch&rsquo;s most recent new-listing candidates, scores each one on
+whether a scrappy model can be built for it in under 2 hours, ranks them, and names
+one build decision &mdash; build the top passer, or build nothing that week. The episode
+it comes from is
+<a href="https://michaellvenuti-ops.github.io/mv_magic/hq/risk-takers-ep183.html">Risk
+Takers Ep. 183</a> (edge #2, [18:50]). Nothing here is a bet and no money has been
+risked.</div>
+
+<h2>The routine spec</h2>
+<p><b>Cadence: weekly, Wednesdays.</b> Input is the watch&rsquo;s latest runs and
+under-review list as of that Wednesday. Output is the ranked table below plus one
+build decision. The first edition ran Wednesday, Dec 9, 2026.</p>
+<p><b>How a new listing is scored</b> &mdash; four checks per candidate (a family of
+near-identical tickers, e.g. one per state, counts as ONE candidate, one model, one
+row):</p>
+<ol>
+<li><b>Volume bar: total volume &ge; $10k.</b> That floor is the episode&rsquo;s own
+rule for a one-off being worth the time (edge #17). The watch records listings, not
+volume, so volume is checked on the Kalshi market page at ranking time. A volume
+figure that was not read that way does not appear on this page &mdash; &ldquo;not tracked
+by the watch, check Kalshi&rdquo; is a valid entry, a guessed number is not.</li>
+<li><b>Priceable question: Y / N.</b> Is there a public data source that answers the
+question the market asks? If no source exists, the candidate fails here, however
+fresh it looks.</li>
+<li><b>Scrappy-model-under-2-hours test: Y / N.</b> Can a fair price be built from
+that source in under 2 hours? The row names the source and the model sketch, so the
+claim is checkable.</li>
+<li><b>Relatively unsolved: Y / N.</b> Is this a fresh problem, or a flagship /
+crowded market with established makers? A flagship market can be priceable and still
+fail this check &mdash; that is the whole point of the edge.</li>
+</ol>
+<p><b>Rank order:</b> candidates passing all four checks first, then three of four;
+inside a tie, the one whose single build covers the most markets (a family counts
+once, but its breadth breaks the tie). <b>Families count once:</b> fifty
+near-identical tickers are one problem, not fifty.</p>
+<p><span class="falsify"><b>Falsify rule:</b> if three new problems in a row are
+built and fail to beat the market, the bottleneck is pricing, not problem selection
+&mdash; stop hunting new problems and fix the pricing first.</span> A build
+&ldquo;fails&rdquo; when its paper-tracked fair price shows no edge over the market
+price at close / settlement. Each built problem gets a paper verdict (beat / did not
+beat / inconclusive) logged in the state file, and the ledger below is the running
+count. The routine does not get to quietly drop a failure.</p>
+
+<h2>This week&rsquo;s assessment &mdash; week of Wed Dec 9, 2026</h2>
+<p><b>Input:</b> the watch&rsquo;s Dec 9 runs &mdash; 1:12 PM ET, 106 new candidates;
+3:12 PM ET, 29; 5:12 PM ET, 5; 7:12 PM ET, 58 (a second 7:12 PM run is listed
+with 0). Under-review list as of the 7:12 PM ET run, read from
+<code>new-program-watch.html</code> (repo root) on Dec 9, 2026. The watch&rsquo;s
+own adjudication already dismissed the day&rsquo;s flood as routine listings inside
+existing categories; this routine re-ranks the survivors by the 2-hour-build test,
+which is a different question from the watch&rsquo;s &ldquo;is it a new program?&rdquo;.</p>
+
+<div class="wrap"><table>
+<tr><th>#</th><th>Candidate (family counts once)</th><th>Volume</th><th>Priceable?</th><th>Scrappy model &lt; 2h?</th><th>Unsolved?</th><th>Verdict</th></tr>
+<tr><td class="num">1</td><td><b>KXDROUGHT* family</b> (Climate and Weather) &mdash; drought series for
+regions and states, found Dec 9, 3:12 / 5:12 PM ET</td><td>Not tracked by the watch &mdash; check Kalshi before building</td><td class="good">Y</td><td class="good">Y &mdash; drought status is rule-based and published weekly in the public US Drought Monitor; pull the current map plus trend, map to the contract&rsquo;s threshold, price the chance it trips</td><td class="good">Y &mdash; niche climate market, no established maker flow in the watch record</td><td><b>TOP PICK</b> &mdash; the first build candidate, if a build is started</td></tr>
+<tr><td class="num">2</td><td><b>KX??STATEHOME family</b> (Financials) &mdash; about 50 state home-price series, found Dec 9, 7:12 PM ET</td><td>Not tracked by the watch &mdash; check Kalshi before building</td><td class="good">Y</td><td class="good">Y &mdash; state home prices track public house-price indices (FHFA / Case-Shiller releases); one model, ~50 markets: latest release plus trend gives direction / level</td><td>~ &mdash; niche index markets, but index-linked and slow-moving</td><td>Second &mdash; build only if the drought build is blocked or its volume check fails</td></tr>
+<tr><td class="num">3</td><td><b>KXHEISMANEXACTORDER + KXHEISMANEXACTFINISH</b> (Sports) &mdash; exact finishing order of Heisman voting, found Dec 9, 3:12 / 5:12 PM ET</td><td>Not tracked by the watch &mdash; check Kalshi before building</td><td class="good">Y</td><td class="good">Y &mdash; rank candidates from voter history and straw polls plus odds-implied order</td><td class="bad">N &mdash; flagship award market; the episode itself notes the Heisman pool is about $55M, the biggest kind of market on the board</td><td>Priceable but crowded &mdash; not a net-new problem</td></tr>
+<tr><td class="num">4</td><td><b>KXINTERCUP* family</b> (Sports) &mdash; Intercontinental Cup 1H / total / spread / both-teams-to-score, found Dec 9, 3:12 PM ET</td><td>Not tracked by the watch &mdash; check Kalshi before building</td><td class="good">Y</td><td class="good">Y &mdash; a ratings model prices standard soccer lines in minutes</td><td class="bad">N &mdash; solved problem; club soccer is a covered market</td><td>Not net-new</td></tr>
+<tr><td class="num">5</td><td><b>KXBTC50VS55 / KXBTC50VS60</b> (Crypto) &mdash; range questions on BTC, found Dec 9, 11:12 AM ET</td><td>Not tracked by the watch &mdash; check Kalshi before building</td><td class="good">Y</td><td class="good">Y &mdash; read the options-implied distribution off the vol surface</td><td class="bad">N &mdash; BTC is the most efficient market on the board</td><td>Not net-new</td></tr>
+</table></div>
+
+<h3>Watch, not build (pending, not live yet)</h3>
+<p>These sit on the watch&rsquo;s pending list; no market exists to price, so they are
+not ranked and no model is proposed for them:</p>
+<ul>
+<li><b>Kalshi stock and ETF trading</b> &mdash; reported Nov 17, 2026, not yet live.</li>
+<li><b>Kalshi CPI futures</b> &mdash; delayed to January 2027 (was Dec 8, 2026).</li>
+<li><b>Polymarket US Bitcoin Price Contracts</b> &mdash; CFTC filing Dec 1, 2026; earliest listing Dec 15, not live.</li>
+<li><b>S&amp;P Kalshi Basketball Indices</b> &mdash; launched Dec 8, 2026 as an index / data product; no tradable product yet.</li>
+<li><b>Proto</b> &mdash; new Solana prediction-market venue, private beta Dec 8, 2026, public launch planned Feb 2027, US / Canada excluded.</li>
+</ul>
+
+<h3>Build decision this week</h3>
+<p><b>Rank and publish only.</b> No model has been built from this routine yet; the
+top pick (the drought family) is named as the first build candidate, and the build
+itself is a separate step &mdash; it is not claimed as done here. Before any build
+starts, the volume bar ($10k total) must be checked on the Kalshi market page for
+that family.</p>
+
+<h3>Falsify ledger</h3>
+<p>Builds from this routine: <b>0</b>. Failed to beat the market: <b>0</b>.
+Ledger: <b>0 / 3</b>. No result has been graded, so nothing here claims an edge.</p>
+
+<h2>Honest note: what the routine can and cannot do</h2>
+<div class="warn"><b>Can:</b> turn the watch&rsquo;s flood of new listings into one
+ranked decision a week; stop the trap of spending 100 more hours on a solved market;
+and keep the falsify ledger honest, so three straight failures force a pricing fix
+instead of another hunt.<br><br><b>Cannot:</b> see volume &mdash; the watch does
+not track it, so every volume check is a manual Kalshi read at ranking time, and any
+volume figure not read that way is not on this page. It cannot price anything itself.
+It cannot tell from a ticker alone whether a market is truly unsolved &mdash; the
+unsolved call is a judgement from the listing&rsquo;s category and the watch&rsquo;s
+history, and it can be wrong. A top rank is a hypothesis to paper-test, not an edge.
+And the routine&rsquo;s own discipline cuts both ways: if the first three builds all
+fail, the routine stops hunting &mdash; that is the rule working, not the routine
+failing.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 edges-extracted.md, edge #2 [18:50] (model
+sketch + falsify rule) and edge #17 ($10k volume floor); New Program Watch page
+(<code>new-program-watch.html</code>, repo root), last run Dec 9, 2026 7:12 PM ET.
+State / log: <code>rt183-new-problems-2026-12-09.md</code> in the bet-and-clv-tracker
+hidden files. Built 2026-12-10 by build_new_problems_page.py. Paper only. No scanner,
+no orders.</div>
+</body></html>
