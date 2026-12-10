@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — One-Off Portfolio + Overround (Edges #17, #21)</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+</style></head><body>
+<h1>One-Off Portfolio + Overround &mdash; Risk Takers Ep. 183, Edges #17 &amp; #21</h1>
+<div class="sub">Edges #17 [57:27] and #21 [62:50], guest Thon Misser, Dec 9, 2026.
+Paper only. Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">NO SCANNER &mdash; REVIEW ONLY</span>
+<span class="tag">NO LIVE ORDERS</span></div>
+
+<div class="box"><b>What this page is.</b> The model + backtest for the episode&rsquo;s
+one-off thesis: soft one-off and culture markets with recreational flow, where
+bettors are either sharp or fun-only with little in between. The rule as the episode
+states it: prefer non-binary fields so a portfolio can be built and downside capped;
+work the overround; build a portfolio of the 3&ndash;5 best-priced entries; cap total
+exposure; never let one event dominate. The Home Run Derby fundamental is swings
+times home-run rate per swing. Edge #21 is the warning label on the same trade:
+the organiser controls variables the model cannot &mdash; ball liveness, format,
+weather &mdash; and a 98% favourite went to zero on five straight swings. Everything
+here is paraphrased from the episode; no direct quotes are used. Nothing on this page
+is a bet and no money has been risked.</div>
+
+<h2>The rule</h2>
+<ul>
+<li><b>Only soft one-offs with recreational flow.</b> A market needs real volume to be
+worth the time &mdash; the episode&rsquo;s bar is roughly $10k of total volume; below that,
+skip it regardless of price.</li>
+<li><b>Prefer non-binary fields.</b> A two-outcome market cannot be a portfolio. Fields
+of 6+ entries are where the construction below applies.</li>
+<li><b>Compute the field overround.</b> Convert every entry&rsquo;s price to an implied
+probability and add them up. A fair single-winner field sums to 100%; whatever it sums
+to above that is the overround &mdash; the book&rsquo;s margin.</li>
+<li><b>Build a portfolio of the 3&ndash;5 best-priced entries.</b> Best-priced means the
+most generous price against the de-vigged fair (see method). Equal $100 paper stakes.
+Total exposure capped at $500 per event, and no single event may be more than 20% of
+the paper one-off bankroll ($2,500).</li>
+<li><b>Never let one event dominate.</b> Varied exposure so one outcome cannot drain the
+book &mdash; the portfolio, not a single, is the unit of risk.</li>
+<li><b>Home Run Derby fundamental.</b> Expected home runs = swings &times; home-run rate
+per swing. Price each batter from that, not from season home-run totals (see the
+backtest: season totals do not transfer).</li>
+</ul>
+
+<h2>Overround: the computation, and an honest correction</h2>
+<p>Implied probability from American odds: a + price implies 100 / (price + 100); a
+&minus; price implies price / (price + 100) in absolute terms. Sum the field. Divide each
+entry&rsquo;s implied probability by the field sum to get the <b>de-vigged fair</b> &mdash;
+the market&rsquo;s own fair probabilities with the margin stripped out. An entry is
+&ldquo;best-priced&rdquo; when its market price implies a lower chance than its de-vigged
+fair by the widest margin &mdash; in a book field that is usually, but not always, one of
+the longest prices.</p>
+<div class="warn"><b>Correction to the episode&rsquo;s phrasing, from the arithmetic.</b>
+The episode presents a field summing past 100% as a forgiving trade. In a
+<i>single-winner</i> field that sum <i>is</i> the overround: buying the whole field at
+114&ndash;116% loses by construction, and the backtest below shows it &mdash; buy-the-field
+lost <b>-$421.00</b> on $3,000 staked across the four events. A sum over 100% only
+helps the <i>sell</i> side, or a portfolio of Nos in a <i>multi-winner</i> field, where
+prices can sum near 300% &mdash; that is edge #22&rsquo;s buy-the-Nos logic, a different
+page&rsquo;s rule, not this one. What the overround does usefully tell a Yes-portfolio
+builder is how much margin must be beaten: every entry must clear a 14&ndash;16 point
+drag before it can profit. The backtest is run on that corrected reading.</div>
+
+<h2>Failure-mode haircut (edge #21)</h2>
+<p>Before any one-off portfolio is priced, list the variables the organiser controls
+and haircut the edge for each. The episode&rsquo;s own case: the home-run-rate model felt
+good, MLB controls ball liveness, the first two batters tanked the portfolio from 70%
+to 30%, and a 98% favourite went to zero on five straight swings.</p>
+<div class="wrap"><table>
+<tr><th>Event type</th><th>Organiser-controlled variables</th><th>Haircut</th></tr>
+<tr><td>Home Run Derby</td><td>Ball liveness; format (timed rounds, pitch caps,
+bonus swings); park dimensions; batting order / pitcher; weather</td>
+<td>25% of computed edge per variable, capped at 75% total</td></tr>
+<tr><td>Hot-dog / eating contest</td><td>Time limit; contest rules and judging;
+weather / heat; field size and invitations</td>
+<td>25% of computed edge per variable, capped at 75% total</td></tr>
+<tr><td>Novelty / celebrity fight</td><td>Ruleset and judging; weight and
+matchmaking; promotion and pull-outs</td>
+<td>25% of computed edge per variable, capped at 75% total</td></tr>
+<tr><td>Culture / awards market</td><td>Settlement rules and winner count;
+voter / committee composition; announcement timing</td>
+<td>25% of computed edge per variable, capped at 75% total</td></tr>
+</table></div>
+<p><b>Pre-registered rule:</b> start from the de-vigged fair, compute the edge of each
+entry, then cut it by 25% for each organiser-controlled variable that applies (cap
+75%). If the post-haircut edge is under 5 points, no entry is bought. Separately, the
+short-format tail: a high per-swing rate still leaves a large chance of zero in a
+handful of swings, which is why the portfolio exists at all &mdash; no single entry may
+exceed one-third of a portfolio&rsquo;s stake.</p>
+
+<h2>Method (mechanical backtest)</h2>
+<p>Four past one-off events with a complete published pre-event field and a verified
+outcome. &ldquo;Best-priced&rdquo; is applied mechanically as the longest odds (lowest
+implied probability), because the episode gives no priced fundamental per entry and
+no fair model was retrievable for these fields &mdash; the one place a fundamental was
+testable (season home-run totals as a proxy for the Derby&rsquo;s swings &times; rate) is
+tested separately below and fails. Portfolios are 3, 4, and 5 entries at $100 equal
+stakes. Two benchmarks: favourite-only ($100 on the shortest price) and buy-the-field
+($100 on every entry). All paper, no fees, no limits, closing field prices as
+published &mdash; not Kalshi prices (see the &ldquo;cannot backtest&rdquo; section: none were
+retrievable).</p>
+
+
+<h2>2025 MLB Home Run Derby &mdash; 2025-07-14</h2>
+<p>Truist Park, Atlanta. Field prices: BetMGM field, morning of the event (NBC Sports). Winner: <b>Cal Raleigh</b>. Raleigh beat Caminero 18-15 in the final. Raleigh had the most regular-season HRs in the field (38) entering the break.</p>
+<div class="wrap"><table>
+<tr><th>Entry</th><th>Odds</th><th>Implied prob.</th><th>De-vigged fair</th></tr>
+<tr><td>Cal Raleigh &#9733; winner</td><td class="num">+275</td><td class="num">26.67%</td><td class="num">22.93%</td></tr>
+<tr><td>Oneil Cruz</td><td class="num">+350</td><td class="num">22.22%</td><td class="num">19.11%</td></tr>
+<tr><td>James Wood</td><td class="num">+400</td><td class="num">20.00%</td><td class="num">17.20%</td></tr>
+<tr><td>Matt Olson</td><td class="num">+800</td><td class="num">11.11%</td><td class="num">9.56%</td></tr>
+<tr><td>Brent Rooker</td><td class="num">+850</td><td class="num">10.53%</td><td class="num">9.05%</td></tr>
+<tr><td>Byron Buxton</td><td class="num">+900</td><td class="num">10.00%</td><td class="num">8.60%</td></tr>
+<tr><td>Junior Caminero</td><td class="num">+1000</td><td class="num">9.09%</td><td class="num">7.82%</td></tr>
+<tr><td>Jazz Chisholm Jr.</td><td class="num">+1400</td><td class="num">6.67%</td><td class="num">5.73%</td></tr>
+<tr><td><b>Field sum (overround)</b></td><td></td>
+<td class="num"><b>116.28%</b></td><td class="num">100.00%</td></tr>
+</table></div>
+<p>Mechanical portfolio (longest odds, $100 each): 3 entries
+(Jazz Chisholm Jr., Junior Caminero, Byron Buxton) &rarr; <b>-$300.00</b> on $300; 4 entries &rarr; <b>-$400.00</b> on $400;
+5 entries &rarr; <b>-$500.00</b> on $500. Favourite-only $100:
+<b>+$275.00</b>. Buy-the-whole-field: <b>-$425.00</b> on $800.</p>
+
+<h2>2024 MLB Home Run Derby &mdash; 2024-07-15</h2>
+<p>Globe Life Field, Arlington. Field prices: DraftKings field (Sports Illustrated). Winner: <b>Teoscar Hernandez</b>. Hernandez beat Witt 14-13 in the final. Henderson, the field's regular-season HR leader (28), hit 11 in round 1 — the lowest total — and was eliminated first; Alonso (12) was second-lowest.</p>
+<div class="wrap"><table>
+<tr><th>Entry</th><th>Odds</th><th>Implied prob.</th><th>De-vigged fair</th></tr>
+<tr><td>Pete Alonso</td><td class="num">+340</td><td class="num">22.73%</td><td class="num">19.74%</td></tr>
+<tr><td>Marcell Ozuna</td><td class="num">+380</td><td class="num">20.83%</td><td class="num">18.10%</td></tr>
+<tr><td>Gunnar Henderson</td><td class="num">+475</td><td class="num">17.39%</td><td class="num">15.11%</td></tr>
+<tr><td>Adolis Garcia</td><td class="num">+500</td><td class="num">16.67%</td><td class="num">14.48%</td></tr>
+<tr><td>Bobby Witt Jr.</td><td class="num">+550</td><td class="num">15.38%</td><td class="num">13.36%</td></tr>
+<tr><td>Teoscar Hernandez &#9733; winner</td><td class="num">+1000</td><td class="num">9.09%</td><td class="num">7.90%</td></tr>
+<tr><td>Jose Ramirez</td><td class="num">+1300</td><td class="num">7.14%</td><td class="num">6.20%</td></tr>
+<tr><td>Alec Bohm</td><td class="num">+1600</td><td class="num">5.88%</td><td class="num">5.11%</td></tr>
+<tr><td><b>Field sum (overround)</b></td><td></td>
+<td class="num"><b>115.12%</b></td><td class="num">100.00%</td></tr>
+</table></div>
+<p>Mechanical portfolio (longest odds, $100 each): 3 entries
+(Alec Bohm, Jose Ramirez, Teoscar Hernandez) &rarr; <b>+$800.00</b> on $300; 4 entries &rarr; <b>+$700.00</b> on $400;
+5 entries &rarr; <b>+$600.00</b> on $500. Favourite-only $100:
+<b>-$100.00</b>. Buy-the-whole-field: <b>+$300.00</b> on $800.</p>
+
+<h2>2025 Nathan's Hot Dog Eating Contest (men) &mdash; 2025-07-04</h2>
+<p>Coney Island, NY. Field prices: DraftKings field (Sports Illustrated). Winner: <b>Joey Chestnut</b>. Chestnut won his 17th title with 70.5 hot dogs; Bertoletti 2nd with 46.5, Webb 3rd with 45.5.</p>
+<div class="wrap"><table>
+<tr><th>Entry</th><th>Odds</th><th>Implied prob.</th><th>De-vigged fair</th></tr>
+<tr><td>Joey Chestnut &#9733; winner</td><td class="num">&minus;2500</td><td class="num">96.15%</td><td class="num">84.06%</td></tr>
+<tr><td>Patrick Bertoletti</td><td class="num">+1500</td><td class="num">6.25%</td><td class="num">5.46%</td></tr>
+<tr><td>Geoffrey Esper</td><td class="num">+2500</td><td class="num">3.85%</td><td class="num">3.36%</td></tr>
+<tr><td>James Webb</td><td class="num">+2500</td><td class="num">3.85%</td><td class="num">3.36%</td></tr>
+<tr><td>Nick Wehry</td><td class="num">+3500</td><td class="num">2.78%</td><td class="num">2.43%</td></tr>
+<tr><td>Field (any other)</td><td class="num">+6500</td><td class="num">1.52%</td><td class="num">1.32%</td></tr>
+<tr><td><b>Field sum (overround)</b></td><td></td>
+<td class="num"><b>114.39%</b></td><td class="num">100.00%</td></tr>
+</table></div>
+<p>Mechanical portfolio (longest odds, $100 each): 3 entries
+(Field (any other), Nick Wehry, Geoffrey Esper) &rarr; <b>-$300.00</b> on $300; 4 entries &rarr; <b>-$400.00</b> on $400;
+5 entries &rarr; <b>-$500.00</b> on $500. Favourite-only $100:
+<b>+$4.00</b>. Buy-the-whole-field: <b>-$496.00</b> on $600.</p>
+
+<h2>2024 Nathan's Hot Dog Eating Contest (men) &mdash; 2024-07-04</h2>
+<p>Coney Island, NY. Field prices: DraftKings closing field (Action Network results page). Winner: <b>Patrick Bertoletti</b>. Bertoletti won with 58 hot dogs; Esper 2nd with 53, Webb 3rd with 52. Chestnut did not compete (contract dispute). Bertoletti was a +900 underdog.</p>
+<div class="wrap"><table>
+<tr><th>Entry</th><th>Odds</th><th>Implied prob.</th><th>De-vigged fair</th></tr>
+<tr><td>Geoffrey Esper</td><td class="num">&minus;130</td><td class="num">56.52%</td><td class="num">48.87%</td></tr>
+<tr><td>James Webb</td><td class="num">+185</td><td class="num">35.09%</td><td class="num">30.34%</td></tr>
+<tr><td>Patrick Bertoletti &#9733; winner</td><td class="num">+900</td><td class="num">10.00%</td><td class="num">8.65%</td></tr>
+<tr><td>Nick Wehry</td><td class="num">+1500</td><td class="num">6.25%</td><td class="num">5.40%</td></tr>
+<tr><td>Field (any other)</td><td class="num">+2500</td><td class="num">3.85%</td><td class="num">3.33%</td></tr>
+<tr><td>Gideon Oji</td><td class="num">+5000</td><td class="num">1.96%</td><td class="num">1.70%</td></tr>
+<tr><td>Derek Hendrickson</td><td class="num">+10000</td><td class="num">0.99%</td><td class="num">0.86%</td></tr>
+<tr><td>Darrien Thomas</td><td class="num">+10000</td><td class="num">0.99%</td><td class="num">0.86%</td></tr>
+<tr><td><b>Field sum (overround)</b></td><td></td>
+<td class="num"><b>115.65%</b></td><td class="num">100.00%</td></tr>
+</table></div>
+<p>Mechanical portfolio (longest odds, $100 each): 3 entries
+(Derek Hendrickson, Darrien Thomas, Gideon Oji) &rarr; <b>-$300.00</b> on $300; 4 entries &rarr; <b>-$400.00</b> on $400;
+5 entries &rarr; <b>-$500.00</b> on $500. Favourite-only $100:
+<b>-$100.00</b>. Buy-the-whole-field: <b>+$200.00</b> on $800.</p>
+
+
+<h2>Backtest record &mdash; totals (4 events)</h2>
+<div class="wrap"><table>
+<tr><th>Strategy ($100/entry, paper)</th><th>Staked</th><th>P&amp;L</th><th>ROI</th></tr>
+<tr><td>Portfolio, 3 longest-priced entries</td><td class="num">$1200</td>
+<td class="num">-$100.00</td><td class="num">-8.3%</td></tr>
+<tr><td>Portfolio, 4 longest-priced entries</td><td class="num">$1600</td>
+<td class="num">-$500.00</td><td class="num">-31.2%</td></tr>
+<tr><td>Portfolio, 5 longest-priced entries</td><td class="num">$2000</td>
+<td class="num">-$900.00</td><td class="num">-45.0%</td></tr>
+<tr><td>Favourite-only</td><td class="num">$400</td>
+<td class="num">+$79.00</td><td class="num">19.8%</td></tr>
+<tr><td>Buy-the-whole-field</td><td class="num">$3000</td>
+<td class="num">-$421.00</td><td class="num">-14.0%</td></tr>
+</table></div>
+<p><b>Reading.</b> The 3-entry portfolio ends <b>-$100.00</b> on $1200 (-8.3%),
+and it is only that close because of exactly one hit &mdash; Teoscar Hernandez at
++1000 in the 2024 Derby. Without that single hit the 3-entry version loses $1,200
+on $1,200 staked. Add the 4th-longest entry and it falls to <b>-$500.00</b>; add the
+5th and it falls to <b>-$900.00</b>. Every additional longshot bought is another $100
+of mostly-dead money, and the hit rate (1 winner in 4 events for the 3-entry version)
+is far too thin to call this an edge. Favourite-only ends <b>+$79.00</b> on
+$400: the two Derby favourites split (Raleigh won at +275, Alonso lost), Chestnut
+won at &minus;2500 for $4, and Esper lost in 2024. Buy-the-field loses <b>-$421.00</b>,
+exactly as the overround arithmetic says it must. <b>Verdict: not validated.</b> Four
+events cannot validate a portfolio rule, and the mechanical longest-odds version
+loses at every size. The rule stays a paper review item; it does not graduate to a
+scanner.</p>
+
+<h2>The Derby fundamental, tested with the only proxy available</h2>
+<p>Expected home runs = swings &times; home-run rate per swing. Derby swing counts were
+not retrievable, so the test uses the observable proxy &mdash; regular-season home-run
+totals entering the break &mdash; as the ranking. It predicts the winner in 1 of 2
+Derbies: Raleigh led the 2025 field with 38 and won; Henderson led the 2024 field
+with 28 and finished last in round 1 with 11 home runs, while the winner (Hernandez,
+19) sat mid-pack. Season power does not transfer to Derby performance: different
+pitching (a practice pitcher, not game pitching), fatigue across rounds, and the
+format itself. The fundamental is therefore <b>untested, not disproved</b> &mdash; it
+needs per-swing Derby data, which is listed below as missing.</p>
+
+<h2>Falsify rule</h2>
+<p>The edges file states no numeric falsify threshold for #17, so one is pre-registered
+here (this threshold is mine, not the episode&rsquo;s): <span class="falsify">after 10
+one-off events, if the 3-entry portfolio is at &minus;10% ROI or worse, or if no entry
+in any event ever beats its de-vigged fair by 5+ points at the time of pricing, drop
+the mechanical longest-odds portfolio and require a priced fundamental per entry
+before any paper stake. Separately, any single event in which an organiser-controlled
+variable changes after pricing (ball, format, ruleset) voids that event&rsquo;s result
+for evaluation purposes and the haircut table is revised.</span></p>
+
+<h2>Cannot backtest because&hellip;</h2>
+<ul>
+<li><b>Kalshi Yes prices for past one-off fields.</b> No Home Run Derby series exists
+in Kalshi&rsquo;s public series list (17,773 series checked Dec 9, 2026). The
+Nathan&rsquo;s series (KXNATHANDOGS) exists but returns zero settled and zero open
+markets. The settled-markets listing is cursor-paginated by recency with no text
+search, and price history (candlesticks) needs exact market tickers that are not
+discoverable for past events. The Kalshi website search endpoint is blocked by a
+security checkpoint. <i>What would unblock it:</i> exact past market tickers, or a
+Kalshi series ticker for the Derby, or a third-party archive of Kalshi one-off
+prices.</li>
+<li><b>Per-swing home-run rates for Derby batters.</b> Derby swing counts are not
+published per batter. <i>What would unblock it:</i> Statcast / MLB-published
+Derby swing-by-swing data, or a charted count from broadcast footage.</li>
+<li><b>Novelty-fight fields.</b> The episode gives only the single 85-cent anecdote,
+no field and no other prices. <i>What would unblock it:</i> a book or PM field
+for a past novelty fight with a verified result.</li>
+<li><b>Person of the Year live prices.</b> The market settles around Dec 10, 2026 and
+is a case study of the episode&rsquo;s stated position, not a backtest. Kalshi&rsquo;s FT
+Person of the Year series (KXFT) lists 19 open markets, but all 19 show no last
+price and no bid/ask &mdash; untraded, so no field sum is computable. <i>What would
+unblock it:</i> traded prices on the TIME Person of the Year Kalshi markets, or
+the settled result plus a dated price snapshot.</li>
+<li><b>The $10k volume gate.</b> Per-market Kalshi volume history for past one-offs
+was not retrieved, so the gate itself is untested. <i>What would unblock it:</i>
+historical volume per market from Kalshi or a volume archive.</li>
+<li><b>Kalshi fees and limits.</b> The backtest uses book odds with no fees; Kalshi&rsquo;s
+per-trade fee (7% of the binary-option value, rounded up) and order-book depth
+would cut any real portfolio&rsquo;s return and are not modelled here.</li>
+</ul>
+
+<h2>Data used</h2>
+<ul>
+<li>2025 Home Run Derby field (BetMGM, morning of Jul 14, 2025, via NBC Sports) and
+result (Raleigh beat Caminero 18&ndash;15); season HR totals via SportsGrid /
+NBC Sports.</li>
+<li>2024 Home Run Derby field (DraftKings, via Sports Illustrated) and result
+(Hernandez beat Witt 14&ndash;13); round-1 totals via Yardbarker / theScore.</li>
+<li>2025 Nathan&rsquo;s men&rsquo;s field (DraftKings, via Sports Illustrated) and result
+(Chestnut 70.5, Bertoletti 46.5, Webb 45.5).</li>
+<li>2024 Nathan&rsquo;s men&rsquo;s closing field (DraftKings, via Action Network) and
+result (Bertoletti 58, Esper 53, Webb 52).</li>
+<li>Kalshi public API (via the Mac client host, read-only, Dec 9, 2026): series list,
+KXNATHANDOGS and KXFT market listings. No orders placed, no keys used beyond the
+public unauthenticated endpoints.</li>
+<li>State file: <code>goals/bet-and-clv-tracker/hidden_files/
+rt183-oneoff-overround-state.json</code> &mdash; every number on this page is
+computed from the fields above and stored there.</li>
+</ul>
+
+<div class="warn"><b>Honest labels.</b> Paper only &mdash; nothing here is a bet and
+no money has been risked. The backtest is 4 events on published sportsbook fields,
+not Kalshi prices, and it does <i>not</i> validate the rule. The mechanical
+longest-odds portfolio loses at every size (&minus;$100 at 3 entries, &minus;$500 at 4,
+&minus;$900 at 5) and is only that close at 3 entries because of one +1000 hit; without
+it, the 3-entry version loses $1,200 on $1,200. The overround does not make a Yes
+portfolio safe &mdash; in a single-winner field it is the margin you must beat. Do not
+build a scanner from this page without a priced fundamental per entry and at least
+10 graded events.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript, edges #17 [57:27] and #21
+[62:50]; edges-extracted.md; field prices and results as cited per event. Built
+2026-12-10 by build_oneoff_overround.py. Paper only. No scanner.</div>
+</body></html>
