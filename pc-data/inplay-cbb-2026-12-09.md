@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Over 160.5 — Washington St at Weber St (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 158.5 -115 — GA Southern at Wofford (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 158.5 (gap -18.5, bar 5) | H1 70 | as of 18:50:02 ET
 ## 2026-12-09 18:57:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 — West Virginia at Pitt (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 133.5 (gap -9.5, bar 5) | H1 62 | as of 18:57:03 ET
+## 2026-12-09 19:16:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 176.5 — Rider at Georgetown (2ND BITE) | 1H total 97 cleared implied 1H line 72.75 by +24.2; pace proj 194.0 vs live total 176.5 -- take the Over again at the half | H1 97 | as of 19:16:02 ET
