@@ -23,3 +23,9 @@
 ## 2026-12-09T19:03:07-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1873 games through 2026-12-09
 - 2026-12-09: Dillard Blue Devils @ Tulane Green Wave — first: Dillard Blue Devils (2PT, 1:13 in); lead changes 1; final 46-78
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T20:11:56-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 1877 games through 2026-12-09
+- 2026-12-09: West Virginia Mountaineers @ Pittsburgh Panthers — first: West Virginia Mountaineers (2PT, 0:29 in); lead changes 0; final 93-59
+- 2026-12-09: Georgia Southern Eagles @ Wofford Terriers — first: Wofford Terriers (2PT, 1:17 in); lead changes 7; final 76-71
+- 2026-12-09: Cheyney (PA) Wolves @ Temple Owls — first: Temple Owls (3PT, 0:35 in); lead changes 0; final 54-142
+- 2026-12-09: Wheaton (MA) WHEATON (MA) @ Brown Bears — first: Brown Bears (2PT, 2:29 in); lead changes 4; final 59-91
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
