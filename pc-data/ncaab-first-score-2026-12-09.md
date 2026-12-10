@@ -55,3 +55,9 @@
 - 2026-12-09: Eastern Michigan Eagles @ Toledo Rockets — first: Eastern Michigan Eagles (3PT, 0:42 in); lead changes 3; final 67-80
 - 2026-12-09: Purdue Fort Wayne Mastodons @ Xavier Musketeers — first: Xavier Musketeers (2PT, 0:23 in); lead changes 6; final 55-95
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T21:50:54-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 1903 games through 2026-12-09
+- 2026-12-09: Jacksonville Dolphins @ South Florida Bulls — first: Jacksonville Dolphins (2PT, 0:14 in); lead changes 7; final 82-85
+- 2026-12-09: UT Arlington Mavericks @ Stephen F. Austin Lumberjacks — first: UT Arlington Mavericks (2PT, 1:05 in); lead changes 1; final 79-90
+- 2026-12-09: Campbell Fighting Camels @ Davidson Wildcats — first: Davidson Wildcats (3PT, 0:47 in); lead changes 10; final 70-80
+- 2026-12-09: New Hampshire Wildcats @ Marquette Golden Eagles — first: Marquette Golden Eagles (2PT, 0:23 in); lead changes 0; final 45-96
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
