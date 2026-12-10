@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183, Edge #16 — Short-Term Futures Re-Price</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.tag.amber{background:#9e6a03}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+code{background:#161b22;padding:1px 5px;border-radius:4px}
+pre{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;overflow-x:auto;font-size:13px}
+</style></head><body>
+<h1>Risk Takers Ep. 183, Edge #16 — Short-Term Futures Re-Price</h1>
+<div class="sub">Edge #16 [55:31], Risk Takers Ep. 183, guest Thon Misser, Dec 9, 2026.
+Paper only. Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">NO SCANNER &mdash; REVIEW ONLY</span>
+<span class="tag amber">SEASONAL &mdash; READY FOR MARCH 2027, NO BACKTEST YET</span></div>
+
+<div class="box"><b>What this page is.</b> One model page for one edge: short-term
+futures (March Madness and big tennis tournament outrights) traded as the
+tournament progresses, re-priced after each round with a simple ratings model.
+It carries the rule, the named ratings source and method, the exact re-price
+procedure, the data actually obtained on Dec 9, 2026, an honest account of why
+a backtest cannot run now, and the runbook for March 2027. <b>There is no
+backtest record on this page because no backtest could be run</b> — the
+section below names exactly what is missing and what would unblock it.
+Nothing here is a bet and no money has been risked. Full extraction notes:
+<code>risk-takers-ep183/edges-extracted.md</code>.</div>
+
+<h2>The rule (paraphrased from the episode)</h2>
+<p>Short-term futures are fun to trade on prediction markets. The two named
+lanes are March Madness and big tennis tournament outrights: take a position
+in the outright market and trade it as the tournament progresses, re-pricing
+after each round. The episode&rsquo;s example is the guest&rsquo;s own US Open run:
+living in New York with the tournament in town, he built a position on
+Frances Tiafoe to win the US Open, kept working the problem as the rounds
+went on, and by the quarterfinals found himself very deep on a Tiafoe win.
+The point of the story is the method, not the outcome: a short tournament
+gives you a new price after every round, and a simple model lets you decide
+whether that new price is wrong.</p>
+<p>Scope note, also from the episode&rsquo;s futures section: stick to
+ratings-based futures (win totals, champion, playoffs) and avoid awards
+unless you have deep domain knowledge — awards carry hidden complexity beyond
+stats [48:00]. This page covers champion outrights only.</p>
+
+<h2>The ratings model (named source, simple, specified)</h2>
+<p><b>College basketball — BartTorvik T-Rank</b> (barttorvik.com, public, no
+login). The file <code>{year}_team_results.csv</code> gives one row per team:
+adjusted offensive efficiency (AdjOE), adjusted defensive efficiency (AdjDE),
+and Barthag. The model uses the efficiency margin only:</p>
+<pre>eff_margin(team) = AdjOE &minus; AdjDE        (points per 100 possessions, neutral court)
+expected_margin(A vs B) = eff_margin(A) &minus; eff_margin(B)
+win_prob(A beats B) = &Phi;(expected_margin / &sigma;),  &sigma; = 11.5 points
+title_prob(team) = share of 20,000 Monte Carlo bracket sims the team wins</pre>
+<ul>
+<li><b>Why this shape.</b> Torvik&rsquo;s own published game lines are built the
+same way — efficiency-margin difference as the expected margin — and a
+single-game margin in college basketball varies with a standard deviation of
+roughly 11&ndash;12 points. &sigma; = 11.5 is a stated assumption, not a fitted
+number: <b>calibrate it on regular-season games before March</b> (fit &sigma;
+so the model&rsquo;s implied win probabilities match actual moneyline-implied
+probabilities over the season; if the fit lands far from 11.5, use the fitted
+value and record it).</li>
+<li><b>Simulation.</b> 20,000 runs over the actual bracket. Each game is one
+draw from its win probability; survivors advance; the title probability is the
+share of runs the team wins. No home-court adjustment — tournament games are
+neutral-site. No injury adjustment in v1; if a star is out, note it and either
+skip the team or haircut its margin by hand and log the haircut.</li>
+<li><b>Fair price.</b> Title probability converts directly to a prediction-market
+fair price (probability &times; 100&cent;) and to American odds. Model
+probabilities across the surviving field must sum to 1.00 — if they do not,
+the sim has a bug; normalize and investigate, do not trade.</li>
+<li><b>Paper-trade rule (page-specified, not the episode&rsquo;s).</b> Flag a team
+only when the model fair price beats the market by <b>5&cent; or more</b>
+(e.g. model 25&cent;, market 20&cent; or shorter). $100 paper flat per flag,
+maximum 3 open flags per checkpoint, one flag per team. Log the model price,
+the market price and source, and the time at every flag. No live orders, no
+real money — this is a paper model for review.</li>
+<li><b>Tennis variant.</b> Same procedure, ratings = public Elo. Named source:
+Jeff Sackmann&rsquo;s public ATP Elo data (github.com/JeffSackmann/tennis_atp,
+no login), or Tennis Abstract&rsquo;s published Elo. One wrinkle the basketball
+version does not have: surface. Use surface-split Elo where the source
+publishes it (hard / clay / grass); if it does not, note the surface and treat
+hard-court Elo as the base. Re-price after each round exactly as below.</li>
+</ul>
+
+<h2>Re-price after each round — the procedure</h2>
+<p>At <b>every</b> checkpoint, do all four steps and save the snapshot before
+the next round starts. A checkpoint with no snapshot is a missed checkpoint,
+not a gap to fill in later from memory.</p>
+<div class="wrap"><table>
+<tr><th>Checkpoint</th><th>When (March Madness)</th><th>Do</th></tr>
+<tr><td>0 — Bracket set</td><td>Selection Sunday evening</td><td>Pull fresh Torvik CSV. Build the bracket file (68 teams, seeds, regions). Run the sim. Snapshot the full-field market (Kalshi outrights + a sportsbook-average line). Log model vs market for every team; flag &ge;5&cent; edges.</td></tr>
+<tr><td>1 — After Round of 64</td><td>Morning after the round ends</td><td>Re-pull Torvik (ratings moved). Re-run the sim on the 32 survivors only. Re-snapshot the market. Log and flag again.</td></tr>
+<tr><td>2 — After Round of 32</td><td>Morning after the round ends</td><td>Same, on the 16 survivors.</td></tr>
+<tr><td>3 — After Sweet 16</td><td>Morning after the round ends</td><td>Same, on the 8 survivors.</td></tr>
+<tr><td>4 — After Elite 8</td><td>Morning after the round ends</td><td>Same, on the 4 survivors.</td></tr>
+<tr><td>5 — Before the final</td><td>Morning of the title game</td><td>Final re-price on the 2 survivors. Grade every paper flag against the result.</td></tr>
+</table></div>
+<p>Snapshot contents at each checkpoint (all four, every time): (1) the Torvik
+CSV file as downloaded, dated; (2) market outright prices with source and
+timestamp (Kalshi + at least one book average); (3) the bracket state
+(who is alive, who is out); (4) the sim output (title prob + fair price per
+survivor) and any flags. The sim script for the March run is
+<code>risk-takers-ep183/rt183_futures_sim.py</code> — <b>not yet written</b>;
+writing and dry-testing it on the current season&rsquo;s ratings is March prep
+work, listed under &ldquo;what would unblock it&rdquo; below.</p>
+
+<h2>Data used — what was actually obtained Dec 9, 2026</h2>
+<div class="wrap"><table>
+<tr><th>Source</th><th>What was fetched</th><th>Result</th><th>Usable for a backtest?</th></tr>
+<tr><td>BartTorvik <code>2025_team_results.csv</code></td><td>Full year-end file, 364 teams (top: Houston barthag 0.9836, Duke 0.9824, Auburn 0.9746, Florida 0.9709)</td><td>Downloaded clean, no login</td><td><b>No.</b> Year-end ratings include the tournament games themselves — using them to price the tournament is look-ahead bias.</td></tr>
+<tr><td>toRvik daily archive (GitHub andreweatherman/toRvik-data)</td><td>Daily ratings snapshots by date, back to 2014&ndash;15</td><td>Repo last pushed <b>2023-06-20</b>. No March 2025 files exist at all (verified via full git-tree listing). Dead end.</td><td>No — the data does not exist there.</td></tr>
+<tr><td>BartTorvik T-Rank web page (dated view)</td><td>Tried a March 16, 2025 dated view of the ratings table</td><td>Scripted fetch returns an AWS WAF human-verification challenge (2,107 bytes, no table). No dated snapshot retrievable this way.</td><td>No.</td></tr>
+<tr><td>KenPom archive</td><td>Historical ratings by date</td><td>Subscription / login-gated. Excluded — the task bars sources needing a login we do not have.</td><td>No.</td></tr>
+<tr><td>Sports Betting Dime 2025 futures tracker</td><td>Average outright odds through the 2024&ndash;25 season to the Final Four</td><td>Only the top 4&ndash;5 teams, at three in-tournament checkpoints (see table below). No full-field prices, no Round-of-64/32 or Elite 8 snapshots, no per-book prices.</td><td>Only as a price-path illustration — not a backtest.</td></tr>
+<tr><td>NCAA.com 2025 bracket</td><td>Tournament scores and results</td><td>Florida beat Houston 65&ndash;63 in the title game, Apr 7, 2025. Final Four: Duke, Florida, Auburn, Houston.</td><td>Yes — outcomes are known. The missing half is the model input, not the outcome.</td></tr>
+</table></div>
+
+<h2>Market-price illustration — NOT a backtest</h2>
+<div class="warn"><b>Read this first.</b> The table below is the market&rsquo;s
+price path for the four #1 seeds, taken from the Sports Betting Dime 2025
+tracker (average across its most-trusted sportsbooks). It shows that outright
+prices move a lot between rounds — the whole premise of the edge — and
+nothing else. There is <b>no model price</b> in this table, no edge computed,
+and no profit-and-loss. Picking the eventual winner out of this table after
+the fact would prove nothing, so no such claim is made here.</div>
+<div class="wrap"><table>
+<tr><th>Team</th><th class="num">Mar 16 (pre-selection show)</th><th class="num">Mar 17 (bracket set)</th><th class="num">Mar 27 (Sweet 16)</th><th class="num">Mar 30 (Final Four)</th><th>Result</th></tr>
+<tr><td>Duke</td><td class="num">+336</td><td class="num">+325</td><td class="num">+210</td><td class="num">+100</td><td>Lost semifinal to Houston</td></tr>
+<tr><td>Florida</td><td class="num">+408</td><td class="num">+362</td><td class="num">+285</td><td class="num">+260</td><td><b class="good">Champion, beat Houston 65&ndash;63</b></td></tr>
+<tr><td>Auburn</td><td class="num">+430</td><td class="num">+450</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td>Lost semifinal to Florida</td></tr>
+<tr><td>Houston</td><td class="num">&mdash;</td><td class="num">+675</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td>Runner-up, lost 65&ndash;63</td></tr>
+</table></div>
+<p>For scale only, as arithmetic on the sourced prices above: a $100 paper
+ticket on Florida at the Mar 17 average (+362) would have returned $462. That
+is what the price path did — it is not what the model would have found,
+because the model half of this page does not exist yet for 2025. The
+tournament also shows the favorite&rsquo;s path: Duke shortened from +325 to +100
+by the Final Four and still lost. Re-pricing after each round is the edge
+being tested; this table is the reason to test it, not the test.</p>
+
+<h2>Why a backtest cannot run now</h2>
+<p><b>Blocker 1 — no as-of-date ratings for March 2025 from any no-login
+public source.</b> The model needs each team&rsquo;s rating as it stood at each
+round, not at season&rsquo;s end. The only public daily archive (toRvik-data)
+stopped updating in June 2023. BartTorvik&rsquo;s own pages block scripted
+retrieval with a human-verification challenge, and its downloadable CSV is
+year-end only. KenPom&rsquo;s archive is behind a subscription login. Rebuilding
+ratings from raw game data would mean building an adjusted-efficiency model
+from scratch — a different project from the simple re-price model specified
+here, and not something to smuggle into a backtest page.</p>
+<p><b>Blocker 2 — no full-field outright prices after each round.</b> Even
+with ratings, the backtest needs the market price of every surviving team at
+every checkpoint to score the model against. The only free public tracker
+found publishes the top few teams at three checkpoints. Full-field historical
+outright history sits behind logins and JavaScript-gated odds archives. A
+backtest on four teams&rsquo; prices at three dates would not be a backtest of
+the stated method — it would be a story about four teams.</p>
+<p><b>Tennis has the same wall.</b> Ratings are obtainable (Sackmann&rsquo;s public
+ATP Elo), but per-round outright prices for a past Slam are not in any free
+public source found. The tennis variant therefore waits for a live Slam, same
+as basketball waits for March.</p>
+<p><b>What would unblock a real backtest.</b> Either (a) a live tournament —
+fresh ratings are published daily during the event and live outrights are
+captured at each checkpoint, which is exactly the March 2027 runbook below —
+or (b) a no-login source of dated ratings plus dated full-field outrights for
+a past tournament, neither of which exists in the sources checked. The March
+run <i>is</i> the backtest: it paper-trades the method in real time and grades
+it, instead of pretending a retrospective one was possible.</p>
+
+<h2>Falsify rule</h2>
+<p>The edges file gives this edge <b>no numeric falsify threshold</b> — its
+sketch is only &ldquo;outright market, re-price after each round with a simple
+ratings model; paper-track.&rdquo; So the threshold below is
+<span class="falsify">page-specified, not the episode&rsquo;s</span>, and it is
+stated now so the March run can be judged instead of argued about:</p>
+<ul>
+<li><span class="falsify">After one full tournament paper run, if the flagged
+trades (model &ge;5&cent; better than market) are net-negative on paper, or if
+the model&rsquo;s title probabilities are worse than the market-implied
+probabilities by log-loss across the six checkpoints, pause the model and
+re-specify before the next tournament (recalibrate &sigma;, re-check the
+ratings source, re-examine the edge bar). One tournament is a small sample —
+a pause, not a burial — but a second losing tournament retires it.</span></li>
+<li>Discipline guardrail from the episode&rsquo;s own futures section [50:11]:
+if the model disagrees with the market by a wide margin and you cannot
+explain why, do not trade — the market is probably pricing something you
+cannot see. That rule applies at every checkpoint.</li>
+</ul>
+
+<h2>Ready-for-March runbook (2027)</h2>
+<p>The 2027 tournament is the first with a 76-team field; Selection Sunday is
+Sunday, March 14, 2027, and the First Four is March 16&ndash;17, 2027. The run
+starts then. Exact steps:</p>
+<ol>
+<li><b>Before Selection Sunday:</b> write
+<code>risk-takers-ep183/rt183_futures_sim.py</code> (bracket parser + the
+Monte Carlo above + a checkpoint logger). Dry-test it on the current
+season&rsquo;s Torvik CSV and a made-up 8-team bracket; confirm the title
+probabilities sum to 1.00. Calibrate &sigma; on regular-season games and
+record the fitted value on this page.</li>
+<li><b>Selection Sunday evening, Mar 14, 2027:</b> pull the Torvik CSV, build
+the 76-team bracket file, run checkpoint 0, snapshot Kalshi outrights plus a
+sportsbook average with timestamps.</li>
+<li><b>After each round:</b> repeat the four-part snapshot (ratings file,
+market prices, bracket state, sim output + flags) per the procedure table
+above. Do not backfill a missed checkpoint.</li>
+<li><b>After the title game:</b> grade every paper flag, compute the
+model-vs-market log-loss per checkpoint, and update this page with the
+backtest record — which will then be a real one.</li>
+<li><b>Tennis pilot (optional):</b> the next Slam is the Australian Open in
+January 2027. If the basketball sim is ready early, the same procedure can
+pilot there with Sackmann Elo and live outrights — but March is the primary
+lane, and the pilot must not delay it.</li>
+</ol>
+
+<div class="warn"><b>Honest labels.</b> Paper only — nothing here is a bet and
+no money has been risked. There is no backtest record on this page: the 2025
+tournament cannot be backtested from public no-login data, for the two
+reasons above, and no price, outcome, or result has been invented to fill the
+gap. The market table is a sourced price path, not a strategy result. The
+model&rsquo;s &sigma; = 11.5 and the 5&cent; edge bar are page-specified
+assumptions to be calibrated and judged in March 2027, not episode claims.
+All timestamps point to the transcript in <code>risk-takers-ep183/</code>.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript (22,757 words, ~117 min) &mdash;
+edges-extracted.md in the project folder; BartTorvik 2025 year-end CSV
+(barttorvik.com/2025_team_results.csv, fetched Dec 9, 2026, 364 teams);
+Sports Betting Dime 2025 NCAA Tournament Futures Tracker (average outright
+odds, Mar 16&ndash;30, 2025); NCAA.com 2025 bracket (Florida 65&ndash;63 over
+Houston, Apr 7, 2025); 2027 dates per TheLines (Selection Sunday Mar 14,
+2027; First Four Mar 16&ndash;17, 2027). Built 2026-12-10. Paper only. No
+scanner.</div>
+</body></html>
