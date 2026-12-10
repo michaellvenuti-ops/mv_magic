@@ -1346,7 +1346,8 @@
    "pregame_total": 150.5,
    "alerted_at": "2026-12-09T20:21:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 139.5 \u2014 UT Arlington at SF Austin (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 20:21:01 ET"
+   "alert_detail": "PLAY: Under 139.5 \u2014 UT Arlington at SF Austin (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 139.5 (gap -11.5, bar 5) | H1 64 | as of 20:21:01 ET",
+   "final": true
   },
   "401920745": {
    "matchup": "Campbell at Davidson",
@@ -1359,7 +1360,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-09T20:21:27",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 135.5 -110 \u2014 Campbell at Davidson (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 135.5 (gap -9.5, bar 5) | H1 63 | as of 20:21:01 ET"
+   "alert_detail": "PLAY: Under 135.5 -110 \u2014 Campbell at Davidson (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 135.5 (gap -9.5, bar 5) | H1 63 | as of 20:21:01 ET",
+   "final": true
   },
   "401909530": {
    "matchup": "New Hampshire at Marquette",
@@ -1429,12 +1431,15 @@
   "401921886": {
    "matchup": "Michigan St at Maryland",
    "date": "2026-12-10",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Michigan St",
    "dog_team": "Maryland",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-09T21:44:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 139.5 -109 \u2014 Michigan St at Maryland (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 139.5 (gap -13.5, bar 5) | H1 63 | as of 21:44:03 ET"
   },
   "401921688": {
    "matchup": "Duquesne at Robert Morris",
@@ -1499,7 +1504,7 @@
    "date": "2026-12-10",
    "alerted": false,
    "fav": "home",
-   "spread": 19.5,
+   "spread": 20.5,
    "fav_team": "Pepperdine",
    "dog_team": "Prairie View",
    "pregame_total": 144.5
@@ -1509,10 +1514,10 @@
    "date": "2026-12-10",
    "alerted": false,
    "fav": "home",
-   "spread": 3.5,
+   "spread": 4.5,
    "fav_team": "BYU",
    "dog_team": "Utah State",
-   "pregame_total": 163.5
+   "pregame_total": 164.5
   },
   "401920351": {
    "matchup": "Bethesda at Sacramento St",
