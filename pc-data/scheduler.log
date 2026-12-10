@@ -21201,3 +21201,13 @@
 [2026-12-10 15:56:45 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 382615 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 16:01:05 ET] dh_key_number_middles.py: OK in 20s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
 [2026-12-10 16:01:05 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 16:02:06 ET] sync_to_github.py: OK in 61s —   ok: team-total-middles-board-pc.html
+[2026-12-10 16:02:06 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-10 16:02:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 382678 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 16:05:24 ET] dh_arbitrage.py: FAILED (exit 2) in 75s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 16:07:56 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 382741 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 16:09:28 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 16:10:45 ET] dh_game_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 16:11:34 ET] dh_nhl_totals_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-10 16:12:21 ET] dh_basketball_key_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-10 16:12:21 ET] syncing to GitHub (regular 10-minute sync)
