@@ -21325,3 +21325,10 @@
 [2026-12-10 17:47:27 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 4 game(s) refreshed, 0 deliverable change(s).
 [2026-12-10 17:51:59 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 383875 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 17:56:29 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 17:57:38 ET] sync_to_github.py: OK in 68s —   ok: team-total-middles-board-pc.html
+[2026-12-10 17:57:38 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-10 17:58:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 383938 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 17:59:28 ET] dh_low_holds.py: FAILED (exit 2) in 78s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 18:03:30 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 384001 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 18:26:04 ET] dh_key_number_middles.py: FAILED (exit 2) in 1354s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-10 18:26:04 ET] syncing to GitHub (regular 10-minute sync)
