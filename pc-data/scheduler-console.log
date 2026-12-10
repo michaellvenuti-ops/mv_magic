@@ -21395,3 +21395,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 18:31:54 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 8 game(s) refreshed, 1 deliverable change(s).
 [2026-12-10 18:33:55 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 384127 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 18:38:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 18:40:02 ET] sync_to_github.py: OK in 97s —   ok: team-total-middles-board-pc.html
+[2026-12-10 18:40:14 ET] notify.py: OK in 11s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-10 18:40:45 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 384190 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 18:42:03 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 78s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 18:45:36 ET] hung_number.py: FAILED (exit 2) in 33s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 18:45:39 ET] rlm.py: OK in 3s
+[2026-12-10 18:45:42 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 18:46:13 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 384253 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 18:50:13 ET] syncing to GitHub (regular 10-minute sync)
