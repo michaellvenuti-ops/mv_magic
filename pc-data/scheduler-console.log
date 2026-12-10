@@ -21253,3 +21253,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 16:11:34 ET] dh_nhl_totals_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
 [2026-12-10 16:12:21 ET] dh_basketball_key_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
 [2026-12-10 16:12:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 16:13:21 ET] sync_to_github.py: OK in 60s —   ok: team-total-middles-board-pc.html
+[2026-12-10 16:13:22 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-10 16:13:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 382804 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 16:13:57 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
+[2026-12-10 16:14:17 ET] dh_prop_middles.py: OK in 20s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-10 16:14:34 ET] dh_sog_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-10 16:14:35 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 23.5/24.5 sits at -2.5c vs +EV.
+[2026-12-10 16:14:36 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
+[2026-12-10 16:14:37 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-10 16:14:38 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 490 total tallied.
+[2026-12-10 16:14:40 ET] ncaab_first_score.py: FAILED (exit 1) in 2s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 16:14:41 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 16:15:11 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 16:15:12 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-10 16:19:15 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (58 with odds), db total 382867 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 16:23:45 ET] syncing to GitHub (regular 10-minute sync)
