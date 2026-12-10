@@ -70,3 +70,6 @@
 - 2026-12-09: Hardin Simmons Cowboys @ Abilene Christian Wildcats — first: Abilene Christian Wildcats (3PT, 0:51 in); lead changes 6; final 61-85
 - 2026-12-09: Queens University Royals @ Baylor Bears — first: Baylor Bears (2PT, 0:25 in); lead changes 10; final 60-85
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T22:55:44-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1911 games through 2026-12-09
+- 2026-12-09: Robert Morris Colonials @ Duquesne Dukes — first: Robert Morris Colonials (2PT, 1:04 in); lead changes 3; final 43-66
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
