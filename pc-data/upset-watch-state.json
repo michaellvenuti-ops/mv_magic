@@ -13805,7 +13805,11 @@
    "sport": "NBA",
    "matchup": "Jazz at Lakers",
    "date": "2026-12-11",
-   "alerted": false
+   "alerted": false,
+   "fav": "home",
+   "spread": 6.5,
+   "fav_team": "Lakers",
+   "dog_team": "Jazz"
   },
   "401937116": {
    "sport": "NBA",
@@ -13823,7 +13827,7 @@
    "date": "2026-12-11",
    "alerted": false,
    "fav": "away",
-   "spread": 9.5,
+   "spread": 8.5,
    "fav_team": "Rockets",
    "dog_team": "Clippers"
   },
@@ -13961,7 +13965,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Kennesaw St",
-   "dog_team": "Georgia St"
+   "dog_team": "Georgia St",
+   "final": true
   },
   "401926148": {
    "sport": "NCAAB",
@@ -13971,7 +13976,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "SIUE",
-   "dog_team": "North Dakota"
+   "dog_team": "North Dakota",
+   "final": true
   },
   "401925900": {
    "sport": "NCAAB",
@@ -14002,7 +14008,8 @@
    "fav": "away",
    "spread": 4.5,
    "fav_team": "James Madison",
-   "dog_team": "NC A&T"
+   "dog_team": "NC A&T",
+   "final": true
   },
   "401920872": {
    "sport": "NCAAB",
@@ -14053,7 +14060,8 @@
    "fav": "home",
    "spread": 5.5,
    "fav_team": "East Carolina",
-   "dog_team": "Coastal"
+   "dog_team": "Coastal",
+   "final": true
   },
   "401911266": {
    "sport": "NCAAB",
@@ -14063,7 +14071,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "St Bonaventure",
-   "dog_team": "Siena"
+   "dog_team": "Siena",
+   "final": true
   },
   "401911214": {
    "sport": "NCAAB",
@@ -14271,7 +14280,9 @@
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Utah",
-   "dog_team": "CA Baptist"
+   "dog_team": "CA Baptist",
+   "live_ml": -250,
+   "ml_bucket": "strong"
   },
   "401920300": {
    "sport": "NCAAB",
@@ -14309,7 +14320,7 @@
    "date": "2026-12-10",
    "alerted": false,
    "fav": "home",
-   "spread": 4.5,
+   "spread": 3.5,
    "fav_team": "BYU",
    "dog_team": "Utah State"
   },
