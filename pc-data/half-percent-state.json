@@ -462,7 +462,19 @@
    }
   },
   "2026-12-09": {
-   "grade": null,
+   "grade": {
+    "confirm_bar": "09:30 ET",
+    "confirm_close": 441.6449890136719,
+    "entry": 450.9100036621094,
+    "note": "open confirmation failed - a first-minutes bar closed below the rebased stop (v3 layer 2)",
+    "open": 450.9100036621094,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 437.11,
+    "reason": "open_confirmation",
+    "stop": 448.66,
+    "target": 453.16
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-08, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -475,6 +487,21 @@
     "ticker": "SNPS",
     "vol": 668175
    }
+  },
+  "2026-12-10": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Premarket momentum \u2014 +7.28% this morning on 904,122 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
+    "company": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+    "entry": 10.46,
+    "mcap": 2316600064,
+    "pct": 7.28,
+    "stop": 10.41,
+    "target": 10.51,
+    "ticker": "SMDS",
+    "vol": 904122
+   }
   }
  },
  "meta": {
@@ -482,7 +509,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 17,
+   "no_trades": 18,
    "time_exits": 0,
    "wins": 2
   }
