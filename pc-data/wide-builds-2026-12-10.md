@@ -25,3 +25,12 @@ more_vert NBA TOR Raptors MIL Bucks Today 8:15 PM — Total — Over 225.5 Bally
 more_vert NHL CGY Flames NY Islanders Today 7:00 PM — Total — Over 6 BetMGM -110 ($100) / Under 6 Caesars -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -9.09 on ~$200 balanced
 more_vert NHL CHI Blackhawks WPG Jets Today 7:00 PM — Total — Over 6 ProphetX -107 ($100) / Under 6 Caesars -106 ($100) — win+push at 6 — push +$0.00, miss -5.66 / -6.54 on ~$200 balanced
 more_vert NBA DET Pistons PHI 76ers Today 7:15 PM — Total — Over 214 ProphetX -101 ($98) / Under 215 Fanatics-NJ -110 ($102) — win+push at 214 and 215 — push +$92.73 / +$97.03, miss -5.27 / -4.97 on ~$200 balanced
+## 2026-12-10T01:39:55-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+more_vert NBA CHI Bulls ORL Magic Dec-10 7:15 PM — Total — Over 221 ProphetX +110 ($95) / Under 221.5 Bet365 -110 ($105) — win+push at 221 — push +$95.45, miss +0.45 / -0.50 on ~$200 balanced
+more_vert NBA CHI Bulls ORL Magic Today 7:15 PM — Total — Over 218.5 ProphetX -115 ($103) / Under 221 Bet365 -103 ($97) — both win 219, 220 — push at 221 — land +$183.74, miss -8.83 / -7.43 on ~$200 balanced
+more_vert NBA CLE Cavaliers MIA Heat Today 7:45 PM — Total — Over 236 ProphetX +103 ($97) / Under 236.5 FanDuel -110 ($103) — win+push at 236 — push +$93.64, miss -3.36 / -3.09 on ~$200 balanced
+more_vert NBA DET Pistons PHI 76ers Today 7:15 PM — Total — Over 214 ProphetX -101 ($98) / Under 215 Fanatics-NJ -110 ($102) — win+push at 214 and 215 — push +$92.73 / +$97.03, miss -5.27 / -4.97 on ~$200 balanced
+more_vert NBA TOR Raptors MIL Bucks Today 8:15 PM — Total — Over 225.5 Bally Bet -110 ($100) / Under 227.5 ProphetX -111 ($100) — both win 226, 227 — land +$181.00, miss -9.91 / -9.09 on ~$200 balanced
+more_vert NHL CGY Flames NY Islanders Today 7:00 PM — Total — Over 6 BetMGM -110 ($100) / Under 6 Caesars -110 ($100) — win+push at 6 — push +$0.00, miss -9.09 / -9.09 on ~$200 balanced
+more_vert NHL CHI Blackhawks WPG Jets Today 7:00 PM — Total — Over 6 ProphetX -107 ($100) / Under 6 Caesars -106 ($100) — win+push at 6 — push +$0.00, miss -5.66 / -6.54 on ~$200 balanced
