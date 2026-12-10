@@ -21236,3 +21236,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 15:45:02 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
 [2026-12-10 15:45:03 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-10 15:49:03 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 15:50:51 ET] sync_to_github.py: OK in 108s —   ok: team-total-middles-board-pc.html
+[2026-12-10 15:50:52 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-10 15:51:24 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 382552 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 15:55:43 ET] dh_low_holds.py: FAILED (exit 2) in 79s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 15:56:45 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (59 with odds), db total 382615 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 16:01:05 ET] dh_key_number_middles.py: OK in 20s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-10 16:01:05 ET] syncing to GitHub (regular 10-minute sync)
