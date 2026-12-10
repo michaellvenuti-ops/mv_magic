@@ -67,3 +67,5 @@ NEW IN-PLAY CBB: PLAY: Under 154.5 -120 — Incarnate Word at Gonzaga (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 148.5 -110 — New Mexico St at Saint Mary's (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 22:48:04 ET
 ## 2026-12-09 22:54:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 169.5 -121 — Utah State at BYU (PACE) | pace proj 160.0 (H1 80 x 2) vs live total 169.5 (gap -9.5, bar 5) | H1 80 | as of 22:54:03 ET
+## 2026-12-09 23:04:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -112 — LMU at Nevada (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 140.5 (gap -20.5, bar 5) | H1 60 | as of 23:04:03 ET
