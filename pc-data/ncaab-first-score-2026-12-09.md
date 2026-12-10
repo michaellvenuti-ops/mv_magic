@@ -34,3 +34,24 @@
 - 2026-12-09: Rider Broncs @ Georgetown Hoyas — first: Rider Broncs (2PT, 0:33 in); lead changes 1; final 87-119
 - 2026-12-09: Cornerstone CORNERSTNE @ Wright State Raiders — first: Wright State Raiders (3PT, 0:24 in); lead changes 0; final 53-121
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T21:18:45-05:00 -- NCAAB FIRST SCORE (PC): 19 new final(s) tallied; season 1899 games through 2026-12-09
+- 2026-12-09: The Citadel Bulldogs @ Georgia Tech Yellow Jackets — first: Georgia Tech Yellow Jackets (3PT, 0:29 in); lead changes 0; final 62-71
+- 2026-12-09: Western Michigan Broncos @ Massachusetts Minutemen — first: Western Michigan Broncos (3PT, 0:54 in); lead changes 13; final 74-77
+- 2026-12-09: Arkansas Baptist Buffaloes @ Louisiana Tech Bulldogs — first: Louisiana Tech Bulldogs (3PT, 0:32 in); lead changes 2; final 63-81
+- 2026-12-09: Michigan Wolverines @ Rutgers Scarlet Knights — first: Michigan Wolverines (2PT, 1:09 in); lead changes 9; final 73-83
+- 2026-12-09: Bryant & Stratton-Syracuse Bobcats @ Cornell Big Red — first: Cornell Big Red (2PT, 0:18 in); lead changes 0; final 82-99
+- 2026-12-09: Voorhees Tigers @ Charleston Cougars — first: Charleston Cougars (3PT, 0:18 in); lead changes 0; final 65-126
+- 2026-12-09: Kennesaw State Owls @ Georgia State Panthers — first: Georgia State Panthers (2PT, 0:34 in); lead changes 9; final 75-73
+- 2026-12-09: North Dakota Fighting Hawks @ SIU Edwardsville Cougars — first: North Dakota Fighting Hawks (2PT, 0:34 in); lead changes 5; final 62-72
+- 2026-12-09: Apprentice School Builders @ Norfolk State Spartans — first: Norfolk State Spartans (2PT, 0:03 in); lead changes 0; final 47-92
+- 2026-12-09: Rhode Island College Anchormen @ Yale Bulldogs — first: Yale Bulldogs (FT, 1:48 in); lead changes 4; final 47-98
+- 2026-12-09: Barry Buccaneers @ Florida Atlantic Owls — first: Florida Atlantic Owls (2PT, 0:25 in); lead changes 2; final 61-88
+- 2026-12-09: James Madison Dukes @ North Carolina A&T Aggies — first: James Madison Dukes (2PT, 0:59 in); lead changes 0; final 78-65
+- 2026-12-09: NJIT Highlanders @ New Haven Chargers — first: NJIT Highlanders (2PT, 0:13 in); lead changes 6; final 63-60
+- 2026-12-09: Coastal Carolina Chanticleers @ East Carolina Pirates — first: Coastal Carolina Chanticleers (3PT, 0:41 in); lead changes 8; final 59-53
+- 2026-12-09: St. Bonaventure Bonnies @ Siena Saints — first: St. Bonaventure Bonnies (3PT, 0:19 in); lead changes 13; final 90-92
+- 2026-12-09: American University Eagles @ George Washington Revolutionaries — first: George Washington Revolutionaries (2PT, 0:25 in); lead changes 0; final 67-88
+- 2026-12-09: Kent State Golden Flashes @ Central Michigan Chippewas — first: Kent State Golden Flashes (2PT, 1:08 in); lead changes 0; final 86-71
+- 2026-12-09: Eastern Michigan Eagles @ Toledo Rockets — first: Eastern Michigan Eagles (3PT, 0:42 in); lead changes 3; final 67-80
+- 2026-12-09: Purdue Fort Wayne Mastodons @ Xavier Musketeers — first: Xavier Musketeers (2PT, 0:23 in); lead changes 6; final 55-95
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
