@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RT183 Review — Novig Fee Shift vs the Paper Taker Bot &amp; Arb Checker</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.badbox{background:#3d0c0c;border:1px solid #9e2b25;border-radius:8px;padding:12px 16px;margin:16px 0}
+.goodbox{background:#0c2d1a;border:1px solid #2ea043;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.tagred{display:inline-block;background:#9e2b25;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+code{background:#161b22;padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;overflow-x:auto;font-size:13px;line-height:1.45}
+</style></head><body>
+<h1>RT183 Review &mdash; Novig Fee Shift vs the Paper Taker Bot &amp; Arb Checker</h1>
+<div class="sub">Risk Takers Ep. 183, edge #11 [37:45&ndash;40:43] &mdash; review only, no rebuild.
+Reviewed Dec 9&ndash;10, 2026. Paper only; no orders, no real money, no code changed.</div>
+<div><span class="tag">REVIEW ONLY</span><span class="tag">PAPER ONLY</span><span class="tagred">VERDICT: MISFIT</span></div>
+
+<div class="badbox"><b>Verdict: MISFIT &mdash; two concrete misfits, both in fee accounting, neither in trading posture.</b>
+<ol>
+<li><b>Arb checker bar is underwater since Dec 1.</b> <code>novig_kalshi_arb.py</code> flags a
+cross-venue pair when the two best asks sum below 0.98 (a raw edge over 2&cent;), on the
+written premise that Novig pregame fills are $0 fee. Since Dec 1 Novig charges pregame
+takers 0.03 &times; P &times; (1&minus;P) per contract. At even-money legs the two fees total
+2.5&cent; per contract-pair (Novig 0.75&cent; + Kalshi 1.75&cent;), so a flagged 2.0&ndash;2.5&cent;
+edge is net-negative after fees.</li>
+<li><b>Novig paper taker&rsquo;s fee function still returns $0 pregame.</b>
+<code>novig_taker.py</code> <code>taker_fee_dollars()</code> returns 0.0 whenever the market
+fee object says <code>charged == &quot;WHEN_LIVE&quot;</code> and the trade is pregame. The live
+API fee object still says <code>charged: &quot;WHEN_LIVE&quot;</code> &mdash; but now also carries
+<code>preGame: {coefficient: &quot;0.03&quot;}</code>, which the code never reads. Any future
+Novig paper trade would be logged fee-free when the real fee is 0.03 &times; P &times;
+(1&minus;P) &times; count. Dormant today (the bot has run once, Nov 25, zero trades), but
+wrong under the new regime.</li>
+</ol>
+What does <b>not</b> need changing: neither bot assumes the old free-maker world in its
+trading posture. Both are already takers &mdash; they take the live ask, never post make
+orders, never assume refills. Thon&rsquo;s maker-to-taker shift is already how they are
+built. The fix is fee math, not posture.</div>
+
+<h2>1. What Thon claimed [37:45&ndash;40:43]</h2>
+<p>Paraphrased from the episode (no direct quotes used). The old play on Novig was
+posting make orders at hold-to-best, getting taken, and refilling repeatedly &mdash; free
+while there were no fees. Now posting at arb-to-market gets penny-jumped, and there is
+no recreational flow on straight props (nobody logs on to bet a random bench
+player&rsquo;s points prop). Predicted volume impact: straight props a big drop, main
+markets a small drop, RFQs no drop. Originators should shift from maker to taker on
+props, or move props back to sportsbooks.</p>
+
+<h2>2. The fee change itself &mdash; confirmed, not assumed</h2>
+<p>The episode&rsquo;s fee claim checks out against outside sources and against Novig&rsquo;s own
+live API, read Dec 9&ndash;10, 2026:</p>
+<ul>
+<li><b>From Dec 1, 2026, Novig charges pregame takers 0.03 &times; P &times; (1&minus;P) per
+contract</b> on straight game lines in every league (announced Nov 24 in Novig&rsquo;s
+Discord; $0.75 on 100 contracts at 50&cent;). Makers still pay $0 on any trade type.
+Live game lines stay at 0.06; most futures 0.06. Sources: marketmath.io Novig fee
+coverage and rg.org, both Dec 2026.</li>
+<li><b>The live API agrees.</b> A public catalog read from
+<code>api.paper.novig.com</code> on Dec 9 returned a market fee object with
+<code>preGame: {coefficient: &quot;0.03&quot;, makerCredit: &quot;0&quot;}</code>,
+<code>live: {coefficient: &quot;0.06&quot;, makerCredit: &quot;0.1&quot;}</code>, and the legacy
+top-level fields <code>coefficient: &quot;0.06&quot;</code>, <code>charged: &quot;WHEN_LIVE&quot;</code>
+still present. The new pregame coefficient lives in the nested <code>preGame</code>
+object; the top-level <code>charged</code> field did not change.</li>
+<li>Kalshi&rsquo;s taker fee is unchanged at 0.07 &times; P &times; (1&minus;P), rounded up to the
+cent &mdash; the paper bots&rsquo; existing formula.</li>
+</ul>
+
+<h2>3. What the code and state actually do</h2>
+<div class="wrap"><table>
+<tr><th>Component</th><th>What it does (with file:line)</th><th>Fee / maker posture</th></tr>
+<tr><td><b>Kalshi paper taker</b><br><code>~/workspace/kalshi-scanner/kalshi_taker.py</code><br>(runs on the Mac, <code>~/mac-scans/kalshi/</code>)</td>
+<td>Takes the live Kalshi ask at re-check (never posts an order); logs one paper trade
+of 10 contracts when the re-checked gap is still &ge; 3.0&cent;. Fee per trade from
+<code>fee_cents()</code>, lines 109&ndash;112: <code>ceil(0.07 &times; C &times; P &times;
+(1&minus;P))</code>. Notional includes the fee (lines 542&ndash;543). Paper-only by
+construction; <code>load_config()</code> refuses any mode but paper (lines 154&ndash;155).</td>
+<td class="good"><b>FITS.</b> Already a taker; Kalshi fee accounted on every trade. The Novig
+fee change does not touch it &mdash; it holds no Novig leg.</td></tr>
+<tr><td><b>Novig paper taker</b><br><code>~/mac-scans/novig/novig_taker.py</code><br>(canonical VM dir <code>~/workspace/novig-bot/</code>)</td>
+<td>Takes the live Novig ask at re-check (ask = 1 &minus; best bid on the other outcome);
+logs a paper trade when the Novig gap is still &ge; 3.0&cent; (TOTAL/SPREAD only in v1;
+moneyline skipped). Fee from <code>taker_fee_dollars()</code>, lines 467&ndash;480: returns
+0.0 when <code>charged == &quot;WHEN_LIVE&quot;</code> and pregame, else
+<code>coefficient &times; p &times; (1&minus;p) &times; count</code>. Docstring lines 72&ndash;74
+states pregame paper trades are free. Never places an order (TAKER.md: no order
+endpoint, no signed request, no credential read; public GETs only).</td>
+<td class="bad"><b>MISFIT (fee math).</b> Posture is taker already, but the fee branch is
+stale: the API&rsquo;s <code>preGame.coefficient 0.03</code> is never read, so pregame
+paper trades would be logged at $0 fee. Dormant &mdash; see &sect;5.</td></tr>
+<tr><td><b>Novig/Kalshi arb checker</b><br><code>~/workspace/goals/kalshi-price-gap-scanner-and-dashboard/hidden_files/novig_kalshi_arb.py</code></td>
+<td>Compares best asks across Novig and Kalshi per game (Winner/Spread/Total), flags
+when the pair sums below <code>BAR = 0.98</code> (line 47) with &ge; $200 depth per leg
+(line 48). Docstring lines 17&ndash;19: &ldquo;Novig pregame fills have been $0 fee&rdquo; and
+&ldquo;a 2-cent edge on a ~$200 pair still clears ~$2 after fees.&rdquo; Never reads any
+market fee object.</td>
+<td class="bad"><b>MISFIT (bar + premise).</b> The $0-Novig-fee premise is false since
+Dec 1; the 2&cent; bar no longer clears fees at even money. See &sect;4.</td></tr>
+<tr><td><b>Novig live client</b><br><code>~/mac-scans/novig/novig_client_live.py</code><br>(read-only review; never executed)</td>
+<td>Manual per-ticket client. Docstring lines 47&ndash;50: &ldquo;WHEN_LIVE markets charge the
+taker only while live, so pregame straights are free.&rdquo; Same
+<code>taker_fee_dollars()</code> shape, lines 302&ndash;315. <code>place_order()</code> posts a
+limit GTC buy (lines 330&ndash;355), dry-run by default, <code>--live</code> only on his
+explicit tap for that exact ticket.</td>
+<td><b>Stale doc, manual path.</b> The fee doc and the dry-run ticket print are stale
+in the same way as the taker; but this is a manual per-ticket tool, not an automated
+maker strategy &mdash; it posts a resting limit order only when he taps a specific
+ticket. No bot posts make orders anywhere.</td></tr>
+</table></div>
+
+<h2>4. Misfit #1 &mdash; the arb checker&rsquo;s 2&cent; bar is underwater (the math)</h2>
+<p>Per contract-pair, with both legs at 50&cent;:</p>
+<div class="wrap"><table>
+<tr><th>Leg</th><th class="num">Fee coefficient</th><th class="num">Fee per contract at 50&cent;</th></tr>
+<tr><td>Novig pregame taker (from Dec 1)</td><td class="num">0.03</td><td class="num">0.75&cent;</td></tr>
+<tr><td>Kalshi taker (unchanged)</td><td class="num">0.07</td><td class="num">1.75&cent;</td></tr>
+<tr><td><b>Combined, per contract-pair</b></td><td class="num">&mdash;</td><td class="num"><b>2.50&cent;</b></td></tr>
+</table></div>
+<p>The checker flags any pair summing below 0.98, i.e. any raw edge over 2.0&cent;. At
+even money a flagged edge must exceed <b>2.5&cent;</b> to clear fees, so the whole
+2.0&ndash;2.5&cent; band the bar admits is net-negative after fees (a 2.2&cent; flag loses
+~0.3&cent; per contract-pair). The docstring&rsquo;s &ldquo;clears ~$2 after fees&rdquo; does not
+reproduce even from its own old-regime numbers: a 2&cent; edge on a ~$200 pair is $4.00
+gross, minus the Kalshi leg alone (200 contracts &times; 1.75&cent; = $3.50) leaves $0.50
+net with Novig at $0 &mdash; and minus $1.50 more for the new Novig leg leaves
+<b>&minus;$1.00</b>. At lopsided prices (e.g. 20&cent;/80&cent;) the combined fee falls to
+~1.6&cent; and a 2&cent; edge still clears, so the bar is not wrong everywhere &mdash; it is
+wrong exactly where most game lines live, near even money. The checker&rsquo;s state shows
+it is running (last run Dec 10 01:25 UTC, 594 pairs tested, best sum 0.99, zero
+alerted), so no bad flag has fired yet &mdash; the misfit is live in the logic, not yet
+in an alert.</p>
+
+<h2>5. Misfit #2 &mdash; the Novig taker&rsquo;s fee function (dormant, but wrong)</h2>
+<p>The fee object the code reads has not changed shape &mdash; <code>charged</code> still says
+<code>WHEN_LIVE</code> &mdash; but its meaning has: the exchange now charges pregame takers
+through the nested <code>preGame.coefficient</code> (0.03), which neither
+<code>novig_taker.py</code> lines 467&ndash;480 nor <code>novig_client_live.py</code> lines
+302&ndash;315 ever reads. A 10-contract paper trade at 50&cent; would be logged with $0.00
+fee against a real $0.075 fee. Two mitigations keep this from being urgent: the
+taker&rsquo;s 3.0&cent; gap bar still clears a 0.75&cent; pregame fee at even money (net ~2.25&cent;),
+so its <i>bar</i> survives even though its <i>accounting</i> is wrong; and the bot is
+dormant &mdash; it has run exactly once (Nov 25 23:48 EST, 0 trades, per
+<code>taker.log</code> and <code>taker-state.json</code> showing <code>runs: 1</code>,
+empty open/closed), was never wired into the 10-minute loop (TAKER.md: wiring is a
+next step, not done), and <code>paper-trades-log.jsonl</code> does not exist on the Mac.
+No Novig paper trade has ever been logged, so nothing is mispriced yet.</p>
+
+<h2>6. What fits &mdash; no maker assumptions anywhere in the bots</h2>
+<ul>
+<li><b>Both takers are takers.</b> The Kalshi taker takes the live ask; the Novig taker
+takes the live ask. Neither posts a make order, neither assumes refills, neither
+assumes a resting order gets filled. Thon&rsquo;s prescribed shift &mdash; maker to taker on
+props &mdash; is already the posture of both bots. No code change is needed on that
+axis.</li>
+<li><b>Neither bot trades straight props.</b> The Kalshi taker trades game Winner /
+Spread / Total only; the Novig taker v1 trades TOTAL and SPREAD only (moneyline
+skipped for abbreviation matching). Thon&rsquo;s warning is about straight props, where
+the fee bites hardest; the bots&rsquo; market set is main markets, where he predicts only
+a small volume drop.</li>
+<li><b>Kalshi fee accounting verifies.</b> The first paper trade (Nov 25, BC&ndash;Miami
+Under 53.5 at 47&cent;) logged <code>fee_cents: 18</code>, exactly
+<code>ceil(0.07 &times; 10 &times; 0.47 &times; 0.53 &times; 100)</code>. Across 67 trades
+the logged fees total $11.63.</li>
+</ul>
+
+<h2>7. Paper results since the fee change &mdash; what they can and cannot show</h2>
+<p>Kalshi taker (the only bot with a paper record): 67 trades total, Nov 25 &ndash; Dec 9;
+<b>45 of them Dec 1&ndash;9</b>, hitting the 5-trades/day cap every single day Nov 27
+&ndash; Dec 9. Total notional $311.33 including $11.63 fees. Markout60: mean +0.015&cent;
+over 67 (64 exactly 0.0&cent;, 2 positive, 1 negative; post-Dec-1 mean &minus;0.022&cent;
+over 45) &mdash; prices essentially do not move in 60 seconds, so the 60s markout says
+nothing about edge. Close markouts: mean &minus;3.98&cent; over 54 closes (sum &minus;215&cent;).
+<b>These results cannot show the Novig fee biting:</b> every trade is Kalshi-side
+only, with no Novig leg, and Kalshi&rsquo;s fee did not change. The fee question is
+untestable from the Kalshi paper log, and the Novig paper log does not exist (see
+&sect;5). Thon&rsquo;s volume predictions (props big drop, main markets small drop, RFQs no
+drop) are likewise untestable from our state &mdash; we track no Novig volume series.</p>
+
+<h2>8. What would need to change if a rebuild were tapped</h2>
+<p>Review only &mdash; nothing below has been done. If tapped, in order:</p>
+<ol>
+<li><b>Arb checker (<code>novig_kalshi_arb.py</code>):</b> replace the fixed
+<code>BAR = 0.98</code> with a per-pair net-edge test: flag only when
+<code>(1 &minus; sum) &gt; novig_fee(leg) + kalshi_fee(leg)</code> in cents, using each
+leg&rsquo;s own price (Novig 0.03, Kalshi 0.07, each &times; P &times; (1&minus;P)). At even
+money that raises the effective bar to ~0.975. Rewrite the docstring lines 17&ndash;19
+($0 Novig fee premise) and re-verify against a live flag before it alerts again.</li>
+<li><b>Novig taker + live client fee functions</b>
+(<code>novig_taker.py</code> lines 467&ndash;480,
+<code>novig_client_live.py</code> lines 302&ndash;315): read
+<code>fee.preGame.coefficient</code> when pregame and <code>fee.live.coefficient</code>
+when live, falling back to the top-level <code>coefficient</code> only if the nested
+objects are absent; drop the &ldquo;WHEN_LIVE pregame is free&rdquo; branch. Update both
+TAKER.md fee notes and the client docstring lines 47&ndash;50. Net the fee against the
+3.0&cent; gap bar (log net gap alongside gross) so a future fee rise cannot silently
+eat the edge.</li>
+<li><b>Novig taker wiring (separate decision, not a fee fix):</b> the bot is dormant
+and unwired; fee-correcting it only matters if it is ever run. If it is wired into
+the loop, re-run its one Nov 25 probe first and confirm the fee object shape on the
+paper API before the first trade.</li>
+<li><b>Do not change:</b> trading posture (already taker), market set (main markets,
+not props), caps ($35/trade, $100/day), Kalshi fee formula (verified correct).</li>
+</ol>
+
+<h2>9. What this review could not test</h2>
+<ul>
+<li>Whether Novig straight-prop volume actually dropped (no volume series in our
+state; Thon&rsquo;s prediction stands untested here).</li>
+<li>Whether a live Novig fill is charged exactly as the API fee object says (no live
+Novig fills have been placed by any bot; the client&rsquo;s place path is dry-run by
+default).</li>
+<li>Whether the production API fee object matches the paper API object read here
+(paper only; production keys exist on the Mac but were not used).</li>
+</ul>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript extract
+(<code>risk-takers-ep183/edges-extracted.md</code>, edge #11, [37:45&ndash;40:43]);
+<code>~/workspace/kalshi-scanner/kalshi_taker.py</code>,
+<code>~/workspace/kalshi-scanner/mac-run/paper-trades-log.jsonl</code> (67 trades),
+<code>taker-markouts.jsonl</code>, <code>taker.log</code>;
+<code>~/mac-scans/novig/novig_taker.py</code>, <code>novig_client_live.py</code> (read
+only), <code>taker-state.json</code>, <code>taker.log</code>;
+<code>~/workspace/goals/kalshi-price-gap-scanner-and-dashboard/hidden_files/novig_kalshi_arb.py</code>
++ <code>novig-kalshi-arb-state.json</code>; live Novig paper API fee object read Dec 9,
+2026; marketmath.io and rg.org Novig Dec 1 fee coverage. Episode content on this
+page is paraphrase only &mdash; no direct quotes, 50-word cap untouched. Review only:
+no code or state file was modified; edge #6 (absence-adjusted props) was not touched.</div>
+</body></html>
