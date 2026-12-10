@@ -20,3 +20,6 @@
 ## 2026-12-09T17:57:59-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1872 games through 2026-12-09
 - 2026-12-09: Sam Houston Bearkats @ Denver Pioneers — first: Denver Pioneers (FT, 1:33 in); lead changes 7; final 77-64
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T19:03:07-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 1873 games through 2026-12-09
+- 2026-12-09: Dillard Blue Devils @ Tulane Green Wave — first: Dillard Blue Devils (2PT, 1:13 in); lead changes 1; final 46-78
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
