@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risk Takers Ep. 183 — Confidence in Weird Markets</title>
+<style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:20px;margin:28px 0 6px}h3{font-size:16px;margin:20px 0 4px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+a{color:#58a6ff}
+table{border-collapse:collapse;font-size:14px;min-width:680px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left}
+th{background:#161b22}td.num{text-align:right}
+.box{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px 16px;margin:16px 0}
+.warn{background:#3d2c00;border:1px solid #9e6a03;border-radius:8px;padding:12px 16px;margin:16px 0}
+.good{color:#3fb950}.bad{color:#f85149}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.tag{display:inline-block;background:#1f6feb;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:6px}
+.wrap{overflow-x:auto}
+.sketch{color:#a5d6ff}
+.falsify{color:#d2a8ff}
+</style></head><body>
+<h1>Risk Takers Ep. 183 — Confidence in Weird Markets</h1>
+<div class="sub">&ldquo;Confidence in Weird Markets &amp; Person of The Year Touting w/ Thon
+Misser&rdquo; &mdash; guest Thon Misser, Dec 9, 2026, ~117 min, 22,757 words. Paper only.
+Updated 2026-12-10.</div>
+<div><span class="tag">PAPER ONLY</span><span class="tag">NO SCANNER &mdash; REVIEW ONLY</span>
+<span class="tag">30 edges mined</span></div>
+
+<div class="box"><b>What this page is.</b> Thon Misser bets prediction markets for a living
+alongside a full-time software job: 80&ndash;90% of his volume is on PMs, mostly NBA/WNBA
+props pregame, plus one-off and culture markets. The episode is about <i>how</i> he
+originates — quick scrappy tools per problem, not full sims — and where the soft spots
+are now that Novig charges maker fees. Every edge below carries a timestamp to the
+transcript and a short modelable rule sketch: what would be tracked, what line or
+market, and what would falsify it. Anything inferred is labeled <b>inferred, not
+stated</b>. Nothing here is a bet and no money has been risked. Full extraction notes:
+<code>risk-takers-ep183/edges-extracted.md</code>. No scanner has been built from this
+episode — that decision waits for review together.</div>
+
+<h2>The headline</h2>
+<p>Thon&rsquo;s thesis in one line: <b>find a relatively unsolved problem and solve it
+scrappily, rather than grinding 100 more hours on a solved one</b> [18:50]. His toolkit
+is angle modeling — price the fair market first, then quantify the one effect you
+think is missing [16:07]. The two structural shifts in the episode are the Novig fee
+change, which hit straight-prop makers hardest [37:45], and the multi-winner culture
+markets, where the field&rsquo;s prices can sum to ~300% and the Nos are structurally cheap
+[66:03].</p>
+
+<h2>A. How he originates: tools, not sims</h2>
+<ul>
+<li><b>Angle modeling vs full modeling.</b> [16:07] Two kinds of originating: one effect
+(ask what is already in the line) vs building the whole thing up. Thon keeps a toolbelt
+of quick tools, one per problem, and tests hypotheses rather than proving them with
+heavy math. <span class="sketch">Sketch: price fair first, list the one missing effect,
+size it in cents, bet only if it clears fee + margin.</span> <span class="falsify">Falsify:
+if the effect never moves the close or shows in 50+ bets, drop it.</span></li>
+<li><b>Net-new problems beat grinding.</b> [18:50] In PMs, a fresh unsolved problem beats
+100 more hours on NBA props. <span class="sketch">Sketch: weekly scan of newly listed
+Kalshi markets for volume + a priceable question; rank by &ldquo;scrappy model in under 2
+hours&rdquo;.</span> <span class="falsify">Falsify: three new problems failing in a row means
+the bottleneck is pricing, not problem selection.</span></li>
+<li><b>Finite-time allocation.</b> [20:25] Betting skill is pillars; invest the next hour
+where marginal profit is highest. A full-time job means a hard time budget.
+<span class="sketch">Sketch: monthly time audit — hours by activity vs dollars per hour,
+then reallocate.</span></li>
+<li><b>Automate props with a brain dump.</b> [21:37] Dump everything done by hand in
+excruciating detail into Claude, iterate, then one &ldquo;run&rdquo; message returns an updated
+nightly list in 5&ndash;10 minutes. <i>Duplicate check: overlaps existing automation work —
+the transferable part is the method, brain dump first, automation second.</i></li>
+</ul>
+
+<h2>B. The daily driver: NBA/WNBA props on prediction markets</h2>
+<ul>
+<li><b>80&ndash;90% of volume is on PMs now.</b> [32:18] Since Jan 1, almost all volume moved
+to prediction markets; sportsbooks only for props overflow and futures not on PMs.
+(Routing context.)</li>
+<li><b>Small-data effects AI misses.</b> [33:32] Example: a starting point guard sits, so
+the backup&rsquo;s assist rate roughly doubles. AI calls it small-sample noise with wide
+parameters; ball knowledge says the effect is stickier than the model assumes.
+<span class="sketch">Sketch: track on/off splits for the most-used backup point guards;
+when a starter PG sits, compare the PM prop price to the on/off-implied line;
+paper-track 20 cases.</span> <span class="falsify">Falsify: if backup assist rates do
+not actually rise, drop the angle.</span></li>
+<li><b>Almost all pregame.</b> [35:14] Live NBA/WNBA is stressful and fully manual for him;
+he does not do it. His live edge is elsewhere (section C).</li>
+</ul>
+
+<h2>C. Live trading</h2>
+<ul>
+<li><b>Replay-review spots.</b> [36:26] Football reviews: odds trade wide and violently
+bounce; one look at a replay can give very high confidence a fumble call is overturned,
+and the market keeps bouncing for a while after. Make orders placed high get taken.
+<span class="sketch">Sketch: watch for review flags on CFB/NFL; when the replay clearly
+shows an overturn, place a make order at the wide edge; paper-track hit rate.</span>
+<span class="falsify">Falsify: if &ldquo;clear&rdquo; replays overturn under 80% of the time,
+the read is worse than claimed.</span></li>
+<li><b>Live needs breaks plus a pull signal.</b> [43:40] Only trade live where scoring is
+not continuous and you have a signal to pull — soccer queue depth is the example (if you
+are suddenly 10,000th in queue and alone at a number, you are in trouble — pull).
+<span class="sketch">Sketch: queue-position rule — if your order is the only one left at
+a number or queue depth collapses, pull; paper-track.</span></li>
+<li><b>Off-market PM vs book gaps.</b> [44:50] When PMs trade away from sportsbooks,
+understand WHY (the Mexico/England example was egregious and explained); then find the
+repeatable version. <span class="sketch">Sketch: daily diff of PM vs book prices on the
+same event; flag gaps over 3%; classify the cause; track which causes repeat.</span></li>
+</ul>
+
+<h2>D. The Novig fee change</h2>
+<ul>
+<li><b>Fees hit straight-prop makers hardest.</b> [37:45] The old play was posting make
+orders at hold-to-best, getting taken, refilling repeatedly — free when there were no
+fees. Now posting at arb-to-market gets penny-jumped, and there is no recreational flow
+on straight props (nobody logs on to bet a random bench player&rsquo;s points prop).
+Predicted volume impact: straight props a big drop, main markets a small drop, RFQs no
+drop. <span class="sketch">Sketch: track Novig straight-prop volume weekly (PMScore
+weekly volume) against that prediction; if straight-prop volume holds, the fee did not
+bite as claimed. Originators should shift from maker to taker on props, or move props
+back to sportsbooks.</span> <i>Duplicate check: directly relevant to the paper taker bot
+and the Novig/Kalshi arb checker — the fee regime changed under them.</i></li>
+<li><b>Venue ranking (PMScore).</b> [41:04] Kalshi first, Polymarket US a clear second,
+DKEX third on no-combo no-vig. (Context for venue choice.)</li>
+</ul>
+
+<h2>E. Futures &amp; awards</h2>
+<ul>
+<li><b>Futures: non-human-judgment only.</b> [48:00] Gravitate to ratings-based futures
+(win totals, champion, playoffs). Avoid awards unless you have deep domain knowledge —
+awards carry hidden complexity beyond stats. <span class="sketch">Sketch: for any award
+market, write down the non-stat factors before pricing; if you cannot list them, do not
+trade.</span></li>
+<li><b>CFP seeding is a popularity contest — do not trade a model you cannot reconcile.</b>
+[50:11] His scrappy CFP sim was good on conference champion and make-the-game but its
+seeding projections were far off the odds, so he refused to trade it — he knew his model
+would be the dumb money. <span class="sketch">Sketch (discipline rule): if your model
+disagrees with the market by a wide margin and you cannot explain why, do not trade; the
+market is probably pricing something you cannot see.</span> <span class="falsify">Falsify:
+track the disagreements; if the market was right over 80% of the time, the rule earns its
+keep.</span> <i>Duplicate check: connects to RT-Scenario from Ep 182 — its committee
+heuristic is exactly the hard part Thon describes.</i></li>
+<li><b>Awards volume is bigger than you think.</b> [51:40] Heisman is a seven-to-eight
+figure market (about $55M on Kalshi). <span class="sketch">Sketch: check volume before
+dismissing a market as too small — awards can be the biggest pools on the board.</span></li>
+<li><b>Short-term futures are fun to trade.</b> [55:31] March Madness and big tennis
+tournament outrights — trade them as the tournament progresses. <span class="sketch">Sketch:
+outright market, re-price after each round with a simple ratings model;
+paper-track.</span></li>
+</ul>
+
+<h2>F. One-offs &amp; culture markets</h2>
+<ul>
+<li><b>The one-off thesis.</b> [57:27] Soft markets with recreational flow — the hot dog
+contest is the example (bettors are either sharp or fun-only, no in-between). Volume
+requirement (a $10k total-volume market is not worth the time). Prefer non-binary fields
+so you can build a portfolio and cap downside. Overround: if the field&rsquo;s prices sum to
+more than 100%, the trade cannot be that bad. Home Run Derby fundamental: swings times
+home-run rate per swing. Varied exposure so one outcome cannot drain you.
+<span class="sketch">Sketch: for each one-off, compute field overround; build a portfolio
+of the 3&ndash;5 best-priced entries; cap total exposure; paper-track.</span></li>
+<li><b>Ambiguous winner counts.</b> [59:43] Person of the Year: last year five winners on
+Kalshi vs zero on Polymarket; rules are more aligned this year. <span class="sketch">Sketch:
+before trading any culture market, read the settlement rules and count the maximum
+winners; if rules differ across venues, that is the first edge to price.</span></li>
+<li><b>Decide if you are the guy.</b> [60:21] One-off culture bets are conviction bets —
+you decide you are right on feel, not on a number; confidence grows with each one that
+goes through. Exposure therapy: start with $100 on a silly fight. <span class="sketch">Sketch:
+small-stakes calibration ladder — start tiny on new one-off types, scale only after three
+or more wins.</span></li>
+<li><b>The obvious side in a novelty fight.</b> [00:00, 61:47] Island boy vs little person
+at 85 cents: the little person was obviously the side, and it won without doubt.
+<span class="sketch">Sketch: celebrity-boxing rule — price on physical reality (size,
+training footage), not hype; if the obvious side is under 90 cents, take it.</span>
+<span class="falsify">Falsify: track celebrity-fight results against the &ldquo;obvious
+side&rdquo; read.</span></li>
+<li><b>Home Run Derby failure mode.</b> [62:50] The home-run-rate model felt good, but MLB
+controls ball liveness — an uncontrollable variable. The first two batters tanked the
+portfolio (70% down to 30%); a 98% favourite went to zero on five straight swings.
+<span class="sketch">Sketch: for event markets, list the variables the organiser controls
+(ball, format, weather) and haircut the edge for each; never let one event be a big
+portfolio share.</span></li>
+<li><b>Person of the Year — buy the Nos.</b> [66:03] His stated strategy: sell Yeses / buy
+Nos. Total prices summed around 300% because multiple winners are possible. AI at 91
+cents to repeat: nobody has ever won back-to-back as the same concept, voter fatigue is
+real. Group-settlement risk needs a buffer. <span class="sketch">Sketch: in multi-winner
+markets, sum the field — over 200% means the Nos are structurally cheap; buy Nos on the
+most overpriced names; size for settlement ambiguity.</span> <i>Timing note: announced
+around Dec 10, 2026 — this is a case study of his stated Dec 9 position, not a live
+trade to chase.</i></li>
+<li><b>Scenario grouping.</b> [70:56] Group candidates by scenario (Middle East instability
+led him to a Netanyahu No, later sold on Iran-conflict fear). Long-term high-conviction
+positions as a &ldquo;bond&rdquo; sleeve vs the S&amp;P — the Pope at 25% in March, now 95%.
+<span class="sketch">Sketch: hold a small book of long-dated high-conviction Nos/Yeses;
+compare their return to the S&amp;P.</span></li>
+<li><b>Correlated pairs that do not make sense.</b> [73:46] Talarico vs Annie Andrews: if
+Talarico is on the list, Andrews is too — buy Andrews, sell Talarico. <span class="sketch">Sketch:
+in multi-winner markets, check pairwise consistency — if A&rsquo;s inclusion implies B&rsquo;s,
+the prices must reflect it; trade the inconsistency.</span> <span class="falsify">Falsify:
+if the committee picks one without the other, the correlation assumption was
+wrong.</span></li>
+<li><b>Markets move on air.</b> [75:10] Super Bowl halftime market: the terror is not knowing
+whether a move is on air or someone knows the performer. <span class="sketch">Sketch: when
+a thin culture market moves with no news, assume information until proven otherwise — do
+not fade the first move.</span></li>
+</ul>
+
+<h2>G. Prediction-market outlook</h2>
+<ul>
+<li><b>Regulation is a coin flip.</b> [76:06] A race to codification; both extreme camps
+(super-pro and super-anti) have the worst reads. (Context.)</li>
+</ul>
+
+<h2>H. Listener questions — analytics &amp; principles</h2>
+<ul>
+<li><b>&ldquo;Running backs don&rsquo;t matter&rdquo; is wrong in 2026.</b> [81:24] Barkley is the
+example; the simple version of analytics overstates it. <span class="sketch">Sketch: for
+any &ldquo;X doesn&rsquo;t matter&rdquo; claim, estimate HOW MUCH it matters rather than whether —
+directionally true twenty years ago, matters some now.</span></li>
+<li><b>Go for it near your own goal line.</b> [82:01] Texans, 4th-and-10 from their own 1:
+go for it — a safety does not change the game much, and playing scared to avoid one is
+wrong. <span class="sketch">Sketch: price the safety as roughly two points plus
+possession, not as a disaster; compare against the punt outcome.</span></li>
+<li><b>Foul up three is right but looks bad.</b> [80:30] Analytically right if executed well;
+the downside is reputational if you mess it up. (Principle: execution risk plus optics
+vs EV.)</li>
+<li><b>Skin in the game.</b> [111:51] Devalue opinions with no financial motivation or
+consequence for being wrong; sharp at one thing does not mean sharp at everything.
+<span class="sketch">Sketch: weight any tip by whether the tipster has money on it.</span></li>
+</ul>
+
+<h2>Background (not edges)</h2>
+<ul>
+<li><b>Promo-abuse origins.</b> [04:37] Overlays, bet-and-get, a Caesars $3,000
+no-playthrough offer, and a scissors arb that got both accounts closed. The era is mostly
+gone; kept as background.</li>
+<li><b>Little League World Series pitch-count edge.</b> [11:57] COVID year: pitch-count rules
+(0&ndash;19 can pitch next day, 19&ndash;35 a day off, 35&ndash;50 two days off) told you who was
+pitching; books hung team-rating lines. One ace struck out about 50 of his last 55
+batters; totals moved from 6 to 2.5. <span class="sketch">Transferable: for any
+youth/amateur tournament with published rest rules, map eligibility before the books
+do.</span></li>
+<li><b>AJ vs Fury pick.</b> [94:07] His pick is AJ, a slight dog; the aging curve hits Fury
+(big-built) harder than AJ (in shape). His stated pick as of Dec 9, fight days away —
+episode claim, not verified.</li>
+<li><b>Tennis on PMs.</b> [96:12] Use originating skills; infinite tennis leagues with big
+volume; niche ITF leagues are the starting point; the easy top-down plays (Pinnacle lag,
+bet-against-Texas-teams) are gone. <span class="sketch">Sketch: start in niche ITF leagues
+pre-match; paper-track.</span></li>
+<li><b>Top-down vs origination for AI users.</b> [88:06] If top-down is working, keep doing
+it — the skill gap within live top-down is huge; 100 hours on top-down vs sampling
+origination is a real trade-off. (Career allocation.)</li>
+</ul>
+
+<h2>What the episode does NOT contain</h2>
+<p>No formulas, no backtest results, no graded record. No specific prices to bet except
+the ones noted above (85-cent novelty fight, 91-cent AI No, Pope 25% to 95%). The Person
+of the Year positions are his stated Dec 9 positions; the market settles around Dec 10,
+2026 — verify before treating any of it as live. The Novig fee discussion is dated to
+the weeks before Dec 9, 2026.</p>
+
+<div class="warn"><b>Honest labels.</b> Paper only — nothing here is a bet and no money
+has been risked. Every claim on this page is the episode&rsquo;s claim, paraphrased, not a
+verified winner. The Person of the Year market settles imminently (announced ~Dec 10,
+2026) — do not chase it. The AJ vs Fury pick is dated to the days around Dec 9, 2026.
+The Novig fee analysis is Thon&rsquo;s read of a weeks-old change, not measured volume data.
+No scanner has been built from this episode; that decision waits for review together.
+All timestamps point to the transcript in <code>risk-takers-ep183/</code>.</div>
+
+<div class="foot">Sources: Risk Takers Ep. 183 transcript (22,757 words, ~117 min) &mdash;
+edges-extracted.md in the project folder. Built 2026-12-10 by build_page.py. Paper only.
+No scanner.</div>
+</body></html>
