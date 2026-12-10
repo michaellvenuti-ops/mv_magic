@@ -61,3 +61,5 @@ NEW IN-PLAY CBB: PLAY: Over 150.5 — CA Baptist at Utah (TRAILING FAVE) | prega
 NEW IN-PLAY CBB: PLAY: Under 132.5 -115 — Northeastern at Boston College (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 132.5 (gap -18.5, bar 5) | H1 57 | as of 21:48:05 ET
 ## 2026-12-09 21:52:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 164.5 -115 — CSU Northridge at Fresno St (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 164.5 (gap -10.5, bar 5) | H1 77 | as of 21:52:04 ET
+## 2026-12-09 21:55:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 -120 — Incarnate Word at Gonzaga (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 21:55:02 ET
