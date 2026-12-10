@@ -20060,3 +20060,20 @@
 [2026-12-09 20:35:22 ET] dh_basketball_key_middles.py: OK in 62s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
 [2026-12-09 20:35:25 ET] steam_side.py: OK in 4s — steam-side: 1 games, no new flags (silent).
 [2026-12-09 20:35:55 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-09 20:38:07 ET] sync_to_github.py: OK in 131s —   ok: team-total-middles-board-pc.html
+[2026-12-09 20:38:07 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-09 20:38:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 90 events (43 with odds), db total 368970 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 20:39:54 ET] dh_game_middles.py: FAILED (exit 2) in 75s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-09 20:40:48 ET] dh_prop_middles.py: OK in 54s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-09 20:43:27 ET] dh_sog_middles.py: FAILED (exit 2) in 99s — sog-middles: Market Type switch did not flip — relying on the in-code market check.
+[2026-12-09 20:43:29 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New England 17.5/20.5 sits at -3.9c vs +
+[2026-12-09 20:43:30 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-09 20:44:02 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 90 events (42 with odds), db total 369060 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-09 20:44:04 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-09 20:44:05 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 487 total tallied.
+[2026-12-09 20:44:07 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 3 new, 1 unverified, 1880 total tallied.
+[2026-12-09 20:44:09 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-09 20:44:09 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-09; skipping.
+[2026-12-09 20:47:33 ET] dh_nhl_totals_middles.py: OK in 84s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-09 20:47:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-09 20:48:34 ET] syncing to GitHub (regular 10-minute sync)
