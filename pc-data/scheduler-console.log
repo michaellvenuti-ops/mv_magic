@@ -20541,3 +20541,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 04:13:48 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 90 events (33 with odds), db total 374820 snapshots / 2819 events, feeds ok 6 fail 0
 [2026-12-10 04:15:44 ET] dh_nhl_totals_middles.py: OK in 56s — nhl-totals-middles: no new qualifying middles.
 [2026-12-10 04:15:44 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 04:17:44 ET] sync_to_github.py: OK in 119s —   ok: team-total-middles-board-pc.html
+[2026-12-10 04:17:45 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 04:20:10 ET] dh_prop_middles.py: OK in 115s — PROP MIDDLE CLEAN : more_vert NFL DEN Broncos NY Jets Dec-13 1:00 PM / Dec-13 1:00 PM / table / Passing Yards B. Nix Under 202.5 / Alt Pass Yards B. Nix 200+ / 
+[2026-12-10 04:21:56 ET] dh_sog_middles.py: OK in 106s — - 0 deliverables this run
+[2026-12-10 04:21:59 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Seattle 23.5/24.5 sits at -4.5c vs +EV.
+[2026-12-10 04:22:01 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
+[2026-12-10 04:22:03 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 328 total tallied.
+[2026-12-10 04:22:05 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 0 new, 0 unverified, 490 total tallied.
+[2026-12-10 04:22:07 ET] ncaab_first_score.py: FAILED (exit 1) in 2s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 04:22:08 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 04:22:08 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 04:22:09 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-10 04:23:12 ET] odds_recorder.py: OK in 32s — SUMMARY: recorded 90 events (33 with odds), db total 374910 snapshots / 2819 events, feeds ok 6 fail 0
+[2026-12-10 04:27:44 ET] wide_builds.py: OK in 2s — wide_builds: 3 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 04:27:44 ET] syncing to GitHub (regular 10-minute sync)
