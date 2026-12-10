@@ -61,3 +61,12 @@
 - 2026-12-09: Campbell Fighting Camels @ Davidson Wildcats — first: Davidson Wildcats (3PT, 0:47 in); lead changes 10; final 70-80
 - 2026-12-09: New Hampshire Wildcats @ Marquette Golden Eagles — first: Marquette Golden Eagles (2PT, 0:23 in); lead changes 0; final 45-96
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-09T22:23:50-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 1910 games through 2026-12-09
+- 2026-12-09: UT Martin Skyhawks @ North Alabama Lions — first: North Alabama Lions (3PT, 0:34 in); lead changes 1; final 83-67
+- 2026-12-09: Jarvis Christian Bulldogs @ Grambling Tigers — first: Grambling Tigers (2PT, 0:18 in); lead changes 0; final 51-78
+- 2026-12-09: Arkansas-Pine Bluff Golden Lions @ Murray State Racers — first: Murray State Racers (2PT, 1:54 in); lead changes 0; final 67-103
+- 2026-12-09: Southeast Missouri State Redhawks @ Southern Illinois Salukis — first: Southeast Missouri State Redhawks (2PT, 0:37 in); lead changes 1; final 55-77
+- 2026-12-09: Oakwood Ambassadors @ Tennessee State Tigers — first: Tennessee State Tigers (3PT, 0:27 in); lead changes 0; final 60-114
+- 2026-12-09: Hardin Simmons Cowboys @ Abilene Christian Wildcats — first: Abilene Christian Wildcats (3PT, 0:51 in); lead changes 6; final 61-85
+- 2026-12-09: Queens University Royals @ Baylor Bears — first: Baylor Bears (2PT, 0:25 in); lead changes 10; final 60-85
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
