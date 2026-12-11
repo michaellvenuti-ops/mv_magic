@@ -7938,20 +7938,20 @@
    "winner": "Columbus Blue Jackets"
   },
   {
-   "date": "2026-12-10",
    "away": "Nashville Predators",
-   "home": "Vancouver Canucks",
+   "date": "2026-12-10",
+   "final": "5-1",
    "first": "Nashville Predators",
+   "first_elapsed_sec": 1131,
+   "first_scorer": "Ryan O'Reilly",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Ryan O'Reilly",
-   "first_elapsed_sec": 1131,
-   "winner": "Nashville Predators",
-   "shootout": false,
-   "seq": "1-0>2-0>3-0>4-0>5-0>5-1",
+   "home": "Vancouver Canucks",
    "lead_changes": 0,
+   "seq": "1-0>2-0>3-0>4-0>5-0>5-1",
+   "shootout": false,
    "ties": 0,
-   "final": "5-1"
+   "winner": "Nashville Predators"
   },
   {
    "away": "Pittsburgh Penguins",
@@ -7970,20 +7970,20 @@
    "winner": "Florida Panthers"
   },
   {
-   "date": "2026-12-10",
    "away": "St. Louis Blues",
-   "home": "Utah Mammoth",
+   "date": "2026-12-10",
+   "final": "1-3",
    "first": "St. Louis Blues",
+   "first_elapsed_sec": 847,
+   "first_scorer": "Justin Barron",
    "first_side": "away",
    "first_strength": "PP",
-   "first_scorer": "Justin Barron",
-   "first_elapsed_sec": 847,
-   "winner": "Utah Mammoth",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>1-3",
+   "home": "Utah Mammoth",
    "lead_changes": 1,
+   "seq": "1-0>1-1>1-2>1-3",
+   "shootout": false,
    "ties": 1,
-   "final": "1-3"
+   "winner": "Utah Mammoth"
   },
   {
    "away": "Vegas Golden Knights",
@@ -8000,6 +8000,22 @@
    "shootout": false,
    "ties": 2,
    "winner": "Ottawa Senators"
+  },
+  {
+   "date": "2026-12-10",
+   "away": "Washington Capitals",
+   "home": "Seattle Kraken",
+   "first": "Seattle Kraken",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Ben Meyers",
+   "first_elapsed_sec": 1063,
+   "winner": "Washington Capitals",
+   "shootout": false,
+   "seq": "0-1>1-1>2-1>3-1>4-1>4-2>5-2>6-2>6-3",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "6-3"
   }
  ],
  "tally": {
@@ -8196,20 +8212,20 @@
    "won_by_one_when_first_pct": 31.6
   },
   "Seattle Kraken": {
-   "gp": 29,
-   "scored_first": 16,
+   "gp": 30,
+   "scored_first": 17,
    "strengths": {
-    "EV": 12,
+    "EV": 13,
     "PP": 4,
     "SH": 0
    },
    "won_when_first": 12,
    "won_when_not_first": 2,
    "won_by_one_when_first": 5,
-   "scored_first_pct": 55.2,
-   "win_pct_when_first": 75.0,
+   "scored_first_pct": 56.7,
+   "win_pct_when_first": 70.6,
    "win_pct_when_not_first": 15.4,
-   "won_by_one_when_first_pct": 31.2
+   "won_by_one_when_first_pct": 29.4
   },
   "Calgary Flames": {
    "gp": 33,
@@ -8372,7 +8388,7 @@
    "won_by_one_when_first_pct": 23.5
   },
   "Washington Capitals": {
-   "gp": 28,
+   "gp": 29,
    "scored_first": 14,
    "strengths": {
     "EV": 12,
@@ -8380,11 +8396,11 @@
     "SH": 0
    },
    "won_when_first": 9,
-   "won_when_not_first": 6,
+   "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 50.0,
+   "scored_first_pct": 48.3,
    "win_pct_when_first": 64.3,
-   "win_pct_when_not_first": 42.9,
+   "win_pct_when_not_first": 46.7,
    "won_by_one_when_first_pct": 14.3
   },
   "Carolina Hurricanes": {
@@ -8517,22 +8533,22 @@
   }
  },
  "league": {
-  "games": 500,
-  "games_with_goal": 498,
+  "games": 501,
+  "games_with_goal": 499,
   "shootouts": 39,
-  "home_scored_first": 240,
+  "home_scored_first": 241,
   "first_team_won": 326,
   "first_team_won_by_one": 100,
-  "first_team_won_by_one_pct": 20.1,
+  "first_team_won_by_one_pct": 20.0,
   "strengths": {
-   "EV": 390,
+   "EV": 391,
    "PP": 100,
    "SH": 8
   },
-  "avg_lead_changes": 0.49,
-  "median_first_goal_sec": 882,
-  "home_scored_first_pct": 48.2,
-  "first_team_win_pct": 65.5
+  "avg_lead_changes": 0.5,
+  "median_first_goal_sec": 884,
+  "home_scored_first_pct": 48.3,
+  "first_team_win_pct": 65.3
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8596,9 +8612,9 @@
    "avg_per_game": 0.59
   },
   "Seattle Kraken": {
-   "games": 29,
-   "lead_changes": 10,
-   "avg_per_game": 0.34
+   "games": 30,
+   "lead_changes": 11,
+   "avg_per_game": 0.37
   },
   "Calgary Flames": {
    "games": 33,
@@ -8651,9 +8667,9 @@
    "avg_per_game": 0.47
   },
   "Washington Capitals": {
-   "games": 28,
-   "lead_changes": 19,
-   "avg_per_game": 0.68
+   "games": 29,
+   "lead_changes": 20,
+   "avg_per_game": 0.69
   },
   "Carolina Hurricanes": {
    "games": 29,
