@@ -21464,3 +21464,9 @@
 [2026-12-10 20:50:12 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-10 20:51:17 ET] odds_recorder.py: OK in 35s — SUMMARY: recorded 63 events (29 with odds), db total 385198 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 20:54:17 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 20:56:06 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-10 20:56:07 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 20:56:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (29 with odds), db total 385261 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 21:01:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (29 with odds), db total 385324 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 21:04:40 ET] dh_low_holds.py: FAILED (exit 2) in 119s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 21:06:10 ET] syncing to GitHub (regular 10-minute sync)
