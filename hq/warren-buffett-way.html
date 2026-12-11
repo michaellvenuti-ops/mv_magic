@@ -68,6 +68,12 @@ details.tpart summary:hover { background:#1a2338; }
 .player-row audio { flex:1; min-width:0; }
 .follow-btn { flex:0 0 auto; background:#1a2338; color:#9fc3f2; border:1px solid #2f5b8a; border-radius:8px; padding:9px 14px; font-size:14px; cursor:pointer; white-space:nowrap; }
 .follow-btn.active { background:#2f6b3a; color:#fff; border-color:#2f6b3a; }
+.resume-bar { display:none; border:1px solid #2f6b3a; background:#12261a; border-radius:8px; padding:12px 14px; margin:12px 0; gap:10px; align-items:center; flex-wrap:wrap; }
+.resume-bar.show { display:flex; }
+.resume-bar button { background:#2f6b3a; color:#fff; border:none; border-radius:8px; padding:9px 14px; font-size:14px; cursor:pointer; }
+.resume-part-btn { display:none; background:#1a2338; color:#9fc3f2; border:1px solid #2f5b8a; border-radius:8px; padding:6px 10px; font-size:13px; cursor:pointer; margin-left:8px; white-space:nowrap; }
+.resume-part-btn.show { display:inline-block; }
+.listen-part.last-played { outline:2px solid #2f6b3a; outline-offset:2px; }
 i.w { font-style:normal; border-radius:3px; padding:0 1px; }
 i.w.on { background:#2f6b3a; color:#fff; }
 i.w.seg-on { background:#22304d; }
@@ -165,7 +171,7 @@ i.w.seg-on { background:#22304d; }
 </ul>
 
 <h2>Listen &amp; read along</h2>
-<p>The full audiobook is on this page &mdash; press play on any part to listen, and open its transcript below the player to read along. Tap <strong>Follow along</strong> next to a player and the words light up in sync with the audio, karaoke-style, scrolling to keep your place. All 9 parts, 88,026 words of transcript. Use your browser&rsquo;s find (Ctrl/Cmd+F) to search within an open part, or ask the bot above to search the whole book. The transcript is machine-generated and may contain misheard names or numbers.</p>
+<p>The full audiobook is on this page &mdash; press play on any part to listen, and open its transcript below the player to read along. Tap <strong>Follow along</strong> next to a player and the words light up in sync with the audio, karaoke-style, scrolling to keep your place. Your place is saved on this device &mdash; come back anytime and tap <strong>Resume</strong> to pick up where you left off. All 9 parts, 88,026 words of transcript. Use your browser&rsquo;s find (Ctrl/Cmd+F) to search within an open part, or ask the bot above to search the whole book. The transcript is machine-generated and may contain misheard names or numbers.</p>
 
 <h2>Chapter summary podcast</h2>
 <p>A 21-minute summary of the book, chapter by chapter &mdash; the big ideas in one listen. The full audiobook and transcript are below.</p>
@@ -498,6 +504,104 @@ var SEGMENTS = {"1": [[0.21, 8.09], [8.69, 14.08], [15.18, 16.08], [17.3, 17.86]
       setFollow(part, activePart !== part);
     });
   });
+})();
+</script>
+
+
+<script>
+(function(){
+  var SLUG = 'warren-buffett-way';
+  var PREFIX = 'ab-resume-' + SLUG + '-';
+  var LAST_KEY = PREFIX + 'last';
+  function fmt(s){ s = Math.round(s || 0); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function keyFor(part){ return PREFIX + 'part' + part; }
+  function load(key){
+    try { var v = JSON.parse(localStorage.getItem(key)); return (v && typeof v.t === 'number') ? v : null; }
+    catch (e) { return null; }
+  }
+  function save(part, t){
+    try {
+      localStorage.setItem(keyFor(part), JSON.stringify({t: t, ts: Date.now()}));
+      localStorage.setItem(LAST_KEY, JSON.stringify({part: part, t: t, ts: Date.now()}));
+    } catch (e) {}
+  }
+  function clearPart(part){ try { localStorage.removeItem(keyFor(part)); } catch (e) {} }
+  function markLast(part){
+    document.querySelectorAll('.listen-part.last-played').forEach(function(el){ el.classList.remove('last-played'); });
+    var block = document.getElementById('part-' + part);
+    if (block) block.classList.add('last-played');
+  }
+  function clampT(audio, t){
+    var d = audio.duration;
+    if (isFinite(d) && d > 10) return Math.max(0, Math.min(t, d - 5));
+    return Math.max(0, t);
+  }
+  function seekAndPlay(audio, t, done){
+    function go(){
+      try { audio.currentTime = clampT(audio, t); } catch (e) {}
+      var p = audio.play();
+      if (p && p.catch) p.catch(function(){});
+      if (done) done();
+    }
+    if (audio.readyState >= 1) go();
+    else { audio.addEventListener('loadedmetadata', go, {once: true}); try { audio.load(); } catch (e) {} }
+  }
+  var entries = [];
+  document.querySelectorAll('.listen-part').forEach(function(block){
+    var part = parseInt(block.id.replace('part-', ''), 10);
+    var audio = block.querySelector('audio');
+    if (!audio || isNaN(part)) return;
+    entries.push({part: part, audio: audio, block: block});
+    var saved = load(keyFor(part));
+    var btn = document.createElement('button');
+    btn.className = 'resume-part-btn';
+    btn.type = 'button';
+    if (saved && saved.t > 10) { btn.textContent = 'Resume from ' + fmt(saved.t); btn.classList.add('show'); }
+    btn.addEventListener('click', function(){
+      var s = load(keyFor(part));
+      if (!s) return;
+      seekAndPlay(audio, s.t, function(){ markLast(part); block.scrollIntoView({block: 'start'}); });
+    });
+    var h3 = block.querySelector('h3');
+    if (h3) h3.appendChild(btn);
+    var lastSave = 0;
+    audio.addEventListener('timeupdate', function(){
+      var now = Date.now();
+      if (now - lastSave < 5000) return;
+      lastSave = now;
+      if (!audio.paused && audio.currentTime > 5) save(part, audio.currentTime);
+    });
+    audio.addEventListener('pause', function(){ if (audio.currentTime > 5) save(part, audio.currentTime); });
+    audio.addEventListener('play', function(){ markLast(part); });
+    audio.addEventListener('ended', function(){ clearPart(part); btn.classList.remove('show'); });
+  });
+  var last = load(LAST_KEY);
+  if (last && last.t > 10) {
+    markLast(last.part);
+    var entry = null;
+    entries.forEach(function(e){ if (e.part === last.part) entry = e; });
+    if (entry) {
+      // Restore the position on load (no autoplay — just set the spot).
+      var a = entry.audio;
+      if (a.readyState >= 1) { try { a.currentTime = clampT(a, last.t); } catch (e) {} }
+      else { a.addEventListener('loadedmetadata', function(){ try { a.currentTime = clampT(a, last.t); } catch (e) {} }, {once: true}); try { a.load(); } catch (e) {} }
+    }
+    var bar = document.createElement('div');
+    bar.className = 'resume-bar show';
+    var span = document.createElement('span');
+    span.textContent = 'You left off at Part ' + last.part + ', ' + fmt(last.t) + ' \u2014 pick up where you were:';
+    var go = document.createElement('button');
+    go.type = 'button';
+    go.textContent = 'Resume Part ' + last.part;
+    go.addEventListener('click', function(){
+      if (!entry) return;
+      seekAndPlay(entry.audio, last.t, function(){ markLast(last.part); entry.block.scrollIntoView({block: 'start'}); });
+    });
+    bar.appendChild(span);
+    bar.appendChild(go);
+    var first = document.querySelector('.listen-part');
+    if (first && first.parentNode) first.parentNode.insertBefore(bar, first);
+  }
 })();
 </script>
 
