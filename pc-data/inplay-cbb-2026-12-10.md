@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Under 153.5 -116 — Air Force at Austin Peay (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Under 143.5 -112 — Loyola Chicago at Howard (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 143.5 (gap -9.5, bar 5) | H1 67 | as of 20:58:02 ET
 ## 2026-12-10 21:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 142.5 -110 — Fullerton at Idaho St (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 142.5 (gap -32.5, bar 5) | H1 55 | as of 21:50:03 ET
+## 2026-12-10 22:45:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — SE Louisiana at California (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 133.5 (gap -13.5, bar 5) | H1 60 | as of 22:45:05 ET
