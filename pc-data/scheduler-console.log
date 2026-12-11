@@ -22590,3 +22590,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 16:40:15 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 394407 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 16:45:10 ET] dh_key_number_middles.py: OK in 55s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
 [2026-12-11 16:45:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 16:46:03 ET] sync_to_github.py: OK in 52s —   ok: team-total-middles-board-pc.html
+[2026-12-11 16:46:03 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 16:46:36 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 42 events (37 with odds), db total 394449 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 16:47:34 ET] dh_arbitrage.py: OK in 58s — DarkHorse check unavailable (signed out) — arbitrage skipped, no prices invented.
+[2026-12-11 16:49:29 ET] dh_kalshi_poly_arb.py: OK in 55s — DarkHorse check unavailable (signed out) — kalshi-poly-arb skipped, no prices invented.
+[2026-12-11 16:50:30 ET] wide_builds.py: OK in 1s — wide_builds: 5 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 16:51:55 ET] dh_low_holds.py: OK in 55s — DarkHorse check unavailable (signed out) — low-holds skipped, no prices invented.
+[2026-12-11 16:52:27 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 394491 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 16:55:24 ET] hung_number.py: FAILED (exit 2) in 28s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 16:55:26 ET] rlm.py: OK in 2s
+[2026-12-11 16:55:28 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 16:56:54 ET] dh_game_middles.py: OK in 56s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 16:56:54 ET] syncing to GitHub (regular 10-minute sync)
