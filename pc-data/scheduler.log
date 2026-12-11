@@ -21644,3 +21644,17 @@
 [2026-12-11 00:17:28 ET] pace_board.py: OK in 3s — pace: NBA: 30 teams; NCAAB: 365 teams; NFL: 32 teams; NCAAF: 138 teams
 [2026-12-11 00:17:31 ET] nba_overs_pregame.py: OK in 3s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-11 00:17:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 00:19:36 ET] sync_to_github.py: OK in 125s —   ok: team-total-middles-board-pc.html
+[2026-12-11 00:19:36 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 00:20:41 ET] odds_recorder.py: OK in 35s — SUMMARY: recorded 63 events (19 with odds), db total 387069 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 00:22:16 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 96s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 00:22:19 ET] wide_builds.py: OK in 2s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 00:24:11 ET] dh_low_holds.py: FAILED (exit 2) in 82s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 00:26:29 ET] dh_game_middles.py: OK in 108s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 00:27:18 ET] hung_number.py: FAILED (exit 2) in 49s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 00:27:21 ET] rlm.py: OK in 3s
+[2026-12-11 00:27:24 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 00:28:31 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 63 events (19 with odds), db total 387132 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 00:29:25 ET] dh_key_number_middles.py: OK in 54s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 00:30:19 ET] dh_nhl_totals_middles.py: OK in 24s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 00:30:19 ET] syncing to GitHub (regular 10-minute sync)
