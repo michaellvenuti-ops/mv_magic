@@ -8,3 +8,5 @@
 - 2026-12-10: New Orleans Pelicans @ Brooklyn Nets — first: New Orleans Pelicans (2PT, 0:21 in); lead changes 29; final 116-121
 - 2026-12-10: Toronto Raptors @ Milwaukee Bucks — first: Toronto Raptors (2PT, 0:21 in); lead changes 4; final 130-119
 - 2026-12-10: Portland Trail Blazers @ Dallas Mavericks — first: Portland Trail Blazers (2PT, 0:29 in); lead changes 7; final 95-129
+## 2026-12-10T23:41:55-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 337 games through 2026-12-10
+- 2026-12-10: Oklahoma City Thunder @ Phoenix Suns — first: Phoenix Suns (3PT, 0:15 in); lead changes 9; final 123-104
