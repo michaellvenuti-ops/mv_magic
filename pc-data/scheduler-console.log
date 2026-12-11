@@ -21967,3 +21967,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 05:18:07 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-11 05:22:13 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 63 events (19 with odds), db total 389589 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-11 05:26:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 05:28:24 ET] sync_to_github.py: OK in 131s —   ok: team-total-middles-board-pc.html
+[2026-12-11 05:28:25 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 05:28:57 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 389652 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 05:32:28 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 05:34:01 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 389715 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 05:36:16 ET] dh_game_middles.py: OK in 46s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 05:37:13 ET] dh_nhl_totals_middles.py: OK in 26s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 05:37:35 ET] dh_key_number_middles.py: OK in 22s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 05:38:35 ET] syncing to GitHub (regular 10-minute sync)
