@@ -11,3 +11,5 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 — Vermont at Merrimack (TRAILING FAVE) | pre
 NEW IN-PLAY CBB: PLAY: Over 142.5 — MD Eastern at Virginia Tech (2ND BITE) | 1H total 73 cleared implied 1H line 66.75 by +6.2; pace proj 146.0 vs live total 142.5 -- take the Over again at the half | H1 73 | as of 19:47:01 ET
 ## 2026-12-10 19:49:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -117 — Mount St Marys at Coppin St (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 129.5 (gap -15.5, bar 5) | H1 57 | as of 19:49:01 ET
+## 2026-12-10 19:49:27 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 169.5 — William & Mary at Delaware (TRAILING FAVE) | pregame favorite William & Mary trails at half (Delaware leads); pace agrees (proj 170.0 vs live 169.5) — comeback-fave Over | H1 85 | as of 19:49:01 ET
