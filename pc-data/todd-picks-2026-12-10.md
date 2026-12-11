@@ -11,3 +11,5 @@ NEW TODD PLAY: Total 76.5 -114 :: raw: "@everyone ov76.5 -114 William and Mary" 
 NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone ov139.5 -125 Bryant (at the half" :: msg 1580749590766952602 :: posted 2026-12-11T00:54:31.346Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-10 20:42:39 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 132.5 -102 :: raw: "@everyone Ov132.5 -102 Iowa (edited) Thursday, December 10, 2026 at 8:42 PM" :: msg 1580761645221814425 :: posted 2026-12-11T01:42:25.352Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-10 21:05:42 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 155.5 -114 :: raw: "@everyone un155.5 -114 Mcneese" :: msg 1580767434581876859 :: posted 2026-12-11T02:05:25.643Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
