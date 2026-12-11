@@ -21614,3 +21614,22 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 23:10:54 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 192 total tallied.
 [2026-12-10 23:10:55 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 336 total tallied.
 [2026-12-10 23:10:55 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 23:12:47 ET] sync_to_github.py: OK in 112s —   ok: team-total-middles-board-pc.html
+[2026-12-10 23:12:48 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 23:13:54 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 63 events (19 with odds), db total 386376 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 23:15:28 ET] dh_arbitrage.py: FAILED (exit 2) in 93s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 23:15:29 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 498 total tallied.
+[2026-12-10 23:15:34 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 23:15:36 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 23:15:37 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 23:15:45 ET] nba_overs_pregame.py: OK in 8s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-10 23:18:26 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 131s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 23:18:48 ET] wide_builds.py: OK in 21s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 23:20:27 ET] dh_low_holds.py: FAILED (exit 2) in 99s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 23:21:38 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 63 events (19 with odds), db total 386439 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 23:22:31 ET] dh_game_middles.py: OK in 53s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 23:22:53 ET] dh_key_number_middles.py: OK in 22s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-10 23:23:52 ET] hung_number.py: FAILED (exit 2) in 60s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 23:24:05 ET] rlm.py: OK in 12s
+[2026-12-10 23:24:08 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 23:24:08 ET] syncing to GitHub (regular 10-minute sync)
