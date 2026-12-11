@@ -9,3 +9,6 @@
 - 2026-12-10: Calgary Flames @ New York Islanders — first goal: Calgary Flames (EV, Morgan Frost, 3:04 in); lead changes 0; final 3-2
 - 2026-12-10: Minnesota Wild @ Columbus Blue Jackets — first goal: Columbus Blue Jackets (EV, Charlie Coyle, 11:30 in); lead changes 0; final 4-7
 - 2026-12-10: Chicago Blackhawks @ Winnipeg Jets — first goal: Chicago Blackhawks (EV, Ryan Greene, 9:35 in); lead changes 1; final 2-5
+## 2026-12-10T23:46:27-05:00 -- NHL FIRST GOAL (PC): 2 new final(s) tallied; season 500 games through 2026-12-10
+- 2026-12-10: St. Louis Blues @ Utah Mammoth — first goal: St. Louis Blues (PP, Justin Barron, 14:07 in); lead changes 1; final 1-3
+- 2026-12-10: Nashville Predators @ Vancouver Canucks — first goal: Nashville Predators (EV, Ryan O'Reilly, 18:51 in); lead changes 0; final 5-1
