@@ -21870,3 +21870,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 03:42:59 ET] odds_recorder.py: OK in 39s — SUMMARY: recorded 63 events (19 with odds), db total 388581 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-11 03:49:26 ET] dh_low_holds.py: FAILED (exit 2) in 387s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
 [2026-12-11 03:49:28 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 03:53:16 ET] sync_to_github.py: OK in 228s —   ok: team-total-middles-board-pc.html
+[2026-12-11 03:53:17 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-11 03:54:27 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 63 events (19 with odds), db total 388644 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 03:55:05 ET] hung_number.py: FAILED (exit 2) in 37s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 03:55:08 ET] rlm.py: OK in 4s
+[2026-12-11 03:55:11 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 03:59:43 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 388707 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 04:01:45 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 04:02:44 ET] dh_game_middles.py: OK in 29s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 04:03:02 ET] dh_nhl_totals_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 04:03:20 ET] dh_key_number_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 04:03:20 ET] syncing to GitHub (regular 10-minute sync)
