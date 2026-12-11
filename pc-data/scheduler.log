@@ -21416,3 +21416,12 @@
 [2026-12-10 19:36:07 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
 [2026-12-10 19:37:11 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 63 events (38 with odds), db total 384757 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 19:39:41 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 19:42:18 ET] sync_to_github.py: OK in 157s —   ok: team-total-middles-board-pc.html
+[2026-12-10 19:42:19 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 19:42:51 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (36 with odds), db total 384820 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 19:44:23 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 93s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 19:46:27 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 19:46:31 ET] rlm.py: OK in 3s
+[2026-12-10 19:46:34 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 19:48:16 ET] odds_recorder.py: OK in 12s — SUMMARY: recorded 63 events (36 with odds), db total 384883 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 19:52:46 ET] syncing to GitHub (regular 10-minute sync)
