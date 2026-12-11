@@ -286,13 +286,17 @@
   },
   "A Numbers Game|2026-11-18|A Numbers Game | November 18, 2026 | Hour 3": {
    "date": "2026-11-18",
+   "done_at": "2026-12-11T15:41:37.949852-05:00",
    "note": "requeued: worker not alive at discover",
    "queued_at": "2026-11-19T21:15:30.768985-05:00",
    "show": "A Numbers Game",
-   "status": "transcribing",
+   "status": "done",
    "stem": "a-numbers-game-2026-11-18-hour-3",
    "title": "A Numbers Game | November 18, 2026 | Hour 3",
-   "url": "https://injector.simplecastaudio.com/25dcf0d8-fcec-40ac-aa04-9badc8f6cd72/episodes/979c700f-a10d-47e6-a59e-4261aaa4ab09/audio/128/default.mp3?aid=rss_feed&awCollectionId=25dcf0d8-fcec-40ac-aa04-9badc8f6cd72&awEpisodeId=979c700f-a10d-47e6-a59e-4261aaa4ab09&feed=dQdfx569"
+   "transcript": "transcripts/a-numbers-game-2026-11-18-hour-3.txt",
+   "url": "https://injector.simplecastaudio.com/25dcf0d8-fcec-40ac-aa04-9badc8f6cd72/episodes/979c700f-a10d-47e6-a59e-4261aaa4ab09/audio/128/default.mp3?aid=rss_feed&awCollectionId=25dcf0d8-fcec-40ac-aa04-9badc8f6cd72&awEpisodeId=979c700f-a10d-47e6-a59e-4261aaa4ab09&feed=dQdfx569",
+   "wall_s": 10425,
+   "words": 9442
   },
   "A Numbers Game|2026-11-19|A Numbers Game | November 19, 2026 | Hour 1": {
    "date": "2026-11-19",
@@ -2799,7 +2803,7 @@
   }
  },
  "worker": {
-  "current": "A Numbers Game|2026-11-18|A Numbers Game | November 18, 2026 | Hour 3",
-  "heartbeat": "2026-12-11T12:47:52.644012-05:00"
+  "finished": true,
+  "heartbeat": "2026-12-11T15:41:38.060484-05:00"
  }
 }
