@@ -21802,3 +21802,10 @@
 [2026-12-11 02:57:54 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-11; skipping.
 [2026-12-11 02:58:26 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-11 02:59:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 03:17:32 ET] scheduler started — mirroring Chet's cadence. Ctrl+C to stop.
+[2026-12-11 03:31:35 ET] odds_recorder.py: OK in 843s — SUMMARY: recorded 63 events (19 with odds), db total 388518 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 03:31:40 ET] wide_builds.py: OK in 4s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 03:32:06 ET] dh_game_middles.py: FAILED (exit 1) in 26s —   - [pid=10980] <gracefully close end>
+[2026-12-11 03:32:13 ET] dh_nhl_totals_middles.py: FAILED (exit 1) in 7s —   - [pid=12116] <gracefully close end>
+[2026-12-11 03:32:17 ET] dh_key_number_middles.py: FAILED (exit 1) in 4s —   - [pid=11880] <gracefully close end>
+[2026-12-11 03:32:17 ET] syncing to GitHub (regular 10-minute sync)
