@@ -489,7 +489,19 @@
    }
   },
   "2026-12-10": {
-   "grade": null,
+   "grade": {
+    "confirm_bar": "09:30 ET",
+    "confirm_close": 10.420000076293945,
+    "entry": 10.5,
+    "note": "open confirmation failed - a first-minutes bar closed below the rebased stop (v3 layer 2)",
+    "open": 10.5,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 10.41,
+    "reason": "open_confirmation",
+    "stop": 10.45,
+    "target": 10.55
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Premarket momentum \u2014 +7.28% this morning on 904,122 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
@@ -508,6 +520,21 @@
     "ticker": "SMDS",
     "vol": 904122
    }
+  },
+  "2026-12-11": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Premarket momentum \u2014 +5.58% this morning on 2,328,288 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
+    "company": "American Airlines Group Inc. Common Stock",
+    "entry": 12.48,
+    "mcap": 7832149504,
+    "pct": 5.58,
+    "stop": 12.42,
+    "target": 12.54,
+    "ticker": "AAL",
+    "vol": 2328288
+   }
   }
  },
  "meta": {
@@ -515,7 +542,7 @@
    "losses": 1,
    "modeled_pl": 50.0,
    "no_data": 0,
-   "no_trades": 18,
+   "no_trades": 19,
    "time_exits": 0,
    "wins": 2
   }
