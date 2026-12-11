@@ -15,3 +15,5 @@ NEW TODD PLAY: Total 132.5 -102 :: raw: "@everyone Ov132.5 -102 Iowa (edited) Th
 NEW TODD PLAY: Total 155.5 -114 :: raw: "@everyone un155.5 -114 Mcneese" :: msg 1580767434581876859 :: posted 2026-12-11T02:05:25.643Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-10 21:40:36 ET — 1 NEW Todd play
 NEW TODD PLAY: Todd play (in-play CBB) 295 :: raw: "@everyone tie 3q +295 pats game ..risk .30 for .89" :: msg 1580776162781560905 :: posted 2026-12-11T02:40:06.608Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-10 22:26:24 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 7.5 :: raw: "@everyone pissed off I didn’t play pats un7.5 tt 1h I even checked the line and was about to put it in and got distracted" :: msg 1580787743175483434 :: posted 2026-12-11T03:26:07.589Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
