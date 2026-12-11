@@ -1,5 +1,5 @@
 {
- "through": "2026-12-07",
+ "through": "2026-12-10",
  "games": [
   {
    "away": "New England Patriots",
@@ -1912,25 +1912,35 @@
    "ties": 0
   },
   {
-   "date": "2026-12-07",
    "away": "Dallas Cowboys",
-   "home": "Seattle Seahawks",
+   "date": "2026-12-07",
+   "final": "10-36",
    "first": "Dallas Cowboys",
-   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "home": "Seattle Seahawks",
    "lead_changes": 1,
-   "ties": 1,
-   "final": "10-36"
+   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "ties": 1
+  },
+  {
+   "date": "2026-12-10",
+   "away": "Minnesota Vikings",
+   "home": "New England Patriots",
+   "first": "New England Patriots",
+   "seq": "0-3>7-3>7-6>10-6>10-9",
+   "lead_changes": 1,
+   "ties": 0,
+   "final": "10-9"
   }
  ],
  "tally": {
   "New England Patriots": {
-   "gp": 12,
-   "scored_first": 7,
+   "gp": 13,
+   "scored_first": 8,
    "won_when_first": 5,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 58.3,
-   "win_pct_when_first": 71.4,
+   "scored_first_pct": 61.5,
+   "win_pct_when_first": 62.5,
    "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2133,14 +2143,14 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Minnesota Vikings": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 7,
    "won_when_first": 7,
-   "won_when_not_first": 2,
+   "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 63.6,
+   "scored_first_pct": 58.3,
    "win_pct_when_first": 100.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 60.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Miami Dolphins": {
@@ -2277,15 +2287,15 @@
   }
  },
  "league": {
-  "games": 192,
-  "games_with_goal": 192,
-  "home_scored_first": 102,
+  "games": 193,
+  "games_with_goal": 193,
+  "home_scored_first": 103,
   "first_team_won": 123,
   "first_team_won_by_one": 3,
   "first_team_won_by_one_pct": 1.6,
   "avg_lead_changes": 1.22,
-  "home_scored_first_pct": 53.1,
-  "first_team_win_pct": 64.1
+  "home_scored_first_pct": 53.4,
+  "first_team_win_pct": 63.7
  },
  "lead_changes": [
   {
@@ -4199,20 +4209,30 @@
    "ties": 0
   },
   {
-   "date": "2026-12-07",
    "away": "Dallas Cowboys",
-   "home": "Seattle Seahawks",
+   "date": "2026-12-07",
+   "final": "10-36",
    "first": "Dallas Cowboys",
-   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "home": "Seattle Seahawks",
    "lead_changes": 1,
-   "ties": 1,
-   "final": "10-36"
+   "seq": "7-0>7-7>10-7>10-14>10-21>10-27>10-30>10-33>10-36",
+   "ties": 1
+  },
+  {
+   "date": "2026-12-10",
+   "away": "Minnesota Vikings",
+   "home": "New England Patriots",
+   "first": "New England Patriots",
+   "seq": "0-3>7-3>7-6>10-6>10-9",
+   "lead_changes": 1,
+   "ties": 0,
+   "final": "10-9"
   }
  ],
  "lead_change_team_avgs": {
   "New England Patriots": {
-   "games": 12,
-   "lead_changes": 12,
+   "games": 13,
+   "lead_changes": 13,
    "avg_per_game": 1.0
   },
   "Seattle Seahawks": {
@@ -4306,9 +4326,9 @@
    "avg_per_game": 0.75
   },
   "Minnesota Vikings": {
-   "games": 11,
-   "lead_changes": 8,
-   "avg_per_game": 0.73
+   "games": 12,
+   "lead_changes": 9,
+   "avg_per_game": 0.75
   },
   "Miami Dolphins": {
    "games": 12,
