@@ -22468,3 +22468,25 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 14:47:50 ET] wide_builds.py: OK in 2s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
 [2026-12-11 14:49:07 ET] dh_low_holds.py: FAILED (exit 2) in 76s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
 [2026-12-11 14:49:07 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 14:50:58 ET] sync_to_github.py: OK in 111s —   ok: team-total-middles-board-pc.html
+[2026-12-11 14:50:58 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 14:51:30 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393609 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 14:51:48 ET] dh_game_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 14:52:06 ET] dh_basketball_key_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-11 14:52:49 ET] hung_number.py: FAILED (exit 2) in 43s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 14:52:52 ET] rlm.py: OK in 3s
+[2026-12-11 14:52:54 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 14:52:55 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-11 14:53:12 ET] dh_sog_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-11 14:53:12 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 23.5/24.5 sits at -1.5c vs +EV.
+[2026-12-11 14:53:13 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-11 14:53:14 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 341 total tallied.
+[2026-12-11 14:53:14 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 501 total tallied.
+[2026-12-11 14:53:19 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-11 14:53:20 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-11 14:53:21 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
+[2026-12-11 14:53:21 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-11 14:54:11 ET] dh_nhl_totals_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 14:55:09 ET] dh_prop_middles.py: OK in 58s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 14:56:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393651 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 15:01:11 ET] syncing to GitHub (regular 10-minute sync)
