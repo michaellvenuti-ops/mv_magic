@@ -21891,3 +21891,12 @@
 [2026-12-11 04:47:08 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 63 events (19 with odds), db total 389211 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-11 04:50:56 ET] dh_low_holds.py: FAILED (exit 2) in 78s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
 [2026-12-11 04:50:56 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 04:52:55 ET] sync_to_github.py: OK in 119s —   ok: team-total-middles-board-pc.html
+[2026-12-11 04:52:56 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 04:53:59 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 63 events (19 with odds), db total 389274 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 04:56:06 ET] hung_number.py: FAILED (exit 2) in 37s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 04:56:09 ET] rlm.py: OK in 3s
+[2026-12-11 04:56:11 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 04:59:14 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 389337 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 05:02:15 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 05:03:16 ET] syncing to GitHub (regular 10-minute sync)
