@@ -21995,3 +21995,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 05:49:39 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
 [2026-12-11 05:49:39 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-11 05:50:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 05:52:23 ET] sync_to_github.py: OK in 103s —   ok: team-total-middles-board-pc.html
+[2026-12-11 05:52:23 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 05:53:27 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 63 events (19 with odds), db total 389904 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 05:55:02 ET] dh_low_holds.py: FAILED (exit 2) in 95s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 05:56:36 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 05:57:09 ET] rlm.py: OK in 3s
+[2026-12-11 05:57:12 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 05:59:16 ET] odds_recorder.py: OK in 35s — SUMMARY: recorded 63 events (19 with odds), db total 389967 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 06:02:49 ET] wide_builds.py: OK in 2s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 06:02:49 ET] syncing to GitHub (regular 10-minute sync)
