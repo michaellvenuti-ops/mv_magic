@@ -943,12 +943,14 @@
    "pregame_total": 136.5,
    "alerted_at": "2026-12-10T19:45:03",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 150.5 \u2014 Long Beach St at Illinois St (2ND BITE) | 1H total 78 cleared implied 1H line 68.25 by +9.8; pace proj 156.0 vs live total 150.5 -- take the Over again at the half | H1 78 | as of 19:45:02 ET"
+   "alert_detail": "PLAY: Over 150.5 \u2014 Long Beach St at Illinois St (2ND BITE) | 1H total 78 cleared implied 1H line 68.25 by +9.8; pace proj 156.0 vs live total 150.5 -- take the Over again at the half | H1 78 | as of 19:45:02 ET",
+   "final": true
   },
   "401921110": {
    "matchup": "Spalding at Bellarmine",
    "date": "2026-12-11",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920926": {
    "matchup": "Mount St Marys at Coppin St",
@@ -974,7 +976,8 @@
    "pregame_total": 126.5,
    "alerted_at": "2026-12-10T19:47:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 146.5 \u2014 Vermont at Merrimack (TRAILING FAVE) | pregame favorite Merrimack trails at half (Vermont leads); pace agrees (proj 158.0 vs live 146.5) \u2014 comeback-fave Over | H1 79 | as of 19:47:01 ET"
+   "alert_detail": "PLAY: Over 146.5 \u2014 Vermont at Merrimack (TRAILING FAVE) | pregame favorite Merrimack trails at half (Vermont leads); pace agrees (proj 158.0 vs live 146.5) \u2014 comeback-fave Over | H1 79 | as of 19:47:01 ET",
+   "final": true
   },
   "401920385": {
    "matchup": "MD Eastern at Virginia Tech",
@@ -1013,7 +1016,8 @@
    "pregame_total": 139.5,
    "alerted_at": "2026-12-10T19:42:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 139.5 -118 \u2014 Bryant at Fordham (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 139.5 (gap -7.5, bar 5) | H1 66 | as of 19:42:02 ET"
+   "alert_detail": "PLAY: Under 139.5 -118 \u2014 Bryant at Fordham (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 139.5 (gap -7.5, bar 5) | H1 66 | as of 19:42:02 ET",
+   "final": true
   },
   "401909778": {
    "matchup": "Iowa State at Iowa",
@@ -1059,22 +1063,28 @@
   "401921100": {
    "matchup": "Nicholls at Rice",
    "date": "2026-12-11",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Rice",
    "dog_team": "Nicholls",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-12-10T20:52:04",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 158.5 \u2014 Nicholls at Rice (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 158.5 -- take the Over again at the half | H1 82 | as of 20:52:03 ET"
   },
   "401920852": {
    "matchup": "UNC Asheville at St Thomas",
    "date": "2026-12-11",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "St Thomas",
    "dog_team": "UNC Asheville",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "alerted_at": "2026-12-10T20:52:29",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 158.5 -109 \u2014 UNC Asheville at St Thomas (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 158.5 (gap -6.5, bar 5) | H1 76 | as of 20:52:03 ET"
   },
   "401911341": {
    "matchup": "Air Force at Austin Peay",
