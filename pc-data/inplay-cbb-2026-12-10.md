@@ -23,3 +23,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Nicholls at Rice (2ND BITE) | 1H total 82 
 NEW IN-PLAY CBB: PLAY: Under 158.5 -109 — UNC Asheville at St Thomas (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 158.5 (gap -6.5, bar 5) | H1 76 | as of 20:52:03 ET
 ## 2026-12-10 20:54:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 153.5 -116 — Air Force at Austin Peay (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 153.5 (gap -23.5, bar 5) | H1 65 | as of 20:54:02 ET
+## 2026-12-10 20:58:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 143.5 -112 — Loyola Chicago at Howard (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 143.5 (gap -9.5, bar 5) | H1 67 | as of 20:58:02 ET
