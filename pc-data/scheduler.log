@@ -21597,3 +21597,21 @@
 [2026-12-10 23:28:48 ET] dh_nhl_totals_middles.py: OK in 40s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
 [2026-12-10 23:33:51 ET] odds_recorder.py: OK in 33s — SUMMARY: recorded 63 events (19 with odds), db total 386565 snapshots / 2849 events, feeds ok 6 fail 0
 [2026-12-10 23:37:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 23:39:28 ET] sync_to_github.py: OK in 127s —   ok: team-total-middles-board-pc.html
+[2026-12-10 23:39:28 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-10 23:40:01 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 63 events (19 with odds), db total 386628 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 23:40:39 ET] dh_basketball_key_middles.py: OK in 38s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-10 23:40:43 ET] steam_side.py: OK in 4s — steam-side: 1 games, no new flags (silent).
+[2026-12-10 23:41:33 ET] dh_prop_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-10 23:41:52 ET] dh_sog_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-10 23:41:53 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 23.5/24.5 sits at -2.5c vs +EV.
+[2026-12-10 23:41:54 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 1 new, 0 unverified, 193 total tallied.
+[2026-12-10 23:41:55 ET] nba_first_score.py: OK in 1s — nba-first-score: 1 new, 0 unverified, 337 total tallied.
+[2026-12-10 23:46:26 ET] odds_recorder.py: OK in 60s — SUMMARY: recorded 63 events (19 with odds), db total 386691 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 23:46:27 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 2 new, 0 unverified, 500 total tallied.
+[2026-12-10 23:47:02 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-10 23:47:03 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-10 23:47:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
+[2026-12-10 23:47:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-10 23:49:08 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 23:49:38 ET] syncing to GitHub (regular 10-minute sync)
