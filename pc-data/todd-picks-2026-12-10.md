@@ -7,3 +7,5 @@ NEW TODD PLAY: 1st Half Total 80.5 -110 :: raw: "@everyone ov80.5 1h -125 Portla
 NEW TODD PLAY: Total 1.5 -148 :: raw: "@everyone ov1.5 fgs reichert -148 ..risk .83 for .56" :: msg 1580736926850359348 :: posted 2026-12-11T00:04:12.033Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-10 19:29:05 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 76.5 -114 :: raw: "@everyone ov76.5 -114 William and Mary" :: msg 1580743151734226956 :: posted 2026-12-11T00:28:56.161Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-10 19:54:54 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone ov139.5 -125 Bryant (at the half" :: msg 1580749590766952602 :: posted 2026-12-11T00:54:31.346Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
