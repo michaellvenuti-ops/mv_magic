@@ -5,3 +5,5 @@
 - 2026-12-10: Minnesota Timberwolves @ Sacramento Kings — first: Sacramento Kings (2PT, 0:44 in); lead changes 14; final 106-109
 - 2026-12-10: Houston Rockets @ LA Clippers — first: Houston Rockets (2PT, 0:16 in); lead changes 0; final 127-113
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-11T01:50:34-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 341 games through 2026-12-10
+- 2026-12-10: Denver Nuggets @ Golden State Warriors — first: Denver Nuggets (2PT, 0:18 in); lead changes 5; final 117-142
