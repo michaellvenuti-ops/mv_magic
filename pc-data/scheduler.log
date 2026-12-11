@@ -22020,3 +22020,9 @@
 [2026-12-11 07:25:38 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
 [2026-12-11 07:25:39 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-11 07:25:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 07:28:03 ET] sync_to_github.py: OK in 144s —   ok: team-total-middles-board-pc.html
+[2026-12-11 07:28:04 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-11 07:29:09 ET] odds_recorder.py: OK in 35s — SUMMARY: recorded 63 events (19 with odds), db total 390471 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 07:40:26 ET] dh_game_middles.py: FAILED (exit 2) in 677s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-11 07:42:50 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 145s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-11 07:42:50 ET] syncing to GitHub (regular 10-minute sync)
