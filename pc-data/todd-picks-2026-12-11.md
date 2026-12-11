@@ -5,3 +5,5 @@ NEW TODD PLAY: Total 93.5 -115 :: raw: "@everyone ov93.5 team tot -115 Marquette
 NEW TODD PLAY: Moneyline -158 :: raw: "@everyone s Florida -158 ml ..risk 1.2 for .76" :: msg 1580397756110077983 :: posted 2026-12-10T01:36:27.427Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-11 04:22:57 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 135 -120 :: raw: "@everyone Ov135 -120 ut martin (at the half sorry it took forever to get this one" :: msg 1580401540118745140 :: posted 2026-12-10T01:51:29.605Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-11 08:30:41 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 68.5 -110 :: raw: "@everyone un68.5 -110 1h utsa cbb (pregame" :: msg 1580939713466859561 :: posted 2026-12-11T13:30:00.130Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
