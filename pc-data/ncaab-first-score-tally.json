@@ -26925,6 +26925,20 @@
   },
   {
    "date": "2026-12-10",
+   "away": "Bluefield Ramblin' Rams",
+   "home": "VMI Keydets",
+   "first": "VMI Keydets",
+   "first_side": "home",
+   "first_kind": "2PT",
+   "first_elapsed_sec": 45,
+   "winner": "VMI Keydets",
+   "seq": "0-2>3-2>3-5>3-6>3-7>3-9>3-11>3-13>4-13>5-13>8-13>8-14>8-15>8-16>8-17>10-17>10-18>10-19>12-19>14-19>14-22>16-22>17-22>17-23>17-24>19-24>19-27>19-28>19-30>19-32>19-33>19-34>21-34>21-36>22-36>23-36>26-36>26-37>26-38>26-39>26-42>26-45>26-47>26-48>28-48>30-48>30-50>30-53>31-53>32-53>32-55>34-55>34-56>34-59>34-61>37-61>37-64>37-66>37-68>37-69>37-70>37-72>37-73>37-76>37-79>39-79>39-80>39-81>40-81>41-81>41-83>41-85>44-85>44-87>44-89>45-89>46-89",
+   "lead_changes": 2,
+   "ties": 0,
+   "final": "46-89"
+  },
+  {
+   "date": "2026-12-10",
    "away": "Lamar Cardinals",
    "home": "Portland Pilots",
    "first": "Portland Pilots",
@@ -30508,18 +30522,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "VMI Keydets": {
-   "gp": 11,
-   "scored_first": 6,
+   "gp": 12,
+   "scored_first": 7,
    "kinds": {
     "3PT": 1,
-    "2PT": 1,
+    "2PT": 2,
     "FT": 4
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
-   "win_pct_when_first": 83.3,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 85.7,
    "win_pct_when_not_first": 20.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -36938,22 +36952,38 @@
    "win_pct_when_first": null,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": null
+  },
+  "Bluefield Ramblin' Rams": {
+   "gp": 1,
+   "scored_first": 0,
+   "kinds": {
+    "3PT": 0,
+    "2PT": 0,
+    "FT": 0
+   },
+   "won_when_first": 0,
+   "won_when_not_first": 0,
+   "won_by_one_when_first": 0,
+   "scored_first_pct": 0.0,
+   "win_pct_when_first": null,
+   "win_pct_when_not_first": 0.0,
+   "won_by_one_when_first_pct": null
   }
  },
  "league": {
-  "games": 1924,
-  "home_scored_first": 1138,
-  "first_team_won": 1214,
+  "games": 1925,
+  "home_scored_first": 1139,
+  "first_team_won": 1215,
   "first_team_won_by_one": 19,
   "first_team_won_by_one_pct": 1.0,
   "kinds": {
    "3PT": 574,
-   "2PT": 1150,
+   "2PT": 1151,
    "FT": 200
   },
   "avg_lead_changes": 3.8,
   "median_first_score_sec": 32,
-  "home_scored_first_pct": 59.1,
+  "home_scored_first_pct": 59.2,
   "first_team_win_pct": 63.1
  },
  "lead_change_team_avgs": {
@@ -38073,9 +38103,9 @@
    "avg_per_game": 3.67
   },
   "VMI Keydets": {
-   "games": 11,
-   "lead_changes": 74,
-   "avg_per_game": 6.73
+   "games": 12,
+   "lead_changes": 76,
+   "avg_per_game": 6.33
   },
   "SMU Mustangs": {
    "games": 10,
@@ -40081,6 +40111,11 @@
    "games": 1,
    "lead_changes": 4,
    "avg_per_game": 4.0
+  },
+  "Bluefield Ramblin' Rams": {
+   "games": 1,
+   "lead_changes": 2,
+   "avg_per_game": 2.0
   }
  }
 }
