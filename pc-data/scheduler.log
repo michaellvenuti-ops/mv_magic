@@ -22078,3 +22078,25 @@
 [2026-12-11 08:44:14 ET] futures_board.py: OK in 7s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-11.json (5 markets).
 [2026-12-11 08:59:50 ET] yahoo_brief.py: OK in 876s — SUMMARY: signed_in=True, rows=177, matched=52, lanes={'urgent': 1, 'miles_earn_and_burn': 4, 'doctor_of_credit': 2, 'gift_cards': 41, 'sportsbook': 4}, errors=5
 [2026-12-11 08:59:50 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 09:01:29 ET] sync_to_github.py: OK in 99s —   ok: team-total-middles-board-pc.html
+[2026-12-11 09:01:29 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 09:02:35 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 63 events (19 with odds), db total 390975 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 09:02:37 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 09:02:59 ET] dh_game_middles.py: OK in 22s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 09:03:18 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 09:03:34 ET] dh_prop_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 09:03:51 ET] dh_sog_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-11 09:03:53 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Houston 23.5/24.5 sits at -2.5c vs +EV.
+[2026-12-11 09:03:54 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-11 09:03:55 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 341 total tallied.
+[2026-12-11 09:03:56 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 501 total tallied.
+[2026-12-11 09:04:01 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-11 09:04:03 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-11 09:04:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-11; skipping.
+[2026-12-11 09:04:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-11 09:04:27 ET] half_percent.py: OK in 22s — half-percent: PICK AAL ref $12.48 target $12.54 stop $12.42
+[2026-12-11 09:07:59 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 391038 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 09:09:47 ET] dh_key_number_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 09:11:05 ET] dh_basketball_key_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-11 09:11:07 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-11 09:11:37 ET] syncing to GitHub (regular 10-minute sync)
