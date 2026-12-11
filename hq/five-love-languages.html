@@ -493,4 +493,63 @@ var SEGMENTS = {"1": [[5.42, 11.74], [12.26, 13.88], [20.68, 26.44], [26.66, 30.
 })();
 </script>
 
+
+<script>
+(function(){
+  var SLUG = 'five-love-languages';
+  var KEY = 'ab-resume-' + SLUG + '-summary';
+  function fmt(s){ s = Math.round(s || 0); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function load(){
+    try { var v = JSON.parse(localStorage.getItem(KEY)); return (v && typeof v.t === 'number') ? v : null; }
+    catch (e) { return null; }
+  }
+  function save(t){
+    try { localStorage.setItem(KEY, JSON.stringify({t: t, ts: Date.now()})); } catch (e) {}
+  }
+  function clearSaved(){ try { localStorage.removeItem(KEY); } catch (e) {} }
+  function clampT(audio, t){
+    var d = audio.duration;
+    if (isFinite(d) && d > 10) return Math.max(0, Math.min(t, d - 5));
+    return Math.max(0, t);
+  }
+  var block = document.querySelector('.summary-part');
+  if (!block) return;
+  var audio = block.querySelector('audio');
+  if (!audio) return;
+  var saved = load();
+  var btn = document.createElement('button');
+  btn.className = 'resume-part-btn';
+  btn.type = 'button';
+  if (saved && saved.t > 10) { btn.textContent = 'Resume from ' + fmt(saved.t); btn.classList.add('show'); }
+  btn.addEventListener('click', function(){
+    var s = load();
+    if (!s) return;
+    function go(){
+      try { audio.currentTime = clampT(audio, s.t); } catch (e) {}
+      var p = audio.play();
+      if (p && p.catch) p.catch(function(){});
+      block.scrollIntoView({block: 'start'});
+    }
+    if (audio.readyState >= 1) go();
+    else { audio.addEventListener('loadedmetadata', go, {once: true}); try { audio.load(); } catch (e) {} }
+  });
+  var row = block.querySelector('.player-row');
+  if (row) row.appendChild(btn); else block.appendChild(btn);
+  var lastSave = 0;
+  audio.addEventListener('timeupdate', function(){
+    var now = Date.now();
+    if (now - lastSave < 5000) return;
+    lastSave = now;
+    if (!audio.paused && audio.currentTime > 5) save(audio.currentTime);
+  });
+  audio.addEventListener('pause', function(){ if (audio.currentTime > 5) save(audio.currentTime); });
+  audio.addEventListener('ended', function(){ clearSaved(); btn.classList.remove('show'); });
+  // Restore the position on load (no autoplay — just set the spot).
+  if (saved && saved.t > 10) {
+    if (audio.readyState >= 1) { try { audio.currentTime = clampT(audio, saved.t); } catch (e) {} }
+    else { audio.addEventListener('loadedmetadata', function(){ try { audio.currentTime = clampT(audio, saved.t); } catch (e) {} }, {once: true}); try { audio.load(); } catch (e) {} }
+  }
+})();
+</script>
+
 </body></html>
