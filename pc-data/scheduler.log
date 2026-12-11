@@ -21615,3 +21615,7 @@
 [2026-12-10 23:47:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-10 23:49:08 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
 [2026-12-10 23:49:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 23:52:09 ET] sync_to_github.py: FAILED (exit 1) in 151s —   FAILED: pc-data/scheduler-console.log (HTTP 409: {'error': '{"message":"is at 36f33aaebf4fd2d55aef9d70c80377de0f20333a but expected 6d72170ce09ddf793b1afeb074
+[2026-12-10 23:52:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 386754 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 23:53:36 ET] dh_game_middles.py: OK in 55s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 23:53:37 ET] syncing to GitHub (regular 10-minute sync)
