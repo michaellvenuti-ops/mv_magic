@@ -15,3 +15,5 @@
 ## 2026-12-11T13:49:37-05:00 — 16 games, 0 leads credited, 1 started games skipped
 ## 2026-12-11T14:52:54-05:00 — pack move, never credited: Giants @ Seahawks | 2026-12-11 spread (Caesars, DraftKings, bet365)
 ## 2026-12-11T14:52:54-05:00 — 16 games, 0 leads credited, 1 started games skipped
+## 2026-12-11T15:54:37-05:00 — no-follow: bet365 Bills @ Packers | 2026-12-11 spread (only 0 followed)
+## 2026-12-11T15:54:37-05:00 — 16 games, 0 leads credited, 1 started games skipped
