@@ -22664,3 +22664,24 @@
 [2026-12-11 18:44:31 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
 [2026-12-11 18:45:11 ET] dh_prop_middles.py: OK in 40s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
 [2026-12-11 18:45:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 18:46:07 ET] sync_to_github.py: OK in 55s —   ok: team-total-middles-board-pc.html
+[2026-12-11 18:46:07 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 18:46:38 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 395289 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 18:46:54 ET] dh_key_number_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 18:47:10 ET] dh_sog_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-11 18:47:11 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New York J 19.5/20.5 sits at -3.0c vs +E
+[2026-12-11 18:47:11 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-11 18:47:12 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 341 total tallied.
+[2026-12-11 18:47:13 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 501 total tallied.
+[2026-12-11 18:47:17 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-11 18:47:18 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-11 18:47:18 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
+[2026-12-11 18:47:19 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-11 18:50:34 ET] dh_arbitrage.py: FAILED (exit 2) in 74s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 18:51:35 ET] odds_recorder.py: OK in 1s — SUMMARY: recorded 42 events (37 with odds), db total 395331 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 18:52:20 ET] dh_kalshi_poly_arb.py: OK in 14s — DarkHorse check unavailable (signed out) — kalshi-poly-arb skipped, no prices invented.
+[2026-12-11 18:52:51 ET] wide_builds.py: OK in 1s — wide_builds: 5 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 18:55:11 ET] dh_low_holds.py: FAILED (exit 2) in 81s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 18:56:49 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 18:56:51 ET] rlm.py: OK in 1s
+[2026-12-11 18:56:51 ET] syncing to GitHub (regular 10-minute sync)
