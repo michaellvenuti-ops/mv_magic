@@ -164,6 +164,23 @@ i.w.seg-on { background:#22304d; }
   var SMART_BASES = ['https://192.168.1.226:8766', 'https://100.93.244.87:8766'];
   var smartBase = null;    /* working base once probed */
   var smartProbed = false; /* probe attempted this page load */
+  var ASK_PASS_KEY = 'ab-ask-pass';
+  var passPrompted = false;
+  function storedPass(){ try { return localStorage.getItem(ASK_PASS_KEY) || ''; } catch(e){ return ''; } }
+  function savePass(p){ try { localStorage.setItem(ASK_PASS_KEY, p); } catch(e){} }
+  function clearPass(){ try { localStorage.removeItem(ASK_PASS_KEY); } catch(e){} }
+  function authHeaders(){
+    var p = storedPass();
+    if(!p) return {};
+    return {'Authorization': 'Basic ' + btoa('broham:' + p)};
+  }
+  function askForPass(){
+    if(passPrompted) return '';
+    passPrompted = true;
+    var p = window.prompt('This book page talks to your Mac at home, which now asks for a password. Enter it once \u2014 this browser remembers it. (Set Dec 11, 2026.)');
+    if(p){ savePass(p); return p; }
+    return '';
+  }
   var index = null;
   var STOP = new Set(('a,an,the,and,or,of,to,in,on,for,what,whats,does,do,is,are,was,were,how,why,when,where,which,who,whom,whose,it,its,this,that,these,those,by,with,from,as,at,be,been,can,could,should,would,will,i,you,he,she,we,they,my,his,her,their,our,you,your,me,him,us,them,about,into,over,under,not,no,yes,if,then,than,so,but,also,one,two,three,very,just,like,get,gets,did,have,has,had,there,here,all,any,each,more,most,some,other,only,own,same,such,too,up,down,out,off,again,once,am,an,are,is,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,i,me,my,we,our,you,your,he,him,his,she,her,it,its,they,them,their,what,which,who,whom,this,that,these,those,am,is,are,was,were,be,been,being,have,has,had,having,do,does,did,doing,would,should,could,ought,im,youre,hes,shes,its,were,was,the,of,and,a,an,to,in,for,on,by,at,from,with,as,into,through,after,over,between,out,against,during,without,before,under,around,among'.split(',')));
   function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
@@ -258,17 +275,26 @@ i.w.seg-on { background:#22304d; }
   function probeSmart(){
     if(smartProbed) return Promise.resolve(smartBase);
     smartProbed = true;
-    return new Promise(function(resolve){
-      var pending = SMART_BASES.length, settled = false;
-      SMART_BASES.forEach(function(base){
-        fetchTimeout(base + '/status.json', {mode: 'cors'}, 2000).then(function(r){
-          if(!settled && r && r.ok){ settled = true; smartBase = base; resolve(base); }
-          else if(--pending === 0 && !settled){ resolve(null); }
-        }, function(){
-          if(--pending === 0 && !settled){ resolve(null); }
-        });
+    function tryBase(i, authed){
+      if(i >= SMART_BASES.length) return Promise.resolve(null);
+      var base = SMART_BASES[i];
+      var headers = authed ? authHeaders() : {};
+      return fetchTimeout(base + '/status.json', {mode: 'cors', headers: headers}, 2000).then(function(r){
+        if(r && r.ok){ smartBase = base; return base; }
+        if(r && r.status === 401){
+          if(!authed){
+            var p = storedPass() || askForPass();
+            if(p) return tryBase(i, true);
+          } else {
+            clearPass();
+          }
+        }
+        return tryBase(i + 1, false);
+      }, function(){
+        return tryBase(i + 1, false);
       });
-    });
+    }
+    return tryBase(0, storedPass() ? true : false);
   }
   function renderSmartAnswer(a){
     var out = '<p>' + esc(a.text || '') + '</p>';
@@ -289,7 +315,7 @@ i.w.seg-on { background:#22304d; }
         onDone(true);
         return;
       }
-      fetchTimeout(base + '/answer/' + id + '.json', {mode: 'cors'}, 4000).then(function(r){
+      fetchTimeout(base + '/answer/' + id + '.json', {mode: 'cors', headers: authHeaders()}, 4000).then(function(r){
         if(!r.ok) return;
         return r.json();
       }).then(function(data){
@@ -306,7 +332,7 @@ i.w.seg-on { background:#22304d; }
     probeSmart().then(function(base){
       if(!base){ onDone(false); return; }
       fetchTimeout(base + '/ask', {method: 'POST', mode: 'cors',
-        headers: {'Content-Type': 'application/json'},
+        headers: Object.assign({'Content-Type': 'application/json'}, authHeaders()),
         body: JSON.stringify({book: BOOK_SLUG, question: q})}, 5000).then(function(r){
         if(!r.ok){ onDone(false); return; }
         return r.json();
