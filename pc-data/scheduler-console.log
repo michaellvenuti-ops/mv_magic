@@ -21556,3 +21556,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-10 22:08:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-10; skipping.
 [2026-12-10 22:08:06 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-10 22:08:06 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-10 22:10:20 ET] sync_to_github.py: OK in 134s —   ok: team-total-middles-board-pc.html
+[2026-12-10 22:10:41 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-10 22:11:44 ET] odds_recorder.py: OK in 33s — SUMMARY: recorded 63 events (22 with odds), db total 385746 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 22:13:17 ET] dh_arbitrage.py: FAILED (exit 2) in 92s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 22:14:33 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 76s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-10 22:14:36 ET] wide_builds.py: OK in 2s — wide_builds: 1 qualifying builds, 0 NEW (banked wide-builds-2026-12-10.md)
+[2026-12-10 22:15:56 ET] dh_low_holds.py: FAILED (exit 2) in 80s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-10 22:16:24 ET] dh_game_middles.py: OK in 27s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-10 22:16:55 ET] dh_key_number_middles.py: OK in 32s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-10 22:19:18 ET] hung_number.py: FAILED (exit 2) in 143s — write state. Re-run with --dump and send the dump file.
+[2026-12-10 22:19:21 ET] rlm.py: OK in 3s
+[2026-12-10 22:19:24 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-10 22:20:35 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 63 events (20 with odds), db total 385809 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-10 22:21:28 ET] dh_nhl_totals_middles.py: OK in 53s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-10 22:21:28 ET] syncing to GitHub (regular 10-minute sync)
