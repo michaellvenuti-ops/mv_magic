@@ -22100,3 +22100,17 @@
 [2026-12-11 09:11:05 ET] dh_basketball_key_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
 [2026-12-11 09:11:07 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
 [2026-12-11 09:11:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 09:12:51 ET] sync_to_github.py: OK in 75s —   ok: team-total-middles-board-pc.html
+[2026-12-11 09:13:14 ET] notify.py: OK in 23s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-11 09:13:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 391101 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 09:15:03 ET] dh_arbitrage.py: FAILED (exit 2) in 77s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 09:16:48 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 75s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 09:16:49 ET] nba_overs_grade_run.py: OK in 1s — }
+[2026-12-11 09:16:50 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 9-15-0, $-518.71 (inverse money only where an opposite price was recorded)
+[2026-12-11 09:16:51 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-11 09:18:37 ET] dh_low_holds.py: FAILED (exit 2) in 76s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 09:19:09 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 391164 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 09:21:13 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 09:21:15 ET] rlm.py: OK in 2s
+[2026-12-11 09:21:17 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 09:23:18 ET] syncing to GitHub (regular 10-minute sync)
