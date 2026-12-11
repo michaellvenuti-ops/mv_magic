@@ -22416,3 +22416,13 @@
 [2026-12-11 14:28:12 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393441 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 14:33:14 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393483 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 14:37:44 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 14:38:39 ET] sync_to_github.py: OK in 55s —   ok: team-total-middles-board-pc.html
+[2026-12-11 14:38:39 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 14:39:11 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393525 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 14:40:46 ET] dh_key_number_middles.py: OK in 35s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 14:44:17 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (37 with odds), db total 393567 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 14:45:33 ET] dh_arbitrage.py: FAILED (exit 2) in 76s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 14:47:18 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 75s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 14:47:50 ET] wide_builds.py: OK in 2s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 14:49:07 ET] dh_low_holds.py: FAILED (exit 2) in 76s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 14:49:07 ET] syncing to GitHub (regular 10-minute sync)
