@@ -22222,3 +22222,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 10:22:28 ET] rlm.py: OK in 3s
 [2026-12-11 10:22:31 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-11 10:24:01 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 10:26:39 ET] sync_to_github.py: OK in 158s —   ok: team-total-middles-board-pc.html
+[2026-12-11 10:26:39 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-11 10:27:12 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 391857 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 10:32:14 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 63 events (19 with odds), db total 391920 snapshots / 2849 events, feeds ok 6 fail 0
+[2026-12-11 10:33:15 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 10:35:50 ET] dh_game_middles.py: OK in 35s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 10:40:40 ET] dh_nhl_totals_middles.py: OK in 260s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 10:40:56 ET] dh_prop_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 10:40:56 ET] syncing to GitHub (regular 10-minute sync)
