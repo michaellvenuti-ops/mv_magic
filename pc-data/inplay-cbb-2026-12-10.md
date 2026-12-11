@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Under 124.5 -107 — Iowa State at Iowa (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Under 155.5 -115 — Southern Miss at McNeese (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 155.5 (gap -5.5, bar 5) | H1 75 | as of 20:18:02 ET
 ## 2026-12-10 20:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 158.5 — Nicholls at Rice (2ND BITE) | 1H total 82 cleared implied 1H line 73.25 by +8.8; pace proj 164.0 vs live total 158.5 -- take the Over again at the half | H1 82 | as of 20:52:03 ET
+## 2026-12-10 20:52:29 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 158.5 -109 — UNC Asheville at St Thomas (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 158.5 (gap -6.5, bar 5) | H1 76 | as of 20:52:03 ET
