@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -118 — Bryant at Fordham (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Over 150.5 — Long Beach St at Illinois St (2ND BITE) | 1H total 78 cleared implied 1H line 68.25 by +9.8; pace proj 156.0 vs live total 150.5 -- take the Over again at the half | H1 78 | as of 19:45:02 ET
 ## 2026-12-10 19:47:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 146.5 — Vermont at Merrimack (TRAILING FAVE) | pregame favorite Merrimack trails at half (Vermont leads); pace agrees (proj 158.0 vs live 146.5) — comeback-fave Over | H1 79 | as of 19:47:01 ET
+## 2026-12-10 19:47:28 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 142.5 — MD Eastern at Virginia Tech (2ND BITE) | 1H total 73 cleared implied 1H line 66.75 by +6.2; pace proj 146.0 vs live total 142.5 -- take the Over again at the half | H1 73 | as of 19:47:01 ET
