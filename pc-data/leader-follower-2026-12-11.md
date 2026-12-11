@@ -10,3 +10,6 @@
 ## 2026-12-11T10:22:31-05:00 — 16 games, 0 leads credited, 1 started games skipped
 ## 2026-12-11T11:24:43-05:00 — 16 games, 0 leads credited, 1 started games skipped
 ## 2026-12-11T12:46:55-05:00 — 16 games, 0 leads credited, 1 started games skipped
+## 2026-12-11T13:49:37-05:00 — no-follow: Kalshi Titans @ Lions | 2026-12-11 spread (only 0 followed)
+## 2026-12-11T13:49:37-05:00 — pack move, never credited: Giants @ Seahawks | 2026-12-11 spread (Fanatics, Kalshi)
+## 2026-12-11T13:49:37-05:00 — 16 games, 0 leads credited, 1 started games skipped
