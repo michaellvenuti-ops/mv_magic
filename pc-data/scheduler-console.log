@@ -22281,3 +22281,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 11:19:57 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 75s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-11 11:21:42 ET] dh_low_holds.py: FAILED (exit 2) in 75s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
 [2026-12-11 11:21:42 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 11:23:38 ET] sync_to_github.py: OK in 116s —   ok: team-total-middles-board-pc.html
+[2026-12-11 11:23:39 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-11 11:24:11 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (38 with odds), db total 392307 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 11:24:39 ET] hung_number.py: FAILED (exit 2) in 29s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 11:24:41 ET] rlm.py: OK in 1s
+[2026-12-11 11:24:43 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 11:29:15 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (38 with odds), db total 392349 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 11:33:16 ET] wide_builds.py: OK in 1s — wide_builds: 6 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 11:33:46 ET] syncing to GitHub (regular 10-minute sync)
