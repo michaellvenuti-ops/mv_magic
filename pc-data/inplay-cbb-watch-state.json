@@ -1003,7 +1003,8 @@
    "pregame_total": 155.5,
    "alerted_at": "2026-12-10T19:49:27",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 169.5 \u2014 William & Mary at Delaware (TRAILING FAVE) | pregame favorite William & Mary trails at half (Delaware leads); pace agrees (proj 170.0 vs live 169.5) \u2014 comeback-fave Over | H1 85 | as of 19:49:01 ET"
+   "alert_detail": "PLAY: Over 169.5 \u2014 William & Mary at Delaware (TRAILING FAVE) | pregame favorite William & Mary trails at half (Delaware leads); pace agrees (proj 170.0 vs live 169.5) \u2014 comeback-fave Over | H1 85 | as of 19:49:01 ET",
+   "final": true
   },
   "401911206": {
    "matchup": "Bryant at Fordham",
@@ -1089,12 +1090,15 @@
   "401911341": {
    "matchup": "Air Force at Austin Peay",
    "date": "2026-12-11",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Austin Peay",
    "dog_team": "Air Force",
-   "pregame_total": 169.5
+   "pregame_total": 169.5,
+   "alerted_at": "2026-12-10T20:54:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 153.5 -116 \u2014 Air Force at Austin Peay (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 153.5 (gap -23.5, bar 5) | H1 65 | as of 20:54:02 ET"
   },
   "401925944": {
    "matchup": "Justice at Utah Tech",
