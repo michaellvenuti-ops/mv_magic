@@ -61,3 +61,5 @@ NEW IN-PLAY CBB: PLAY: Over 172.5 — North Florida at South Dakota (TRAILING FA
 NEW IN-PLAY CBB: PLAY: Over 162.5 — Ohio State at Notre Dame (TRAILING FAVE) | pregame favorite Ohio State trails at half (Notre Dame leads); pace agrees (proj 166.0 vs live 162.5) — comeback-fave Over | H1 83 | as of 15:18:03 ET
 ## 2026-12-12 15:20:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -115 — Texas A&M-CC at Boise St (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 15:20:02 ET
+## 2026-12-12 15:26:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 203.5 — Tennessee Tech at Arizona (2ND BITE) | 1H total 112 cleared implied 1H line 87.75 by +24.2; pace proj 224.0 vs live total 203.5 -- take the Over again at the half | H1 112 | as of 15:26:02 ET
