@@ -23568,3 +23568,27 @@
 [2026-12-12 12:49:57 ET] dh_positive_ev.py: OK in 251s — positive-ev: 0 new plays (0 game-total UNDERs retired, inverse still tracked); 0 CSV rows (regular + inverse) in C:\Users\venut\pc-scans\data\positive-ev-2026-1
 [2026-12-12 12:51:44 ET] wong_teasers.py: OK in 108s — wong-teasers: 3 legs, 3 pairs, 0 triples banked.
 [2026-12-12 12:51:45 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 12:56:45 ET] sync_to_github.py: OK in 300s —   ok: team-total-middles-board-pc.html
+[2026-12-12 12:56:58 ET] notify.py: OK in 13s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-12 12:58:09 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 143 events (123 with odds), db total 401119 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 12:58:10 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 13:09:19 ET] dh_game_middles.py: FAILED (exit 2) in 669s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-12 13:11:42 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 143s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-12 13:34:22 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 1360s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-12 13:35:05 ET] hung_number.py: FAILED (exit 2) in 42s — write state. Re-run with --dump and send the dump file.
+[2026-12-12 13:35:08 ET] rlm.py: OK in 4s
+[2026-12-12 13:35:11 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-12 13:35:12 ET] steam_side.py: OK in 2s — STEAM-SIDE FLAG: FBS Navy @ Army | 2026-12-12 | FanDuel | Over total 37.5 (median 38.5 -> 40.5)
+[2026-12-12 13:46:41 ET] dh_prop_middles.py: FAILED (exit 2) in 689s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-12 13:58:24 ET] dh_sog_middles.py: FAILED (exit 2) in 703s — sog-middles: filter cleared — button reads 'Filters: Off'.
+[2026-12-12 13:58:27 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -1.9c vs +EV
+[2026-12-12 13:58:28 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-12 13:58:29 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 342 total tallied.
+[2026-12-12 13:58:30 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 505 total tallied.
+[2026-12-12 13:58:32 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 1957 total tallied.
+[2026-12-12 13:58:33 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-12 13:58:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
+[2026-12-12 13:58:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-12 13:58:37 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=0 queued_total=175
+[2026-12-12 13:58:37 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=175, limit=1)
+[2026-12-12 13:58:37 ET] syncing to GitHub (regular 10-minute sync)
