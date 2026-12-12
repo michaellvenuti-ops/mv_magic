@@ -818,7 +818,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-12T13:52:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 144.5 -115 \u2014 Princeton at Long Island (TRAILING FAVE) | pregame favorite Princeton trails at half (Long Island leads); pace is slow (proj 126.0 vs live 144.5) \u2014 the comeback-fave rule bets Over anyway | H1 63 | as of 13:52:02 ET"
+   "alert_detail": "PLAY: Over 144.5 -115 \u2014 Princeton at Long Island (TRAILING FAVE) | pregame favorite Princeton trails at half (Long Island leads); pace is slow (proj 126.0 vs live 144.5) \u2014 the comeback-fave rule bets Over anyway | H1 63 | as of 13:52:02 ET",
+   "final": true
   },
   "401911398": {
    "matchup": "Campbell at Gardner-Webb",
@@ -831,7 +832,8 @@
    "pregame_total": 146.5,
    "alerted_at": "2026-12-12T14:01:07",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 157.5 \u2014 Campbell at Gardner-Webb (2ND BITE) | 1H total 80 cleared implied 1H line 73.25 by +6.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 14:01:05 ET"
+   "alert_detail": "PLAY: Over 157.5 \u2014 Campbell at Gardner-Webb (2ND BITE) | 1H total 80 cleared implied 1H line 73.25 by +6.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 14:01:05 ET",
+   "final": true
   },
   "401911052": {
    "matchup": "Miami OH at High Point",
@@ -1097,12 +1099,15 @@
   "401916321": {
    "matchup": "Ohio State at Notre Dame",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Ohio State",
    "dog_team": "Notre Dame",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "alerted_at": "2026-12-12T15:18:05",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 162.5 \u2014 Ohio State at Notre Dame (TRAILING FAVE) | pregame favorite Ohio State trails at half (Notre Dame leads); pace agrees (proj 166.0 vs live 162.5) \u2014 comeback-fave Over | H1 83 | as of 15:18:03 ET"
   },
   "401906811": {
    "matchup": "Oklahoma St at Oklahoma",
@@ -1664,7 +1669,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 31.5,
+   "spread": 32.5,
    "fav_team": "Utah State",
    "dog_team": "Winthrop",
    "pregame_total": 171.5
