@@ -857,7 +857,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-12T14:22:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 158.5 \u2014 Minnesota at SMU (TRAILING FAVE) | pregame favorite Minnesota trails at half (SMU leads); pace agrees (proj 164.0 vs live 158.5) \u2014 comeback-fave Over | H1 82 | as of 14:22:02 ET"
+   "alert_detail": "PLAY: Over 158.5 \u2014 Minnesota at SMU (TRAILING FAVE) | pregame favorite Minnesota trails at half (SMU leads); pace agrees (proj 164.0 vs live 158.5) \u2014 comeback-fave Over | H1 82 | as of 14:22:02 ET",
+   "final": true
   },
   "401921888": {
    "matchup": "Penn State at Illinois",
@@ -911,7 +912,8 @@
    "pregame_total": 149.5,
    "alerted_at": "2026-12-12T14:46:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 137.5 -110 \u2014 UL Monroe at Ole Miss (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 14:46:03 ET"
+   "alert_detail": "PLAY: Under 137.5 -110 \u2014 UL Monroe at Ole Miss (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 14:46:03 ET",
+   "final": true
   },
   "401925860": {
    "matchup": "St Bonaventure at Temple",
@@ -934,7 +936,8 @@
    "pregame_total": 141.5,
    "alerted_at": "2026-12-12T14:46:51",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 135.5 -120 \u2014 La Salle at Stony Brook (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 135.5 (gap -15.5, bar 5) | H1 60 | as of 14:46:03 ET"
+   "alert_detail": "PLAY: Under 135.5 -120 \u2014 La Salle at Stony Brook (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 135.5 (gap -15.5, bar 5) | H1 60 | as of 14:46:03 ET",
+   "final": true
   },
   "401924861": {
    "matchup": "Hofstra at Quinnipiac",
@@ -947,12 +950,14 @@
    "pregame_total": 132.5,
    "alerted_at": "2026-12-12T14:45:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 125.5 \u2014 Hofstra at Quinnipiac (TRAILING FAVE) | pregame favorite Hofstra trails at half (Quinnipiac leads); pace is slow (proj 106.0 vs live 125.5) \u2014 the comeback-fave rule bets Over anyway | H1 53 | as of 14:45:02 ET"
+   "alert_detail": "PLAY: Over 125.5 \u2014 Hofstra at Quinnipiac (TRAILING FAVE) | pregame favorite Hofstra trails at half (Quinnipiac leads); pace is slow (proj 106.0 vs live 125.5) \u2014 the comeback-fave rule bets Over anyway | H1 53 | as of 14:45:02 ET",
+   "final": true
   },
   "401924781": {
    "matchup": "City (NY) at Manhattan",
    "date": "2026-12-12",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401922227": {
    "matchup": "North Florida at South Dakota",
@@ -1150,12 +1155,15 @@
   "401929401": {
    "matchup": "Louisiana at Oral Roberts",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 5.5,
    "fav_team": "Oral Roberts",
    "dog_team": "Louisiana",
-   "pregame_total": 132.5
+   "pregame_total": 132.5,
+   "alerted_at": "2026-12-12T16:04:05",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 122.5 \u2014 Louisiana at Oral Roberts (TRAILING FAVE) | pregame favorite Oral Roberts trails at half (Louisiana leads); pace is slow (proj 104.0 vs live 122.5) \u2014 the comeback-fave rule bets Over anyway | H1 52 | as of 16:04:03 ET"
   },
   "401926871": {
    "matchup": "UIC at Milwaukee",
@@ -1289,7 +1297,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "Hampton",
    "dog_team": "Norfolk St",
    "pregame_total": 134.5
@@ -1298,10 +1306,10 @@
    "matchup": "SF Austin at Louisiana Tech",
    "date": "2026-12-12",
    "alerted": false,
-   "fav": "home",
+   "fav": "away",
    "spread": 1.5,
-   "fav_team": "Louisiana Tech",
-   "dog_team": "SF Austin",
+   "fav_team": "SF Austin",
+   "dog_team": "Louisiana Tech",
    "pregame_total": 141.5
   },
   "401922287": {
@@ -1517,7 +1525,7 @@
    "spread": 2.5,
    "fav_team": "Saint Louis",
    "dog_team": "DePaul",
-   "pregame_total": 148.5
+   "pregame_total": 147.5
   },
   "401906797": {
    "matchup": "Mississippi St at Marquette",
@@ -1732,7 +1740,7 @@
    "spread": 1.5,
    "fav_team": "Creighton",
    "dog_team": "Gonzaga",
-   "pregame_total": 160.5
+   "pregame_total": 161.5
   },
   "401929007": {
    "matchup": "SE Louisiana at Hawai'i",
