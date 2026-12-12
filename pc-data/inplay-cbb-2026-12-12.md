@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — La Salle at Stony Brook (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Over 149.5 — Longwood at Delaware St (TRAILING FAVE) | pregame favorite Longwood trails at half (Delaware St leads); pace is slow (proj 140.0 vs live 149.5) — the comeback-fave rule bets Over anyway | H1 70 | as of 14:48:03 ET
 ## 2026-12-12 14:48:28 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 146.5 — Stonehill at UMass Lowell (2ND BITE) | 1H total 74 cleared implied 1H line 68.75 by +5.2; pace proj 148.0 vs live total 146.5 -- take the Over again at the half | H1 74 | as of 14:48:03 ET
+## 2026-12-12 14:50:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Merrimack at Michigan St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 134.5 (gap -6.5, bar 5) | H1 64 | as of 14:50:03 ET
