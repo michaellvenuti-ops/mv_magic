@@ -22691,3 +22691,23 @@
 [2026-12-11 18:58:26 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-11 19:03:28 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (34 with odds), db total 395415 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 19:07:58 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 19:09:15 ET] sync_to_github.py: OK in 77s —   ok: team-total-middles-board-pc.html
+[2026-12-11 19:09:15 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 19:09:47 ET] odds_recorder.py: OK in 1s — SUMMARY: recorded 42 events (30 with odds), db total 395457 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 19:10:10 ET] dh_game_middles.py: OK in 23s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 19:13:03 ET] dh_nhl_totals_middles.py: OK in 23s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 19:15:05 ET] dh_basketball_key_middles.py: OK in 31s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-11 19:15:07 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
+[2026-12-11 19:15:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (30 with odds), db total 395499 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 19:15:56 ET] dh_prop_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 19:17:15 ET] dh_key_number_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 19:18:08 ET] dh_sog_middles.py: OK in 23s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-11 19:18:09 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle New York G 16.5/20.5 sits at -3.1c vs +E
+[2026-12-11 19:18:10 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-11 19:18:10 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 341 total tallied.
+[2026-12-11 19:18:11 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 501 total tallied.
+[2026-12-11 19:18:17 ET] ncaab_first_score.py: FAILED (exit 1) in 5s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-11 19:18:17 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-11 19:18:18 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-11; skipping.
+[2026-12-11 19:18:19 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-11 19:19:19 ET] syncing to GitHub (regular 10-minute sync)
