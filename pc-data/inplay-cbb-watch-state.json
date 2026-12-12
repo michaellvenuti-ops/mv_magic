@@ -858,12 +858,15 @@
   "401921888": {
    "matchup": "Penn State at Illinois",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 27.5,
    "fav_team": "Illinois",
    "dog_team": "Penn State",
-   "pregame_total": 176.5
+   "pregame_total": 176.5,
+   "alerted_at": "2026-12-12T15:03:03",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 165.5 -112 \u2014 Penn State at Illinois (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 165.5 (gap -17.5, bar 5) | H1 74 | as of 15:03:02 ET"
   },
   "401924813": {
    "matchup": "Merrimack at Michigan St",
@@ -1438,7 +1441,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 8.5,
    "fav_team": "Richmond",
    "dog_team": "Elon",
    "pregame_total": 146.5
