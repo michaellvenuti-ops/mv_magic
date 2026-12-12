@@ -63,3 +63,5 @@ NEW IN-PLAY CBB: PLAY: Over 162.5 — Ohio State at Notre Dame (TRAILING FAVE) |
 NEW IN-PLAY CBB: PLAY: Under 144.5 -115 — Texas A&M-CC at Boise St (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 15:20:02 ET
 ## 2026-12-12 15:26:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 203.5 — Tennessee Tech at Arizona (2ND BITE) | 1H total 112 cleared implied 1H line 87.75 by +24.2; pace proj 224.0 vs live total 203.5 -- take the Over again at the half | H1 112 | as of 15:26:02 ET
+## 2026-12-12 15:35:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 161.5 — Oklahoma St at Oklahoma (2ND BITE) | 1H total 81 cleared implied 1H line 74.25 by +6.8; pace proj 162.0 vs live total 161.5 -- take the Over again at the half | H1 81 | as of 15:35:02 ET
