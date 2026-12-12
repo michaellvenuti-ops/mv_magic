@@ -91,3 +91,5 @@ NEW IN-PLAY CBB: PLAY: Over 132.5 — SF Austin at Louisiana Tech (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Over 162.5 — NC A&T at Furman (2ND BITE) | 1H total 85 cleared implied 1H line 72.75 by +12.2; pace proj 170.0 vs live total 162.5 -- take the Over again at the half | H1 85 | as of 16:50:03 ET
 ## 2026-12-12 16:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -110 — SC Upstate at Davidson (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 129.5 (gap -21.5, bar 5) | H1 54 | as of 16:52:03 ET
+## 2026-12-12 16:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 155.5 -114 — Indiana St at Oregon (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 155.5 (gap -5.5, bar 5) | H1 75 | as of 16:54:03 ET
