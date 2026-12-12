@@ -1217,7 +1217,8 @@
   "401920882": {
    "matchup": "Baptist (Fl) at Jacksonville",
    "date": "2026-12-12",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920853": {
    "matchup": "Arkansas St at St Thomas",
@@ -1324,12 +1325,15 @@
   "401925091": {
    "matchup": "SF Austin at Louisiana Tech",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "SF Austin",
    "dog_team": "Louisiana Tech",
-   "pregame_total": 141.5
+   "pregame_total": 141.5,
+   "alerted_at": "2026-12-12T16:50:06",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 132.5 \u2014 SF Austin at Louisiana Tech (TRAILING FAVE) | pregame favorite SF Austin trails at half (Louisiana Tech leads); pace is slow (proj 118.0 vs live 132.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 16:50:03 ET"
   },
   "401922287": {
    "matchup": "SC Upstate at Davidson",
@@ -1344,12 +1348,15 @@
   "401921162": {
    "matchup": "NC A&T at Furman",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Furman",
    "dog_team": "NC A&T",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-12T16:50:30",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 162.5 \u2014 NC A&T at Furman (2ND BITE) | 1H total 85 cleared implied 1H line 72.75 by +12.2; pace proj 170.0 vs live total 162.5 -- take the Over again at the half | H1 85 | as of 16:50:03 ET"
   },
   "401920757": {
    "matchup": "Youngstown St at South Carolina",
