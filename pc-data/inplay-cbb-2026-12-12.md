@@ -45,3 +45,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — Merrimack at Michigan St (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 169.5 — West Georgia at Vanderbilt (2ND BITE) | 1H total 85 cleared implied 1H line 79.75 by +5.2; pace proj 170.0 vs live total 169.5 -- take the Over again at the half | H1 85 | as of 14:52:04 ET
 ## 2026-12-12 14:52:55 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 — Toledo at W Michigan (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 151.5 (gap -9.5, bar 5) | H1 71 | as of 14:52:04 ET
+## 2026-12-12 14:53:20 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Purdue FW at Buffalo (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 127.5 (gap -19.5, bar 5) | H1 54 | as of 14:52:04 ET
