@@ -23275,3 +23275,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 04:40:51 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-12 04:42:52 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
 [2026-12-12 04:42:52 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 04:44:25 ET] sync_to_github.py: OK in 93s —   ok: team-total-middles-board-pc.html
+[2026-12-12 04:44:26 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 04:46:02 ET] dh_game_middles.py: OK in 67s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-12 04:46:18 ET] dh_nhl_totals_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-12 04:46:37 ET] dh_key_number_middles.py: OK in 19s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-12 04:47:43 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 42 events (18 with odds), db total 398985 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 04:48:07 ET] dh_basketball_key_middles.py: OK in 24s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-12 04:49:15 ET] hung_number.py: FAILED (exit 2) in 68s — write state. Re-run with --dump and send the dump file.
+[2026-12-12 04:49:18 ET] rlm.py: OK in 3s
+[2026-12-12 04:49:21 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-12 04:49:22 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-12 04:52:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399027 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 04:54:54 ET] syncing to GitHub (regular 10-minute sync)
