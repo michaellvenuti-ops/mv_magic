@@ -23665,3 +23665,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 15:29:20 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
 [2026-12-12 15:29:22 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-12 15:29:22 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 15:32:04 ET] sync_to_github.py: OK in 162s —   ok: team-total-middles-board-pc.html
+[2026-12-12 15:32:14 ET] notify.py: OK in 10s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-12 15:33:24 ET] odds_recorder.py: OK in 40s — SUMMARY: recorded 143 events (80 with odds), db total 401548 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 15:35:04 ET] dh_arbitrage.py: FAILED (exit 2) in 101s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 15:36:34 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 89s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 15:36:36 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 15:39:54 ET] dh_low_holds.py: FAILED (exit 2) in 198s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-12 15:51:17 ET] dh_game_middles.py: FAILED (exit 2) in 683s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-12 15:54:03 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 166s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-12 16:16:57 ET] dh_key_number_middles.py: FAILED (exit 2) in 1374s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-12 16:16:58 ET] syncing to GitHub (regular 10-minute sync)
