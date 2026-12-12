@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 -112 — Wisconsin at Villanova (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 161.5 -113 — UCF at Indiana (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 161.5 (gap -5.5, bar 5) | H1 78 | as of 12:54:44 ET
 ## 2026-12-12 12:55:10 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 151.5 — G Washington at Boston College (2ND BITE) | 1H total 76 cleared implied 1H line 68.25 by +7.8; pace proj 152.0 vs live total 151.5 -- take the Over again at the half | H1 76 | as of 12:54:44 ET
+## 2026-12-12 13:22:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 122.5 -115 — Old Dominion at George Mason (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 122.5 (gap -14.5, bar 5) | H1 54 | as of 13:22:05 ET
