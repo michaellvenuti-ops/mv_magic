@@ -1411,12 +1411,14 @@
    "pregame_total": 173.5,
    "alerted_at": "2026-12-12T17:31:04",
    "alert_rule": "2ND BITE",
-   "alert_detail": "PLAY: Over 182.5 \u2014 Fullerton at BYU (2ND BITE) | 1H total 92 cleared implied 1H line 86.75 by +5.2; pace proj 184.0 vs live total 182.5 -- take the Over again at the half | H1 92 | as of 17:31:02 ET"
+   "alert_detail": "PLAY: Over 182.5 \u2014 Fullerton at BYU (2ND BITE) | 1H total 92 cleared implied 1H line 86.75 by +5.2; pace proj 184.0 vs live total 182.5 -- take the Over again at the half | H1 92 | as of 17:31:02 ET",
+   "final": true
   },
   "401929437": {
    "matchup": "MS for Women at Troy",
    "date": "2026-12-12",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401921889": {
    "matchup": "Northwestern at Michigan",
@@ -1426,7 +1428,8 @@
    "spread": 18.5,
    "fav_team": "Michigan",
    "dog_team": "Northwestern",
-   "pregame_total": 152.5
+   "pregame_total": 152.5,
+   "final": true
   },
   "401921068": {
    "matchup": "San Francisco at Fresno St",
@@ -1452,7 +1455,8 @@
    "pregame_total": 147.5,
    "alerted_at": "2026-12-12T17:28:05",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 152.5 -120 \u2014 Kansas City at SE Missouri (TRAILING FAVE) | pregame favorite SE Missouri trails at half (Kansas City leads); pace is slow (proj 150.0 vs live 152.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 17:28:03 ET"
+   "alert_detail": "PLAY: Over 152.5 -120 \u2014 Kansas City at SE Missouri (TRAILING FAVE) | pregame favorite SE Missouri trails at half (Kansas City leads); pace is slow (proj 150.0 vs live 152.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 17:28:03 ET",
+   "final": true
   },
   "401920891": {
    "matchup": "Seton Hall at Rutgers",
@@ -1478,7 +1482,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-12T17:25:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 135.5 \u2014 Clemson at TCU (TRAILING FAVE) | pregame favorite TCU trails at half (Clemson leads); pace is slow (proj 118.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 17:25:02 ET"
+   "alert_detail": "PLAY: Over 135.5 \u2014 Clemson at TCU (TRAILING FAVE) | pregame favorite TCU trails at half (Clemson leads); pace is slow (proj 118.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 17:25:02 ET",
+   "final": true
   },
   "401926109": {
    "matchup": "ETSU at Jax State",
@@ -1534,12 +1539,15 @@
   "401906872": {
    "matchup": "Miami at Texas",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Miami",
    "dog_team": "Texas",
-   "pregame_total": 153.5
+   "pregame_total": 153.5,
+   "alerted_at": "2026-12-12T18:40:05",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 155.5 -111 \u2014 Miami at Texas (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 155.5 (gap -9.5, bar 5) | H1 73 | as of 18:40:02 ET"
   },
   "401922266": {
    "matchup": "Idaho at S Dakota St",
@@ -1617,7 +1625,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 9.5,
    "fav_team": "Marquette",
    "dog_team": "Mississippi St",
    "pregame_total": 144.5
