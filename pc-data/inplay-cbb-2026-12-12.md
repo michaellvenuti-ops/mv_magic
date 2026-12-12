@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Under 131.5 -115 — UMBC at Wagner (PACE) | pace proj 12
 NEW IN-PLAY CBB: PLAY: Over 128.5 — Missouri St at Tarleton St (TRAILING FAVE) | pregame favorite Tarleton St trails at half (Missouri St leads); pace is slow (proj 112.0 vs live 128.5) — the comeback-fave rule bets Over anyway | H1 56 | as of 13:42:02 ET
 ## 2026-12-12 13:48:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -110 — Boston U at Maine (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 133.5 (gap -9.5, bar 5) | H1 62 | as of 13:48:03 ET
+## 2026-12-12 13:49:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 166.5 — Dartmouth at New Hampshire (2ND BITE) | 1H total 91 cleared implied 1H line 70.75 by +20.2; pace proj 182.0 vs live total 166.5 -- take the Over again at the half | H1 91 | as of 13:49:02 ET
