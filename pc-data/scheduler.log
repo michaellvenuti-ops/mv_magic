@@ -22923,3 +22923,17 @@
 [2026-12-11 23:06:30 ET] dh_key_number_middles.py: OK in 24s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
 [2026-12-11 23:07:50 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 42 events (18 with odds), db total 396885 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 23:09:20 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 23:10:56 ET] sync_to_github.py: OK in 96s —   ok: team-total-middles-board-pc.html
+[2026-12-11 23:10:56 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-11 23:13:34 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 42 events (18 with odds), db total 396927 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:18:36 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 396969 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:19:15 ET] dh_sog_middles.py: OK in 39s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-11 23:19:19 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Indianapolis 19.5/20.5 sits at -3.0c vs 
+[2026-12-11 23:19:50 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-11 23:19:51 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 342 total tallied.
+[2026-12-11 23:19:51 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 504 total tallied.
+[2026-12-11 23:20:00 ET] ncaab_first_score.py: FAILED (exit 1) in 8s — UnicodeEncodeError: 'charmap' codec can't encode character '\u02bb' in position 16: character maps to <undefined>
+[2026-12-11 23:20:01 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-11 23:20:02 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
+[2026-12-11 23:20:03 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-11 23:21:03 ET] syncing to GitHub (regular 10-minute sync)
