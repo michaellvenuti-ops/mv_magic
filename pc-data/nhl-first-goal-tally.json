@@ -8018,52 +8018,68 @@
    "winner": "Washington Capitals"
   },
   {
-   "date": "2026-12-11",
    "away": "Calgary Flames",
-   "home": "Philadelphia Flyers",
+   "date": "2026-12-11",
+   "final": "0-4",
    "first": "Philadelphia Flyers",
+   "first_elapsed_sec": 900,
+   "first_scorer": "Owen Tippett",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Owen Tippett",
-   "first_elapsed_sec": 900,
-   "winner": "Philadelphia Flyers",
-   "shootout": false,
-   "seq": "0-1>0-2>0-3>0-4",
+   "home": "Philadelphia Flyers",
    "lead_changes": 0,
+   "seq": "0-1>0-2>0-3>0-4",
+   "shootout": false,
    "ties": 0,
-   "final": "0-4"
+   "winner": "Philadelphia Flyers"
   },
   {
    "date": "2026-12-11",
+   "away": "Los Angeles Kings",
+   "home": "San Jose Sharks",
+   "first": "San Jose Sharks",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Sam Dickinson",
+   "first_elapsed_sec": 971,
+   "winner": "San Jose Sharks",
+   "shootout": false,
+   "seq": "0-1>1-1>1-2>2-2>2-3>2-4>2-5",
+   "lead_changes": 0,
+   "ties": 2,
+   "final": "2-5"
+  },
+  {
    "away": "New York Islanders",
-   "home": "Carolina Hurricanes",
+   "date": "2026-12-11",
+   "final": "2-3",
    "first": "Carolina Hurricanes",
+   "first_elapsed_sec": 1109,
+   "first_scorer": "Andrei Svechnikov",
    "first_side": "home",
    "first_strength": "PP",
-   "first_scorer": "Andrei Svechnikov",
-   "first_elapsed_sec": 1109,
-   "winner": "Carolina Hurricanes",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "home": "Carolina Hurricanes",
    "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "shootout": false,
    "ties": 2,
-   "final": "2-3"
+   "winner": "Carolina Hurricanes"
   },
   {
-   "date": "2026-12-11",
    "away": "New York Rangers",
-   "home": "Detroit Red Wings",
+   "date": "2026-12-11",
+   "final": "5-4",
    "first": "New York Rangers",
+   "first_elapsed_sec": 1010,
+   "first_scorer": "Adam Fox",
    "first_side": "away",
    "first_strength": "PP",
-   "first_scorer": "Adam Fox",
-   "first_elapsed_sec": 1010,
-   "winner": "New York Rangers",
-   "shootout": false,
-   "seq": "1-0>2-0>3-0>4-0>4-1>4-2>4-3>4-4>5-4",
+   "home": "Detroit Red Wings",
    "lead_changes": 0,
+   "seq": "1-0>2-0>3-0>4-0>4-1>4-2>4-3>4-4>5-4",
+   "shootout": false,
    "ties": 1,
-   "final": "5-4"
+   "winner": "New York Rangers"
   }
  ],
  "tally": {
@@ -8180,20 +8196,20 @@
    "won_by_one_when_first_pct": 18.8
   },
   "San Jose Sharks": {
-   "gp": 35,
-   "scored_first": 9,
+   "gp": 36,
+   "scored_first": 10,
    "strengths": {
-    "EV": 8,
+    "EV": 9,
     "PP": 1,
     "SH": 0
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 9,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 25.7,
-   "win_pct_when_first": 55.6,
+   "scored_first_pct": 27.8,
+   "win_pct_when_first": 60.0,
    "win_pct_when_not_first": 34.6,
-   "won_by_one_when_first_pct": 33.3
+   "won_by_one_when_first_pct": 30.0
   },
   "Minnesota Wild": {
    "gp": 34,
@@ -8468,7 +8484,7 @@
    "won_by_one_when_first_pct": 19.0
   },
   "Los Angeles Kings": {
-   "gp": 27,
+   "gp": 28,
    "scored_first": 12,
    "strengths": {
     "EV": 10,
@@ -8478,9 +8494,9 @@
    "won_when_first": 6,
    "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 44.4,
+   "scored_first_pct": 42.9,
    "win_pct_when_first": 50.0,
-   "win_pct_when_not_first": 46.7,
+   "win_pct_when_not_first": 43.8,
    "won_by_one_when_first_pct": 16.7
   },
   "Montreal Canadiens": {
@@ -8581,22 +8597,22 @@
   }
  },
  "league": {
-  "games": 504,
-  "games_with_goal": 502,
+  "games": 505,
+  "games_with_goal": 503,
   "shootouts": 39,
-  "home_scored_first": 243,
-  "first_team_won": 329,
+  "home_scored_first": 244,
+  "first_team_won": 330,
   "first_team_won_by_one": 102,
   "first_team_won_by_one_pct": 20.3,
   "strengths": {
-   "EV": 392,
+   "EV": 393,
    "PP": 102,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 884,
-  "home_scored_first_pct": 48.4,
-  "first_team_win_pct": 65.5
+  "median_first_goal_sec": 885,
+  "home_scored_first_pct": 48.5,
+  "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8635,9 +8651,9 @@
    "avg_per_game": 0.58
   },
   "San Jose Sharks": {
-   "games": 35,
+   "games": 36,
    "lead_changes": 21,
-   "avg_per_game": 0.6
+   "avg_per_game": 0.58
   },
   "Minnesota Wild": {
    "games": 34,
@@ -8725,9 +8741,9 @@
    "avg_per_game": 0.6
   },
   "Los Angeles Kings": {
-   "games": 27,
+   "games": 28,
    "lead_changes": 12,
-   "avg_per_game": 0.44
+   "avg_per_game": 0.43
   },
   "Montreal Canadiens": {
    "games": 32,
