@@ -101,3 +101,5 @@ NEW IN-PLAY CBB: PLAY: Under 116.5 -118 — San Francisco at Fresno St (PACE) | 
 NEW IN-PLAY CBB: PLAY: Over 132.5 — Seton Hall at Rutgers (TRAILING FAVE) | pregame favorite Rutgers trails at half (Seton Hall leads); pace is slow (proj 114.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 57 | as of 17:23:02 ET
 ## 2026-12-12 17:25:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 135.5 — Clemson at TCU (TRAILING FAVE) | pregame favorite TCU trails at half (Clemson leads); pace is slow (proj 118.0 vs live 135.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 17:25:02 ET
+## 2026-12-12 17:28:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 152.5 -120 — Kansas City at SE Missouri (TRAILING FAVE) | pregame favorite SE Missouri trails at half (Kansas City leads); pace is slow (proj 150.0 vs live 152.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 17:28:03 ET
