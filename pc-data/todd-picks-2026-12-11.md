@@ -13,3 +13,5 @@ NEW TODD PLAY: Total 81.5 -115 :: raw: "@everyone ov81.5 -115 Denver team tot" :
 NEW TODD PLAY: 1st Half Total 44.5 -120 :: raw: "@everyone ov44.5 1h tt nc state -120" :: msg 1581100431759777823 :: posted 2026-12-12T00:08:38.357Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-11 19:30:35 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 75.5 -125 :: raw: "@everyone ov75.5 -125 1h army" :: msg 1581105828390502431 :: posted 2026-12-12T00:30:05.014Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-11 19:34:28 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -3.5 110 :: raw: "@everyone parlay N Kentucky alt line -3.5 cbb , Lions nfl ml , Panthers nfl ml , +110" :: msg 1581106901154922548 :: posted 2026-12-12T00:34:20.781Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
