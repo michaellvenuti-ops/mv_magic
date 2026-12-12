@@ -14891,7 +14891,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "away",
-   "spread": 5.5,
+   "spread": 6.5,
    "fav_team": "Nuggets",
    "dog_team": "Jazz"
   },
@@ -14915,7 +14915,8 @@
    "fav_team": "Florida",
    "dog_team": "Georgia Tech",
    "live_ml": -4500,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401916293": {
    "sport": "NCAAB",
@@ -14935,7 +14936,8 @@
    "alert_fav_score": 71,
    "alert_dog_score": 74,
    "alert_ml": -133,
-   "ml_read_at": "2026-12-12T13:52:04"
+   "ml_read_at": "2026-12-12T13:52:04",
+   "final": true
   },
   "401920897": {
    "sport": "NCAAB",
@@ -14945,7 +14947,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Villanova",
-   "dog_team": "Wisconsin"
+   "dog_team": "Wisconsin",
+   "final": true
   },
   "401909559": {
    "sport": "NCAAB",
@@ -14955,7 +14958,8 @@
    "fav": "home",
    "spread": 3.5,
    "fav_team": "Boston College",
-   "dog_team": "G Washington"
+   "dog_team": "G Washington",
+   "final": true
   },
   "401909520": {
    "sport": "NCAAB",
@@ -14965,7 +14969,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Georgetown",
-   "dog_team": "North Carolina"
+   "dog_team": "North Carolina",
+   "final": true
   },
   "401920080": {
    "sport": "NCAAB",
@@ -14993,7 +14998,8 @@
    "sport": "NCAAB",
    "matchup": "VA Lynchburg at Wofford",
    "date": "2026-12-12",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401923309": {
    "sport": "NCAAB",
@@ -15071,7 +15077,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 28.5,
+   "spread": 27.5,
    "fav_team": "Illinois",
    "dog_team": "Penn State"
   },
@@ -15237,9 +15243,11 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 23.5,
+   "spread": 22.5,
    "fav_team": "Arizona",
-   "dog_team": "Tennessee Tech"
+   "dog_team": "Tennessee Tech",
+   "live_ml": -10000,
+   "ml_bucket": "strong"
   },
   "401925101": {
    "sport": "NCAAB",
@@ -15249,7 +15257,9 @@
    "fav": "home",
    "spread": 19.5,
    "fav_team": "Boise St",
-   "dog_team": "Texas A&M-CC"
+   "dog_team": "Texas A&M-CC",
+   "live_ml": -5000,
+   "ml_bucket": "strong"
   },
   "401920205": {
    "sport": "NCAAB",
@@ -15363,7 +15373,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 15.5,
+   "spread": 16.5,
    "fav_team": "California",
    "dog_team": "UC Riverside"
   },
@@ -15373,7 +15383,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 6.5,
+   "spread": 5.5,
    "fav_team": "Texas A&M",
    "dog_team": "Florida St"
   },
@@ -15763,7 +15773,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 4.5,
+   "spread": 5.5,
    "fav_team": "UConn",
    "dog_team": "Kansas"
   },
