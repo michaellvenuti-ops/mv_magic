@@ -29,3 +29,5 @@ NEW TODD PLAY: 1st Half Total 86.5 -110 :: raw: "@everyone ov86.5 1h -110 oreg s
 NEW TODD PLAY: Total 159.5 -112 :: raw: "@everyone un159.5 -112 Wichita" :: msg 1581148374655307908 :: posted 2026-12-12T03:19:08.834Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-11 22:34:43 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 204.5 -118 :: raw: "@everyone ov204.5 -118 oreg st (at the half Prob wrong but I don’t care I have to take it on principle" :: msg 1581152161214103653 :: posted 2026-12-12T03:34:11.620Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-11 23:04:53 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 157.5 -110 :: raw: "@everyone un157.5 uc Irvine -110 (at the half" :: msg 1581159736827445321 :: posted 2026-12-12T04:04:17.787Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
