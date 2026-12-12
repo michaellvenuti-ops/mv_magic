@@ -23445,3 +23445,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 07:28:33 ET] dh_basketball_key_middles.py: OK in 15s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
 [2026-12-12 07:28:35 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
 [2026-12-12 07:28:35 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 07:30:03 ET] sync_to_github.py: OK in 89s —   ok: team-total-middles-board-pc.html
+[2026-12-12 07:30:04 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 07:31:05 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 400161 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 07:36:09 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 42 events (18 with odds), db total 400203 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 07:40:29 ET] dh_arbitrage.py: FAILED (exit 2) in 111s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 07:40:29 ET] syncing to GitHub (regular 10-minute sync)
