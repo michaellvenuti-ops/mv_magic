@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Prairie View at San Diego (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 206.5 — Lamar at Oregon St (2ND BITE) | 1H total 113 cleared implied 1H line 84.75 by +28.2; pace proj 226.0 vs live total 206.5 -- take the Over again at the half | H1 113 | as of 22:28:00 ET
 ## 2026-12-11 22:45:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 -120 — Montana St at San Diego St (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 151.5 (gap -7.5, bar 5) | H1 72 | as of 22:45:01 ET
+## 2026-12-11 22:52:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 159.5 — Northern Iowa at UC Irvine (2ND BITE) | 1H total 80 cleared implied 1H line 73.25 by +6.8; pace proj 160.0 vs live total 159.5 -- take the Over again at the half | H1 80 | as of 22:52:02 ET
