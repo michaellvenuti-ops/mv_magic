@@ -1,5 +1,5 @@
 {
- "through": "2026-12-05",
+ "through": "2026-12-12",
  "games": [
   {
    "away": "Hawai'i Rainbow Warriors",
@@ -12518,18 +12518,18 @@
    "winner": "Utah Utes"
   },
   {
-   "date": "2026-12-05",
    "away": "North Texas Mean Green",
-   "home": "UTSA Roadrunners",
+   "date": "2026-12-05",
+   "final": "38-39",
    "first": "UTSA Roadrunners",
-   "first_side": "home",
-   "first_kind": "TD",
    "first_elapsed_sec": 366,
-   "winner": "UTSA Roadrunners",
-   "seq": "0-7>7-7>10-7>10-14>17-14>17-21>20-21>28-21>28-28>31-28>31-31>38-31>38-39",
+   "first_kind": "TD",
+   "first_side": "home",
+   "home": "UTSA Roadrunners",
    "lead_changes": 6,
+   "seq": "0-7>7-7>10-7>10-14>17-14>17-21>20-21>28-21>28-28>31-28>31-31>38-31>38-39",
    "ties": 3,
-   "final": "38-39"
+   "winner": "UTSA Roadrunners"
   },
   {
    "away": "Texas Longhorns",
@@ -12586,6 +12586,20 @@
    "seq": "7-0>7-7>10-7>10-14>10-21>17-21>17-24>24-24>24-31>31-31>34-31",
    "ties": 3,
    "winner": "Wake Forest Demon Deacons"
+  },
+  {
+   "date": "2026-12-12",
+   "away": "Navy Midshipmen",
+   "home": "Army Black Knights",
+   "first": "Army Black Knights",
+   "first_side": "home",
+   "first_kind": "TD",
+   "first_elapsed_sec": 210,
+   "winner": "Army Black Knights",
+   "seq": "0-7>7-7>7-14>14-14>14-17>17-17>24-17>24-24>24-27",
+   "lead_changes": 2,
+   "ties": 4,
+   "final": "24-27"
   }
  ],
  "tally": {
@@ -13646,18 +13660,18 @@
    "won_by_one_when_first_pct": null
   },
   "Army Black Knights": {
-   "gp": 11,
-   "scored_first": 6,
+   "gp": 12,
+   "scored_first": 7,
    "kinds": {
     "FG": 1,
-    "TD": 5,
+    "TD": 6,
     "Safety": 0
    },
-   "won_when_first": 5,
+   "won_when_first": 6,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
-   "win_pct_when_first": 83.3,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 85.7,
    "win_pct_when_not_first": 20.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -15118,7 +15132,7 @@
    "won_by_one_when_first_pct": null
   },
   "Navy Midshipmen": {
-   "gp": 11,
+   "gp": 12,
    "scored_first": 6,
    "kinds": {
     "FG": 1,
@@ -15128,9 +15142,9 @@
    "won_when_first": 4,
    "won_when_not_first": 1,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 54.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 20.0,
+   "win_pct_when_not_first": 16.7,
    "won_by_one_when_first_pct": 0.0
   },
   "Tulane Green Wave": {
@@ -16399,20 +16413,20 @@
   }
  },
  "league": {
-  "games": 899,
-  "home_scored_first": 530,
-  "first_team_won": 625,
+  "games": 900,
+  "home_scored_first": 531,
+  "first_team_won": 626,
   "first_team_won_by_one": 14,
   "first_team_won_by_one_pct": 1.6,
   "kinds": {
    "FG": 250,
-   "TD": 647,
+   "TD": 648,
    "Safety": 2
   },
   "avg_lead_changes": 0.99,
   "median_first_score_sec": 345,
   "home_scored_first_pct": 59.0,
-  "first_team_win_pct": 69.5
+  "first_team_win_pct": 69.6
  },
  "lead_change_team_avgs": {
   "Hawai'i Rainbow Warriors": {
@@ -16746,9 +16760,9 @@
    "avg_per_game": 0.0
   },
   "Army Black Knights": {
-   "games": 11,
-   "lead_changes": 18,
-   "avg_per_game": 1.64
+   "games": 12,
+   "lead_changes": 20,
+   "avg_per_game": 1.67
   },
   "Central Michigan Chippewas": {
    "games": 12,
@@ -17206,9 +17220,9 @@
    "avg_per_game": 0.0
   },
   "Navy Midshipmen": {
-   "games": 11,
-   "lead_changes": 17,
-   "avg_per_game": 1.55
+   "games": 12,
+   "lead_changes": 19,
+   "avg_per_game": 1.58
   },
   "Tulane Green Wave": {
    "games": 12,
