@@ -42,6 +42,19 @@
   tr:hover td{background:#1c2128}
   .tblwrap{overflow-x:auto}
   .foot{color:var(--muted);font-size:12px;line-height:1.5}
+  .vsgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.vsgrid{grid-template-columns:1fr}}
+  .panel{background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:14px}
+  .panel .field{background:var(--card)}
+  .panel h3{margin:0 0 12px;font-size:15px}
+  .toggle{display:flex;gap:8px;margin-top:12px}
+  .toggle button{flex:1;padding:9px 6px;font-size:13px}
+  .toggle button.active{background:var(--accent);color:#0d1117;border-color:var(--accent)}
+  .lockbanner{margin-top:14px;padding:12px;border-radius:8px;text-align:center;font-weight:700;font-size:16px;display:none}
+  .lockbanner.on{display:block;background:rgba(63,185,80,.15);border:1px solid var(--green);color:var(--green)}
+  .vsout td.pos{color:var(--green);font-weight:700}
+  .vsout td.neg{color:var(--red);font-weight:700}
+  .balancebtn{width:100%;margin-top:14px;padding:12px;font-size:15px;background:var(--accent);color:#0d1117;border-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -72,9 +85,71 @@
     </div>
   </div>
 
-  <!-- 2. TWO-SIDED -->
+  <!-- 2. BET 1 vs BET 2 -->
+  <div class="card" id="sec-vs">
+    <h2>2. Bet 1 vs Bet 2 — Side by Side</h2>
+    <p class="desc">Like running the calculator twice: put Bet 1 on the left, Bet 2 on the right, and see exactly what the pair does in every outcome. Each side can be a cash bet (stake back on a win) or a bonus / free bet (profit only, nothing lost if it loses).</p>
+    <div class="vsgrid">
+      <div class="panel">
+        <h3>Bet 1</h3>
+        <label>Label</label>
+        <div class="field"><input id="v1-label" value="Underdog Bucks" style="font-size:16px"></div>
+        <div style="height:12px"></div>
+        <label>Stake</label>
+        <div class="field"><span class="unit">$</span><input id="v1-stake" inputmode="decimal" value="210"></div>
+        <div style="height:12px"></div>
+        <label>Price (any format)</label>
+        <div class="field"><input class="price" id="v1-price" value="3.45x"></div>
+        <div class="parsed" id="v1-price-parsed"></div>
+        <div class="toggle">
+          <button type="button" id="v1-cash">Cash bet</button>
+          <button type="button" id="v1-bonus" class="active">Bonus / free bet</button>
+        </div>
+        <div class="out">
+          <div class="box"><div class="num" id="v1-towin">—</div><div class="lbl">To win (profit)</div></div>
+          <div class="box"><div class="num" id="v1-payout">—</div><div class="lbl">Payout</div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Bet 2</h3>
+        <label>Label</label>
+        <div class="field"><input id="v2-label" value="Novig Memphis" style="font-size:16px"></div>
+        <div style="height:12px"></div>
+        <label>Stake</label>
+        <div class="field"><span class="unit">$</span><input id="v2-stake" inputmode="decimal" value="391.02"></div>
+        <div style="height:12px"></div>
+        <label>Price (any format)</label>
+        <div class="field"><input class="price" id="v2-price" value="76¢"></div>
+        <div class="parsed" id="v2-price-parsed"></div>
+        <div class="toggle">
+          <button type="button" id="v2-cash" class="active">Cash bet</button>
+          <button type="button" id="v2-bonus">Bonus / free bet</button>
+        </div>
+        <div class="out">
+          <div class="box"><div class="num" id="v2-towin">—</div><div class="lbl">To win (profit)</div></div>
+          <div class="box"><div class="num" id="v2-payout">—</div><div class="lbl">Payout</div></div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="balancebtn" id="v-balance">Balance stakes — make both opposite outcomes net equal</button>
+    <div class="lockbanner" id="v-lock"></div>
+    <div class="tblwrap" style="margin-top:14px">
+    <table class="vsout">
+      <thead><tr><th>Outcome</th><th>Net $</th></tr></thead>
+      <tbody>
+        <tr><td id="v-row-1w">Bet 1 wins, Bet 2 loses</td><td id="v-net-1w">—</td></tr>
+        <tr><td id="v-row-2w">Bet 2 wins, Bet 1 loses</td><td id="v-net-2w">—</td></tr>
+        <tr><td id="v-row-bw">Both win</td><td id="v-net-bw">—</td></tr>
+        <tr><td id="v-row-bl">Both lose</td><td id="v-net-bl">—</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="note" id="v-note"></div>
+  </div>
+
+  <!-- 3. TWO-SIDED -->
   <div class="card">
-    <h2>2. Two-Sided Market — Vig &amp; No-Vig Fair Price</h2>
+    <h2>3. Two-Sided Market — Vig &amp; No-Vig Fair Price</h2>
     <p class="desc">Enter both sides of a market. See the vig, each side's fair (no-vig) price, and your edge betting either side at the offered price vs fair.</p>
     <div class="grid">
       <div><label>Side A price</label><div class="field"><input class="price" id="t-a" value="-110"></div><div class="parsed" id="t-a-parsed"></div></div>
@@ -89,7 +164,7 @@
 
   <!-- 3. PARLAY -->
   <div class="card">
-    <h2>3. Parlay Calculator</h2>
+    <h2>4. Parlay Calculator</h2>
     <p class="desc">Add legs in any format. Combined odds in all formats, plus payout.</p>
     <div id="p-legs"></div>
     <button id="p-add" type="button">+ Add leg</button>
@@ -105,7 +180,7 @@
 
   <!-- 4. HEDGE -->
   <div class="card">
-    <h2>4. Hedge Calculator</h2>
+    <h2>5. Hedge Calculator</h2>
     <p class="desc">You already have a bet. Enter it plus the hedge price — get the hedge stake that locks equal profit either way, and whether the two prices are an arb.</p>
     <div class="grid3">
       <div><label>Original stake</label><div class="field"><span class="unit">$</span><input id="h-stake" inputmode="decimal" value="100"></div></div>
@@ -122,7 +197,7 @@
 
   <!-- 5. BONUS BET -->
   <div class="card">
-    <h2>5. Bonus Bet / Free Bet Converter</h2>
+    <h2>6. Bonus Bet / Free Bet Converter</h2>
     <p class="desc">Bonus bets pay profit only. Put the bonus on a longshot (Underdog x format works), hedge the other side (cents works) — lock in cash either way.</p>
     <div class="grid3">
       <div><label>Bonus amount</label><div class="field"><span class="unit">$</span><input id="b-amount" inputmode="decimal" value="210"></div></div>
@@ -139,7 +214,7 @@
 
   <!-- 6. EV -->
   <div class="card">
-    <h2>6. Expected Value</h2>
+    <h2>7. Expected Value</h2>
     <p class="desc">Your true win probability vs the price offered.</p>
     <div class="grid3">
       <div><label>Your true probability</label><div class="field"><input id="e-true" inputmode="decimal" value="55"><span class="unit">%</span></div></div>
@@ -155,7 +230,7 @@
 
   <!-- 7. KELLY -->
   <div class="card">
-    <h2>7. Kelly Stake Sizer</h2>
+    <h2>8. Kelly Stake Sizer</h2>
     <p class="desc">Bankroll + your true probability + price → optimal stake. Half Kelly is the safer standard.</p>
     <div class="grid3">
       <div><label>Bankroll</label><div class="field"><span class="unit">$</span><input id="k-bank" inputmode="decimal" value="10000"></div></div>
@@ -392,6 +467,76 @@ function kelly(){
   $('k-note').innerHTML='Edge: '+((q/p-1)*100).toFixed(2)+'% EV. Half Kelly keeps most of the growth with far less variance.';
 }
 
+/* ---- 2. Bet 1 vs Bet 2 ---- */
+const vtype={1:'bonus',2:'cash'};
+function setVType(n,t){
+  vtype[n]=t;
+  $('v'+n+'-cash').className=t==='cash'?'active':'';
+  $('v'+n+'-bonus').className=t==='bonus'?'active':'';
+  vsCalc();
+}
+function vSide(n){
+  const stake=parseFloat($('v'+n+'-stake').value);
+  const p=parsedLine('v'+n+'-price','v'+n+'-price-parsed');
+  if(!p||!isFinite(stake)||stake<0){
+    $('v'+n+'-towin').textContent=$('v'+n+'-payout').textContent='—';
+    return null;
+  }
+  const profit=stake*(1/p-1);
+  const payout=vtype[n]==='bonus'?profit:stake+profit;
+  $('v'+n+'-towin').textContent=money(profit);
+  $('v'+n+'-payout').textContent=money(payout);
+  return {stake,p,profit,loss:vtype[n]==='bonus'?0:-stake,label:$('v'+n+'-label').value.trim()||('Bet '+n)};
+}
+function setNet(id,v){
+  const el=$(id);
+  el.textContent=(v>=0?'+':'')+money(v);
+  el.className=v>0.004?'pos':(v<-0.004?'neg':'');
+}
+function vsCalc(){
+  const a=vSide(1),b=vSide(2);
+  const lock=$('v-lock');
+  if(!a||!b){
+    ['v-net-1w','v-net-2w','v-net-bw','v-net-bl'].forEach(id=>{$(id).textContent='—';$(id).className=''});
+    lock.className='lockbanner';lock.textContent='';$('v-note').textContent='';
+    return;
+  }
+  $('v-row-1w').textContent=a.label+' wins, '+b.label+' loses';
+  $('v-row-2w').textContent=b.label+' wins, '+a.label+' loses';
+  $('v-row-bw').textContent='Both win ('+a.label+' + '+b.label+')';
+  $('v-row-bl').textContent='Both lose';
+  const n1=a.profit+b.loss, n2=b.profit+a.loss, nbw=a.profit+b.profit, nbl=a.loss+b.loss;
+  setNet('v-net-1w',n1);setNet('v-net-2w',n2);setNet('v-net-bw',nbw);setNet('v-net-bl',nbl);
+  const guaranteed=Math.min(n1,n2);
+  const bonusSide=vtype[1]==='bonus'?a:(vtype[2]==='bonus'?b:null);
+  const conv=bonusSide&&bonusSide.stake>0?' — '+(guaranteed/bonusSide.stake*100).toFixed(1)+'% conversion of the '+money(bonusSide.stake)+' bonus':'';
+  if(n1>0.004&&n2>0.004){
+    lock.className='lockbanner on';
+    lock.textContent='🔒 Locked profit: '+money(guaranteed)+' guaranteed either way'+
+      (Math.abs(n1-n2)>0.01?' (worse outcome; other side nets '+money(Math.max(n1,n2))+')':'')+conv;
+  }else{
+    lock.className='lockbanner';lock.textContent='';
+  }
+  $('v-note').innerHTML='Opposite sides of the same event: you net <b>'+money(n1)+'</b> if '+a.label+' wins, <b>'+money(n2)+'</b> if '+b.label+' wins.'+
+    (bonusSide?' Bonus side pays profit only and loses nothing.':'')+
+    (Math.abs(n1-n2)>0.01?' Hit <b>Balance stakes</b> to equalize the two opposite outcomes by adjusting '+b.label+"'s stake.":' Stakes are balanced — both opposite outcomes net the same.');
+}
+function vBalance(){
+  const a=vSide(1),b=vSide(2);
+  if(!a||!b)return;
+  const r2=(1-b.p)/b.p;
+  const s=vtype[2]==='cash'?(a.profit-a.loss)*b.p:(a.profit-a.loss)/r2;
+  if(!isFinite(s)||s<0)return;
+  $('v2-stake').value=s.toFixed(2);
+  vsCalc();
+}
+[1,2].forEach(n=>{
+  $('v'+n+'-cash').addEventListener('click',()=>setVType(n,'cash'));
+  $('v'+n+'-bonus').addEventListener('click',()=>setVType(n,'bonus'));
+  ['label','stake','price'].forEach(f=>$('v'+n+'-'+f).addEventListener('input',vsCalc));
+});
+$('v-balance').addEventListener('click',vBalance);
+
 /* wire up */
 ['t-a','t-b'].forEach(id=>$(id).addEventListener('input',twoSided));
 ['h-stake','h-orig','h-hedge'].forEach(id=>$(id).addEventListener('input',hedge));
@@ -414,7 +559,7 @@ steps.forEach(a=>{
 
 /* init */
 cprob=cParse('american');cRender('american');
-twoSided();addLeg('-110');addLeg('-110');hedge();bonus();ev();kelly();
+vsCalc();twoSided();addLeg('-110');addLeg('-110');hedge();bonus();ev();kelly();
 </script>
 </body>
 </html>
