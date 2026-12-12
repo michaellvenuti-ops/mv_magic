@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Under 152.5 -107 — Wichita St at Kansas St (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Prairie View at San Diego (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 137.5 (gap -7.5, bar 5) | H1 65 | as of 22:21:02 ET
 ## 2026-12-11 22:28:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 206.5 — Lamar at Oregon St (2ND BITE) | 1H total 113 cleared implied 1H line 84.75 by +28.2; pace proj 226.0 vs live total 206.5 -- take the Over again at the half | H1 113 | as of 22:28:00 ET
+## 2026-12-11 22:45:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 151.5 -120 — Montana St at San Diego St (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 151.5 (gap -7.5, bar 5) | H1 72 | as of 22:45:01 ET
