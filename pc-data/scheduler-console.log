@@ -23077,3 +23077,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 00:57:43 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 42 events (18 with odds), db total 397641 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-12 01:00:56 ET] dh_arbitrage.py: FAILED (exit 2) in 132s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-12 01:00:56 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 01:02:54 ET] sync_to_github.py: OK in 118s —   ok: team-total-middles-board-pc.html
+[2026-12-12 01:02:54 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 01:04:35 ET] odds_recorder.py: OK in 71s — SUMMARY: recorded 42 events (18 with odds), db total 397683 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 01:05:58 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 83s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 01:06:02 ET] podcast_transcribe.py: OK in 4s — SUMMARY: discover days=2 added=9 queued_total=175
+[2026-12-12 01:06:33 ET] podcast_transcribe.py: OK in 0s — SUMMARY: worker spawned (queued=175, limit=5)
+[2026-12-12 01:09:16 ET] dh_low_holds.py: FAILED (exit 2) in 134s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-12 01:16:42 ET] odds_recorder.py: OK in 415s — SUMMARY: recorded 42 events (18 with odds), db total 397725 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 01:16:45 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 01:16:45 ET] syncing to GitHub (regular 10-minute sync)
