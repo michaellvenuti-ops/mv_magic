@@ -18,3 +18,4 @@
 ## 2026-12-12T11:27:00-05:00 — 1 games, 0 steam events, 0 NEW flags
 ## 2026-12-12T13:35:12-05:00 — 1 games, 1 steam events, 1 NEW flags
 NEW FLAG: FBS Navy @ Army | 2026-12-12 — FanDuel still dealing total 37.5 on Over (pre-move median 38.5, now 40.5)
+## 2026-12-12T15:14:43-05:00 — 1 games, 0 steam events, 0 NEW flags, 1 started games skipped
