@@ -89,3 +89,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — Youngstown St at South Carolina (PAC
 NEW IN-PLAY CBB: PLAY: Over 132.5 — SF Austin at Louisiana Tech (TRAILING FAVE) | pregame favorite SF Austin trails at half (Louisiana Tech leads); pace is slow (proj 118.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 16:50:03 ET
 ## 2026-12-12 16:50:30 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 162.5 — NC A&T at Furman (2ND BITE) | 1H total 85 cleared implied 1H line 72.75 by +12.2; pace proj 170.0 vs live total 162.5 -- take the Over again at the half | H1 85 | as of 16:50:03 ET
+## 2026-12-12 16:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 129.5 -110 — SC Upstate at Davidson (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 129.5 (gap -21.5, bar 5) | H1 54 | as of 16:52:03 ET
