@@ -22979,3 +22979,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 23:20:02 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-11; skipping.
 [2026-12-11 23:20:03 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-11 23:21:03 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 23:22:36 ET] sync_to_github.py: OK in 93s —   ok: team-total-middles-board-pc.html
+[2026-12-11 23:22:36 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 23:25:07 ET] odds_recorder.py: OK in 91s — SUMMARY: recorded 42 events (18 with odds), db total 397011 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:29:46 ET] hung_number.py: FAILED (exit 2) in 40s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 23:30:18 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 397053 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:30:22 ET] rlm.py: OK in 4s
+[2026-12-11 23:30:25 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 23:32:55 ET] syncing to GitHub (regular 10-minute sync)
