@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Denver at UTSA (TRAILING FAVE) | pregame f
 NEW IN-PLAY CBB: PLAY: Under 121.5 — Tennessee St at W Illinois (PACE) | pace proj 94.0 (H1 47 x 2) vs live total 121.5 (gap -27.5, bar 5) | H1 47 | as of 19:52:02 ET
 ## 2026-12-11 20:26:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -115 — NC Central at Drake (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 140.5 (gap -6.5, bar 5) | H1 67 | as of 20:26:03 ET
+## 2026-12-11 20:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 152.5 -116 — Wyoming at Colorado St (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 152.5 (gap -8.5, bar 5) | H1 72 | as of 20:52:02 ET
