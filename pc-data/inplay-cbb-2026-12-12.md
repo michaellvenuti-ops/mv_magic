@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -110 — Boston U at Maine (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Over 166.5 — Dartmouth at New Hampshire (2ND BITE) | 1H total 91 cleared implied 1H line 70.75 by +20.2; pace proj 182.0 vs live total 166.5 -- take the Over again at the half | H1 91 | as of 13:49:02 ET
 ## 2026-12-12 13:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 144.5 -115 — Princeton at Long Island (TRAILING FAVE) | pregame favorite Princeton trails at half (Long Island leads); pace is slow (proj 126.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 13:52:02 ET
+## 2026-12-12 14:01:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 157.5 — Campbell at Gardner-Webb (2ND BITE) | 1H total 80 cleared implied 1H line 73.25 by +6.8; pace proj 160.0 vs live total 157.5 -- take the Over again at the half | H1 80 | as of 14:01:05 ET
