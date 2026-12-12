@@ -1189,7 +1189,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-12T15:46:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 148.5 \u2014 UIC at Milwaukee (TRAILING FAVE) | pregame favorite UIC trails at half (Milwaukee leads); pace is slow (proj 142.0 vs live 148.5) \u2014 the comeback-fave rule bets Over anyway | H1 71 | as of 15:46:02 ET"
+   "alert_detail": "PLAY: Over 148.5 \u2014 UIC at Milwaukee (TRAILING FAVE) | pregame favorite UIC trails at half (Milwaukee leads); pace is slow (proj 142.0 vs live 148.5) \u2014 the comeback-fave rule bets Over anyway | H1 71 | as of 15:46:02 ET",
+   "final": true
   },
   "401926071": {
    "matchup": "AR-Pine Bluff at E Illinois",
@@ -1199,7 +1200,8 @@
    "spread": 14.5,
    "fav_team": "E Illinois",
    "dog_team": "AR-Pine Bluff",
-   "pregame_total": 140.5
+   "pregame_total": 140.5,
+   "final": true
   },
   "401925869": {
    "matchup": "Florida A&M at Tulsa",
@@ -1296,12 +1298,15 @@
   "401918952": {
    "matchup": "Louisville at Kentucky",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Louisville",
    "dog_team": "Kentucky",
-   "pregame_total": 153.5
+   "pregame_total": 153.5,
+   "alerted_at": "2026-12-12T16:57:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 161.5 \u2014 Louisville at Kentucky (TRAILING FAVE) | pregame favorite Louisville trails at half (Kentucky leads); pace is slow (proj 156.0 vs live 161.5) \u2014 the comeback-fave rule bets Over anyway | H1 78 | as of 16:57:02 ET"
   },
   "401926074": {
    "matchup": "Indiana St at Oregon",
@@ -1463,7 +1468,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "away",
-   "spread": 6.5,
+   "spread": 5.5,
    "fav_team": "UNC Wilmington",
    "dog_team": "GA Southern",
    "pregame_total": 163.5
@@ -1793,10 +1798,10 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 3.5,
+   "spread": 4.5,
    "fav_team": "Murray St",
    "dog_team": "Santa Clara",
-   "pregame_total": 166.5
+   "pregame_total": 167.5
   }
  }
 }
