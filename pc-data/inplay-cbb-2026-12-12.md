@@ -111,3 +111,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — Mercyhurst at Syracuse (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 154.5 — UNC Wilmington at GA Southern (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 154.5 (gap -16.5, bar 5) | H1 69 | as of 17:54:02 ET
 ## 2026-12-12 18:26:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Montana at Cal Poly (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 134.5 (gap -24.5, bar 5) | H1 55 | as of 18:26:03 ET
+## 2026-12-12 18:28:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 — Idaho at S Dakota St (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 148.5 (gap -10.5, bar 5) | H1 69 | as of 18:28:03 ET
