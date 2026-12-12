@@ -742,7 +742,8 @@
    "pregame_total": 126.5,
    "alerted_at": "2026-12-12T13:22:07",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 122.5 -115 \u2014 Old Dominion at George Mason (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 122.5 (gap -14.5, bar 5) | H1 54 | as of 13:22:05 ET"
+   "alert_detail": "PLAY: Under 122.5 -115 \u2014 Old Dominion at George Mason (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 122.5 (gap -14.5, bar 5) | H1 54 | as of 13:22:05 ET",
+   "final": true
   },
   "401928627": {
    "matchup": "Missouri St at Tarleton St",
@@ -974,12 +975,15 @@
   "401920918": {
    "matchup": "N Illinois at Lindenwood",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 6.5,
    "fav_team": "N Illinois",
    "dog_team": "Lindenwood",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "alerted_at": "2026-12-12T15:05:03",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 137.5 \u2014 N Illinois at Lindenwood (TRAILING FAVE) | pregame favorite N Illinois trails at half (Lindenwood leads); pace is slow (proj 120.0 vs live 137.5) \u2014 the comeback-fave rule bets Over anyway | H1 60 | as of 15:05:01 ET"
   },
   "401920465": {
    "matchup": "Butler at Providence",
@@ -1601,7 +1605,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 12.5,
+   "spread": 13.5,
    "fav_team": "Loyola Chicago",
    "dog_team": "IU Indy",
    "pregame_total": 152.5
