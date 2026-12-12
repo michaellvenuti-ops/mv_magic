@@ -1247,7 +1247,8 @@
    "spread": 16.5,
    "fav_team": "Valparaiso",
    "dog_team": "Chicago St",
-   "pregame_total": 139.5
+   "pregame_total": 139.5,
+   "final": true
   },
   "401918061": {
    "matchup": "UC Riverside at California",
@@ -1415,12 +1416,15 @@
   "401921068": {
    "matchup": "San Francisco at Fresno St",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Fresno St",
    "dog_team": "San Francisco",
-   "pregame_total": 145.5
+   "pregame_total": 145.5,
+   "alerted_at": "2026-12-12T17:22:05",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 116.5 -118 \u2014 San Francisco at Fresno St (PACE) | pace proj 80.0 (H1 40 x 2) vs live total 116.5 (gap -36.5, bar 5) | H1 40 | as of 17:22:03 ET"
   },
   "401921014": {
    "matchup": "Kansas City at SE Missouri",
@@ -1501,10 +1505,10 @@
    "matchup": "Miami at Texas",
    "date": "2026-12-12",
    "alerted": false,
-   "fav": "home",
+   "fav": "away",
    "spread": 1.5,
-   "fav_team": "Texas",
-   "dog_team": "Miami",
+   "fav_team": "Miami",
+   "dog_team": "Texas",
    "pregame_total": 153.5
   },
   "401922266": {
@@ -1515,7 +1519,7 @@
    "spread": 4.5,
    "fav_team": "S Dakota St",
    "dog_team": "Idaho",
-   "pregame_total": 144.5
+   "pregame_total": 145.5
   },
   "401920126": {
    "matchup": "Montana at Cal Poly",
@@ -1612,7 +1616,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "away",
-   "spread": 10.5,
+   "spread": 11.5,
    "fav_team": "Siena",
    "dog_team": "UAlbany",
    "pregame_total": 174.5
