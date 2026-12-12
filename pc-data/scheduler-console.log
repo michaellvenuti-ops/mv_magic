@@ -23481,3 +23481,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 08:30:50 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-12; skipping.
 [2026-12-12 08:30:50 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-12 08:30:50 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 08:32:37 ET] sync_to_github.py: OK in 107s —   ok: team-total-middles-board-pc.html
+[2026-12-12 08:32:37 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 08:33:44 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 42 events (18 with odds), db total 400371 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 08:33:45 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 08:34:29 ET] dh_prop_middles.py: OK in 44s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-12 08:35:31 ET] dh_sog_middles.py: OK in 62s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-12 08:35:34 ET] fetch_nba_snapshot.py: OK in 3s — snapshot: 30 teams, 8 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-12.json
+[2026-12-12 08:35:35 ET] nba_overs_daily.py: OK in 1s — }
+[2026-12-12 08:35:40 ET] nhl_totals_scan.py: OK in 5s — NHL TOTALS FLAG UNDER: NSH @ SEA — predicted 5.49 vs book 6.5 (-108)
+[2026-12-12 08:35:41 ET] total_projectors_scan.py: FAILED (exit 2) in 1s — FETCH FAILED: NCAAB stats: BartTorvik table header not found; NCAAF stats: TeamRankings points-per-play parse found only 0 teams
+[2026-12-12 08:35:46 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 8, 'NCAAB': 89}, new 0, moved 0, baselines 97.
+[2026-12-12 08:37:14 ET] dh_game_middles.py: OK in 58s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-12 08:37:41 ET] dh_nhl_totals_middles.py: OK in 27s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-12 08:38:04 ET] dh_key_number_middles.py: OK in 23s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-12 08:39:41 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 42 events (18 with odds), db total 400413 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 08:41:59 ET] dh_arbitrage.py: FAILED (exit 2) in 78s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 08:42:59 ET] syncing to GitHub (regular 10-minute sync)
