@@ -23014,3 +23014,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 23:53:47 ET] odds_recorder.py: OK in 44s — SUMMARY: recorded 42 events (18 with odds), db total 397221 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 23:58:36 ET] dh_arbitrage.py: FAILED (exit 2) in 79s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-11 23:58:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 00:00:59 ET] sync_to_github.py: OK in 143s —   ok: team-total-middles-board-pc.html
+[2026-12-12 00:01:00 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 00:02:10 ET] odds_recorder.py: OK in 40s — SUMMARY: recorded 42 events (18 with odds), db total 397263 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 00:03:27 ET] dh_kalshi_poly_arb.py: OK in 47s — DarkHorse check unavailable (signed out) — kalshi-poly-arb skipped, no prices invented.
+[2026-12-12 00:06:28 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 00:06:56 ET] dh_low_holds.py: OK in 27s — DarkHorse check unavailable (signed out) — low-holds skipped, no prices invented.
+[2026-12-12 00:08:47 ET] odds_recorder.py: OK in 81s — SUMMARY: recorded 42 events (18 with odds), db total 397305 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 00:09:12 ET] dh_game_middles.py: OK in 26s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-12 00:09:58 ET] dh_nhl_totals_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-12 00:10:17 ET] dh_basketball_key_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-12 00:10:20 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
+[2026-12-12 00:10:35 ET] dh_prop_middles.py: OK in 15s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-12 00:11:05 ET] syncing to GitHub (regular 10-minute sync)
