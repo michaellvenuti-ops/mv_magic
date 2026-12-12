@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bet vs Bet — Side by Side Odds Calculator</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--red:#f85149}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:16px}
+  .wrap{max-width:1400px;margin:0 auto}
+  h1{font-size:26px;margin:8px 0 4px}
+  .sub{color:var(--muted);margin:0 0 14px;font-size:14px;line-height:1.5}
+  .sub a{color:var(--accent)}
+  label{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .field{display:flex;align-items:center;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:0 12px}
+  .field:focus-within{border-color:var(--accent)}
+  .field input{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:20px;font-weight:600;padding:11px 0;width:100%;min-width:0}
+  .field .unit{color:var(--muted);font-size:15px;font-weight:600}
+  .hint{font-size:12px;color:var(--muted);margin-top:5px}
+  button{background:#21262d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  .topbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .addbet{flex:1;min-width:220px;padding:14px;font-size:17px;border:2px dashed var(--accent);color:var(--accent);background:rgba(240,185,11,.07)}
+  .balancebtn{flex:1;min-width:220px;padding:14px;font-size:15px;background:var(--accent);color:#0d1117;border-color:var(--accent)}
+  .strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity;align-items:flex-start}
+  .panel{flex:0 0 340px;max-width:90vw;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .panel h3{margin:0 0 12px;font-size:16px}
+  .panel .rm{float:right;padding:4px 10px;font-size:12px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .toggle{display:flex;gap:8px;margin-top:12px}
+  .toggle button{flex:1;padding:9px 6px;font-size:13px}
+  .toggle button.active{background:var(--accent);color:#0d1117;border-color:var(--accent)}
+  .out{display:flex;gap:12px;margin-top:14px}
+  .out .box{flex:1;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:14px 8px;text-align:center}
+  .out .num{font-size:24px;font-weight:800;color:var(--green)}
+  .out .num.neg{color:var(--red)}
+  .out .num.plain{color:var(--text)}
+  .out .lbl{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  th{color:var(--muted);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+  td:first-child,th:first-child{text-align:left}
+  .tblwrap{overflow-x:auto}
+  tr.minrow td{background:rgba(248,81,73,.12)}
+  tr.maxrow td{background:rgba(63,185,80,.12)}
+  td.pos{color:var(--green);font-weight:700}
+  td.neg{color:var(--red);font-weight:700}
+  .lockbanner{margin-top:14px;padding:12px;border-radius:8px;text-align:center;font-weight:700;font-size:16px;display:none}
+  .lockbanner.on{display:block;background:rgba(63,185,80,.15);border:1px solid var(--green);color:var(--green)}
+  .note{font-size:14px;margin-top:12px;line-height:1.5}
+  .foot{color:var(--muted);font-size:12px;line-height:1.5}
+  .foot a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bet vs Bet — Side by Side</h1>
+  <p class="sub">The odds converter, duplicated. Bet 1 on the left, Bet 2 next to it, same screen — hit <b>+ Add bet</b> for as many as you want, panels build to the right. Type a price in any format box on a panel and every other format on that panel updates live. The table below shows the net $ for every win/lose combination, so you can see the exact hedge. More tools: <a href="odds-converter.html">Ultimate Odds Calculator</a> · <a href="parlay-calculator.html">Parlay Calculator</a></p>
+
+  <div class="topbar">
+    <button type="button" class="addbet" id="add-top">+ Add bet</button>
+    <button type="button" class="balancebtn" id="balance">Balance stakes — exact hedge (2 bets)</button>
+  </div>
+
+  <div class="strip" id="panels"></div>
+
+  <div class="topbar">
+    <button type="button" class="addbet" id="add-bottom">+ Add bet</button>
+  </div>
+
+  <div class="card">
+    <div class="lockbanner" id="lock"></div>
+    <div class="out">
+      <div class="box"><div class="num plain" id="cashstaked">—</div><div class="lbl">Total cash staked</div></div>
+      <div class="box"><div class="num" id="minnet">—</div><div class="lbl">Worst-case net</div></div>
+      <div class="box"><div class="num" id="maxnet">—</div><div class="lbl">Best-case net</div></div>
+    </div>
+    <div class="tblwrap" style="margin-top:14px">
+    <table>
+      <thead><tr><th>Outcome</th><th>Net $</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    </div>
+    <div class="note" id="note"></div>
+  </div>
+
+  <p class="foot">Notes: Multiplier (Underdog) and decimal are the same number — total return per $1, stake included. Cents is the exchange price of a contract paying $1.00, so cents = implied %. Fractional is profit only. Bonus / free bets pay profit only and lose nothing if they lose, so their Payout box shows profit only. Balance stakes adjusts Bet 2's stake so the two opposite outcomes (Bet 1 wins / Bet 2 wins) net exactly equal — that's the exact hedge.</p>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+function gcd(a,b){return b?gcd(b,a%b):a}
+function toFraction(x){
+  if(!isFinite(x)||x<=0)return'';
+  let best=[1,1],be=1e9;
+  for(let d=1;d<=200;d++){const n=Math.round(x*d);if(n<1)continue;const e=Math.abs(n/d-x);if(e<be){be=e;best=[n,d]}if(e<1e-9)break}
+  const g=gcd(best[0],best[1]);return(best[0]/g)+'/'+(best[1]/g);
+}
+function fmtAmerican(p){return p>=0.5?'-'+Math.round(p/(1-p)*100):'+'+Math.round((1-p)/p*100)}
+function trimNum(v){return v.toFixed(3).replace(/0+$/,'').replace(/\.$/,'.0')}
+function money(v){return (v<0?'-$':'$')+Math.abs(v).toFixed(2)}
+function parsePrice(raw){
+  if(raw===null||raw===undefined)return null;
+  let s=String(raw).trim().toLowerCase().replace(/[$,]/g,'');
+  if(s==='')return null;
+  if(s.includes('/')){
+    const m=s.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/);
+    if(!m)return null;
+    const n=parseFloat(m[1]),d=parseFloat(m[2]);
+    return d>0?1/(1+n/d):null;
+  }
+  if(s.endsWith('x')){const v=parseFloat(s);return(isFinite(v)&&v>1)?1/v:null}
+  if(s.endsWith('¢')||s.endsWith('c')){const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null}
+  if(s.endsWith('%')){const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null}
+  const v=parseFloat(s);
+  if(!isFinite(v)||v===0)return null;
+  if(s.startsWith('+')||s.startsWith('-')||Math.abs(v)>=100){
+    if(v>-100&&v<100)return null;
+    return v<0?(-v)/((-v)+100):100/(v+100);
+  }
+  if(v>1&&v<100)return 1/v;
+  return null;
+}
+
+const FIELDS=['american','multiplier','cents','implied','decimal','fractional'];
+const FIELD_HTML={
+  american:'<label>American Odds</label><div class="field"><input class="f-american"></div><div class="hint">e.g. -110 or +150</div>',
+  multiplier:'<label>Multiplier (Underdog)</label><div class="field"><input class="f-multiplier"><span class="unit">x</span></div><div class="hint">e.g. 2.25x or 3.45x</div>',
+  cents:'<label>Exchange Cents (Novig)</label><div class="field"><input class="f-cents"><span class="unit">¢</span></div><div class="hint">e.g. 76.0¢</div>',
+  implied:'<label>Implied Probability</label><div class="field"><input class="f-implied"><span class="unit">%</span></div><div class="hint">break-even win rate</div>',
+  decimal:'<label>Decimal Odds</label><div class="field"><input class="f-decimal"></div><div class="hint">e.g. 2.50</div>',
+  fractional:'<label>Fractional Odds</label><div class="field"><input class="f-fractional"></div><div class="hint">e.g. 3/2 — profit only</div>'
+};
+function parseField(field,raw){
+  raw=String(raw).trim();
+  if(field==='multiplier')return parsePrice(raw+'x');
+  if(field==='cents')return parsePrice(raw+'¢');
+  if(field==='implied')return parsePrice(raw+'%');
+  if(field==='american')return parsePrice(raw.startsWith('+')||raw.startsWith('-')?raw:(parseFloat(raw)>=100?'+'+raw:raw));
+  return parsePrice(raw);
+}
+
+let bets=[
+  {label:'Underdog Bucks',stake:'210',prob:1/3.45,type:'bonus',source:'multiplier'},
+  {label:'Novig Memphis',stake:'391.02',prob:0.76,type:'cash',source:'cents'}
+];
+
+function renderPanels(){
+  const wrap=$('panels');wrap.innerHTML='';
+  bets.forEach((b,i)=>{
+    const d=document.createElement('div');d.className='panel';
+    d.innerHTML='<h3>Bet '+(i+1)+(bets.length>1?' <button type="button" class="rm">Remove</button>':'')+'</h3>'+
+      '<label>Label</label><div class="field"><input class="v-label" style="font-size:16px"></div>'+
+      '<div style="height:12px"></div><label>Bet Amount</label>'+
+      '<div class="field"><span class="unit">$</span><input class="v-stake" inputmode="decimal"></div>'+
+      '<div class="grid">'+FIELDS.map(f=>'<div>'+FIELD_HTML[f]+'</div>').join('')+'</div>'+
+      '<div class="toggle"><button type="button" class="v-cash">Cash bet</button>'+
+      '<button type="button" class="v-bonus">Bonus / free bet</button></div>'+
+      '<div class="out"><div class="box"><div class="num v-towin">—</div><div class="lbl">To Win</div></div>'+
+      '<div class="box"><div class="num v-payout">—</div><div class="lbl">Payout</div></div></div>';
+    wrap.appendChild(d);
+    d.querySelector('.v-label').value=b.label;
+    d.querySelector('.v-stake').value=b.stake;
+    d.querySelector('.v-label').addEventListener('input',e=>{b.label=e.target.value;calc()});
+    d.querySelector('.v-stake').addEventListener('input',e=>{b.stake=e.target.value;calc()});
+    FIELDS.forEach(f=>{
+      d.querySelector('.f-'+f).addEventListener('input',e=>{
+        b.prob=parseField(f,e.target.value);b.source=f;syncPanel(b,d);calc();
+      });
+    });
+    d.querySelector('.v-cash').addEventListener('click',()=>{b.type='cash';renderPanels()});
+    d.querySelector('.v-bonus').addEventListener('click',()=>{b.type='bonus';renderPanels()});
+    const rm=d.querySelector('.rm');
+    if(rm)rm.addEventListener('click',()=>{bets.splice(i,1);renderPanels()});
+    d.querySelector('.v-cash').className='v-cash'+(b.type==='cash'?' active':'');
+    d.querySelector('.v-bonus').className='v-bonus'+(b.type==='bonus'?' active':'');
+    syncPanel(b,d);
+  });
+  calc();
+}
+function syncPanel(b,panel){
+  const p=b.prob;
+  if(p===null||p===undefined||p<=0||p>=1){
+    FIELDS.forEach(f=>{if(f!==b.source)panel.querySelector('.f-'+f).value=''});
+    return;
+  }
+  const dec=1/p;
+  const vals={american:fmtAmerican(p),multiplier:trimNum(dec),cents:(p*100).toFixed(1),
+    implied:(p*100).toFixed(1),decimal:trimNum(dec),fractional:toFraction(dec-1)};
+  FIELDS.forEach(f=>{if(f!==b.source)panel.querySelector('.f-'+f).value=vals[f]});
+}
+function sideOf(b,panel){
+  const stake=parseFloat(b.stake),p=b.prob;
+  if(!p||p<=0||p>=1||!isFinite(stake)||stake<0){
+    panel.querySelector('.v-towin').textContent=panel.querySelector('.v-payout').textContent='—';
+    return null;
+  }
+  const profit=stake*(1/p-1);
+  panel.querySelector('.v-towin').textContent=money(profit);
+  panel.querySelector('.v-payout').textContent=money(b.type==='bonus'?profit:stake+profit);
+  return {stake,p,profit,loss:b.type==='bonus'?0:-stake,type:b.type,
+          label:(b.label||'').trim()||'Bet'};
+}
+function calc(){
+  const panels=[...$('panels').children];
+  const sides=bets.map((b,i)=>sideOf(b,panels[i]));
+  const lock=$('lock'),rows=$('rows');
+  if(sides.some(x=>!x)){
+    rows.innerHTML='';lock.className='lockbanner';lock.textContent='';
+    $('cashstaked').textContent=$('minnet').textContent=$('maxnet').textContent='—';
+    $('note').textContent='Enter a stake and a valid price on every bet.';
+    return;
+  }
+  const n=sides.length,combos=[];
+  for(let mask=(1<<n)-1;mask>=0;mask--){
+    let net=0;const parts=[];
+    sides.forEach((sd,i)=>{
+      const win=(mask>>(n-1-i))&1;
+      net+=win?sd.profit:sd.loss;
+      parts.push(sd.label+(win?' wins':' loses'));
+    });
+    combos.push({net,label:parts.join(', ')});
+  }
+  const nets=combos.map(c=>c.net),minNet=Math.min(...nets),maxNet=Math.max(...nets);
+  const cashStaked=sides.filter(sd=>sd.type==='cash').reduce((a,sd)=>a+sd.stake,0);
+  const bonusTotal=sides.filter(sd=>sd.type==='bonus').reduce((a,sd)=>a+sd.stake,0);
+  $('cashstaked').textContent=money(cashStaked);
+  const mn=$('minnet');mn.textContent=(minNet>=0?'+':'')+money(minNet);mn.className='num'+(minNet<0?' neg':'');
+  const mx=$('maxnet');mx.textContent=(maxNet>=0?'+':'')+money(maxNet);mx.className='num'+(maxNet<0?' neg':'');
+  let display=combos,capped=false;
+  if(combos.length>16){
+    capped=true;
+    const sorted=[...combos].sort((a,b)=>a.net-b.net);
+    display=[...sorted.slice(0,8),...sorted.slice(-8)];
+  }
+  rows.innerHTML=display.map(c=>
+    '<tr class="'+(Math.abs(c.net-minNet)<0.005?'minrow':(Math.abs(c.net-maxNet)<0.005?'maxrow':''))+'">'+
+    '<td style="white-space:normal">'+c.label+'</td>'+
+    '<td class="'+(c.net>0.004?'pos':(c.net<-0.004?'neg':''))+'">'+(c.net>=0?'+':'')+money(c.net)+'</td></tr>'
+  ).join('');
+  const conv=bonusTotal>0?' — '+(minNet/bonusTotal*100).toFixed(1)+'% conversion of the '+money(bonusTotal)+' bonus':'';
+  if(minNet>0.004){
+    lock.className='lockbanner on';
+    lock.textContent='🔒 Locked profit: '+money(minNet)+' guaranteed in every outcome'+conv;
+  }else{lock.className='lockbanner';lock.textContent='';}
+  $('note').innerHTML=n+' bets, '+combos.length+' outcomes'+(capped?' (showing the 8 worst and 8 best of '+combos.length+')':'')+
+    '. Worst case <b>'+money(minNet)+'</b>, best case <b>'+money(maxNet)+'</b>, cash staked <b>'+money(cashStaked)+'</b>'+
+    (bonusTotal>0?', bonus money <b>'+money(bonusTotal)+'</b> (profit only, loses nothing)':'')+'.'+
+    (n===2&&Math.abs(combos[1].net-combos[2].net)>0.01?' Hit <b>Balance stakes</b> to equalize the two opposite outcomes by adjusting Bet 2.':'');
+}
+function balance(){
+  if(bets.length!==2){$('note').innerHTML='Balance stakes works with exactly 2 bets — remove down to two, or size the extra bets by hand.';return}
+  const panels=[...$('panels').children];
+  const a=sideOf(bets[0],panels[0]),b=sideOf(bets[1],panels[1]);
+  if(!a||!b)return;
+  const r2=(1-b.p)/b.p;
+  const s=bets[1].type==='cash'?(a.profit-a.loss)*b.p:(a.profit-a.loss)/r2;
+  if(!isFinite(s)||s<0)return;
+  bets[1].stake=s.toFixed(2);
+  renderPanels();
+}
+function addBet(){
+  bets.push({label:'Bet '+(bets.length+1),stake:'100',prob:110/210,type:'cash',source:'american'});
+  renderPanels();
+  $('panels').scrollLeft=$('panels').scrollWidth;
+}
+$('add-top').addEventListener('click',addBet);
+$('add-bottom').addEventListener('click',addBet);
+$('balance').addEventListener('click',balance);
+renderPanels();
+</script>
+</body>
+</html>
