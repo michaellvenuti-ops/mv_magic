@@ -115,3 +115,5 @@ NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Montana at Cal Poly (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 148.5 — Idaho at S Dakota St (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 148.5 (gap -10.5, bar 5) | H1 69 | as of 18:28:03 ET
 ## 2026-12-12 18:40:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 155.5 -111 — Miami at Texas (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 155.5 (gap -9.5, bar 5) | H1 73 | as of 18:40:02 ET
+## 2026-12-12 18:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — FIU at Xavier (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 139.5 (gap -31.5, bar 5) | H1 54 | as of 18:52:02 ET
