@@ -13600,7 +13600,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "away",
-   "spread": 15.5,
+   "spread": 16.5,
    "fav_team": "Bears",
    "dog_team": "Dolphins"
   },
@@ -15078,7 +15078,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Minnesota",
-   "dog_team": "SMU"
+   "dog_team": "SMU",
+   "final": true
   },
   "401921888": {
    "sport": "NCAAB",
@@ -15088,7 +15089,8 @@
    "fav": "home",
    "spread": 27.5,
    "fav_team": "Illinois",
-   "dog_team": "Penn State"
+   "dog_team": "Penn State",
+   "final": true
   },
   "401924813": {
    "sport": "NCAAB",
@@ -15098,7 +15100,8 @@
    "fav": "home",
    "spread": 28.5,
    "fav_team": "Michigan St",
-   "dog_team": "Merrimack"
+   "dog_team": "Merrimack",
+   "final": true
   },
   "401917908": {
    "sport": "NCAAB",
@@ -15108,7 +15111,8 @@
    "fav": "home",
    "spread": 40.5,
    "fav_team": "Vanderbilt",
-   "dog_team": "West Georgia"
+   "dog_team": "West Georgia",
+   "final": true
   },
   "401917986": {
    "sport": "NCAAB",
@@ -15118,7 +15122,8 @@
    "fav": "home",
    "spread": 30.5,
    "fav_team": "Ole Miss",
-   "dog_team": "UL Monroe"
+   "dog_team": "UL Monroe",
+   "final": true
   },
   "401925860": {
    "sport": "NCAAB",
@@ -15128,7 +15133,8 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "St Bonaventure",
-   "dog_team": "Temple"
+   "dog_team": "Temple",
+   "final": true
   },
   "401925816": {
    "sport": "NCAAB",
@@ -15138,7 +15144,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Stony Brook",
-   "dog_team": "La Salle"
+   "dog_team": "La Salle",
+   "final": true
   },
   "401924861": {
    "sport": "NCAAB",
@@ -15148,13 +15155,15 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Hofstra",
-   "dog_team": "Quinnipiac"
+   "dog_team": "Quinnipiac",
+   "final": true
   },
   "401924781": {
    "sport": "NCAAB",
    "matchup": "City (NY) at Manhattan",
    "date": "2026-12-12",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401922227": {
    "sport": "NCAAB",
@@ -15174,7 +15183,8 @@
    "fav": "away",
    "spread": 5.5,
    "fav_team": "Longwood",
-   "dog_team": "Delaware St"
+   "dog_team": "Delaware St",
+   "final": true
   },
   "401920918": {
    "sport": "NCAAB",
@@ -15184,7 +15194,8 @@
    "fav": "away",
    "spread": 6.5,
    "fav_team": "N Illinois",
-   "dog_team": "Lindenwood"
+   "dog_team": "Lindenwood",
+   "final": true
   },
   "401920465": {
    "sport": "NCAAB",
@@ -15194,7 +15205,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "Providence",
-   "dog_team": "Butler"
+   "dog_team": "Butler",
+   "final": true
   },
   "401919853": {
    "sport": "NCAAB",
@@ -15204,7 +15216,8 @@
    "fav": "home",
    "spread": 9.5,
    "fav_team": "UMass Lowell",
-   "dog_team": "Stonehill"
+   "dog_team": "Stonehill",
+   "final": true
   },
   "401919011": {
    "sport": "NCAAB",
@@ -15214,7 +15227,8 @@
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Rhode Island",
-   "dog_team": "Tulane"
+   "dog_team": "Tulane",
+   "final": true
   },
   "401911050": {
    "sport": "NCAAB",
@@ -15224,7 +15238,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "W Michigan",
-   "dog_team": "Toledo"
+   "dog_team": "Toledo",
+   "final": true
   },
   "401911049": {
    "sport": "NCAAB",
@@ -15234,7 +15249,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "E Michigan",
-   "dog_team": "C Michigan"
+   "dog_team": "C Michigan",
+   "final": true
   },
   "401911048": {
    "sport": "NCAAB",
@@ -15244,7 +15260,8 @@
    "fav": "home",
    "spread": 7.5,
    "fav_team": "Buffalo",
-   "dog_team": "Purdue FW"
+   "dog_team": "Purdue FW",
+   "final": true
   },
   "401909746": {
    "sport": "NCAAB",
@@ -15308,7 +15325,9 @@
    "fav": "home",
    "spread": 14.5,
    "fav_team": "Georgia St",
-   "dog_team": "Texas Southern"
+   "dog_team": "Texas Southern",
+   "live_ml": -395,
+   "ml_bucket": "strong"
   },
   "401929401": {
    "sport": "NCAAB",
@@ -15385,7 +15404,7 @@
    "spread": 16.5,
    "fav_team": "California",
    "dog_team": "UC Riverside",
-   "live_ml": -410,
+   "live_ml": -395,
    "ml_bucket": "strong"
   },
   "401909701": {
@@ -15453,10 +15472,10 @@
    "matchup": "SF Austin at Louisiana Tech",
    "date": "2026-12-12",
    "alerted": false,
-   "fav": "home",
+   "fav": "away",
    "spread": 1.5,
-   "fav_team": "Louisiana Tech",
-   "dog_team": "SF Austin"
+   "fav_team": "SF Austin",
+   "dog_team": "Louisiana Tech"
   },
   "401922287": {
    "sport": "NCAAB",
@@ -15476,7 +15495,9 @@
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Furman",
-   "dog_team": "NC A&T"
+   "dog_team": "NC A&T",
+   "live_ml": -520,
+   "ml_bucket": "strong"
   },
   "401920757": {
    "sport": "NCAAB",
@@ -15486,7 +15507,9 @@
    "fav": "home",
    "spread": 17.5,
    "fav_team": "South Carolina",
-   "dog_team": "Youngstown St"
+   "dog_team": "Youngstown St",
+   "live_ml": -1150,
+   "ml_bucket": "strong"
   },
   "401920162": {
    "sport": "NCAAB",
@@ -15652,7 +15675,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 23.5,
+   "spread": 24.5,
    "fav_team": "Xavier",
    "dog_team": "FIU"
   },
@@ -15672,7 +15695,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 3.5,
+   "spread": 2.5,
    "fav_team": "Saint Louis",
    "dog_team": "DePaul"
   },
@@ -15862,7 +15885,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 32.5,
+   "spread": 31.5,
    "fav_team": "Utah State",
    "dog_team": "Winthrop"
   },
