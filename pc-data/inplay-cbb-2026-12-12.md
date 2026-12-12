@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Minnesota at SMU (TRAILING FAVE) | pregame
 NEW IN-PLAY CBB: PLAY: Over 125.5 — Hofstra at Quinnipiac (TRAILING FAVE) | pregame favorite Hofstra trails at half (Quinnipiac leads); pace is slow (proj 106.0 vs live 125.5) — the comeback-fave rule bets Over anyway | H1 53 | as of 14:45:02 ET
 ## 2026-12-12 14:46:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 137.5 -110 — UL Monroe at Ole Miss (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 137.5 (gap -15.5, bar 5) | H1 61 | as of 14:46:03 ET
+## 2026-12-12 14:46:51 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — La Salle at Stony Brook (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 135.5 (gap -15.5, bar 5) | H1 60 | as of 14:46:03 ET
