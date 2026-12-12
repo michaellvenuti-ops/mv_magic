@@ -14832,7 +14832,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 8.5,
+   "spread": 7.5,
    "fav_team": "Grizzlies",
    "dog_team": "Bucks"
   },
@@ -15173,7 +15173,8 @@
    "fav": "home",
    "spread": 7.5,
    "fav_team": "South Dakota",
-   "dog_team": "North Florida"
+   "dog_team": "North Florida",
+   "final": true
   },
   "401922051": {
    "sport": "NCAAB",
@@ -15273,7 +15274,8 @@
    "fav_team": "Arizona",
    "dog_team": "Tennessee Tech",
    "live_ml": -10000,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401925101": {
    "sport": "NCAAB",
@@ -15285,7 +15287,8 @@
    "fav_team": "Boise St",
    "dog_team": "Texas A&M-CC",
    "live_ml": -5000,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401920205": {
    "sport": "NCAAB",
@@ -15305,7 +15308,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Ohio State",
-   "dog_team": "Notre Dame"
+   "dog_team": "Notre Dame",
+   "final": true
   },
   "401906811": {
    "sport": "NCAAB",
@@ -15321,13 +15325,21 @@
    "sport": "NCAAB",
    "matchup": "Texas Southern at Georgia St",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 14.5,
    "fav_team": "Georgia St",
    "dog_team": "Texas Southern",
-   "live_ml": -395,
-   "ml_bucket": "strong"
+   "live_ml": -195,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-12T16:40:04",
+   "board_read_at": "2026-12-12T16:40:03",
+   "alert_expires_at": "2026-12-12T16:43:04",
+   "alert_detail": "19:17 - 2nd Half",
+   "alert_fav_score": 45,
+   "alert_dog_score": 50,
+   "alert_ml": -195,
+   "ml_read_at": "2026-12-12T16:40:04"
   },
   "401929401": {
    "sport": "NCAAB",
@@ -15404,7 +15416,7 @@
    "spread": 16.5,
    "fav_team": "California",
    "dog_team": "UC Riverside",
-   "live_ml": -395,
+   "live_ml": -1450,
    "ml_bucket": "strong"
   },
   "401909701": {
@@ -15533,9 +15545,11 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 17.5,
+   "spread": 18.5,
    "fav_team": "Michigan",
-   "dog_team": "Northwestern"
+   "dog_team": "Northwestern",
+   "live_ml": -2500,
+   "ml_bucket": "strong"
   },
   "401921068": {
    "sport": "NCAAB",
@@ -15599,7 +15613,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "away",
-   "spread": 5.5,
+   "spread": 6.5,
    "fav_team": "UNC Wilmington",
    "dog_team": "GA Southern"
   },
@@ -15685,7 +15699,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 6.5,
    "fav_team": "New Mexico",
    "dog_team": "Saint Mary's"
   },
@@ -15807,7 +15821,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "UConn",
    "dog_team": "Kansas"
   },
