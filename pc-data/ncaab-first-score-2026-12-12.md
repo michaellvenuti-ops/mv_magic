@@ -81,3 +81,24 @@
 - 2026-12-12: Baptist (Fl) Eagles @ Jacksonville Dolphins — first: Jacksonville Dolphins (FT, 0:55 in); lead changes 0; final 43-104
 - 2026-12-12: UC Riverside Highlanders @ California Golden Bears — first: California Golden Bears (3PT, 1:36 in); lead changes 8; final 72-90
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T18:44:01-05:00 -- NCAAB FIRST SCORE (PC): 19 new final(s) tallied; season 2018 games through 2026-12-12
+- 2026-12-12: San Francisco Dons @ Fresno State Bulldogs — first: San Francisco Dons (2PT, 0:41 in); lead changes 2; final 64-52
+- 2026-12-12: Kansas City Roos @ Southeast Missouri State Redhawks — first: Southeast Missouri State Redhawks (2PT, 0:53 in); lead changes 6; final 66-67
+- 2026-12-12: St. John's Red Storm @ Alabama Crimson Tide — first: St. John's Red Storm (3PT, 1:47 in); lead changes 1; final 83-90
+- 2026-12-12: Louisville Cardinals @ Kentucky Wildcats — first: Louisville Cardinals (2PT, 0:26 in); lead changes 11; final 66-68
+- 2026-12-12: Cal State Fullerton Titans @ BYU Cougars — first: BYU Cougars (2PT, 1:01 in); lead changes 0; final 57-98
+- 2026-12-12: Louisiana Ragin' Cajuns @ Oral Roberts Golden Eagles — first: Oral Roberts Golden Eagles (2PT, 0:24 in); lead changes 10; final 67-68
+- 2026-12-12: Chicago State Cougars @ Valparaiso Beacons — first: Valparaiso Beacons (2PT, 0:21 in); lead changes 0; final 57-87
+- 2026-12-12: Florida State Seminoles @ Texas A&M Aggies — first: Texas A&M Aggies (2PT, 0:24 in); lead changes 4; final 90-95
+- 2026-12-12: Texas Southern Tigers @ Georgia State Panthers — first: Georgia State Panthers (3PT, 0:21 in); lead changes 8; final 80-85
+- 2026-12-12: Washington State Cougars @ UNLV Rebels — first: Washington State Cougars (2PT, 0:06 in); lead changes 4; final 72-66
+- 2026-12-12: Indiana State Sycamores @ Oregon Ducks — first: Indiana State Sycamores (2PT, 0:55 in); lead changes 1; final 65-79
+- 2026-12-12: Norfolk State Spartans @ Hampton Pirates — first: Hampton Pirates (2PT, 0:21 in); lead changes 8; final 73-86
+- 2026-12-12: Stephen F. Austin Lumberjacks @ Louisiana Tech Bulldogs — first: Stephen F. Austin Lumberjacks (2PT, 0:55 in); lead changes 5; final 61-64
+- 2026-12-12: South Carolina Upstate Spartans @ Davidson Wildcats — first: Davidson Wildcats (2PT, 0:17 in); lead changes 0; final 62-69
+- 2026-12-12: North Carolina A&T Aggies @ Furman Paladins — first: Furman Paladins (2PT, 0:24 in); lead changes 2; final 76-91
+- 2026-12-12: Youngstown State Penguins @ South Carolina Gamecocks — first: Youngstown State Penguins (2PT, 0:42 in); lead changes 1; final 67-76
+- 2026-12-12: Mississippi U for Women Owls @ Troy Trojans — first: Troy Trojans (2PT, 0:17 in); lead changes 2; final 74-84
+- 2026-12-12: Northwestern Wildcats @ Michigan Wolverines — first: Northwestern Wildcats (2PT, 1:22 in); lead changes 3; final 74-90
+- 2026-12-12: Clemson Tigers @ TCU Horned Frogs — first: TCU Horned Frogs (3PT, 0:37 in); lead changes 8; final 53-69
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
