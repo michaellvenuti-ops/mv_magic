@@ -1272,7 +1272,8 @@
    "spread": 5.5,
    "fav_team": "Texas A&M",
    "dog_team": "Florida St",
-   "pregame_total": 171.5
+   "pregame_total": 171.5,
+   "final": true
   },
   "401906765": {
    "matchup": "St John's at Alabama",
@@ -1452,12 +1453,15 @@
   "401918079": {
    "matchup": "Clemson at TCU",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 9.5,
    "fav_team": "TCU",
    "dog_team": "Clemson",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-12T17:25:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 135.5 \u2014 Clemson at TCU (TRAILING FAVE) | pregame favorite TCU trails at half (Clemson leads); pace is slow (proj 118.0 vs live 135.5) \u2014 the comeback-fave rule bets Over anyway | H1 59 | as of 17:25:02 ET"
   },
   "401926109": {
    "matchup": "ETSU at Jax State",
@@ -1529,7 +1533,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 5.5,
+   "spread": 4.5,
    "fav_team": "Cal Poly",
    "dog_team": "Montana",
    "pregame_total": 153.5
