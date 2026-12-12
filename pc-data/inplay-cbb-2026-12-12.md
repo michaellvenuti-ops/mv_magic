@@ -85,3 +85,5 @@ NEW IN-PLAY CBB: PLAY: Over 168.5 — Texas Southern at Georgia St (TRAILING FAV
 NEW IN-PLAY CBB: PLAY: Under 134.5 -107 — Washington St at UNLV (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 134.5 (gap -26.5, bar 5) | H1 54 | as of 16:44:02 ET
 ## 2026-12-12 16:46:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -115 — Youngstown St at South Carolina (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 133.5 (gap -17.5, bar 5) | H1 58 | as of 16:46:04 ET
+## 2026-12-12 16:50:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 132.5 — SF Austin at Louisiana Tech (TRAILING FAVE) | pregame favorite SF Austin trails at half (Louisiana Tech leads); pace is slow (proj 118.0 vs live 132.5) — the comeback-fave rule bets Over anyway | H1 59 | as of 16:50:03 ET
