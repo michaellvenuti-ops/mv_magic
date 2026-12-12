@@ -23293,3 +23293,21 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 04:57:58 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399069 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-12 05:03:00 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399111 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-12 05:06:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 05:07:15 ET] sync_to_github.py: OK in 45s —   ok: team-total-middles-board-pc.html
+[2026-12-12 05:07:16 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 05:08:18 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399153 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 05:11:54 ET] dh_prop_middles.py: OK in 66s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-12 05:12:10 ET] dh_sog_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-12 05:12:12 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -2.9c vs +EV
+[2026-12-12 05:12:13 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-12 05:12:14 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 342 total tallied.
+[2026-12-12 05:12:14 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 505 total tallied.
+[2026-12-12 05:12:16 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 1 unverified, 1957 total tallied.
+[2026-12-12 05:12:16 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-12 05:12:17 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-12; skipping.
+[2026-12-12 05:12:17 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-12 05:13:19 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399195 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 05:13:21 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 05:16:52 ET] dh_game_middles.py: OK in 31s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-12 05:17:33 ET] dh_nhl_totals_middles.py: OK in 41s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-12 05:17:33 ET] syncing to GitHub (regular 10-minute sync)
