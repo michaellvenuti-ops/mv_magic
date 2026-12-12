@@ -22796,3 +22796,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-11 19:59:09 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-11 20:01:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (29 with odds), db total 395835 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 20:06:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 20:07:11 ET] sync_to_github.py: OK in 60s —   ok: team-total-middles-board-pc.html
+[2026-12-11 20:07:11 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 20:07:43 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (26 with odds), db total 395877 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 20:11:29 ET] dh_game_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 20:13:03 ET] odds_recorder.py: OK in 5s — SUMMARY: recorded 42 events (26 with odds), db total 395919 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 20:14:50 ET] dh_nhl_totals_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 20:16:07 ET] dh_basketball_key_middles.py: OK in 17s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-11 20:16:08 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-11 20:16:56 ET] dh_prop_middles.py: OK in 18s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 20:17:26 ET] syncing to GitHub (regular 10-minute sync)
