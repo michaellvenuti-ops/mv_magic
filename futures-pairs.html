@@ -27,35 +27,33 @@ details summary{cursor:pointer;font-weight:700;font-size:16px}
 </style></head><body>
 <h1>Futures Pairs (Arb Watch) (Chet)</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 12, 2026 by Chet</p>
-<div class="sub">Latest scan list: futures-pairs-2026-12-11.md · page built 2026-12-12 08:50 ET</div>
+<div class="sub">Latest scan list: futures-pairs-2026-12-12.md · page built 2026-12-12 09:50 ET</div>
 
-<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Friday, December 11, 2026</h2>
-<p>Read time: board pull ~09:06 ET; pairs scan ~09:24–09:27 ET. No live No reads taken (no team cleared the arb screen).</p>
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Saturday, December 12, 2026</h2>
+<p>Read time: board pull ~08:57 ET; pairs scan ~09:24–09:26 ET. One live No read taken (Jeremiah Smith, Kalshi — the only team clearing the arb screen).</p>
 <h3>Input</h3>
 <ul>
-<li>Today&#x27;s board JSON (<code>futures-board-2026-12-11.json</code>) exists, written by this morning&#x27;s 08:44 board run (pulled ~09:06 ET). Same 5 markets, 75 rows, no fallback needed.</li>
-<li>All 5 markets live, none concluded. Stale cells excluded per the board&#x27;s stale flags (NFL MVP: Trevor Lawrence DraftKings +5,000; NBA: Thunder Caesars +1,200, Timberwolves Caesars +850, Raptors Caesars +3,300, Cavaliers Caesars +5,500, Nuggets Caesars +4,500; Stanley Cup: Lightning DraftKings +800 / Caesars +700, Oilers Caesars +1,100, Golden Knights Caesars +1,200, Wild Caesars +1,200, Senators Caesars +3,000, Mammoth BetMGM +3,000 / Caesars +3,000, Canadiens Caesars +3,000 / FanDuel +2,700, Stars Caesars +1,200, Kings BetMGM +8,000; Heisman: Malachi Toney / Trinidad Chambliss / Sam Leavitt DraftKings cells).</li>
-<li>Dedupe check: zero Purdy / Burrow / NFL MVP entries in <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code> — nothing to skip.</li>
+<li>Today&#x27;s board JSON (<code>futures-board-2026-12-12.json</code>) exists, written by this morning&#x27;s 08:44 board run (pulled ~08:57 ET). Same 5 markets, 75 rows, no fallback needed.</li>
+<li>All 5 markets live, none concluded. Heisman Trophy 2026 concludes tonight (ceremony) and drops off tomorrow&#x27;s board. Stale cells excluded per the board&#x27;s stale flags (NFL MVP: Trevor Lawrence DraftKings +5,000; NBA: Thunder Caesars +1,200, Timberwolves Caesars +850, Raptors Caesars +3,300, Nuggets Caesars +4,500, Cavaliers Caesars +5,500; Stanley Cup: Oilers Caesars +1,100, Lightning DraftKings +800 / Caesars +700 / Hard Rock +800, Wild Caesars +1,200, Golden Knights Caesars +1,200, Senators Caesars +3,000, Stars Caesars +1,200, Mammoth BetMGM +3,000 / Caesars +3,000, Canadiens Caesars +3,000 / FanDuel +2,700, Kings BetMGM +8,000; Heisman: Devon Dampier / Gio Lopez / Malachi Toney / Trinidad Chambliss / Sam Leavitt / Demond Williams Jr. DraftKings cells).</li>
+<li>Dedupe check: zero Smith / Purdy / Heisman / NFL MVP entries in <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code> — nothing to skip.</li>
 </ul>
-<h3>Deliverables (2 — price gaps only, no arbs)</h3>
-<h4>Price gaps — not locks</h4>
-<ol>
-<li><b>NFL MVP 2026 — Brock Purdy — Bet365 −230 (69.70% implied) vs Kalshi Yes 63% — gap +6.70 pts.</b> Converted arb → gap. Same pair key was a NEW arb Dec 6 (Bet365 +275, 26.67% vs Kalshi No 66¢, $275 / 7.91%), died Dec 7 when Purdy flipped to favorite. Today the book leg is −230 and the Yes leg is 63% (was 35%) — both legs moved massively, re-delivered as a material change. Price gap, NOT a lock — one leg alone is not a hedge.</li>
-<li><b>NFL MVP 2026 — Brock Purdy — Bet365 −230 (69.70% implied) vs Polymarket US Yes 63% — gap +6.70 pts.</b> Same conversion, other exchange (was Dec 6 arb: Poly No 69.2¢, $155 / 4.31%). Price gap, NOT a lock.</li>
-</ol>
-<p>No arb pairs. Voice note: <code>futures-pairs-voice-2026-12-11.mp3</code> (voice avocado_v2:qvd_00052), covering the gap flags and the empty arb board. Full voice text: &quot;Morning futures check. No guaranteed arb pairs today — nothing clears the three percent bar. One price gap to flag, and it&#x27;s not a lock: Brock Purdy for NFL M-V-P. Bet three sixty-five has him at minus two thirty, about sixty-nine point seven percent implied, while both Kalshi and Polymarket have his Yes at sixty-three percent. That&#x27;s a six point seven point gap, books shorter than the exchanges. This is the same pair that was a real arb last Saturday at plus two seventy-five — Purdy has flipped to a heavy favorite since, so the arb is gone and what&#x27;s left is just the gap. Remember, a gap is one leg alone, not a hedge — verify both sides live before you do anything with it. Joe Burrow&#x27;s gap from yesterday is dead — it narrowed to two point seven points, below the bar.&quot;</p>
-<h3>Arb check — screened, no arb</h3>
+<h3>Deliverables</h3>
+<p>None. No new or materially changed pairs — run ends silently per the alert-only rule. No voice note.</p>
+<h3>Arb check — one screen candidate, below the bar on the live No</h3>
 <ul>
-<li>No team cleared the arb screen (exchange Yes − best book implied &gt; 3) on either exchange. Since a No ask is never below 100 − Yes, every team is mathematically unable to clear the 97% combined-cost bar, so no live No read was taken (same rule as Dec 7/9/10). Nearest: Oilers (Stanley Cup) +2.91 both exchanges (best FanDuel +1,000, 9.09% implied vs Yes 12%; lower-bound combined 97.09%); 49ers +2.74 both exchanges (best DraftKings +330, 23.26% vs Yes 26%); Hurricanes +2.62 both exchanges (best Caesars +550, 15.38% vs Yes 18%); Jeremiah Smith (Heisman) +2.25 both exchanges (best Caesars −1,500, 93.75% vs Yes 96%); Mahomes +2.15 both exchanges.</li>
+<li>Only one team cleared the arb screen (exchange Yes − best book implied &gt; 3): <b>Jeremiah Smith (Heisman Trophy 2026)</b> — best book Caesars −1,500 (93.75% implied) vs Kalshi Yes 97¢ (screen +3.25). Live Kalshi No read 09:25–09:26 ET (kalshi.com/markets/kxheisman/heisman-trophy-winner, read-only, no sign-in): <b>No 4¢</b> (Yes 97¢ confirmed). Combined 93.75 + 4 = 97.75% — above the 97% bar. Math on a $1,000 book leg: gross return $1,066.67, No stake $42.67, guaranteed profit $24.00 = 2.30% of $1,042.67 total staked — below the &gt;3% edge bar, so no arb flag. Polymarket US side screened out (Yes 96%, screen +2.25; No cannot be under 4%, lower-bound combined 97.75%).</li>
+<li>Every other team is mathematically unable to clear the 97% combined-cost bar (a No ask is never below 100 − Yes), so no other live No reads were taken. Nearest: Oilers (Stanley Cup) +2.91 both exchanges (best FanDuel +1,000, 9.09% implied vs Yes 12%; lower-bound combined 97.09%); 49ers (Super Bowl LXI) +2.74 Polymarket US (best DraftKings/FanDuel +330, 23.26% vs Yes 26%) / +1.74 Kalshi (Yes 25%); Hurricanes (Stanley Cup) +2.62 both exchanges (best Caesars +550, 15.38% vs Yes 18%); Jeremiah Smith +2.25 Polymarket US; Heat (NBA) +2.22 both exchanges; Patrick Mahomes (NFL MVP) +2.15 both exchanges.</li>
+<li>Also visible on the Kalshi Heisman screen: Devon Dampier Yes 4¢ / No 97¢ — best book BetMGM +1,300 (7.14%) + No 97% = 104.14%, nowhere near.</li>
 </ul>
-<h3>Other gaps</h3>
+<h3>Price gaps — not locks (qualifying, unchanged, not re-delivered)</h3>
 <ul>
-<li>Joe Burrow&#x27;s FanDuel/Polymarket US gap is DEAD today: gap +2.74 (was +5.74 Dec 10) — book +360 unchanged, Poly Yes 16% → 19%. Burrow FanDuel/Kalshi also dead (+2.74; was dead since Dec 7). Old figures kept in state, last_seen unchanged for the Poly pair.</li>
-<li>No other team cleared the ≥5-point price-gap bar on either exchange. Nearest below the bar: Knicks +3.09 both exchanges (best +1,000, 9.09% vs Yes 6%); Burrow +2.74; Oilers −2.91; 49ers −2.74; Hurricanes −2.62; Jeremiah Smith −2.25.</li>
+<li><b>NFL MVP 2026 — Brock Purdy — Bet365 −230 (69.70% implied) vs Kalshi Yes 63% — gap +6.70 pts.</b> Identical to Dec 11 (book leg and Yes leg both unchanged) — re-verified, not re-delivered. Price gap, NOT a lock.</li>
+<li><b>NFL MVP 2026 — Brock Purdy — Bet365 −230 (69.70% implied) vs Polymarket US Yes 63% — gap +6.70 pts.</b> Identical to Dec 11 — re-verified, not re-delivered. Price gap, NOT a lock.</li>
+<li>No other team cleared the ≥5-point price-gap bar on either exchange. Nearest below the bar: Jeremiah Smith −3.25 Kalshi; Devon Dampier +3.14 both exchanges (best BetMGM +1,300, 7.14% vs Yes 4%); Knicks +3.09 both exchanges (best DraftKings +1,000, 9.09% vs Yes 6%); Joe Burrow +2.74 both exchanges (best FanDuel +360, 21.74% vs Yes 19% — still dead, as Dec 11); Oilers −2.91; 49ers −2.74 Polymarket US.</li>
 </ul>
 <h3>State</h3>
 <ul>
-<li><code>futures-pairs-state.json</code>: Purdy Bet365/Kalshi and Bet365/Polymarket US converted arb → gap (book −230, 69.70%; Yes 63%/63%; gap +6.70/+6.70; last_seen 2026-12-11T09:27:00-05:00). Burrow FanDuel/Polymarket US noted DEAD 2026-12-11, old figures kept. Backup saved as <code>futures-pairs-state.json.bak-1211</code>. All other pairs kept, last_seen unchanged. Still 63 pairs in state.</li>
+<li><code>futures-pairs-state.json</code>: Purdy Bet365/Kalshi and Bet365/Polymarket US gaps re-verified unchanged (last_seen 2026-12-12T09:26:00-05:00, note appended). Smith Caesars/Kalshi old arb pair noted with today&#x27;s live-No check (below bar; old figures kept, last_seen unchanged at 2026-11-14). Backup saved as <code>futures-pairs-state.json.bak-1212</code>. All other pairs kept, last_seen unchanged. Still 63 pairs in state.</li>
 </ul></details>
 <div class="foot">You place every bet yourself; nothing here places a bet. Lines and prices are snapshots from the scan's last run — verify in the book app before placing, since lines move. Never bet a leg whose book or price is missing.</div>
 </body></html>
