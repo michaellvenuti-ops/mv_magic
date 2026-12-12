@@ -107,3 +107,5 @@ NEW IN-PLAY CBB: PLAY: Over 152.5 -120 — Kansas City at SE Missouri (TRAILING 
 NEW IN-PLAY CBB: PLAY: Over 182.5 — Fullerton at BYU (2ND BITE) | 1H total 92 cleared implied 1H line 86.75 by +5.2; pace proj 184.0 vs live total 182.5 -- take the Over again at the half | H1 92 | as of 17:31:02 ET
 ## 2026-12-12 17:50:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — Mercyhurst at Syracuse (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 139.5 (gap -5.5, bar 5) | H1 67 | as of 17:50:03 ET
+## 2026-12-12 17:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 154.5 — UNC Wilmington at GA Southern (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 154.5 (gap -16.5, bar 5) | H1 69 | as of 17:54:02 ET
