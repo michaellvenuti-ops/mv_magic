@@ -1,0 +1,37 @@
+## 2026-12-12T00:21:29-05:00 -- NCAAB FIRST SCORE (PC): 35 new final(s) tallied; season 1957 games through 2026-12-11
+- 2026-12-10: Lamar Cardinals @ Portland Pilots — first: Portland Pilots (FT, 1:53 in); lead changes 6; final 79-88
+- 2026-12-10: Bluefield Ramblin' Rams @ VMI Keydets — first: VMI Keydets (2PT, 0:45 in); lead changes 2; final 46-89
+- 2026-12-10: Long Beach State Beach @ Illinois State Redbirds — first: Illinois State Redbirds (2PT, 0:22 in); lead changes 4; final 54-78
+- 2026-12-10: Spalding Pelicans @ Bellarmine Knights — first: Bellarmine Knights (FT, 0:40 in); lead changes 0; final 44-80
+- 2026-12-10: Mount St. Mary's Mountaineers @ Coppin State Eagles — first: Mount St. Mary's Mountaineers (3PT, 0:22 in); lead changes 17; final 60-63
+- 2026-12-10: Vermont Catamounts @ Merrimack Warriors — first: Vermont Catamounts (2PT, 0:13 in); lead changes 2; final 84-74
+- 2026-12-10: Maryland Eastern Shore Hawks @ Virginia Tech Hokies — first: Maryland Eastern Shore Hawks (2PT, 0:23 in); lead changes 1; final 51-83
+- 2026-12-10: William & Mary Tribe @ Delaware Blue Hens — first: Delaware Blue Hens (3PT, 0:25 in); lead changes 0; final 69-84
+- 2026-12-10: Bryant Bulldogs @ Fordham Rams — first: Fordham Rams (3PT, 0:50 in); lead changes 0; final 60-77
+- 2026-12-10: Iowa State Cyclones @ Iowa Hawkeyes — first: Iowa State Cyclones (2PT, 0:45 in); lead changes 4; final 73-61
+- 2026-12-10: Southern Miss Golden Eagles @ McNeese Cowboys — first: McNeese Cowboys (FT, 1:40 in); lead changes 2; final 68-83
+- 2026-12-10: Nelson American Indian Warriors @ Northern Arizona Lumberjacks — first: Northern Arizona Lumberjacks (FT, 0:44 in); lead changes 6; final 68-82
+- 2026-12-10: Nicholls Colonels @ Rice Owls — first: Rice Owls (2PT, 1:01 in); lead changes 0; final 59-88
+- 2026-12-10: UNC Asheville Bulldogs @ St. Thomas Tommies — first: St. Thomas Tommies (3PT, 0:50 in); lead changes 6; final 75-82
+- 2026-12-10: Air Force Falcons @ Austin Peay Governors — first: Austin Peay Governors (2PT, 1:04 in); lead changes 0; final 68-76
+- 2026-12-10: Justice Lions @ Utah Tech Trailblazers — first: Utah Tech Trailblazers (2PT, 0:16 in); lead changes 2; final 79-110
+- 2026-12-10: Cal State Fullerton Titans @ Idaho State Bengals — first: Cal State Fullerton Titans (3PT, 1:21 in); lead changes 2; final 81-51
+- 2026-12-10: SE Louisiana Lions @ California Golden Bears — first: California Golden Bears (3PT, 0:26 in); lead changes 4; final 62-77
+- 2026-12-11: Tennessee Volunteers @ Purdue Boilermakers — first: Tennessee Volunteers (2PT, 0:54 in); lead changes 3; final 63-90
+- 2026-12-11: Brescia Bearcats @ Evansville Purple Aces — first: Evansville Purple Aces (3PT, 1:12 in); lead changes 0; final 62-105
+- 2026-12-11: Denver Pioneers @ UTSA Roadrunners — first: Denver Pioneers (3PT, 0:29 in); lead changes 2; final 81-73
+- 2026-12-11: Cumberland Phoenix @ North Alabama Lions — first: Cumberland Phoenix (2PT, 1:00 in); lead changes 3; final 71-118
+- 2026-12-11: Kentucky Christian Knights @ Liberty Flames — first: Liberty Flames (3PT, 0:17 in); lead changes 0; final 47-118
+- 2026-12-11: South Carolina State Bulldogs @ Northern Kentucky Norse — first: Northern Kentucky Norse (3PT, 1:11 in); lead changes 4; final 76-82
+- 2026-12-11: UNC Greensboro Spartans @ NC State Wolfpack — first: NC State Wolfpack (2PT, 0:24 in); lead changes 0; final 49-80
+- 2026-12-11: Army Black Knights @ Columbia Lions — first: Columbia Lions (2PT, 0:54 in); lead changes 14; final 82-88
+- 2026-12-11: Tennessee State Tigers @ Western Illinois Leathernecks — first: Western Illinois Leathernecks (2PT, 1:42 in); lead changes 3; final 70-56
+- 2026-12-11: North Carolina Central Eagles @ Drake Bulldogs — first: Drake Bulldogs (2PT, 0:30 in); lead changes 0; final 67-85
+- 2026-12-11: Wyoming Cowboys @ Colorado State Rams — first: Colorado State Rams (2PT, 0:18 in); lead changes 10; final 84-88
+- 2026-12-11: Grand Canyon Lopes @ Memphis Tigers — first: Grand Canyon Lopes (FT, 0:28 in); lead changes 6; final 84-78
+- 2026-12-11: Wichita State Shockers @ Kansas State Wildcats — first: Kansas State Wildcats (3PT, 0:22 in); lead changes 4; final 69-75
+- 2026-12-11: Lamar Cardinals @ Oregon State Beavers — first: Oregon State Beavers (2PT, 0:17 in); lead changes 0; final 90-117
+- 2026-12-11: Prairie View A&M Panthers @ San Diego Toreros — first: Prairie View A&M Panthers (2PT, 1:24 in); lead changes 1; final 66-87
+- 2026-12-11: Northern Iowa Panthers @ UC Irvine Anteaters — first: UC Irvine Anteaters (2PT, 0:32 in); lead changes 8; final 79-89
+- 2026-12-11: Montana State Bobcats @ San Diego State Aztecs — first: Montana State Bobcats (2PT, 0:22 in); lead changes 1; final 60-81
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
