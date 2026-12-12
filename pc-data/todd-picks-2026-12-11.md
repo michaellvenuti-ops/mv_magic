@@ -19,3 +19,5 @@ NEW TODD PLAY: Moneyline -3.5 110 :: raw: "@everyone parlay N Kentucky alt line 
 NEW TODD PLAY: Spread +5.5 -104 :: raw: "@everyone Memphis +5.5 -104" :: msg 1581121648990625843 :: posted 2026-12-12T01:32:56.939Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-11 20:37:25 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 171.5 -106 :: raw: "@everyone ov171.5 -106 army" :: msg 1581122636396892203 :: posted 2026-12-12T01:36:52.355Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-11 21:33:18 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 144.5 -120 :: raw: "@everyone un144.5 -120 Wyoming" :: msg 1581136694680363080 :: posted 2026-12-12T02:32:44.111Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
