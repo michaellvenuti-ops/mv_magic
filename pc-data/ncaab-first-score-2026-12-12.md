@@ -50,3 +50,34 @@
 - 2026-12-12: Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (FT, 0:57 in); lead changes 1; final 75-71
 - 2026-12-12: Miami (OH) RedHawks @ High Point Panthers — first: High Point Panthers (FT, 0:26 in); lead changes 10; final 69-92
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T17:09:58-05:00 -- NCAAB FIRST SCORE (PC): 29 new final(s) tallied; season 1999 games through 2026-12-12
+- 2026-12-12: Arkansas State Red Wolves @ St. Thomas Tommies — first: Arkansas State Red Wolves (2PT, 0:45 in); lead changes 1; final 84-96
+- 2026-12-12: Penn State Nittany Lions @ Illinois Fighting Illini — first: Illinois Fighting Illini (2PT, 0:40 in); lead changes 0; final 63-115
+- 2026-12-12: Merrimack Warriors @ Michigan State Spartans — first: Michigan State Spartans (2PT, 1:02 in); lead changes 0; final 55-83
+- 2026-12-12: West Georgia Wolves @ Vanderbilt Commodores — first: Vanderbilt Commodores (3PT, 0:18 in); lead changes 0; final 59-109
+- 2026-12-12: Tennessee Tech Golden Eagles @ Arizona Wildcats — first: Arizona Wildcats (2PT, 0:21 in); lead changes 4; final 101-132
+- 2026-12-12: UL Monroe Warhawks @ Ole Miss Rebels — first: UL Monroe Warhawks (2PT, 0:17 in); lead changes 1; final 58-85
+- 2026-12-12: Minnesota Golden Gophers @ SMU Mustangs — first: SMU Mustangs (3PT, 0:25 in); lead changes 0; final 84-85
+- 2026-12-12: St. Bonaventure Bonnies @ Temple Owls — first: St. Bonaventure Bonnies (2PT, 0:17 in); lead changes 7; final 68-72
+- 2026-12-12: La Salle Explorers @ Stony Brook Seawolves — first: La Salle Explorers (3PT, 0:26 in); lead changes 1; final 51-77
+- 2026-12-12: Hofstra Pride @ Quinnipiac Bobcats — first: Quinnipiac Bobcats (3PT, 1:42 in); lead changes 4; final 63-66
+- 2026-12-12: City College NY Beavers @ Manhattan Jaspers — first: Manhattan Jaspers (3PT, 0:05 in); lead changes 0; final 68-102
+- 2026-12-12: North Florida Ospreys @ South Dakota Coyotes — first: North Florida Ospreys (2PT, 0:25 in); lead changes 0; final 89-82
+- 2026-12-12: Longwood Lancers @ Delaware State Hornets — first: Delaware State Hornets (3PT, 0:21 in); lead changes 2; final 80-91
+- 2026-12-12: Northern Illinois Huskies @ Lindenwood Lions — first: Northern Illinois Huskies (3PT, 0:25 in); lead changes 9; final 61-67
+- 2026-12-12: Butler Bulldogs @ Providence Friars — first: Providence Friars (2PT, 0:26 in); lead changes 10; final 67-97
+- 2026-12-12: Stonehill Skyhawks @ UMass Lowell River Hawks — first: UMass Lowell River Hawks (FT, 0:25 in); lead changes 7; final 72-66
+- 2026-12-12: Rhode Island Rams @ Tulane Green Wave — first: Rhode Island Rams (2PT, 0:14 in); lead changes 1; final 65-79
+- 2026-12-12: Toledo Rockets @ Western Michigan Broncos — first: Western Michigan Broncos (2PT, 0:52 in); lead changes 0; final 66-75
+- 2026-12-12: Central Michigan Chippewas @ Eastern Michigan Eagles — first: Eastern Michigan Eagles (2PT, 0:15 in); lead changes 0; final 44-67
+- 2026-12-12: Purdue Fort Wayne Mastodons @ Buffalo Bulls — first: Purdue Fort Wayne Mastodons (2PT, 0:39 in); lead changes 1; final 45-73
+- 2026-12-12: Texas A&M-Corpus Christi Islanders @ Boise State Broncos — first: Texas A&M-Corpus Christi Islanders (2PT, 0:29 in); lead changes 7; final 62-94
+- 2026-12-12: VCU Rams @ Florida Atlantic Owls — first: VCU Rams (3PT, 0:19 in); lead changes 8; final 82-71
+- 2026-12-12: Ohio State Buckeyes @ Notre Dame Fighting Irish — first: Ohio State Buckeyes (2PT, 0:27 in); lead changes 5; final 85-88
+- 2026-12-12: Oklahoma State Cowboys @ Oklahoma Sooners — first: Oklahoma State Cowboys (2PT, 0:49 in); lead changes 11; final 75-79
+- 2026-12-12: UIC Flames @ Milwaukee Panthers — first: UIC Flames (2PT, 0:27 in); lead changes 6; final 74-68
+- 2026-12-12: Arkansas-Pine Bluff Golden Lions @ Eastern Illinois Panthers — first: Eastern Illinois Panthers (2PT, 0:48 in); lead changes 0; final 47-68
+- 2026-12-12: Florida A&M Rattlers @ Tulsa Golden Hurricane — first: Tulsa Golden Hurricane (FT, 0:32 in); lead changes 0; final 64-85
+- 2026-12-12: Baptist (Fl) Eagles @ Jacksonville Dolphins — first: Jacksonville Dolphins (FT, 0:55 in); lead changes 0; final 43-104
+- 2026-12-12: UC Riverside Highlanders @ California Golden Bears — first: California Golden Bears (3PT, 1:36 in); lead changes 8; final 72-90
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
