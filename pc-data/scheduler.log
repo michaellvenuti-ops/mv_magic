@@ -23085,3 +23085,19 @@
 [2026-12-12 01:53:11 ET] steam_side.py: OK in 5s — steam-side: 1 games, no new flags (silent).
 [2026-12-12 01:53:33 ET] dh_prop_middles.py: OK in 22s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
 [2026-12-12 01:53:33 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 01:57:03 ET] sync_to_github.py: OK in 210s —   ok: team-total-middles-board-pc.html
+[2026-12-12 01:57:03 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 01:59:06 ET] odds_recorder.py: OK in 92s — SUMMARY: recorded 42 events (18 with odds), db total 398019 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 02:00:03 ET] dh_sog_middles.py: OK in 58s — DarkHorse check unavailable (signed out) — sog-middles skipped, no prices invented.
+[2026-12-12 02:00:07 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -2.9c vs +EV
+[2026-12-12 02:00:08 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-12 02:00:09 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 342 total tallied.
+[2026-12-12 02:00:10 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 505 total tallied.
+[2026-12-12 02:00:12 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 1957 total tallied.
+[2026-12-12 02:00:13 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 899 total tallied.
+[2026-12-12 02:00:13 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-12; skipping.
+[2026-12-12 02:00:15 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-12 02:02:39 ET] dh_arbitrage.py: FAILED (exit 2) in 84s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 02:04:52 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 42 events (18 with odds), db total 398061 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 02:07:48 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 86s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 02:07:48 ET] syncing to GitHub (regular 10-minute sync)
