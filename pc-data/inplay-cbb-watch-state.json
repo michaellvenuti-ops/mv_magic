@@ -1079,12 +1079,15 @@
   "401925101": {
    "matchup": "Texas A&M-CC at Boise St",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 19.5,
    "fav_team": "Boise St",
    "dog_team": "Texas A&M-CC",
-   "pregame_total": 157.5
+   "pregame_total": 157.5,
+   "alerted_at": "2026-12-12T15:20:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 144.5 -115 \u2014 Texas A&M-CC at Boise St (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 144.5 (gap -14.5, bar 5) | H1 65 | as of 15:20:02 ET"
   },
   "401920205": {
    "matchup": "VCU at FAU",
@@ -1484,7 +1487,7 @@
    "date": "2026-12-12",
    "alerted": false,
    "fav": "home",
-   "spread": 2.5,
+   "spread": 3.5,
    "fav_team": "Saint Louis",
    "dog_team": "DePaul",
    "pregame_total": 147.5
