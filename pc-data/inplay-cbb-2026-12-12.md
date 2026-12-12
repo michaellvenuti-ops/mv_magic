@@ -67,3 +67,5 @@ NEW IN-PLAY CBB: PLAY: Over 203.5 — Tennessee Tech at Arizona (2ND BITE) | 1H 
 NEW IN-PLAY CBB: PLAY: Over 161.5 — Oklahoma St at Oklahoma (2ND BITE) | 1H total 81 cleared implied 1H line 74.25 by +6.8; pace proj 162.0 vs live total 161.5 -- take the Over again at the half | H1 81 | as of 15:35:02 ET
 ## 2026-12-12 15:39:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 153.5 — VCU at FAU (TRAILING FAVE) | pregame favorite FAU trails at half (VCU leads); pace is slow (proj 142.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 15:39:01 ET
+## 2026-12-12 15:46:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 148.5 — UIC at Milwaukee (TRAILING FAVE) | pregame favorite UIC trails at half (Milwaukee leads); pace is slow (proj 142.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 15:46:02 ET
