@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leader-Follower Board (Chet)</title><style>
+body{background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:20px;line-height:1.5;font-size:15px}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:20px;margin:28px 0 6px} h3{font-size:16px;margin:18px 0 2px}
+.sub{color:#8b949e;font-size:13px;margin-bottom:8px}
+.note{color:#d29922;font-size:13px;margin:6px 0}
+.warn{color:#f85149;font-size:13px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;min-width:560px;margin:8px 0}
+th,td{border:1px solid #30363d;padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#161b22;color:#9da7b3}
+ul,ol{padding-left:22px} li{margin:2px 0}
+a{color:#58a6ff}
+.foot{color:#8b949e;font-size:12px;margin-top:28px;line-height:1.5}
+.card{border:1px solid #30363d;border-radius:10px;padding:14px 16px;margin:12px 0;background:#121821}
+.card h2{margin-top:0}
+.play{border:1px solid #30363d;border-left:6px solid #58a6ff;border-radius:10px;padding:14px 16px;margin:12px 0;background:#141c2a}
+.play .pick{font-size:20px;font-weight:800;color:#7ee2a0;line-height:1.3}
+.play .legs{font-size:15px;margin-top:4px}
+.play .meta{color:#9da7b3;font-size:13px;margin-top:4px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.badge.win{background:#1f6f3a;color:#fff} .badge.loss{background:#8b1e1e;color:#fff}
+.badge.push{background:#555;color:#fff} .badge.pending{background:#7a5b00;color:#fff}
+.badge.clean{background:#1f6f3a;color:#fff} .badge.risk{background:#7a3b00;color:#fff}
+details{border:1px solid #30363d;border-radius:10px;padding:10px 14px;margin-top:20px}
+details summary{cursor:pointer;font-weight:700;font-size:16px}
+</style></head><body>
+<div class='note'>Snapshot of this board at end of day 2026-12-12 (archived daily; live version is the un-dated board page).</div>
+<h1>Leader-Follower Board (Chet)</h1>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 11, 2026 by Chet</p>
+<div class="sub">Latest scan list: leader-follower-2026-12-06.md · page built 2026-12-11 23:44 ET</div>
+
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Leader-follower scan — 2026-12-06</h2>
+<ul>
+<li>PC-data delivery watch adjudication (15:32 ET run, head 7dd362ac): PC leader-follower-2026-12-06.md new sections since start of day: 00:49 ET (24 games, 0 leads credited, 8 started games skipped), 03:33 ET (pack move, never credited: Texans @ Steelers spread — DraftKings, bet365; 24 games, 0 leads), 06:17 ET (pack move, never credited: Dolphins @ Broncos spread — DraftKings, bet365; 24 games, 0 leads), 08:45 ET (24 games, 0 leads), 11:09 ET (no-follow: Kalshi Eagles @ Cardinals spread, only 0 followed; 24 games, 0 leads), 12:36 ET (pack move, never credited: Chargers @ Buccaneers spread — Fanatics, Kalshi; 24 games, 1 lead credited, 8 started games skipped), 15:02 ET (24 games, 0 leads, 15 started games skipped). New lead: Hard Rock on Packers @ Saints | 2026-12-06 (total, 12:36). Full file re-read via GitHub Contents API (SHA 9999e0b9acb0250621faaf18eb11892c6f422b90) — current, no CDN lag.</li>
+<li>No delivery sent — log-only, same as the Nov 5 / Nov 6 / Nov 7 / Nov 13 / Nov 14 / Nov 21 / Nov 23 / Nov 24 / Nov 25 / Nov 29 / Dec 4 precedent. Reasons: (1) The LEAD line carries no side, direction, number, or price — nothing actionable to deliver. (2) Graduation (3+ leads in trailing 14 days) NOT declared on PC counts: the Nov 6 / Nov 13 / Nov 14 / Nov 21 / Nov 23 / Nov 24 / Nov 25 / Nov 29 / Dec 4 adjudications already declined to treat PC counts as graduations, because the underlying credits carry the same double-credit inconsistency (two books credited as &quot;leader&quot; on the same game/market), and alerting on graduations still awaits Michael&#x27;s tap (Nov 14). (3) Local leader-follower-state.json still shows phase = logging (last read Nov 6; PC credits are not imported into the verified tracker). The 12:36 lead is also ~3 hours old at wake time and the 15:02 section shows 15 of 24 games already started, so it is stale as a pregame signal in any case.</li>
+<li>PC-data delivery watch adjudication (22:35 ET run, head c67c360d): re-wake on the same file; payload signal_lines point at the 12:36:35 section already adjudicated above at 15:32 ET — duplicate, not new. New sections since that adjudication, read via GitHub Contents API (blob SHA 01365fe89405d1017620e03f12b383c56665ce3e, current): 17:28:50 ET (no-follow: bet365 Texans @ Steelers spread, only 0 followed; 24 games, 0 leads, 19 started skipped), 19:51:49 ET (24 games, 0 leads, 19 started skipped), 22:14:47 ET (24 games, 0 leads, 20 started skipped). No new LEAD lines, no graduation, phase still logging.</li>
+<li>No delivery sent — nothing new and actionable in this delta. The 12:36 Hard Rock / Packers @ Saints total lead remains log-only per the 15:32 adjudication, and is now ~10 hours old with the game long since kicked off.</li>
+</ul></details>
+<div class="foot">You place every bet yourself; nothing here places a bet. Lines and prices are snapshots from the scan's last run — verify in the book app before placing, since lines move. Never bet a leg whose book or price is missing.</div>
+</body></html>
