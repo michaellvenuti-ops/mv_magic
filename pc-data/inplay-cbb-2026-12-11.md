@@ -1,3 +1,5 @@
 # In-play CBB (Todd mimic) — 2026-12-11 (PC watch, live NCAAB)
 ## 2026-12-11 12:44:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 158.5 — Denver at UTSA (TRAILING FAVE) | pregame favorite UTSA trails at half (Denver leads); pace agrees (proj 160.0 vs live 158.5) — comeback-fave Over | H1 80 | as of 12:44:02 ET
+## 2026-12-11 19:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 121.5 — Tennessee St at W Illinois (PACE) | pace proj 94.0 (H1 47 x 2) vs live total 121.5 (gap -27.5, bar 5) | H1 47 | as of 19:52:02 ET
