@@ -22909,3 +22909,17 @@
 [2026-12-11 22:53:06 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 42 events (18 with odds), db total 396801 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-11 22:56:56 ET] dh_arbitrage.py: FAILED (exit 2) in 109s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-11 22:56:56 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 22:59:01 ET] sync_to_github.py: OK in 125s —   ok: team-total-middles-board-pc.html
+[2026-12-11 22:59:07 ET] notify.py: OK in 6s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-11 23:00:15 ET] odds_recorder.py: OK in 38s — SUMMARY: recorded 42 events (18 with odds), db total 396843 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:02:38 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 143s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-11 23:03:05 ET] dh_game_middles.py: OK in 27s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-11 23:03:20 ET] dh_nhl_totals_middles.py: OK in 15s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-11 23:03:35 ET] dh_basketball_key_middles.py: OK in 16s — DarkHorse check unavailable (signed out) — basketball-key-middles skipped, no prices invented.
+[2026-12-11 23:03:38 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
+[2026-12-11 23:04:02 ET] dh_prop_middles.py: OK in 23s — DarkHorse check unavailable (signed out) — prop-middles skipped, no prices invented.
+[2026-12-11 23:04:35 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 23:06:06 ET] dh_low_holds.py: FAILED (exit 2) in 92s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 23:06:30 ET] dh_key_number_middles.py: OK in 24s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-11 23:07:50 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 42 events (18 with odds), db total 396885 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 23:09:20 ET] syncing to GitHub (regular 10-minute sync)
