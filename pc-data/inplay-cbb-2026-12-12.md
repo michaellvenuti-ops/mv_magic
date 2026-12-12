@@ -69,3 +69,5 @@ NEW IN-PLAY CBB: PLAY: Over 161.5 — Oklahoma St at Oklahoma (2ND BITE) | 1H to
 NEW IN-PLAY CBB: PLAY: Over 153.5 — VCU at FAU (TRAILING FAVE) | pregame favorite FAU trails at half (VCU leads); pace is slow (proj 142.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 15:39:01 ET
 ## 2026-12-12 15:46:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 148.5 — UIC at Milwaukee (TRAILING FAVE) | pregame favorite UIC trails at half (Milwaukee leads); pace is slow (proj 142.0 vs live 148.5) — the comeback-fave rule bets Over anyway | H1 71 | as of 15:46:02 ET
+## 2026-12-12 15:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Florida A&M at Tulsa (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 127.5 (gap -23.5, bar 5) | H1 52 | as of 15:51:02 ET
