@@ -22806,3 +22806,13 @@
 [2026-12-11 20:53:29 ET] dh_arbitrage.py: FAILED (exit 2) in 78s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-11 20:54:24 ET] dh_kalshi_poly_arb.py: OK in 24s — DarkHorse check unavailable (signed out) — kalshi-poly-arb skipped, no prices invented.
 [2026-12-11 20:54:24 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-11 20:56:55 ET] sync_to_github.py: OK in 151s —   ok: team-total-middles-board-pc.html
+[2026-12-11 20:56:55 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-11 20:58:10 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 42 events (24 with odds), db total 396171 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 20:58:12 ET] wide_builds.py: OK in 1s — wide_builds: 2 qualifying builds, 0 NEW (banked wide-builds-2026-12-11.md)
+[2026-12-11 21:00:11 ET] dh_low_holds.py: FAILED (exit 2) in 89s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-11 21:00:45 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-11 21:00:48 ET] rlm.py: OK in 3s
+[2026-12-11 21:01:21 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-11 21:07:38 ET] odds_recorder.py: OK in 257s — SUMMARY: recorded 42 events (23 with odds), db total 396213 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-11 21:07:38 ET] syncing to GitHub (regular 10-minute sync)
