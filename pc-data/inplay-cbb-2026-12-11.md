@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Over 155.5 — Grand Canyon at Memphis (TRAILING FAVE) | 
 NEW IN-PLAY CBB: PLAY: Over 141.5 — Tennessee at Purdue (TRAILING FAVE) | pregame favorite Tennessee trails at half (Purdue leads); pace is slow (proj 138.0 vs live 141.5) — the comeback-fave rule bets Over anyway | H1 69 | as of 20:54:02 ET
 ## 2026-12-11 21:18:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 152.5 -107 — Wichita St at Kansas St (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 152.5 (gap -8.5, bar 5) | H1 72 | as of 21:18:02 ET
+## 2026-12-11 22:21:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 137.5 -115 — Prairie View at San Diego (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 137.5 (gap -7.5, bar 5) | H1 65 | as of 22:21:02 ET
