@@ -55,3 +55,5 @@ NEW IN-PLAY CBB: PLAY: Over 144.5 — Rhode Island at Tulane (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Under 165.5 -112 — Penn State at Illinois (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 165.5 (gap -17.5, bar 5) | H1 74 | as of 15:03:02 ET
 ## 2026-12-12 15:05:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 137.5 — N Illinois at Lindenwood (TRAILING FAVE) | pregame favorite N Illinois trails at half (Lindenwood leads); pace is slow (proj 120.0 vs live 137.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 15:05:01 ET
+## 2026-12-12 15:06:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 172.5 — North Florida at South Dakota (TRAILING FAVE) | pregame favorite South Dakota trails at half (North Florida leads); pace agrees (proj 174.0 vs live 172.5) — comeback-fave Over | H1 87 | as of 15:06:03 ET
