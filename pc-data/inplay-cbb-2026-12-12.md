@@ -73,3 +73,5 @@ NEW IN-PLAY CBB: PLAY: Over 148.5 — UIC at Milwaukee (TRAILING FAVE) | pregame
 NEW IN-PLAY CBB: PLAY: Under 127.5 -120 — Florida A&M at Tulsa (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 127.5 (gap -23.5, bar 5) | H1 52 | as of 15:51:02 ET
 ## 2026-12-12 15:54:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 181.5 — Arkansas St at St Thomas (2ND BITE) | 1H total 93 cleared implied 1H line 84.25 by +8.8; pace proj 186.0 vs live total 181.5 -- take the Over again at the half | H1 93 | as of 15:54:02 ET
+## 2026-12-12 15:56:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 156.5 — UC Riverside at California (TRAILING FAVE) | pregame favorite California trails at half (UC Riverside leads); pace is slow (proj 154.0 vs live 156.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 15:56:05 ET
