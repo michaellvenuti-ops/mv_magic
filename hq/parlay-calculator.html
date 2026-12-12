@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parlay Calculator — All Formats</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--red:#f85149}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:16px}
+  .wrap{max-width:780px;margin:0 auto}
+  h1{font-size:26px;margin:8px 0 4px}
+  h2{font-size:18px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 18px;font-size:14px;line-height:1.5}
+  .desc{color:var(--muted);font-size:13px;margin:0 0 14px;line-height:1.5}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  @media(max-width:560px){.grid,.grid3{grid-template-columns:1fr}}
+  label{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .field{display:flex;align-items:center;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:0 12px}
+  .field:focus-within{border-color:var(--accent)}
+  .field input,.field select{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:20px;font-weight:600;padding:11px 0;width:100%}
+  .field select{font-size:17px}
+  .field select option{background:#161b22}
+  .field .unit{color:var(--muted);font-size:15px;font-weight:600}
+  .hint{font-size:12px;color:var(--muted);margin-top:5px}
+  .parsed{font-size:13px;color:var(--accent);margin-top:5px;min-height:16px;font-weight:600}
+  .out{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .out .box{flex:1;min-width:130px;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center}
+  .out .num{font-size:21px;font-weight:700;color:var(--green)}
+  .out .num.neg{color:var(--red)}
+  .out .num.plain{color:var(--text)}
+  .out .lbl{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .note{font-size:14px;margin-top:12px;line-height:1.5}
+  button{background:#21262d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  .legrow{display:flex;gap:8px;align-items:flex-start;margin-bottom:12px}
+  .legrow .grow{flex:1}
+  .legrow .pricewrap{flex:0 0 42%}
+  @media(max-width:560px){.legrow{flex-wrap:wrap}.legrow .pricewrap{flex:1 1 100%}}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  th{color:var(--muted);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+  td:first-child,th:first-child{text-align:left;font-weight:700}
+  tr:hover td{background:#1c2128}
+  .tblwrap{overflow-x:auto}
+  .foot{color:var(--muted);font-size:12px;line-height:1.5}
+  .toggle{display:flex;gap:8px;margin:12px 0}
+  .toggle button{flex:1;padding:10px 6px;font-size:14px}
+  .toggle button.active{background:var(--accent);color:#0d1117;border-color:var(--accent)}
+  .addleg{width:100%;margin-top:4px;padding:12px;font-size:15px;border-style:dashed}
+  .combined{font-size:17px;color:var(--accent);font-weight:700;margin-top:14px;line-height:1.5}
+  td.pos{color:var(--green);font-weight:700}
+  td.neg{color:var(--red);font-weight:700}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Parlay Calculator</h1>
+  <p class="sub">Build a parlay leg by leg — each price can be typed in ANY format: <b>-110</b> or <b>+150</b> American, <b>2.25x</b> Underdog multiplier, <b>76¢</b> exchange cents, <b>52.4%</b> implied, <b>2.50</b> decimal, <b>3/2</b> fractional. The gold line under each leg shows it in all formats. Combined odds come back in every format too. Sister page: <a href="odds-converter.html">Ultimate Odds Calculator</a>.</p>
+
+  <div class="card">
+    <h2>Legs</h2>
+    <p class="desc">Name each leg and enter its price. Add as many as you like.</p>
+    <div id="legs"></div>
+    <button type="button" class="addleg" id="add-leg">+ Add leg</button>
+  </div>
+
+  <div class="card">
+    <h2>Bet Setup</h2>
+    <div class="toggle">
+      <button type="button" id="mode-straight" class="active">Straight parlay</button>
+      <button type="button" id="mode-rr">Round robin</button>
+    </div>
+    <div class="grid">
+      <div><label id="stake-label">Stake</label><div class="field"><span class="unit">$</span><input id="stake" inputmode="decimal" value="100"></div></div>
+      <div><label>Bet type</label>
+        <div class="toggle" style="margin:0">
+          <button type="button" id="type-cash" class="active">Cash bet</button>
+          <button type="button" id="type-bonus">Bonus / free bet</button>
+        </div>
+        <div class="hint">Bonus bets pay profit only — stake not returned.</div>
+      </div>
+    </div>
+    <div id="rr-controls" style="display:none">
+      <div class="grid" style="margin-top:14px">
+        <div><label>Parlay size</label><div class="field"><select id="rr-size"></select></div>
+          <div class="hint">e.g. 2s = every 2-leg combo from your legs.</div></div>
+        <div><label>Stake is…</label>
+          <div class="toggle" style="margin:0">
+            <button type="button" id="rr-per" class="active">Per combo</button>
+            <button type="button" id="rr-total">Total stake</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div><label>Profit boost (optional)</label><div class="field"><input id="boost" inputmode="decimal" placeholder="0"><span class="unit">%</span></div>
+        <div class="hint">e.g. 50 for a 50% profit boost on winnings.</div></div>
+      <div><label>Boost max stake (optional)</label><div class="field"><span class="unit">$</span><input id="boost-cap" inputmode="decimal" placeholder="no cap"></div>
+        <div class="hint">Boost applies only to winnings on this much stake.</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 id="result-title">Combined Odds &amp; Payout</h2>
+    <div class="combined" id="combined"></div>
+    <div class="out">
+      <div class="box"><div class="num" id="towin">—</div><div class="lbl" id="towin-lbl">To win (profit)</div></div>
+      <div class="box"><div class="num" id="payout">—</div><div class="lbl" id="payout-lbl">Total payout</div></div>
+      <div class="box"><div class="num plain" id="staked">—</div><div class="lbl">Total staked</div></div>
+    </div>
+    <div class="note" id="note"></div>
+    <div id="rr-table-wrap" style="display:none">
+      <div class="tblwrap" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Legs that win</th><th>Combos that pay</th><th>Payout</th><th>Net</th></tr></thead>
+        <tbody id="rr-rows"></tbody>
+      </table>
+      </div>
+      <div class="hint">Payout depends on WHICH legs win when prices differ, so a range is shown. Only combos where every leg wins pay.</div>
+    </div>
+  </div>
+
+  <p class="foot">Notes: Combined implied % is the break-even hit rate — the product of each leg's implied probability, vig included. A profit boost multiplies the profit (not the stake) on the eligible portion of the stake; the boosted odds shown are the effective price after the boost. Round robin: every combination of the chosen size is bet separately, so one leg losing kills only the combos containing it. Bonus / free bet pays profit only. Exchange cents legs (e.g. 76¢) are treated as a price like any other — fees not included.</p>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+function gcd(a,b){return b?gcd(b,a%b):a}
+function toFraction(x){
+  if(!isFinite(x)||x<=0)return'';
+  let best=[1,1],be=1e9;
+  for(let d=1;d<=200;d++){const n=Math.round(x*d);if(n<1)continue;const e=Math.abs(n/d-x);if(e<be){be=e;best=[n,d]}if(e<1e-9)break}
+  const g=gcd(best[0],best[1]);return(best[0]/g)+'/'+(best[1]/g);
+}
+function fmtAmerican(p){return p>=0.5?'-'+Math.round(p/(1-p)*100):'+'+Math.round((1-p)/p*100)}
+function fmtAmerican1(p){
+  const v=p>=0.5?-p/(1-p)*100:(1-p)/p*100;
+  const s=(v>=0?'+':'-')+Math.abs(v).toFixed(1).replace(/\.0$/,'');
+  return s;
+}
+function trimNum(v){return v.toFixed(3).replace(/0+$/,'').replace(/\.$/,'.0')}
+function fmtAll(p){
+  if(p===null||p<=0||p>=1)return'';
+  const dec=1/p;
+  return fmtAmerican(p)+'  ·  '+trimNum(dec)+'x  ·  '+(p*100).toFixed(1)+'¢  ·  '+(p*100).toFixed(1)+'%  ·  '+dec.toFixed(3)+' decimal  ·  '+toFraction(dec-1);
+}
+function money(v){return (v<0?'-$':'$')+Math.abs(v).toFixed(2)}
+function parsePrice(raw){
+  if(raw===null||raw===undefined)return null;
+  let s=String(raw).trim().toLowerCase().replace(/[$,]/g,'');
+  if(s==='')return null;
+  if(s.includes('/')){
+    const m=s.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/);
+    if(!m)return null;
+    const n=parseFloat(m[1]),d=parseFloat(m[2]);
+    return d>0?1/(1+n/d):null;
+  }
+  if(s.endsWith('x')){
+    const v=parseFloat(s);return(isFinite(v)&&v>1)?1/v:null;
+  }
+  if(s.endsWith('¢')||s.endsWith('c')){
+    const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null;
+  }
+  if(s.endsWith('%')){
+    const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null;
+  }
+  const v=parseFloat(s);
+  if(!isFinite(v)||v===0)return null;
+  if(s.startsWith('+')||s.startsWith('-')||Math.abs(v)>=100){
+    if(v>-100&&v<100)return null;
+    return v<0?(-v)/((-v)+100):100/(v+100);
+  }
+  if(v>1&&v<100)return 1/v;
+  return null;
+}
+function combos(n,k){
+  const out=[];const cur=[];
+  (function rec(start){
+    if(cur.length===k){out.push([...cur]);return}
+    for(let i=start;i<=n-(k-cur.length);i++){cur.push(i);rec(i+1);cur.pop()}
+  })(0);
+  return out;
+}
+function nCk(n,k){if(k<0||k>n)return 0;let r=1;for(let i=0;i<k;i++)r=r*(n-i)/(i+1);return Math.round(r)}
+
+let legs=[
+  {label:'Leg 1',price:'-110'},
+  {label:'Leg 2',price:'-110'}
+];
+let mode='straight',betType='cash',rrBasis='per';
+
+function renderLegs(){
+  const wrap=$('legs');wrap.innerHTML='';
+  legs.forEach((leg,i)=>{
+    const row=document.createElement('div');row.className='legrow';
+    row.innerHTML=
+      '<div class="grow"><label>Leg '+(i+1)+' label</label>'+
+      '<div class="field"><input class="leg-label" style="font-size:16px"></div></div>'+
+      '<div class="pricewrap"><label>Price (any format)</label>'+
+      '<div class="field"><input class="leg-price"></div><div class="parsed leg-parsed"></div></div>'+
+      (legs.length>1?'<button type="button" class="leg-remove" style="margin-top:22px">Remove</button>':'');
+    wrap.appendChild(row);
+    row.querySelector('.leg-label').value=leg.label;
+    row.querySelector('.leg-price').value=leg.price;
+    row.querySelector('.leg-label').addEventListener('input',e=>{leg.label=e.target.value});
+    row.querySelector('.leg-price').addEventListener('input',e=>{leg.price=e.target.value;calc()});
+    const rm=row.querySelector('.leg-remove');
+    if(rm)rm.addEventListener('click',()=>{legs.splice(i,1);renderLegs()});
+  });
+  // round-robin size options: 2..N (2..N-1 typical, N = straight)
+  const sel=$('rr-size'),prev=sel.value;
+  sel.innerHTML='';
+  for(let k=2;k<=legs.length;k++){
+    const o=document.createElement('option');o.value=k;
+    o.textContent=k+'s — '+nCk(legs.length,k)+' combos';
+    sel.appendChild(o);
+  }
+  if(prev&&+prev>=2&&+prev<=legs.length)sel.value=prev;
+  calc();
+}
+
+function boostedProfit(profit,stake){
+  const boost=parseFloat($('boost').value);
+  if(!isFinite(boost)||boost<=0||stake<=0)return{profit,boosted:false};
+  const capRaw=parseFloat($('boost-cap').value);
+  const eligible=isFinite(capRaw)&&capRaw>=0?Math.min(stake,capRaw):stake;
+  const frac=eligible/stake;
+  return{profit:profit*(frac*(1+boost/100)+(1-frac)),boosted:true,eligible};
+}
+
+function calc(){
+  const rows=[...$('legs').children];
+  const probs=legs.map((leg,i)=>{
+    const p=parsePrice(leg.price);
+    const el=rows[i]&&rows[i].querySelector('.leg-parsed');
+    if(el)el.textContent=p?fmtAll(p):'';
+    return p;
+  });
+  const stake=parseFloat($('stake').value);
+  const ok=probs.length>0&&probs.every(p=>p)&&isFinite(stake)&&stake>=0;
+  const isRR=mode==='rr'&&legs.length>=2;
+  $('rr-controls').style.display=isRR?'block':'none';
+  $('rr-table-wrap').style.display=isRR?'block':'none';
+  $('stake-label').textContent=isRR?(rrBasis==='per'?'Stake per combo':'Total stake (all combos)'):'Stake';
+  if(!ok){
+    $('combined').textContent='Enter a valid price on every leg and a stake.';
+    $('towin').textContent=$('payout').textContent=$('staked').textContent='—';
+    $('note').textContent='';$('rr-rows').innerHTML='';
+    return;
+  }
+  const bonus=betType==='bonus';
+  if(!isRR){
+    $('result-title').textContent='Combined Odds & Payout';
+    const combined=probs.reduce((a,p)=>a*p,1);
+    const rawProfit=stake*(1/combined-1);
+    const b=boostedProfit(rawProfit,stake);
+    const payout=bonus?b.profit:stake+b.profit;
+    let line=legs.length+' legs combined: '+fmtAmerican1(combined)+'  ·  '+trimNum(1/combined)+'x  ·  '+(combined*100).toFixed(1)+'¢  ·  '+(combined*100).toFixed(1)+'% implied  ·  '+(1/combined).toFixed(3)+' decimal  ·  '+toFraction(1/combined-1);
+    if(b.boosted){
+      const effP=stake/(stake+b.profit);
+      line+='<br>With boost: '+fmtAmerican1(effP)+'  ·  '+trimNum(1/effP)+'x effective';
+    }
+    $('combined').innerHTML=line;
+    $('towin').textContent=money(b.profit);
+    $('payout').textContent=money(payout);
+    $('staked').textContent=bonus?money(stake)+' bonus':money(stake);
+    $('towin-lbl').textContent='To win (profit)';
+    $('payout-lbl').textContent=bonus?'Payout (profit only)':'Total payout';
+    $('note').innerHTML='Break-even hit rate <b>'+(combined*100).toFixed(1)+'%</b>.'+
+      (b.boosted?' Boost adds <b>'+money(b.profit-rawProfit)+'</b> to the profit'+(b.eligible<stake?' (boost capped at '+money(b.eligible)+' of stake)':'')+'.':'')+
+      (bonus?' Bonus bet: you collect the profit only, stake is not returned, and you lose nothing if it misses.':'');
+    return;
+  }
+  // Round robin
+  const k=Math.min(Math.max(parseInt($('rr-size').value)||2,2),legs.length);
+  const allCombos=combos(legs.length,k);
+  const perCombo=rrBasis==='per'?stake:stake/allCombos.length;
+  const totalStaked=perCombo*allCombos.length;
+  const comboPayout=c=>{ // payout (incl. stake back if cash) if every leg in combo c wins
+    const cp=c.reduce((a,i)=>a*probs[i],1);
+    const raw=perCombo*(1/cp-1);
+    const b=boostedProfit(raw,perCombo);
+    return bonus?b.profit:perCombo+b.profit;
+  };
+  const allWinPayout=allCombos.reduce((a,c)=>a+comboPayout(c),0);
+  const cashOut=bonus?0:totalStaked;
+  $('result-title').textContent='Round Robin — '+k+'s from '+legs.length+' legs';
+  $('combined').innerHTML=allCombos.length+' combos × '+money(perCombo)+' = '+money(totalStaked)+' total'+(bonus?' (bonus money)':'');
+  $('towin').textContent=money(allWinPayout-cashOut);
+  $('payout').textContent=money(allWinPayout);
+  $('staked').textContent=bonus?money(totalStaked)+' bonus':money(totalStaked);
+  $('towin-lbl').textContent='Profit if all legs win';
+  $('payout-lbl').textContent='Payout if all legs win';
+  $('note').innerHTML='Every '+k+'-leg combination is a separate parlay. One leg losing kills only the combos containing it — the rest can still pay.';
+  // table by number of legs that win; payout depends on which, so min–max
+  let html='';
+  for(let w=legs.length;w>=0;w--){
+    const paying=nCk(w,k);
+    let lo=Infinity,hi=-Infinity;
+    combos(legs.length,w).forEach(winSet=>{
+      const win=new Set(winSet);
+      let pay=0;
+      allCombos.forEach(c=>{if(c.every(i=>win.has(i)))pay+=comboPayout(c)});
+      lo=Math.min(lo,pay);hi=Math.max(hi,pay);
+    });
+    const fmtRange=(a,b)=>Math.abs(a-b)<0.005?money(a):money(a)+' – '+money(b);
+    const netLo=lo-cashOut,netHi=hi-cashOut;
+    const netCls=netHi<-0.004?'neg':(netLo>0.004?'pos':'');
+    html+='<tr><td>'+w+' of '+legs.length+'</td><td>'+paying+' of '+allCombos.length+'</td>'+
+      '<td>'+fmtRange(lo,hi)+'</td>'+
+      '<td class="'+netCls+'">'+(Math.abs(netLo-netHi)<0.005?(netLo>=0?'+':'')+money(netLo):(netLo>=0?'+':'')+money(netLo)+' – '+(netHi>=0?'+':'')+money(netHi))+'</td></tr>';
+  }
+  $('rr-rows').innerHTML=html;
+}
+
+function setToggle(onId,offId){$(onId).classList.add('active');$(offId).classList.remove('active')}
+$('mode-straight').addEventListener('click',()=>{mode='straight';setToggle('mode-straight','mode-rr');calc()});
+$('mode-rr').addEventListener('click',()=>{mode='rr';setToggle('mode-rr','mode-straight');calc()});
+$('type-cash').addEventListener('click',()=>{betType='cash';setToggle('type-cash','type-bonus');calc()});
+$('type-bonus').addEventListener('click',()=>{betType='bonus';setToggle('type-bonus','type-cash');calc()});
+$('rr-per').addEventListener('click',()=>{rrBasis='per';setToggle('rr-per','rr-total');calc()});
+$('rr-total').addEventListener('click',()=>{rrBasis='total';setToggle('rr-total','rr-per');calc()});
+$('add-leg').addEventListener('click',()=>{
+  if(legs.length>=12){$('note').textContent='12 legs max — outcome table gets huge beyond that.';return}
+  legs.push({label:'Leg '+(legs.length+1),price:'-110'});
+  renderLegs();
+});
+['stake','boost','boost-cap'].forEach(id=>$(id).addEventListener('input',calc));
+$('rr-size').addEventListener('change',calc);
+
+renderLegs();
+</script>
+</body>
+</html>
