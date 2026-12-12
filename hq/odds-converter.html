@@ -3,27 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Odds Converter — All Formats</title>
+<title>Ultimate Betting Odds Calculator</title>
 <style>
-  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--accent2:#3fb950}
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--red:#f85149}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:16px}
-  .wrap{max-width:760px;margin:0 auto}
+  .wrap{max-width:780px;margin:0 auto}
   h1{font-size:26px;margin:8px 0 4px}
+  h2{font-size:18px;margin:0 0 4px}
   .sub{color:var(--muted);margin:0 0 18px;font-size:14px}
+  .desc{color:var(--muted);font-size:13px;margin:0 0 14px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  @media(max-width:560px){.grid,.grid3{grid-template-columns:1fr}}
   label{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
   .field{display:flex;align-items:center;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:0 12px}
   .field:focus-within{border-color:var(--accent)}
-  .field input{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:22px;font-weight:600;padding:12px 0;width:100%}
-  .field .unit{color:var(--muted);font-size:16px;font-weight:600}
+  .field input{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:20px;font-weight:600;padding:11px 0;width:100%}
+  .field .unit{color:var(--muted);font-size:15px;font-weight:600}
   .hint{font-size:12px;color:var(--muted);margin-top:5px}
-  .payout{display:flex;gap:12px;flex-wrap:wrap}
-  .payout .box{flex:1;min-width:140px;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center}
-  .payout .num{font-size:24px;font-weight:700;color:var(--accent2)}
-  .payout .lbl{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+  .parsed{font-size:13px;color:var(--accent);margin-top:5px;min-height:16px;font-weight:600}
+  .out{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .out .box{flex:1;min-width:130px;background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:12px;text-align:center}
+  .out .num{font-size:21px;font-weight:700;color:var(--green)}
+  .out .num.neg{color:var(--red)}
+  .out .num.plain{color:var(--text)}
+  .out .lbl{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+  .note{font-size:14px;margin-top:12px;line-height:1.5}
+  button{background:#21262d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  .legrow{display:flex;gap:8px;align-items:flex-start;margin-bottom:10px}
+  .legrow .grow{flex:1}
   table{width:100%;border-collapse:collapse;font-size:14px}
   th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
   th{color:var(--muted);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
@@ -35,64 +46,134 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>Odds Converter</h1>
-  <p class="sub">Type in any box — every format updates live. American, decimal, fractional, implied %, Underdog multiplier (x), and exchange cents (Novig / Kalshi).</p>
+  <h1>Ultimate Betting Odds Calculator</h1>
+  <p class="sub">Every format, every tool. Prices can be typed in ANY format anywhere: <b>-110</b> or <b>+150</b> American, <b>2.25x</b> Underdog multiplier, <b>76¢</b> exchange cents, <b>52.4%</b> implied, <b>2.50</b> decimal, <b>3/2</b> fractional. The gold line under each box shows it in all formats so you can verify.</p>
 
-  <div class="card">
+  <!-- 1. CONVERTER -->
+  <div class="card" id="sec-converter">
+    <h2>1. Odds Converter</h2>
+    <p class="desc">Type in any box — every format updates live.</p>
     <div class="grid">
-      <div>
-        <label for="american">American</label>
-        <div class="field"><input id="american" inputmode="text" value="-110"></div>
-        <div class="hint">e.g. -110 or +150</div>
-      </div>
-      <div>
-        <label for="multiplier">Multiplier (Underdog)</label>
-        <div class="field"><input id="multiplier" inputmode="decimal"><span class="unit">x</span></div>
-        <div class="hint">e.g. 2.25x or 3.45x — total return per $1</div>
-      </div>
-      <div>
-        <label for="cents">Exchange cents (Novig / Kalshi)</label>
-        <div class="field"><input id="cents" inputmode="decimal"><span class="unit">¢</span></div>
-        <div class="hint">e.g. 76.0¢ — price of a $1 contract</div>
-      </div>
-      <div>
-        <label for="implied">Implied probability</label>
-        <div class="field"><input id="implied" inputmode="decimal"><span class="unit">%</span></div>
-        <div class="hint">break-even win rate</div>
-      </div>
-      <div>
-        <label for="decimal">Decimal</label>
-        <div class="field"><input id="decimal" inputmode="decimal"></div>
-        <div class="hint">e.g. 2.50</div>
-      </div>
-      <div>
-        <label for="fractional">Fractional</label>
-        <div class="field"><input id="fractional" inputmode="text"></div>
-        <div class="hint">e.g. 3/2 — profit only, stake not included</div>
-      </div>
+      <div><label>American</label><div class="field"><input id="c-american" value="-110"></div><div class="hint">e.g. -110 or +150</div></div>
+      <div><label>Multiplier (Underdog)</label><div class="field"><input id="c-multiplier"><span class="unit">x</span></div><div class="hint">e.g. 2.25x or 3.45x</div></div>
+      <div><label>Exchange cents (Novig / Kalshi)</label><div class="field"><input id="c-cents"><span class="unit">¢</span></div><div class="hint">e.g. 76.0¢</div></div>
+      <div><label>Implied probability</label><div class="field"><input id="c-implied"><span class="unit">%</span></div><div class="hint">break-even win rate</div></div>
+      <div><label>Decimal</label><div class="field"><input id="c-decimal"></div><div class="hint">e.g. 2.50</div></div>
+      <div><label>Fractional</label><div class="field"><input id="c-fractional"></div><div class="hint">e.g. 3/2 — profit only</div></div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div><label>Stake</label><div class="field"><span class="unit">$</span><input id="c-stake" inputmode="decimal" value="100"></div></div>
+      <div><label>Or amount to win</label><div class="field"><span class="unit">$</span><input id="c-towin" inputmode="decimal"></div></div>
+    </div>
+    <div class="out">
+      <div class="box"><div class="num" id="c-profit">—</div><div class="lbl">Profit if it wins</div></div>
+      <div class="box"><div class="num" id="c-payout">—</div><div class="lbl">Total payout</div></div>
+      <div class="box"><div class="num plain" id="c-contracts">—</div><div class="lbl">Contracts at cents price</div></div>
     </div>
   </div>
 
+  <!-- 2. TWO-SIDED -->
   <div class="card">
-    <div class="grid" style="margin-bottom:14px">
-      <div>
-        <label for="stake">Stake</label>
-        <div class="field"><span class="unit">$</span><input id="stake" inputmode="decimal" value="100"></div>
-      </div>
-      <div>
-        <label for="towin">Or enter amount to win</label>
-        <div class="field"><span class="unit">$</span><input id="towin" inputmode="decimal"></div>
-      </div>
+    <h2>2. Two-Sided Market — Vig &amp; No-Vig Fair Price</h2>
+    <p class="desc">Enter both sides of a market. See the vig, each side's fair (no-vig) price, and your edge betting either side at the offered price vs fair.</p>
+    <div class="grid">
+      <div><label>Side A price</label><div class="field"><input class="price" id="t-a" value="-110"></div><div class="parsed" id="t-a-parsed"></div></div>
+      <div><label>Side B price</label><div class="field"><input class="price" id="t-b" value="-110"></div><div class="parsed" id="t-b-parsed"></div></div>
     </div>
-    <div class="payout">
-      <div class="box"><div class="num" id="profit">—</div><div class="lbl">Profit if it wins</div></div>
-      <div class="box"><div class="num" id="payout">—</div><div class="lbl">Total payout</div></div>
-      <div class="box"><div class="num" id="contracts">—</div><div class="lbl">Contracts at cents price</div></div>
+    <div class="out">
+      <div class="box"><div class="num plain" id="t-vig">—</div><div class="lbl">Vig (overround)</div></div>
+      <div class="box"><div class="num plain" id="t-hold">—</div><div class="lbl">Book hold</div></div>
+    </div>
+    <div class="note" id="t-note"></div>
+  </div>
+
+  <!-- 3. PARLAY -->
+  <div class="card">
+    <h2>3. Parlay Calculator</h2>
+    <p class="desc">Add legs in any format. Combined odds in all formats, plus payout.</p>
+    <div id="p-legs"></div>
+    <button id="p-add" type="button">+ Add leg</button>
+    <div class="grid" style="margin-top:14px">
+      <div><label>Parlay stake</label><div class="field"><span class="unit">$</span><input id="p-stake" inputmode="decimal" value="100"></div></div>
+    </div>
+    <div class="parsed" id="p-combined" style="font-size:16px;margin-top:14px"></div>
+    <div class="out">
+      <div class="box"><div class="num" id="p-profit">—</div><div class="lbl">Profit if it hits</div></div>
+      <div class="box"><div class="num" id="p-payout">—</div><div class="lbl">Total payout</div></div>
     </div>
   </div>
 
+  <!-- 4. HEDGE -->
   <div class="card">
-    <label>Reference table — tap a row to load it</label>
+    <h2>4. Hedge Calculator</h2>
+    <p class="desc">You already have a bet. Enter it plus the hedge price — get the hedge stake that locks equal profit either way, and whether the two prices are an arb.</p>
+    <div class="grid3">
+      <div><label>Original stake</label><div class="field"><span class="unit">$</span><input id="h-stake" inputmode="decimal" value="100"></div></div>
+      <div><label>Original price</label><div class="field"><input class="price" id="h-orig" value="+150"></div><div class="parsed" id="h-orig-parsed"></div></div>
+      <div><label>Hedge price (other side)</label><div class="field"><input class="price" id="h-hedge" value="-140"></div><div class="parsed" id="h-hedge-parsed"></div></div>
+    </div>
+    <div class="out">
+      <div class="box"><div class="num plain" id="h-hedgestake">—</div><div class="lbl">Hedge stake</div></div>
+      <div class="box"><div class="num" id="h-locked">—</div><div class="lbl">Locked profit either way</div></div>
+      <div class="box"><div class="num plain" id="h-arb">—</div><div class="lbl">Arb check (prices sum)</div></div>
+    </div>
+    <div class="note" id="h-note"></div>
+  </div>
+
+  <!-- 5. BONUS BET -->
+  <div class="card">
+    <h2>5. Bonus Bet / Free Bet Converter</h2>
+    <p class="desc">Bonus bets pay profit only. Put the bonus on a longshot (Underdog x format works), hedge the other side (cents works) — lock in cash either way.</p>
+    <div class="grid3">
+      <div><label>Bonus amount</label><div class="field"><span class="unit">$</span><input id="b-amount" inputmode="decimal" value="210"></div></div>
+      <div><label>Bonus-side price</label><div class="field"><input class="price" id="b-bonus" value="3.45x"></div><div class="parsed" id="b-bonus-parsed"></div></div>
+      <div><label>Hedge price (other side)</label><div class="field"><input class="price" id="b-hedge" value="76¢"></div><div class="parsed" id="b-hedge-parsed"></div></div>
+    </div>
+    <div class="out">
+      <div class="box"><div class="num plain" id="b-hedgestake">—</div><div class="lbl">Hedge stake (cash)</div></div>
+      <div class="box"><div class="num" id="b-locked">—</div><div class="lbl">Locked profit either way</div></div>
+      <div class="box"><div class="num plain" id="b-conv">—</div><div class="lbl">Conversion %</div></div>
+    </div>
+    <div class="note" id="b-note"></div>
+  </div>
+
+  <!-- 6. EV -->
+  <div class="card">
+    <h2>6. Expected Value</h2>
+    <p class="desc">Your true win probability vs the price offered.</p>
+    <div class="grid3">
+      <div><label>Your true probability</label><div class="field"><input id="e-true" inputmode="decimal" value="55"><span class="unit">%</span></div></div>
+      <div><label>Price offered</label><div class="field"><input class="price" id="e-price" value="-110"></div><div class="parsed" id="e-price-parsed"></div></div>
+      <div><label>Stake</label><div class="field"><span class="unit">$</span><input id="e-stake" inputmode="decimal" value="100"></div></div>
+    </div>
+    <div class="out">
+      <div class="box"><div class="num" id="e-ev">—</div><div class="lbl">Expected value $</div></div>
+      <div class="box"><div class="num" id="e-evpct">—</div><div class="lbl">EV % of stake</div></div>
+      <div class="box"><div class="num plain" id="e-fair">—</div><div class="lbl">Fair price at your prob</div></div>
+    </div>
+  </div>
+
+  <!-- 7. KELLY -->
+  <div class="card">
+    <h2>7. Kelly Stake Sizer</h2>
+    <p class="desc">Bankroll + your true probability + price → optimal stake. Half Kelly is the safer standard.</p>
+    <div class="grid3">
+      <div><label>Bankroll</label><div class="field"><span class="unit">$</span><input id="k-bank" inputmode="decimal" value="10000"></div></div>
+      <div><label>Your true probability</label><div class="field"><input id="k-true" inputmode="decimal" value="55"><span class="unit">%</span></div></div>
+      <div><label>Price offered</label><div class="field"><input class="price" id="k-price" value="-110"></div><div class="parsed" id="k-price-parsed"></div></div>
+    </div>
+    <div class="out">
+      <div class="box"><div class="num plain" id="k-full">—</div><div class="lbl">Full Kelly stake</div></div>
+      <div class="box"><div class="num" id="k-half">—</div><div class="lbl">Half Kelly stake</div></div>
+      <div class="box"><div class="num plain" id="k-frac">—</div><div class="lbl">Kelly % of bankroll</div></div>
+    </div>
+    <div class="note" id="k-note"></div>
+  </div>
+
+  <!-- REFERENCE -->
+  <div class="card">
+    <h2>Reference Table</h2>
+    <p class="desc">Tap a row to load it into the converter.</p>
     <div class="tblwrap">
     <table id="reftable">
       <thead><tr><th>American</th><th>Multiplier</th><th>Cents</th><th>Implied %</th><th>Decimal</th><th>Fractional</th></tr></thead>
@@ -101,115 +182,239 @@
     </div>
   </div>
 
-  <p class="foot">Notes: Multiplier (Underdog) and decimal are the same number — both are total return per $1 staked, stake included. Cents is the exchange price of a contract that pays $1.00, so cents = implied probability × 100. Fractional is profit only. Free-bet note: a bonus bet pays profit only, so a 3.45x free bet pays 2.45x the stake as profit.</p>
+  <p class="foot">Notes: Multiplier (Underdog) and decimal are the same number — total return per $1, stake included. Cents is the exchange price of a contract paying $1.00, so cents = implied % . Fractional is profit only. Bonus bets pay profit only: a 3.45x free bet pays 2.45x the stake as profit. Kelly assumes your true probability is right — if it's wrong, Kelly oversizes fast; half Kelly is the standard guardrail.</p>
 </div>
 
 <script>
-const $ = id => document.getElementById(id);
-const fields = ['american','multiplier','cents','implied','decimal','fractional'];
-let prob = null;
+const $=id=>document.getElementById(id);
 function gcd(a,b){return b?gcd(b,a%b):a}
 function toFraction(x){
-  if(!isFinite(x)||x<=0) return '';
-  let best=[1,1],bestErr=1e9;
-  for(let d=1;d<=200;d++){
-    const n=Math.round(x*d);
-    if(n<1) continue;
-    const err=Math.abs(n/d-x);
-    if(err<bestErr){bestErr=err;best=[n,d];}
-    if(err<1e-9) break;
-  }
-  const g=gcd(best[0],best[1]);
-  return (best[0]/g)+'/'+(best[1]/g);
+  if(!isFinite(x)||x<=0)return'';
+  let best=[1,1],be=1e9;
+  for(let d=1;d<=200;d++){const n=Math.round(x*d);if(n<1)continue;const e=Math.abs(n/d-x);if(e<be){be=e;best=[n,d]}if(e<1e-9)break}
+  const g=gcd(best[0],best[1]);return(best[0]/g)+'/'+(best[1]/g);
 }
-function fmtAmerican(p){
-  if(p>=0.5) return '-'+Math.round(p/(1-p)*100);
-  return '+'+Math.round((1-p)/p*100);
-}
+function fmtAmerican(p){return p>=0.5?'-'+Math.round(p/(1-p)*100):'+'+Math.round((1-p)/p*100)}
 function trimNum(v){return v.toFixed(3).replace(/0+$/,'').replace(/\.$/,'.0')}
-function render(source){
-  if(prob===null||prob<=0||prob>=1){
-    fields.forEach(f=>{ if(f!==source) $(f).value=''; });
-    $('profit').textContent=$('payout').textContent=$('contracts').textContent='—';
-    return;
-  }
-  const dec=1/prob;
-  const vals={
-    american: fmtAmerican(prob),
-    multiplier: trimNum(dec),
-    cents: (prob*100).toFixed(1),
-    implied: (prob*100).toFixed(1),
-    decimal: trimNum(dec),
-    fractional: toFraction(dec-1)
-  };
-  fields.forEach(f=>{ if(f!==source) $(f).value=vals[f]; });
-  renderPayout(source);
+function fmtAll(p){
+  if(p===null||p<=0||p>=1)return'';
+  const dec=1/p;
+  return fmtAmerican(p)+'  ·  '+trimNum(dec)+'x  ·  '+(p*100).toFixed(1)+'¢  ·  '+(p*100).toFixed(1)+'%  ·  '+toFraction(dec-1);
 }
-function renderPayout(source){
-  const stake=parseFloat($('stake').value);
-  if(prob===null||prob<=0||prob>=1||!isFinite(stake)||stake<0){
-    $('profit').textContent=$('payout').textContent=$('contracts').textContent='—';
-    return;
-  }
-  const dec=1/prob, profit=stake*(dec-1);
-  $('profit').textContent='$'+profit.toFixed(2);
-  $('payout').textContent='$'+(stake+profit).toFixed(2);
-  $('contracts').textContent=(stake/prob).toFixed(1);
-  if(source!=='towin') $('towin').value=profit.toFixed(2);
-}
-function parseField(id){
-  const raw=$(id).value.trim().replace(/[x¢%$,]/gi,'');
-  if(raw==='') return null;
-  if(id==='american'){
-    const v=parseFloat(raw);
-    if(!isFinite(v)||v===0||(v>-100&&v<100)) return null;
-    return v<0 ? (-v)/((-v)+100) : 100/(v+100);
-  }
-  if(id==='multiplier'||id==='decimal'){
-    const v=parseFloat(raw);
-    if(!isFinite(v)||v<=1) return null;
-    return 1/v;
-  }
-  if(id==='cents'||id==='implied'){
-    const v=parseFloat(raw);
-    if(!isFinite(v)||v<=0||v>=100) return null;
-    return v/100;
-  }
-  if(id==='fractional'){
-    const m=raw.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/);
-    if(!m) return null;
+function money(v){return (v<0?'-$':'$')+Math.abs(v).toFixed(2)}
+// Auto-detect price format -> implied probability
+function parsePrice(raw){
+  if(raw===null||raw===undefined)return null;
+  let s=String(raw).trim().toLowerCase().replace(/[$,]/g,'');
+  if(s==='')return null;
+  if(s.includes('/')){
+    const m=s.match(/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/);
+    if(!m)return null;
     const n=parseFloat(m[1]),d=parseFloat(m[2]);
-    if(d<=0) return null;
-    return 1/(1+n/d);
+    return d>0?1/(1+n/d):null;
   }
+  if(s.endsWith('x')){
+    const v=parseFloat(s);return(isFinite(v)&&v>1)?1/v:null;
+  }
+  if(s.endsWith('¢')||s.endsWith('c')){
+    const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null;
+  }
+  if(s.endsWith('%')){
+    const v=parseFloat(s);return(isFinite(v)&&v>0&&v<100)?v/100:null;
+  }
+  const v=parseFloat(s);
+  if(!isFinite(v)||v===0)return null;
+  if(s.startsWith('+')||s.startsWith('-')||Math.abs(v)>=100){
+    if(v>-100&&v<100)return null;
+    return v<0?(-v)/((-v)+100):100/(v+100);
+  }
+  if(v>1&&v<100)return 1/v; // decimal / multiplier
   return null;
 }
-fields.forEach(id=>{
-  $(id).addEventListener('input',()=>{ prob=parseField(id); render(id); });
-});
-$('stake').addEventListener('input',()=>renderPayout('stake'));
-$('towin').addEventListener('input',()=>{
-  const win=parseFloat($('towin').value);
-  if(prob&&prob>0&&prob<1&&isFinite(win)&&win>=0){
-    $('stake').value=(win/(1/prob-1)).toFixed(2);
-    renderPayout('towin');
+function parsedLine(inputId,outId){
+  const p=parsePrice($(inputId).value);
+  $(outId).textContent=p?fmtAll(p):'';
+  return p;
+}
+
+/* ---- 1. Converter ---- */
+const cfields=['american','multiplier','cents','implied','decimal','fractional'];
+let cprob=null;
+function cParse(id){
+  const raw=$('c-'+id).value.trim();
+  if(id==='multiplier')return parsePrice(raw+'x');
+  if(id==='cents')return parsePrice(raw+'¢');
+  if(id==='implied')return parsePrice(raw+'%');
+  if(id==='american')return parsePrice(raw.startsWith('+')||raw.startsWith('-')?raw:(parseFloat(raw)>=100?'+'+raw:raw));
+  return parsePrice(raw);
+}
+function cRender(source){
+  if(cprob===null||cprob<=0||cprob>=1){
+    cfields.forEach(f=>{if(f!==source)$('c-'+f).value=''});
+    $('c-profit').textContent=$('c-payout').textContent=$('c-contracts').textContent='—';return;
   }
+  const dec=1/cprob;
+  const vals={american:fmtAmerican(cprob),multiplier:trimNum(dec),cents:(cprob*100).toFixed(1),
+    implied:(cprob*100).toFixed(1),decimal:trimNum(dec),fractional:toFraction(dec-1)};
+  cfields.forEach(f=>{if(f!==source)$('c-'+f).value=vals[f]});
+  cPayout(source);
+}
+function cPayout(source){
+  const stake=parseFloat($('c-stake').value);
+  if(!cprob||!isFinite(stake)||stake<0){$('c-profit').textContent=$('c-payout').textContent=$('c-contracts').textContent='—';return}
+  const profit=stake*(1/cprob-1);
+  $('c-profit').textContent=money(profit);
+  $('c-payout').textContent=money(stake+profit);
+  $('c-contracts').textContent=(stake/cprob).toFixed(1);
+  if(source!=='towin')$('c-towin').value=profit.toFixed(2);
+}
+cfields.forEach(f=>$('c-'+f).addEventListener('input',()=>{cprob=cParse(f);cRender(f)}));
+$('c-stake').addEventListener('input',()=>cPayout('stake'));
+$('c-towin').addEventListener('input',()=>{
+  const win=parseFloat($('c-towin').value);
+  if(cprob&&isFinite(win)&&win>=0){$('c-stake').value=(win/(1/cprob-1)).toFixed(2);cPayout('towin')}
 });
+
+/* ---- 2. Two-sided ---- */
+function twoSided(){
+  const pa=parsedLine('t-a','t-a-parsed'),pb=parsedLine('t-b','t-b-parsed');
+  if(!pa||!pb){$('t-vig').textContent=$('t-hold').textContent='—';$('t-note').textContent='';return}
+  const sum=pa+pb,vig=sum-1,hold=1-1/sum;
+  $('t-vig').textContent=(vig*100).toFixed(2)+'%';
+  $('t-hold').textContent=(hold*100).toFixed(2)+'%';
+  const fa=pa/sum,fb=pb/sum;
+  const edgeA=(fa/pa-1)*100,edgeB=(fb/pb-1)*100;
+  $('t-note').innerHTML=
+    '<b>Side A fair:</b> '+fmtAll(fa)+' &nbsp;|&nbsp; edge betting A at offered price: <b>'+edgeA.toFixed(2)+'%</b><br>'+
+    '<b>Side B fair:</b> '+fmtAll(fb)+' &nbsp;|&nbsp; edge betting B at offered price: <b>'+edgeB.toFixed(2)+'%</b>'+
+    (sum<1?'<br><b style="color:var(--green)">Prices sum under 100% — this is an arb.</b>':'');
+}
+
+/* ---- 3. Parlay ---- */
+let legCount=0;
+function addLeg(val){
+  legCount++;
+  const row=document.createElement('div');
+  row.className='legrow';
+  row.innerHTML='<div class="grow"><label>Leg price (any format)</label>'+
+    '<div class="field"><input class="price p-leg" value="'+(val||'-110')+'"></div>'+
+    '<div class="parsed p-leg-parsed"></div></div>'+
+    '<button type="button" class="p-remove" style="margin-top:22px">Remove</button>';
+  $('p-legs').appendChild(row);
+  row.querySelector('.p-leg').addEventListener('input',parlay);
+  row.querySelector('.p-remove').addEventListener('click',()=>{row.remove();parlay()});
+  parlay();
+}
+function parlay(){
+  const legs=[...document.querySelectorAll('.p-leg')];
+  let combined=1,ok=legs.length>0;
+  legs.forEach(inp=>{
+    const p=parsePrice(inp.value);
+    inp.closest('.legrow').querySelector('.p-leg-parsed').textContent=p?fmtAll(p):'';
+    if(!p)ok=false;else combined*=p;
+  });
+  const stake=parseFloat($('p-stake').value);
+  if(!ok||combined<=0||combined>=1||!isFinite(stake)){
+    $('p-combined').textContent='';$('p-profit').textContent=$('p-payout').textContent='—';return;
+  }
+  $('p-combined').textContent='Combined ('+legs.length+' legs): '+fmtAll(combined);
+  const profit=stake*(1/combined-1);
+  $('p-profit').textContent=money(profit);
+  $('p-payout').textContent=money(stake+profit);
+}
+$('p-add').addEventListener('click',()=>addLeg('-110'));
+$('p-stake').addEventListener('input',parlay);
+
+/* ---- 4. Hedge ---- */
+function hedge(){
+  const stake=parseFloat($('h-stake').value);
+  const po=parsedLine('h-orig','h-orig-parsed'),ph=parsedLine('h-hedge','h-hedge-parsed');
+  if(!po||!ph||!isFinite(stake)||stake<0){
+    $('h-hedgestake').textContent=$('h-locked').textContent=$('h-arb').textContent='—';$('h-note').textContent='';return;
+  }
+  const payout=stake/po,hedgeStake=payout*ph,locked=payout-stake-hedgeStake,sum=po+ph;
+  $('h-hedgestake').textContent=money(hedgeStake);
+  const lk=$('h-locked');lk.textContent=money(locked);lk.className='num'+(locked<0?' neg':'');
+  $('h-arb').textContent=(sum*100).toFixed(1)+'%';
+  $('h-note').innerHTML=sum<1
+    ?'<b style="color:var(--green)">ARB:</b> prices sum to '+(sum*100).toFixed(2)+'% — edge '+((1-sum)*100).toFixed(2)+'% before fees. Locked profit is guaranteed either way.'
+    :'Prices sum to '+(sum*100).toFixed(2)+'% — no arb (vig '+((sum-1)*100).toFixed(2)+'%). Hedging locks '+(locked>=0?'a profit':'a loss')+' of '+money(Math.abs(locked))+' either way vs riding the original bet.';
+}
+
+/* ---- 5. Bonus bet ---- */
+function bonus(){
+  const amt=parseFloat($('b-amount').value);
+  const pb=parsedLine('b-bonus','b-bonus-parsed'),ph=parsedLine('b-hedge','b-hedge-parsed');
+  if(!pb||!ph||!isFinite(amt)||amt<0){
+    $('b-hedgestake').textContent=$('b-locked').textContent=$('b-conv').textContent='—';$('b-note').textContent='';return;
+  }
+  const bonusProfit=amt*(1/pb-1);
+  const H=amt*((1-pb)/pb)*ph;
+  const locked=H*(1-ph)/ph;
+  $('b-hedgestake').textContent=money(H);
+  $('b-locked').textContent=money(locked);
+  $('b-conv').textContent=(locked/amt*100).toFixed(1)+'%';
+  $('b-note').innerHTML='Bonus side wins: bonus pays '+money(bonusProfit)+' profit, hedge loses '+money(H)+' → net <b>'+money(bonusProfit-H)+'</b>. '+
+    'Hedge side wins: hedge profits '+money(locked)+', bonus expires worthless → net <b>'+money(locked)+'</b>. Same either way.';
+}
+
+/* ---- 6. EV ---- */
+function ev(){
+  const q=parseFloat($('e-true').value)/100;
+  const p=parsedLine('e-price','e-price-parsed');
+  const stake=parseFloat($('e-stake').value);
+  if(!p||!isFinite(q)||q<=0||q>=1||!isFinite(stake)){
+    $('e-ev').textContent=$('e-evpct').textContent=$('e-fair').textContent='—';return;
+  }
+  const evv=stake*(q/p-1);
+  const e1=$('e-ev');e1.textContent=money(evv);e1.className='num'+(evv<0?' neg':'');
+  const e2=$('e-evpct');e2.textContent=(evv/stake*100).toFixed(2)+'%';e2.className='num'+(evv<0?' neg':'');
+  $('e-fair').textContent=fmtAmerican(q);
+}
+
+/* ---- 7. Kelly ---- */
+function kelly(){
+  const bank=parseFloat($('k-bank').value);
+  const q=parseFloat($('k-true').value)/100;
+  const p=parsedLine('k-price','k-price-parsed');
+  if(!p||!isFinite(q)||q<=0||q>=1||!isFinite(bank)){
+    $('k-full').textContent=$('k-half').textContent=$('k-frac').textContent='—';$('k-note').textContent='';return;
+  }
+  const b=(1-p)/p,f=(b*q-(1-q))/b;
+  if(f<=0){
+    $('k-full').textContent='$0.00';$('k-half').textContent='$0.00';$('k-frac').textContent=(f*100).toFixed(2)+'%';
+    $('k-note').innerHTML='No edge at your probability — Kelly says <b>do not bet</b>.';
+    return;
+  }
+  $('k-full').textContent=money(bank*f);
+  $('k-half').textContent=money(bank*f/2);
+  $('k-frac').textContent=(f*100).toFixed(2)+'%';
+  $('k-note').innerHTML='Edge: '+((q/p-1)*100).toFixed(2)+'% EV. Half Kelly keeps most of the growth with far less variance.';
+}
+
+/* wire up */
+['t-a','t-b'].forEach(id=>$(id).addEventListener('input',twoSided));
+['h-stake','h-orig','h-hedge'].forEach(id=>$(id).addEventListener('input',hedge));
+['b-amount','b-bonus','b-hedge'].forEach(id=>$(id).addEventListener('input',bonus));
+['e-true','e-price','e-stake'].forEach(id=>$(id).addEventListener('input',ev));
+['k-bank','k-true','k-price'].forEach(id=>$(id).addEventListener('input',kelly));
+
+/* reference table */
 const steps=[-500,-450,-400,-350,-300,-275,-250,-225,-200,-190,-180,-170,-160,-150,-145,-140,-135,-130,-125,-120,-115,-110,-105,-102,-100,
              100,102,105,110,115,120,125,130,135,140,145,150,160,170,180,190,200,225,250,275,300,350,400,450,500];
 const tbody=document.querySelector('#reftable tbody');
 steps.forEach(a=>{
-  const p=a<0?(-a)/((-a)+100):100/(a+100);
-  const dec=1/p;
+  const p=a<0?(-a)/((-a)+100):100/(a+100),dec=1/p;
   const tr=document.createElement('tr');
   tr.innerHTML='<td>'+(a>0?'+'+a:a)+'</td><td>'+dec.toFixed(2)+'x</td><td>'+(p*100).toFixed(1)+'¢</td><td>'+(p*100).toFixed(1)+'%</td><td>'+dec.toFixed(2)+'</td><td>'+toFraction(dec-1)+'</td>';
   tr.style.cursor='pointer';
-  tr.title='Tap to load';
-  tr.addEventListener('click',()=>{ prob=p; render(null); window.scrollTo({top:0,behavior:'smooth'}); });
+  tr.addEventListener('click',()=>{cprob=p;cRender(null);window.scrollTo({top:0,behavior:'smooth'})});
   tbody.appendChild(tr);
 });
-prob=parseField('american');
-render('american');
+
+/* init */
+cprob=cParse('american');cRender('american');
+twoSided();addLeg('-110');addLeg('-110');hedge();bonus();ev();kelly();
 </script>
 </body>
 </html>
