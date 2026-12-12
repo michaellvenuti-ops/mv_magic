@@ -81,3 +81,5 @@ NEW IN-PLAY CBB: PLAY: Over 122.5 — Louisiana at Oral Roberts (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Over 171.5 — St John's at Alabama (TRAILING FAVE) | pregame favorite St John's trails at half (Alabama leads); pace is slow (proj 154.0 vs live 171.5) — the comeback-fave rule bets Over anyway | H1 77 | as of 16:24:05 ET
 ## 2026-12-12 16:24:35 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 168.5 — Texas Southern at Georgia St (TRAILING FAVE) | pregame favorite Georgia St trails at half (Texas Southern leads); pace agrees (proj 184.0 vs live 168.5) — comeback-fave Over | H1 92 | as of 16:24:05 ET
+## 2026-12-12 16:44:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 134.5 -107 — Washington St at UNLV (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 134.5 (gap -26.5, bar 5) | H1 54 | as of 16:44:02 ET
