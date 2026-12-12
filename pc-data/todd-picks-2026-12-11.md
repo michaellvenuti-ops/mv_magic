@@ -11,3 +11,5 @@ NEW TODD PLAY: 1st Half Total 68.5 -110 :: raw: "@everyone un68.5 -110 1h utsa c
 NEW TODD PLAY: Total 81.5 -115 :: raw: "@everyone ov81.5 -115 Denver team tot" :: msg 1580999431728275527 :: posted 2026-12-11T17:27:18.073Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-11 19:09:02 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 44.5 -120 :: raw: "@everyone ov44.5 1h tt nc state -120" :: msg 1581100431759777823 :: posted 2026-12-12T00:08:38.357Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-11 19:30:35 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 75.5 -125 :: raw: "@everyone ov75.5 -125 1h army" :: msg 1581105828390502431 :: posted 2026-12-12T00:30:05.014Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
