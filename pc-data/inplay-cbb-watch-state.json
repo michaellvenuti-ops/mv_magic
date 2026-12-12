@@ -1490,12 +1490,15 @@
   "401921035": {
    "matchup": "UNC Wilmington at GA Southern",
    "date": "2026-12-12",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 5.5,
    "fav_team": "UNC Wilmington",
    "dog_team": "GA Southern",
-   "pregame_total": 163.5
+   "pregame_total": 163.5,
+   "alerted_at": "2026-12-12T17:54:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 154.5 \u2014 UNC Wilmington at GA Southern (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 154.5 (gap -16.5, bar 5) | H1 69 | as of 17:54:02 ET"
   },
   "401917569": {
    "matchup": "Utah Valley at Pacific",
@@ -1650,7 +1653,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "away",
-   "spread": 1.5,
+   "spread": 2.5,
    "fav_team": "Colgate",
    "dog_team": "Iona",
    "pregame_total": 132.5
