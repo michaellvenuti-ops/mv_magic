@@ -23340,3 +23340,10 @@
 [2026-12-12 06:24:22 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
 [2026-12-12 06:26:08 ET] odds_recorder.py: OK in 76s — SUMMARY: recorded 42 events (18 with odds), db total 399699 snapshots / 2871 events, feeds ok 6 fail 0
 [2026-12-12 06:28:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 06:30:10 ET] sync_to_github.py: OK in 91s —   ok: team-total-middles-board-pc.html
+[2026-12-12 06:30:10 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 06:31:12 ET] odds_recorder.py: OK in 1s — SUMMARY: recorded 42 events (18 with odds), db total 399741 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 06:36:13 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 42 events (18 with odds), db total 399783 snapshots / 2871 events, feeds ok 6 fail 0
+[2026-12-12 06:38:19 ET] dh_arbitrage.py: FAILED (exit 2) in 96s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 06:41:14 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 85s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 06:41:14 ET] syncing to GitHub (regular 10-minute sync)
