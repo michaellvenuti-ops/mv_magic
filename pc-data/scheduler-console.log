@@ -23595,3 +23595,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 11:50:18 ET] correlated_parlay.py: OK in 2s — correlated-parlay: 3 candidates banked; no priced flags (SGP pricing unavailable or below fair).
 [2026-12-12 11:52:21 ET] dh_derivative_ev.py: FAILED (exit 2) in 123s — derivative-ev: session OK but the +EV finder rendered no table rows — body dumped to C:\Users\venut\pc-scans\data\dump-derivative-ev-2026-12-12.txt. No prices i
 [2026-12-12 11:52:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 11:55:00 ET] sync_to_github.py: OK in 159s —   ok: team-total-middles-board-pc.html
+[2026-12-12 11:55:01 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 11:56:15 ET] odds_recorder.py: OK in 44s — SUMMARY: recorded 143 events (130 with odds), db total 400976 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 11:58:08 ET] dh_arbitrage.py: FAILED (exit 2) in 113s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 11:59:46 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 98s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 12:00:13 ET] wide_builds.py: OK in 20s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 12:03:03 ET] dh_low_holds.py: FAILED (exit 2) in 170s — low-holds: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 12:14:19 ET] dh_game_middles.py: FAILED (exit 2) in 676s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-12 12:17:54 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 215s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-12 12:41:14 ET] dh_key_number_middles.py: FAILED (exit 2) in 1400s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-12 12:45:36 ET] costco_gold.py: OK in 262s — SUMMARY: 8 items, prices 0/8, in-stock flags: 0, rate_limited: ['1943308'], errors: 0
+[2026-12-12 12:45:45 ET] public_fade.py: OK in 9s
+[2026-12-12 12:49:57 ET] dh_positive_ev.py: OK in 251s — positive-ev: 0 new plays (0 game-total UNDERs retired, inverse still tracked); 0 CSV rows (regular + inverse) in C:\Users\venut\pc-scans\data\positive-ev-2026-1
+[2026-12-12 12:51:44 ET] wong_teasers.py: OK in 108s — wong-teasers: 3 legs, 3 pairs, 0 triples banked.
+[2026-12-12 12:51:45 ET] syncing to GitHub (regular 10-minute sync)
