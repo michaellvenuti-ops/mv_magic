@@ -23707,3 +23707,23 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 17:31:42 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 147s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-12 17:54:21 ET] dh_key_number_middles.py: FAILED (exit 2) in 1358s — key-number-middles: zero middles parsed — send a dump back. No state written.
 [2026-12-12 17:54:21 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 17:56:45 ET] sync_to_github.py: OK in 144s —   ok: team-total-middles-board-pc.html
+[2026-12-12 17:56:45 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-12 17:57:19 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 143 events (56 with odds), db total 401977 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 17:57:20 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 18:20:04 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 1363s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-12 18:20:46 ET] hung_number.py: FAILED (exit 2) in 42s — write state. Re-run with --dump and send the dump file.
+[2026-12-12 18:20:49 ET] rlm.py: OK in 3s
+[2026-12-12 18:20:51 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-12 18:20:53 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-12 18:31:53 ET] dh_prop_middles.py: FAILED (exit 2) in 660s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-12 18:43:49 ET] dh_sog_middles.py: FAILED (exit 2) in 716s — sog-middles: filter cleared — button reads 'Filters: Off'.
+[2026-12-12 18:43:52 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -1.9c vs +EV
+[2026-12-12 18:43:53 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-12 18:43:54 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 342 total tallied.
+[2026-12-12 18:43:56 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 2 new, 0 unverified, 509 total tallied.
+[2026-12-12 18:44:01 ET] ncaab_first_score.py: OK in 5s — ncaab-first-score: 19 new, 2 unverified, 2018 total tallied.
+[2026-12-12 18:44:03 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 1 new, 0 unverified, 900 total tallied.
+[2026-12-12 18:44:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
+[2026-12-12 18:44:05 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
+[2026-12-12 18:44:05 ET] syncing to GitHub (regular 10-minute sync)
