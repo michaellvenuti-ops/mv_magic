@@ -37,3 +37,7 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 — Stonehill at UMass Lowell (2ND BITE) | 1H 
 NEW IN-PLAY CBB: PLAY: Under 134.5 -120 — Merrimack at Michigan St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 134.5 (gap -6.5, bar 5) | H1 64 | as of 14:50:03 ET
 ## 2026-12-12 14:51:22 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 169.5 — West Georgia at Vanderbilt (2ND BITE) | 1H total 85 cleared implied 1H line 79.75 by +5.2; pace proj 170.0 vs live total 169.5 -- take the Over again at the half | H1 85 | as of 14:50:03 ET
+## 2026-12-12 14:51:47 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 157.5 — Toledo at W Michigan (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 157.5 (gap -15.5, bar 5) | H1 71 | as of 14:50:03 ET
+## 2026-12-12 14:52:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — Merrimack at Michigan St (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 133.5 (gap -5.5, bar 5) | H1 64 | as of 14:52:04 ET
