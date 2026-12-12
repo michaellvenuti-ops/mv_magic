@@ -35,3 +35,18 @@
 - 2026-12-11: Northern Iowa Panthers @ UC Irvine Anteaters — first: UC Irvine Anteaters (2PT, 0:32 in); lead changes 8; final 79-89
 - 2026-12-11: Montana State Bobcats @ San Diego State Aztecs — first: Montana State Bobcats (2PT, 0:22 in); lead changes 1; final 60-81
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T15:29:18-05:00 -- NCAAB FIRST SCORE (PC): 13 new final(s) tallied; season 1970 games through 2026-12-12
+- 2026-12-12: UCF Knights @ Indiana Hoosiers — first: Indiana Hoosiers (3PT, 1:11 in); lead changes 10; final 80-82
+- 2026-12-12: Wisconsin Badgers @ Villanova Wildcats — first: Wisconsin Badgers (2PT, 0:15 in); lead changes 13; final 52-60
+- 2026-12-12: George Washington Revolutionaries @ Boston College Eagles — first: Boston College Eagles (3PT, 2:54 in); lead changes 3; final 77-74
+- 2026-12-12: North Carolina Tar Heels @ Georgetown Hoyas — first: Georgetown Hoyas (2PT, 0:21 in); lead changes 3; final 79-71
+- 2026-12-12: Old Dominion Monarchs @ George Mason Patriots — first: George Mason Patriots (3PT, 0:17 in); lead changes 6; final 70-79
+- 2026-12-12: Missouri State Bears @ Tarleton State Texans — first: Tarleton State Texans (FT, 1:08 in); lead changes 4; final 58-66
+- 2026-12-12: Virginia Lynchburg Dragons @ Wofford Terriers — first: Virginia Lynchburg Dragons (2PT, 0:16 in); lead changes 1; final 41-128
+- 2026-12-12: Boston University Terriers @ Maine Black Bears — first: Maine Black Bears (2PT, 0:30 in); lead changes 1; final 75-49
+- 2026-12-12: UMBC Retrievers @ Wagner Seahawks — first: UMBC Retrievers (2PT, 0:18 in); lead changes 5; final 51-62
+- 2026-12-12: Dartmouth Big Green @ New Hampshire Wildcats — first: Dartmouth Big Green (3PT, 0:29 in); lead changes 4; final 87-75
+- 2026-12-12: Princeton Tigers @ Long Island University Sharks — first: Princeton Tigers (2PT, 0:18 in); lead changes 9; final 83-84
+- 2026-12-12: Campbell Fighting Camels @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (FT, 0:57 in); lead changes 1; final 75-71
+- 2026-12-12: Miami (OH) RedHawks @ High Point Panthers — first: High Point Panthers (FT, 0:26 in); lead changes 10; final 69-92
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
