@@ -10,3 +10,4 @@
 ## 2026-12-12T11:26:59-05:00 — 16 games, 0 leads credited, 1 started games skipped
 ## 2026-12-12T13:35:10-05:00 — pack move, never credited: Navy @ Army | 2026-12-12 total (BetMGM, Caesars, DraftKings, Fanatics, Kalshi)
 ## 2026-12-12T13:35:11-05:00 — 16 games, 0 leads credited, 1 started games skipped
+## 2026-12-12T15:14:41-05:00 — 16 games, 0 leads credited, 2 started games skipped
