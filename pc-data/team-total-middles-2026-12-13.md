@@ -9,3 +9,5 @@ NEW MIDDLE: KXNFLTEAMTOTAL-26DEC13TENDET Tennessee team total: Kalshi YES over 1
 NEW MIDDLE: KXNFLTEAMTOTAL-26DEC13TENDET Tennessee team total: Kalshi YES over 17.5 @ 36c (+178) / Kalshi NO over 20.5 @ 65c (-186) :: both win on 18-20 (key 20, modeled 10.1%), combined 101c per $1 pair
 ## 2026-12-13T17:53:31-05:00 — team-total-middles (Kalshi KXNFLTEAMTOTAL; key team scores 17/20/24/27): 1 NEW + 0 CHANGED middles
 NEW MIDDLE: KXNFLTEAMTOTAL-26DEC13LACLV Las Vegas team total: Kalshi YES over 17.5 @ 57c (-133) / Kalshi NO over 21.5 @ 53c (-113) :: both win on 18-21 (key 20, modeled 13.8%), combined 110c per $1 pair
+## 2026-12-13T18:27:21-05:00 — team-total-middles (Kalshi KXNFLTEAMTOTAL; key team scores 17/20/24/27): 1 NEW + 0 CHANGED middles
+NEW MIDDLE: KXNFLTEAMTOTAL-26DEC13LACLV Las Vegas team total: Kalshi YES over 14.5 @ 62c (-163) / Kalshi NO over 17.5 @ 41c (+144) :: both win on 15-17 (key 17, modeled 11.3%), combined 103c per $1 pair
