@@ -71,3 +71,4 @@ NFL CHI Bears MIA Dolphins Today 1:00 PM / Today 1:00 PM / table / Rush Yds K. M
 NFL CHI Bears MIA Dolphins Today 1:00 PM / Today 1:00 PM / table / Rush Yds K. Monangai Under 80.5 / Alt Rush Yds K. Monangai 70+ / table | FanDuel | Bet365 w10.5 :: {'side': '-113 $1,000 FanDuel Rush Yds K. Monangai Under 80.5', 'line': 80.5, 'price': '-113', 'book': 'FanDuel', 'stake': 1000.0} / {'side': '+105 $919 Bet365 Alt Rush Yds K. Monangai 70+', 'line': 70.0, 'price': '105', 'book': 'Bet365', 'stake': 919.0}
 ## 2026-12-13T09:37:38-05:00 — game-middles: 499 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-13T10:09:16-05:00 — game-middles: 498 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-13T10:41:45-05:00 — game-middles: 497 + 0 rows parsed (qualifying only) — 0 NEW middles
