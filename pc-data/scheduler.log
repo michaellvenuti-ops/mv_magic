@@ -24538,3 +24538,13 @@
 [2026-12-13 12:01:42 ET] dh_key_number_middles.py: OK in 158s — key-number-middles: 52 basketball rows excluded (football-only rule).
 [2026-12-13 12:02:13 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL NO Saints CAR Panthers Today 1:00 PM — Pass Yds B. Young — Over 249.5 Bally Bet +114 ($93) / Under 253.5 HardRock -115 ($107) — both win 250, 251
 [2026-12-13 12:02:13 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-13 12:03:21 ET] sync_to_github.py: OK in 68s —   ok: team-total-middles-board-pc.html
+[2026-12-13 12:03:46 ET] notify.py: OK in 25s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 12:03:48 ET] steam_side.py: OK in 2s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 12:04:20 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (91 with odds), db total 422608 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 12:09:29 ET] dh_basketball_key_middles.py: OK in 219s — basketball-key-middles: no new basketball middles.
+[2026-12-13 12:10:04 ET] odds_recorder.py: OK in 5s — SUMMARY: recorded 112 events (90 with odds), db total 422720 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 12:11:15 ET] dh_prop_middles.py: FAILED (exit 2) in 71s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-13 12:12:29 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NFL TEN Titans DET Lions Today 1:00 PM / Today 1:00 PM / table / Receptions A. St. Brown Under 7.5 / Alt Receptions A. St. Brown 8+ / table | BetMGM 
+[2026-12-13 12:14:10 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 71s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-13 12:14:10 ET] syncing to GitHub (regular 10-minute sync)
