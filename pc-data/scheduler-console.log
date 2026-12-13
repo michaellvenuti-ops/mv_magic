@@ -23789,3 +23789,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 21:34:27 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
 [2026-12-12 21:34:28 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-12 21:34:28 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 21:38:00 ET] sync_to_github.py: OK in 211s —   ok: team-total-middles-board-pc.html
+[2026-12-12 21:39:22 ET] notify.py: OK in 77s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-12 21:40:34 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 143 events (24 with odds), db total 402692 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 21:41:59 ET] dh_arbitrage.py: FAILED (exit 2) in 85s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 21:43:17 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 79s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 21:43:19 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 21:45:17 ET] dh_low_holds.py: FAILED (exit 2) in 118s — low-holds: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 21:45:48 ET] dh_game_middles.py: OK in 31s — DarkHorse check unavailable (signed out) — game-middles skipped, no prices invented.
+[2026-12-12 21:46:21 ET] dh_nhl_totals_middles.py: OK in 33s — DarkHorse check unavailable (signed out) — nhl-totals-middles skipped, no prices invented.
+[2026-12-12 21:46:54 ET] dh_key_number_middles.py: OK in 33s — DarkHorse check unavailable (signed out) — key-number-middles skipped, no prices invented.
+[2026-12-12 21:48:12 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 143 events (23 with odds), db total 402835 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 21:48:13 ET] syncing to GitHub (regular 10-minute sync)
