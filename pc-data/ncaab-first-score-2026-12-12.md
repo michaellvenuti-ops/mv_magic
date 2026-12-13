@@ -102,3 +102,16 @@
 - 2026-12-12: Northwestern Wildcats @ Michigan Wolverines — first: Northwestern Wildcats (2PT, 1:22 in); lead changes 3; final 74-90
 - 2026-12-12: Clemson Tigers @ TCU Horned Frogs — first: TCU Horned Frogs (3PT, 0:37 in); lead changes 8; final 53-69
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T20:19:21-05:00 -- NCAAB FIRST SCORE (PC): 11 new final(s) tallied; season 2029 games through 2026-12-12
+- 2026-12-12: Idaho Vandals @ South Dakota State Jackrabbits — first: Idaho Vandals (3PT, 0:39 in); lead changes 15; final 87-94
+- 2026-12-12: Seton Hall Pirates @ Rutgers Scarlet Knights — first: Rutgers Scarlet Knights (2PT, 1:18 in); lead changes 7; final 67-64
+- 2026-12-12: East Tennessee State Buccaneers @ Jacksonville State Gamecocks — first: East Tennessee State Buccaneers (3PT, 0:25 in); lead changes 9; final 72-75
+- 2026-12-12: George Fox Bruins @ Portland State Vikings — first: Portland State Vikings (2PT, 0:13 in); lead changes 0; final 53-104
+- 2026-12-12: UNC Wilmington Seahawks @ Georgia Southern Eagles — first: Georgia Southern Eagles (3PT, 0:26 in); lead changes 1; final 78-68
+- 2026-12-12: Utah Valley Wolverines @ Pacific Tigers — first: Utah Valley Wolverines (3PT, 0:18 in); lead changes 1; final 57-77
+- 2026-12-12: Mercyhurst Lakers @ Syracuse Orange — first: Syracuse Orange (2PT, 0:12 in); lead changes 0; final 51-91
+- 2026-12-12: Montana Grizzlies @ Cal Poly Mustangs — first: Cal Poly Mustangs (2PT, 0:23 in); lead changes 5; final 61-60
+- 2026-12-12: Justice Lions @ Idaho State Bengals — first: Justice Lions (2PT, 0:50 in); lead changes 9; final 81-97
+- 2026-12-12: Elon Phoenix @ Richmond Spiders — first: Elon Phoenix (FT, 0:36 in); lead changes 5; final 68-87
+- 2026-12-12: Florida International Panthers @ Xavier Musketeers — first: Xavier Musketeers (2PT, 0:38 in); lead changes 0; final 73-92
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
