@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Under 146.5 -110 — LSU at Houston (PACE) | pace proj 13
 NEW IN-PLAY CBB: PLAY: Over 173.5 -110 — Lipscomb at E Kentucky (2ND BITE) | 1H total 89 cleared implied 1H line 79.75 by +9.2; pace proj 178.0 vs live total 173.5 -- take the Over again at the half | H1 89 | as of 16:47:02 ET
 ## 2026-12-13 16:50:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -125 — Alabama St at Auburn (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 133.5 (gap -15.5, bar 5) | H1 59 | as of 16:50:02 ET
+## 2026-12-13 16:55:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 124.5 -120 — Drexel at NJIT (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 124.5 (gap -16.5, bar 5) | H1 54 | as of 16:55:02 ET
