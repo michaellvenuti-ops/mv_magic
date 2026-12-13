@@ -24,3 +24,4 @@ NEW FLAG: FBS Navy @ Army | 2026-12-13 — Fanatics still dealing spread 3.5 on 
 ## 2026-12-13T13:08:08-05:00 — 1 games, 0 steam events, 0 NEW flags
 ## 2026-12-13T13:43:16-05:00 — 1 games, 0 steam events, 0 NEW flags
 ## 2026-12-13T14:16:03-05:00 — 1 games, 0 steam events, 0 NEW flags
+## 2026-12-13T14:47:09-05:00 — 1 games, 0 steam events, 0 NEW flags
