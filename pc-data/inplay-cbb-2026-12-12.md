@@ -141,3 +141,5 @@ NEW IN-PLAY CBB: PLAY: Under 137.5 -120 — Canisius at Duquesne (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 128.5 — Yale at Santa Barbara (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 128.5 (gap -20.5, bar 5) | H1 54 | as of 20:48:03 ET
 ## 2026-12-12 20:49:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 173.5 — S Illinois at Little Rock (2ND BITE) | 1H total 92 cleared implied 1H line 77.75 by +14.2; pace proj 184.0 vs live total 173.5 -- take the Over again at the half | H1 92 | as of 20:49:02 ET
+## 2026-12-12 20:52:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 161.5 -110 — IU Indy at Loyola Chicago (PACE) | pace proj 156.0 (H1 78 x 2) vs live total 161.5 (gap -5.5, bar 5) | H1 78 | as of 20:52:03 ET
