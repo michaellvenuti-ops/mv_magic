@@ -8082,52 +8082,52 @@
    "winner": "New York Rangers"
   },
   {
-   "date": "2026-12-12",
    "away": "Anaheim Ducks",
-   "home": "Buffalo Sabres",
+   "date": "2026-12-12",
+   "final": "2-3",
    "first": "Buffalo Sabres",
+   "first_elapsed_sec": 426,
+   "first_scorer": "Peyton Krebs",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Peyton Krebs",
-   "first_elapsed_sec": 426,
-   "winner": "Buffalo Sabres",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "home": "Buffalo Sabres",
    "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "shootout": false,
    "ties": 2,
-   "final": "2-3"
+   "winner": "Buffalo Sabres"
   },
   {
-   "date": "2026-12-12",
    "away": "Edmonton Oilers",
-   "home": "Ottawa Senators",
+   "date": "2026-12-12",
+   "final": "1-0",
    "first": "Edmonton Oilers",
+   "first_elapsed_sec": 4733,
+   "first_scorer": "Ryan Nugent-Hopkins",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Ryan Nugent-Hopkins",
-   "first_elapsed_sec": 4733,
-   "winner": "Edmonton Oilers",
-   "shootout": false,
-   "seq": "1-0",
+   "home": "Ottawa Senators",
    "lead_changes": 0,
+   "seq": "1-0",
+   "shootout": false,
    "ties": 0,
-   "final": "1-0"
+   "winner": "Edmonton Oilers"
   },
   {
-   "date": "2026-12-12",
    "away": "Florida Panthers",
-   "home": "Detroit Red Wings",
+   "date": "2026-12-12",
+   "final": "5-4",
    "first": "Detroit Red Wings",
+   "first_elapsed_sec": 1168,
+   "first_scorer": "Michael Brandsegg-Nygard",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Michael Brandsegg-Nygard",
-   "first_elapsed_sec": 1168,
-   "winner": "Florida Panthers",
-   "shootout": true,
-   "seq": "0-1>1-1>2-1>3-1>4-1>4-2>4-3>4-4",
+   "home": "Detroit Red Wings",
    "lead_changes": 1,
+   "seq": "0-1>1-1>2-1>3-1>4-1>4-2>4-3>4-4",
+   "shootout": true,
    "ties": 2,
-   "final": "5-4"
+   "winner": "Florida Panthers"
   },
   {
    "away": "Montreal Canadiens",
@@ -8178,6 +8178,22 @@
    "winner": "Pittsburgh Penguins"
   },
   {
+   "date": "2026-12-12",
+   "away": "St. Louis Blues",
+   "home": "Dallas Stars",
+   "first": "Dallas Stars",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Justin Hryckowian",
+   "first_elapsed_sec": 912,
+   "winner": "Dallas Stars",
+   "shootout": false,
+   "seq": "0-1>0-2>1-2>1-3>2-3>3-3>3-4>3-5>3-6>3-7>4-7>4-8",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "4-8"
+  },
+  {
    "away": "Utah Mammoth",
    "date": "2026-12-12",
    "final": "7-1",
@@ -8194,20 +8210,20 @@
    "winner": "Utah Mammoth"
   },
   {
-   "date": "2026-12-12",
    "away": "Vegas Golden Knights",
-   "home": "Toronto Maple Leafs",
+   "date": "2026-12-12",
+   "final": "3-4",
    "first": "Toronto Maple Leafs",
+   "first_elapsed_sec": 2371,
+   "first_scorer": "Colton Sissons",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Colton Sissons",
-   "first_elapsed_sec": 2371,
-   "winner": "Toronto Maple Leafs",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2>2-2>2-3>3-3>3-4",
+   "home": "Toronto Maple Leafs",
    "lead_changes": 0,
+   "seq": "0-1>0-2>1-2>2-2>2-3>3-3>3-4",
+   "shootout": false,
    "ties": 2,
-   "final": "3-4"
+   "winner": "Toronto Maple Leafs"
   },
   {
    "away": "Winnipeg Jets",
@@ -8564,7 +8580,7 @@
    "won_by_one_when_first_pct": 7.1
   },
   "St. Louis Blues": {
-   "gp": 32,
+   "gp": 33,
    "scored_first": 17,
    "strengths": {
     "EV": 12,
@@ -8574,26 +8590,26 @@
    "won_when_first": 10,
    "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 53.1,
+   "scored_first_pct": 51.5,
    "win_pct_when_first": 58.8,
-   "win_pct_when_not_first": 46.7,
+   "win_pct_when_not_first": 43.8,
    "won_by_one_when_first_pct": 11.8
   },
   "Dallas Stars": {
-   "gp": 30,
-   "scored_first": 17,
+   "gp": 31,
+   "scored_first": 18,
    "strengths": {
-    "EV": 14,
+    "EV": 15,
     "PP": 3,
     "SH": 0
    },
-   "won_when_first": 14,
+   "won_when_first": 15,
    "won_when_not_first": 5,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 56.7,
-   "win_pct_when_first": 82.4,
+   "scored_first_pct": 58.1,
+   "win_pct_when_first": 83.3,
    "win_pct_when_not_first": 38.5,
-   "won_by_one_when_first_pct": 23.5
+   "won_by_one_when_first_pct": 22.2
   },
   "Washington Capitals": {
    "gp": 29,
@@ -8741,22 +8757,22 @@
   }
  },
  "league": {
-  "games": 514,
-  "games_with_goal": 512,
+  "games": 515,
+  "games_with_goal": 513,
   "shootouts": 41,
-  "home_scored_first": 248,
-  "first_team_won": 336,
+  "home_scored_first": 249,
+  "first_team_won": 337,
   "first_team_won_by_one": 106,
   "first_team_won_by_one_pct": 20.7,
   "strengths": {
-   "EV": 400,
+   "EV": 401,
    "PP": 104,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 887,
-  "home_scored_first_pct": 48.4,
-  "first_team_win_pct": 65.6
+  "median_first_goal_sec": 888,
+  "home_scored_first_pct": 48.5,
+  "first_team_win_pct": 65.7
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8865,14 +8881,14 @@
    "avg_per_game": 0.56
   },
   "St. Louis Blues": {
-   "games": 32,
+   "games": 33,
    "lead_changes": 17,
-   "avg_per_game": 0.53
+   "avg_per_game": 0.52
   },
   "Dallas Stars": {
-   "games": 30,
+   "games": 31,
    "lead_changes": 14,
-   "avg_per_game": 0.47
+   "avg_per_game": 0.45
   },
   "Washington Capitals": {
    "games": 29,
