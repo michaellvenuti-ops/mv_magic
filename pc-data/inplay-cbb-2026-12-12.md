@@ -125,3 +125,5 @@ NEW IN-PLAY CBB: PLAY: Under 144.5 -111 — Mississippi St at Marquette (PACE) |
 NEW IN-PLAY CBB: PLAY: Over 137.5 — Colgate at Iona (TRAILING FAVE) | pregame favorite Colgate trails at half (Iona leads); pace is slow (proj 134.0 vs live 137.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 19:42:03 ET
 ## 2026-12-12 19:48:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 154.5 — UAB at Western KY (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 19:48:03 ET
+## 2026-12-12 19:51:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — Samford at Presbyterian (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 145.5 (gap -11.5, bar 5) | H1 67 | as of 19:51:02 ET
