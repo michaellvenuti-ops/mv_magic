@@ -23863,3 +23863,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 22:51:55 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 143 events (16 with odds), db total 404265 snapshots / 2994 events, feeds ok 6 fail 0
 [2026-12-12 22:55:42 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 136s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-12 22:55:42 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 22:58:15 ET] sync_to_github.py: FAILED (exit 1) in 153s —   FAILED: pc-data/inplay-cbb-lane.log (HTTP 409: {'error': '{"message":"is at 4aab8f0500ec554162393ec93734c5da3cc44517 but expected 134a6577bf3554a39716e1c197fd
+[2026-12-12 22:59:25 ET] odds_recorder.py: OK in 39s — SUMMARY: recorded 143 events (16 with odds), db total 404408 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 23:02:02 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 64 basketball rows excluded (football-only rule).
+[2026-12-12 23:02:02 ET] syncing to GitHub (regular 10-minute sync)
