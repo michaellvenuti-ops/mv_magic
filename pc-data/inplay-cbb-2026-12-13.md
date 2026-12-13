@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 143.5 -110 — W Carolina at Virginia (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Radford at Virginia Tech (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 129.5 (gap -19.5, bar 5) | H1 55 | as of 13:48:02 ET
 ## 2026-12-13 13:51:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 155.5 — Navy at West Florida (2ND BITE) | 1H total 85 cleared implied 1H line 67.25 by +17.8; pace proj 170.0 vs live total 155.5 -- take the Over again at the half | H1 85 | as of 13:51:01 ET
+## 2026-12-13 13:52:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 159.5 -120 — East Carolina at App State (2ND BITE) | 1H total 84 cleared implied 1H line 69.75 by +14.2; pace proj 168.0 vs live total 159.5 -- take the Over again at the half | H1 84 | as of 13:52:02 ET
