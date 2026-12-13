@@ -22,3 +22,4 @@ NEW PAIR: NBA BOS Celtics BKN Nets Today 3:15 PM / Today 3:15 PM / table / Alt P
 NBA BOS Celtics BKN Nets Today 3:15 PM / Today 3:15 PM / table / Alt Points J. Tatum 25+ / Points J. Tatum Over 24.5 / table | Bet365 | Kalshi :: {'leg1': {'side': '-165 $1,000 Bet365 Alt Points J. Tatum 25+', 'price': '-165', 'book': 'Bet365', 'stake': 1000.0}, 'leg2': {'side': '+189.5 $554.84 Kalshi Points J. Tatum Over 24.5', 'price': '+189.5', 'book': 'Kalshi', 'stake': 554.84}, 'arb_risk': False, 'first_reported': '2026-12-13T14:17:22-05:00', 'last_seen': '2026-12-13', 'profit_pct': 3.29}
 ## 2026-12-13T15:19:54-05:00 — kalshi-poly-arb: 94 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T16:20:10-05:00 — kalshi-poly-arb: 98 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-13T17:21:55-05:00 — kalshi-poly-arb: 81 complete pairs read, 0 NEW/CHANGED delivered
