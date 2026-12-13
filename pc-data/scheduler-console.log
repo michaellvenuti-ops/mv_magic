@@ -24450,3 +24450,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 09:55:37 ET] promo_watch.py: OK in 17s — promo-watch: 13 listed, 0 new, 0 converter attempt(s).
 [2026-12-13 09:58:40 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 419635 snapshots / 3045 events, feeds ok 6 fail 0
 [2026-12-13 10:03:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 10:04:04 ET] sync_to_github.py: OK in 54s —   ok: team-total-middles-board-pc.html
+[2026-12-13 10:04:04 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-13 10:04:37 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 419824 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 10:09:24 ET] dh_game_middles.py: OK in 77s — game-middles: no new qualifying middles.
+[2026-12-13 10:09:56 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 420013 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 10:11:43 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NFL TB Buccaneers BAL Ravens Today 1:00 PM / Today 1:00 PM / table / Alt Recv Yds J. McMillan 15+ / Recv Yds J. McMillan Over 14.5 / table | FanDuel 
+[2026-12-13 10:11:58 ET] dh_kalshi_poly_arb.py: OK in 15s — KALSHI-POLY-ARB: NFL TB Buccaneers BAL Ravens Today 1:00 PM / Today 1:00 PM / table / Receptions J. McMillan Over 1.5 / Alt Receptions J. McMillan 2+ / table | 
+[2026-12-13 10:14:43 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 134s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 10:14:43 ET] syncing to GitHub (regular 10-minute sync)
