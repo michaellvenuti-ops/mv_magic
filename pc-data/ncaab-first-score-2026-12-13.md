@@ -17,3 +17,12 @@
 - 2026-12-13: Radford Highlanders @ Virginia Tech Hokies — first: Virginia Tech Hokies (FT, 0:17 in); lead changes 2; final 48-86
 - 2026-12-13: East Carolina Pirates @ App State Mountaineers — first: East Carolina Pirates (2PT, 0:36 in); lead changes 1; final 62-89
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T16:17:30-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 2070 games through 2026-12-13
+- 2026-12-13: USC Trojans @ Texas Tech Red Raiders — first: Texas Tech Red Raiders (3PT, 0:29 in); lead changes 19; final 69-63
+- 2026-12-13: Frostburg State Bobcats @ Akron Zips — first: Akron Zips (2PT, 1:25 in); lead changes 4; final 54-124
+- 2026-12-13: Monmouth Hawks @ Robert Morris Colonials — first: Monmouth Hawks (FT, 0:52 in); lead changes 1; final 57-76
+- 2026-12-13: Mansfield Mountaineers @ Niagara Purple Eagles — first: Niagara Purple Eagles (2PT, 0:53 in); lead changes 0; final 70-96
+- 2026-12-13: Penn State Altoona Nittany Lions @ Cleveland State Vikings — first: Penn State Altoona Nittany Lions (2PT, 0:42 in); lead changes 1; final 56-89
+- 2026-12-13: American University Eagles @ Maryland Eastern Shore Hawks — first: American University Eagles (2PT, 1:14 in); lead changes 0; final 75-42
+- 2026-12-13: Alabama A&M Bulldogs @ Georgia Bulldogs — first: Georgia Bulldogs (3PT, 0:23 in); lead changes 0; final 56-92
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
