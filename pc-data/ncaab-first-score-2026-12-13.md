@@ -26,3 +26,6 @@
 - 2026-12-13: American University Eagles @ Maryland Eastern Shore Hawks — first: American University Eagles (2PT, 1:14 in); lead changes 0; final 75-42
 - 2026-12-13: Alabama A&M Bulldogs @ Georgia Bulldogs — first: Georgia Bulldogs (3PT, 0:23 in); lead changes 0; final 56-92
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T16:51:40-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2071 games through 2026-12-13
+- 2026-12-13: Carolina University Bruins @ Coastal Carolina Chanticleers — first: Coastal Carolina Chanticleers (2PT, 4:25 in); lead changes 0; final 49-91
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
