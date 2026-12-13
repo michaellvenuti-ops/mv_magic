@@ -35,3 +35,4 @@ KEY 3: NFL KC Chiefs CIN Bengals Today 1:00 PM / Today 1:00 PM / table / Moneyli
 ## 2026-12-13T13:40:21-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 598 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-13T14:13:21-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 595 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-13T14:46:32-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 591 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-13T15:19:08-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 590 + 0 rows parsed, qualifying only below — 0 NEW middles
