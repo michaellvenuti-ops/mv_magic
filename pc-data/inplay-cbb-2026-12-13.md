@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Over 173.5 -110 — Lipscomb at E Kentucky (2ND BITE) | 1
 NEW IN-PLAY CBB: PLAY: Under 133.5 -125 — Alabama St at Auburn (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 133.5 (gap -15.5, bar 5) | H1 59 | as of 16:50:02 ET
 ## 2026-12-13 16:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 124.5 -120 — Drexel at NJIT (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 124.5 (gap -16.5, bar 5) | H1 54 | as of 16:55:02 ET
+## 2026-12-13 16:55:27 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 169.5 — E Washington at Portland (TRAILING FAVE) | pregame favorite Portland trails at half (E Washington leads); pace agrees (proj 170.0 vs live 169.5) — comeback-fave Over | H1 85 | as of 16:55:02 ET
