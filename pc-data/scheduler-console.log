@@ -24118,3 +24118,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 03:51:52 ET] dh_key_number_middles.py: OK in 185s — key-number-middles: 55 basketball rows excluded (football-only rule).
 [2026-12-13 03:54:34 ET] dh_basketball_key_middles.py: OK in 162s — basketball-key-middles: no new basketball middles.
 [2026-12-13 03:54:35 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 03:56:51 ET] sync_to_github.py: OK in 136s —   ok: team-total-middles-board-pc.html
+[2026-12-13 03:56:51 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 03:58:03 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 189 events (54 with odds), db total 410941 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 03:58:24 ET] dh_arbitrage.py: OK in 21s — ARBITRAGE: NBA BOS Celtics BKN Nets Today 3:15 PM / Today 3:15 PM / table / Points D. White Under 15.5 / Alt Points D. White 16+ / table | Bet365 | Bally Bet
+[2026-12-13 03:59:05 ET] hung_number.py: FAILED (exit 2) in 41s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 03:59:08 ET] rlm.py: OK in 3s
+[2026-12-13 03:59:10 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 04:00:01 ET] dh_kalshi_poly_arb.py: OK in 21s — KALSHI-POLY-ARB: NBA LA Clippers SA Spurs Today 7:15 PM / Today 7:15 PM / table / Points D. Vassell 15+ / Alt Points D. Vassell 15+ / table | Polymarket US | Be
+[2026-12-13 04:00:22 ET] dh_low_holds.py: OK in 20s — low-holds: no new qualifying pairs (silent).
+[2026-12-13 04:00:53 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
+[2026-12-13 04:03:45 ET] dh_game_middles.py: OK in 82s — game-middles: no new qualifying middles.
+[2026-12-13 04:04:56 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 189 events (54 with odds), db total 411130 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 04:07:48 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 141s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 04:07:51 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 04:07:51 ET] syncing to GitHub (regular 10-minute sync)
