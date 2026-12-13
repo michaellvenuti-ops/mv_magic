@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Over 159.5 -120 — East Carolina at App State (2ND BITE)
 NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Monmouth at Robert Morris (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 129.5 (gap -21.5, bar 5) | H1 54 | as of 14:47:02 ET
 ## 2026-12-13 14:51:02 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 111.5 — American at MD Eastern (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 111.5 (gap -19.5, bar 5) | H1 46 | as of 14:51:01 ET
+## 2026-12-13 14:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 143.5 — USC at Texas Tech (TRAILING FAVE) | pregame favorite Texas Tech trails at half (USC leads); pace is slow (proj 140.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 70 | as of 14:54:03 ET
