@@ -4,3 +4,7 @@
 - 2026-12-12: North Dakota Fighting Hawks @ Cal State Northridge Matadors — first: Cal State Northridge Matadors (2PT, 1:54 in); lead changes 6; final 72-82
 - 2026-12-12: Sam Houston Bearkats @ Nevada Wolf Pack — first: Nevada Wolf Pack (FT, 0:20 in); lead changes 4; final 64-79
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T02:41:08-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2058 games through 2026-12-12
+- 2026-12-12: SE Louisiana Lions @ Hawai'i Rainbow Warriors — first: Hawai'i Rainbow Warriors (FT, 1:54 in); lead changes 2; final 55-81
+- 2026-12-12: Santa Clara Broncos @ Murray State Racers — first: Santa Clara Broncos (3PT, 1:06 in); lead changes 1; final 65-83
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
