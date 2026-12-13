@@ -24629,3 +24629,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 12:52:23 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (90 with odds), db total 423392 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 12:55:44 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 141s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-13 12:56:14 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 12:57:49 ET] sync_to_github.py: OK in 95s —   ok: team-total-middles-board-pc.html
+[2026-12-13 12:58:06 ET] notify.py: OK in 17s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 12:58:38 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (90 with odds), db total 423504 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 13:00:36 ET] dh_sog_middles.py: OK in 118s — - 0 deliverables this run
+[2026-12-13 13:01:10 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Washington 20.5/24.5 sits at -1.6c vs +E
+[2026-12-13 13:01:10 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-13 13:01:12 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 350 total tallied.
+[2026-12-13 13:01:13 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 518 total tallied.
+[2026-12-13 13:01:15 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 2058 total tallied.
+[2026-12-13 13:01:16 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 13:01:17 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 13:01:18 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-13 13:03:50 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (78 with odds), db total 423616 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 13:07:35 ET] dh_key_number_middles.py: OK in 165s — key-number-middles: 183 basketball rows excluded (football-only rule).
+[2026-12-13 13:08:06 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
+[2026-12-13 13:08:08 ET] steam_side.py: OK in 2s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 13:08:08 ET] syncing to GitHub (regular 10-minute sync)
