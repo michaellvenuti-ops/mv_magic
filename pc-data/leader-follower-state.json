@@ -23750,7 +23750,7 @@
    "books": {
     "BetMGM": {
      "spread": -9.0,
-     "total": 39.5
+     "total": 40.0
     },
     "Caesars": {
      "spread": -9.5,
@@ -23765,11 +23765,11 @@
      "total": 40.5
     },
     "Fanatics": {
-     "spread": -9.5,
-     "total": 40.0
+     "spread": -9.0,
+     "total": 39.5
     },
     "Hard Rock": {
-     "spread": -9.5,
+     "spread": -9.0,
      "total": 40.0
     },
     "Kalshi": {
@@ -50386,7 +50386,7 @@
      "total": 46.5
     },
     "DraftKings": {
-     "spread": -5.5,
+     "spread": -4.5,
      "total": 46.5
     },
     "FanDuel": {
@@ -50410,7 +50410,16 @@
      "total": 46.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "DraftKings",
+     "direction": 1,
+     "market": "spread",
+     "new": -4.5,
+     "old": -5.5,
+     "ts": "2026-12-13T13:36:05-05:00"
+    }
+   ]
   },
   "Rams @ Cardinals | 2026-11-10": {
    "books": {
@@ -53362,16 +53371,7 @@
      "total": 45.5
     }
    },
-   "pending": [
-    {
-     "book": "bet365",
-     "direction": -1,
-     "market": "spread",
-     "new": -6.5,
-     "old": -5.5,
-     "ts": "2026-12-13T12:30:50-05:00"
-    }
-   ]
+   "pending": []
   },
   "Sam Houston @ Florida International | 2026-11-23": {
    "books": {
