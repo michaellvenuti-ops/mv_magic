@@ -15743,7 +15743,8 @@
    "fav": "home",
    "spread": 6.5,
    "fav_team": "New Mexico",
-   "dog_team": "Saint Mary's"
+   "dog_team": "Saint Mary's",
+   "final": true
   },
   "401909510": {
    "sport": "NCAAB",
@@ -15785,7 +15786,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Presbyterian",
-   "dog_team": "Samford"
+   "dog_team": "Samford",
+   "final": true
   },
   "401924798": {
    "sport": "NCAAB",
@@ -15802,7 +15804,8 @@
    "fav": "away",
    "spread": 10.5,
    "fav_team": "Siena",
-   "dog_team": "UAlbany"
+   "dog_team": "UAlbany",
+   "final": true
   },
   "401920862": {
    "sport": "NCAAB",
@@ -15841,7 +15844,8 @@
    "fav": "home",
    "spread": 2.5,
    "fav_team": "Dayton",
-   "dog_team": "South Florida"
+   "dog_team": "South Florida",
+   "final": true
   },
   "401911051": {
    "sport": "NCAAB",
@@ -15851,7 +15855,8 @@
    "fav": "home",
    "spread": 5.5,
    "fav_team": "Kent State",
-   "dog_team": "UMass"
+   "dog_team": "UMass",
+   "final": true
   },
   "401920283": {
    "sport": "NCAAB",
@@ -15931,13 +15936,21 @@
    "sport": "NCAAB",
    "matchup": "C Arkansas at Colorado",
    "date": "2026-12-13",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Colorado",
    "dog_team": "C Arkansas",
-   "live_ml": -395,
-   "ml_bucket": "strong"
+   "live_ml": -180,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-12T21:24:04",
+   "board_read_at": "2026-12-12T21:24:03",
+   "alert_expires_at": "2026-12-12T21:27:04",
+   "alert_detail": "8:23 - 1st Half",
+   "alert_fav_score": 12,
+   "alert_dog_score": 23,
+   "alert_ml": -180,
+   "ml_read_at": "2026-12-12T21:24:04"
   },
   "401920140": {
    "sport": "NCAAB",
