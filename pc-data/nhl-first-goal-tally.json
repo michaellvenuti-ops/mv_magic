@@ -1,5 +1,5 @@
 {
- "through": "2026-12-12",
+ "through": "2026-12-13",
  "games": [
   {
    "away": "Buffalo Sabres",
@@ -8146,20 +8146,20 @@
    "winner": "Montreal Canadiens"
   },
   {
-   "date": "2026-12-12",
    "away": "Nashville Predators",
-   "home": "Seattle Kraken",
+   "date": "2026-12-12",
+   "final": "3-2",
    "first": "Seattle Kraken",
+   "first_elapsed_sec": 1027,
+   "first_scorer": "Matthew Wood",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Matthew Wood",
-   "first_elapsed_sec": 1027,
-   "winner": "Nashville Predators",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "home": "Seattle Kraken",
    "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "shootout": false,
    "ties": 2,
-   "final": "3-2"
+   "winner": "Nashville Predators"
   },
   {
    "away": "New Jersey Devils",
@@ -8226,20 +8226,20 @@
    "winner": "Utah Mammoth"
   },
   {
-   "date": "2026-12-12",
    "away": "Vancouver Canucks",
-   "home": "Los Angeles Kings",
+   "date": "2026-12-12",
+   "final": "3-2",
    "first": "Vancouver Canucks",
+   "first_elapsed_sec": 872,
+   "first_scorer": "Drew O'Connor",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Drew O'Connor",
-   "first_elapsed_sec": 872,
-   "winner": "Vancouver Canucks",
-   "shootout": false,
-   "seq": "1-0>1-1>2-1>2-2>3-2",
+   "home": "Los Angeles Kings",
    "lead_changes": 0,
+   "seq": "1-0>1-1>2-1>2-2>3-2",
+   "shootout": false,
    "ties": 2,
-   "final": "3-2"
+   "winner": "Vancouver Canucks"
   },
   {
    "away": "Vegas Golden Knights",
@@ -8288,6 +8288,22 @@
    "shootout": false,
    "ties": 1,
    "winner": "Minnesota Wild"
+  },
+  {
+   "date": "2026-12-13",
+   "away": "Boston Bruins",
+   "home": "Carolina Hurricanes",
+   "first": "Carolina Hurricanes",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Jordan Staal",
+   "first_elapsed_sec": 1095,
+   "winner": "Carolina Hurricanes",
+   "shootout": false,
+   "seq": "0-1>1-1>1-2>1-3>1-4",
+   "lead_changes": 0,
+   "ties": 1,
+   "final": "1-4"
   }
  ],
  "tally": {
@@ -8580,7 +8596,7 @@
    "won_by_one_when_first_pct": 14.3
   },
   "Boston Bruins": {
-   "gp": 30,
+   "gp": 31,
    "scored_first": 14,
    "strengths": {
     "EV": 11,
@@ -8590,9 +8606,9 @@
    "won_when_first": 9,
    "won_when_not_first": 8,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 46.7,
+   "scored_first_pct": 45.2,
    "win_pct_when_first": 64.3,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 47.1,
    "won_by_one_when_first_pct": 14.3
   },
   "Winnipeg Jets": {
@@ -8676,20 +8692,20 @@
    "won_by_one_when_first_pct": 13.3
   },
   "Carolina Hurricanes": {
-   "gp": 30,
-   "scored_first": 21,
+   "gp": 31,
+   "scored_first": 22,
    "strengths": {
-    "EV": 16,
+    "EV": 17,
     "PP": 3,
     "SH": 2
    },
-   "won_when_first": 18,
+   "won_when_first": 19,
    "won_when_not_first": 6,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 70.0,
-   "win_pct_when_first": 85.7,
+   "scored_first_pct": 71.0,
+   "win_pct_when_first": 86.4,
    "win_pct_when_not_first": 66.7,
-   "won_by_one_when_first_pct": 19.0
+   "won_by_one_when_first_pct": 18.2
   },
   "Los Angeles Kings": {
    "gp": 29,
@@ -8805,22 +8821,22 @@
   }
  },
  "league": {
-  "games": 518,
-  "games_with_goal": 516,
+  "games": 519,
+  "games_with_goal": 517,
   "shootouts": 41,
-  "home_scored_first": 250,
-  "first_team_won": 339,
+  "home_scored_first": 251,
+  "first_team_won": 340,
   "first_team_won_by_one": 107,
   "first_team_won_by_one_pct": 20.7,
   "strengths": {
-   "EV": 404,
+   "EV": 405,
    "PP": 104,
    "SH": 8
   },
   "avg_lead_changes": 0.49,
   "median_first_goal_sec": 888,
-  "home_scored_first_pct": 48.4,
-  "first_team_win_pct": 65.7
+  "home_scored_first_pct": 48.5,
+  "first_team_win_pct": 65.8
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8914,9 +8930,9 @@
    "avg_per_game": 0.48
   },
   "Boston Bruins": {
-   "games": 30,
+   "games": 31,
    "lead_changes": 19,
-   "avg_per_game": 0.63
+   "avg_per_game": 0.61
   },
   "Winnipeg Jets": {
    "games": 35,
@@ -8944,9 +8960,9 @@
    "avg_per_game": 0.67
   },
   "Carolina Hurricanes": {
-   "games": 30,
+   "games": 31,
    "lead_changes": 18,
-   "avg_per_game": 0.6
+   "avg_per_game": 0.58
   },
   "Los Angeles Kings": {
    "games": 29,
