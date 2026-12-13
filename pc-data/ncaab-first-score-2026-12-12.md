@@ -145,3 +145,6 @@
 - 2026-12-12: Southern Utah Thunderbirds @ San José State Spartans — first: San José State Spartans (3PT, 1:04 in); lead changes 0; final 71-82
 - 2026-12-12: Central Arkansas Bears @ Colorado Buffaloes — first: Central Arkansas Bears (2PT, 0:15 in); lead changes 8; final 72-70
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T23:51:10-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2052 games through 2026-12-12
+- 2026-12-12: Whittier Poets @ Cal State Bakersfield Roadrunners — first: Cal State Bakersfield Roadrunners (2PT, 0:14 in); lead changes 0; final 70-101
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
