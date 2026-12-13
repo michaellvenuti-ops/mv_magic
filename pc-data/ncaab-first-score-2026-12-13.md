@@ -29,3 +29,8 @@
 ## 2026-12-13T16:51:40-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2071 games through 2026-12-13
 - 2026-12-13: Carolina University Bruins @ Coastal Carolina Chanticleers — first: Coastal Carolina Chanticleers (2PT, 4:25 in); lead changes 0; final 49-91
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T17:22:29-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2074 games through 2026-12-13
+- 2026-12-13: Johnson C. Smith Golden Bulls @ Charlotte 49ers — first: Charlotte 49ers (2PT, 2:55 in); lead changes 0; final 51-102
+- 2026-12-13: LSU New Orleans Privateers @ Grambling Tigers — first: LSU New Orleans Privateers (3PT, 0:31 in); lead changes 13; final 80-81
+- 2026-12-13: Coppin State Eagles @ West Virginia Mountaineers — first: Coppin State Eagles (3PT, 0:50 in); lead changes 1; final 47-89
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
