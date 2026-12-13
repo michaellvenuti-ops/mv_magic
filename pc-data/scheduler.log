@@ -24445,3 +24445,22 @@
 [2026-12-13 10:30:28 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
 [2026-12-13 10:34:30 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 420769 snapshots / 3045 events, feeds ok 6 fail 0
 [2026-12-13 10:39:00 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 10:40:04 ET] sync_to_github.py: OK in 64s —   ok: team-total-middles-board-pc.html
+[2026-12-13 10:40:04 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 10:40:37 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 420958 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 10:41:55 ET] dh_game_middles.py: OK in 79s — game-middles: no new qualifying middles.
+[2026-12-13 10:44:35 ET] totals_scan.py: OK in 10s — totals: no new flags (silent).
+[2026-12-13 10:44:37 ET] correlated_parlay.py: OK in 2s — correlated-parlay: 3 candidates banked; no priced flags (SGP pricing unavailable or below fair).
+[2026-12-13 10:44:53 ET] dh_derivative_ev.py: OK in 16s — derivative-ev: 0 new derivative plays (shared +EV state; cap 8/day).
+[2026-12-13 10:47:53 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 150s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 10:48:36 ET] odds_recorder.py: OK in 12s — SUMMARY: recorded 189 events (54 with odds), db total 421147 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 10:50:57 ET] dh_sog_middles.py: OK in 110s — - 0 deliverables this run
+[2026-12-13 10:50:57 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -1.9c vs +EV
+[2026-12-13 10:50:58 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-13 10:50:59 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 350 total tallied.
+[2026-12-13 10:50:59 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 518 total tallied.
+[2026-12-13 10:51:02 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 1 unverified, 2058 total tallied.
+[2026-12-13 10:51:04 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 10:51:05 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 10:51:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-13 10:51:05 ET] syncing to GitHub (regular 10-minute sync)
