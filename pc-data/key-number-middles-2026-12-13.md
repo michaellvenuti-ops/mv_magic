@@ -37,3 +37,7 @@ KEY 3: NFL KC Chiefs CIN Bengals Today 1:00 PM / Today 1:00 PM / table / Moneyli
 ## 2026-12-13T14:46:32-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 591 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-13T15:19:08-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 590 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-13T15:51:47-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 596 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-13T16:24:50-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 596 + 0 rows parsed, qualifying only below — 1 NEW middles
+NEW MIDDLE: KEY 4 WIN+PUSH: NCAAF James Madison Pittsburgh Dec-26 2:00 PM / Dec-26 2:00 PM / table / Alt Spread Pittsburgh +5 / Alt Spread James Madison -4 / table | Bet105 | Bally Bet win+push [4, 5]; both-win none :: -122 $1,000 Bet105 Alt Spread Pittsburgh +5, Bet105, -122 / +112 $858 Bally Bet Alt Spread James Madison -4, Bally Bet, 112
+(end of new middles — full qualifying list below)
+KEY 4 WIN+PUSH: NCAAF James Madison Pittsburgh Dec-26 2:00 PM / Dec-26 2:00 PM / table / Alt Spread Pittsburgh +5 / Alt Spread James Madison -4 / table | Bet105 | Bally Bet win+push [4, 5]; both-win none :: -122 $1,000 Bet105 Alt Spread Pittsburgh +5, Bet105, -122 / +112 $858 Bally Bet Alt Spread James Madison -4, Bally Bet, 112
