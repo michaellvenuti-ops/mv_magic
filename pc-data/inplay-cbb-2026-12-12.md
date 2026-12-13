@@ -133,3 +133,5 @@ NEW IN-PLAY CBB: PLAY: Under 163.5 — Siena at UAlbany (PACE) | pace proj 146.0
 NEW IN-PLAY CBB: PLAY: Under 154.5 -113 — South Florida at Dayton (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 154.5 (gap -8.5, bar 5) | H1 73 | as of 19:53:02 ET
 ## 2026-12-12 19:54:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 140.5 -110 — Missouri at Nebraska (TRAILING FAVE) | pregame favorite Nebraska trails at half (Missouri leads); pace is slow (proj 124.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 62 | as of 19:54:03 ET
+## 2026-12-12 19:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 142.5 -110 — UMass at Kent State (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 142.5 (gap -14.5, bar 5) | H1 64 | as of 19:56:03 ET
