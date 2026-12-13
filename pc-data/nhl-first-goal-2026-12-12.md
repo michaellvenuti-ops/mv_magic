@@ -15,3 +15,5 @@
 - 2026-12-12: Florida Panthers @ Detroit Red Wings — first goal: Detroit Red Wings (EV, Michael Brandsegg-Nygard, 19:28 in); lead changes 1; final 5-4 (SO)
 ## 2026-12-12T23:15:51-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 515 games through 2026-12-12
 - 2026-12-12: St. Louis Blues @ Dallas Stars — first goal: Dallas Stars (EV, Justin Hryckowian, 15:12 in); lead changes 0; final 4-8
+## 2026-12-12T23:49:43-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 516 games through 2026-12-12
+- 2026-12-12: Washington Capitals @ Colorado Avalanche — first goal: Washington Capitals (EV, Ilya Protas, 36:02 in); lead changes 0; final 2-0
