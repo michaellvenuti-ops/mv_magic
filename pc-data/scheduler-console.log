@@ -24524,3 +24524,24 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 11:12:29 ET] dh_kalshi_poly_arb.py: OK in 14s — kalshi-poly-arb: no new qualifying pairs (silent).
 [2026-12-13 11:13:45 ET] dh_game_middles.py: OK in 76s — GAME MIDDLE: NFL BUF Bills GB Packers Today 8:20 PM / Today 8:20 PM / table / Pass Yds J. Love Over 263.5 / Pass Yds J. Love Under 266.5 / table | FanDuel | Bet
 [2026-12-13 11:14:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 11:16:06 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-13 11:16:21 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 11:16:53 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (92 with odds), db total 421824 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 11:17:39 ET] dh_low_holds.py: OK in 16s — LOW-HOLDS: NHL ANA Ducks TOR Maple Leafs Today 7:00 PM / Today 7:00 PM / table / Alt Spread TOR Maple Leafs +2.5 / Alt Spread ANA Ducks -2.5 / table | BetMGM | 
+[2026-12-13 11:20:32 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 142s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 11:22:55 ET] dh_sog_middles.py: OK in 113s — - 0 deliverables this run
+[2026-12-13 11:22:57 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Tennessee 17.5/20.5 sits at -1.9c vs +EV
+[2026-12-13 11:22:58 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-13 11:22:59 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 350 total tallied.
+[2026-12-13 11:23:00 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 518 total tallied.
+[2026-12-13 11:23:02 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 0 new, 1 unverified, 2058 total tallied.
+[2026-12-13 11:23:04 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 11:23:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 11:23:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-13 11:23:40 ET] odds_recorder.py: OK in 5s — SUMMARY: recorded 112 events (92 with odds), db total 421936 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 11:28:49 ET] dh_key_number_middles.py: OK in 158s — key-number-middles: 215 basketball rows excluded (football-only rule).
+[2026-12-13 11:29:29 ET] hung_number.py: FAILED (exit 2) in 40s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 11:29:31 ET] rlm.py: OK in 2s
+[2026-12-13 11:29:33 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 11:29:35 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 11:29:35 ET] syncing to GitHub (regular 10-minute sync)
