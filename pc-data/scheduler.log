@@ -23716,3 +23716,14 @@
 [2026-12-12 20:19:23 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
 [2026-12-12 20:19:25 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
 [2026-12-12 20:19:25 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 20:21:22 ET] sync_to_github.py: OK in 118s —   ok: team-total-middles-board-pc.html
+[2026-12-12 20:21:31 ET] notify.py: OK in 9s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-12 20:22:43 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 143 events (29 with odds), db total 402406 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 20:24:16 ET] dh_arbitrage.py: FAILED (exit 2) in 93s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 20:26:21 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 124s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-12 20:26:22 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-12.md)
+[2026-12-12 20:27:46 ET] dh_low_holds.py: FAILED (exit 2) in 83s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-12 20:39:01 ET] dh_game_middles.py: FAILED (exit 2) in 675s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-12 20:41:41 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 160s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-12 21:04:23 ET] dh_key_number_middles.py: FAILED (exit 2) in 1362s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-12 21:04:24 ET] syncing to GitHub (regular 10-minute sync)
