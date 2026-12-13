@@ -24750,3 +24750,7 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 14:47:08 ET] wide_builds.py: OK in 1s — wide_builds: 1 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
 [2026-12-13 14:47:09 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
 [2026-12-13 14:49:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 14:53:08 ET] sync_to_github.py: FAILED (exit 1) in 209s —   FAILED: pc-data/inplay-cbb-lane.log (HTTP 500: {'error': ''})
+[2026-12-13 14:53:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (73 with odds), db total 425632 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 14:56:23 ET] dh_basketball_key_middles.py: OK in 162s — basketball-key-middles: no new basketball middles.
+[2026-12-13 14:56:23 ET] syncing to GitHub (regular 10-minute sync)
