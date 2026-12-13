@@ -5,3 +5,4 @@
 ## 2026-12-13T03:59:10-05:00 — pack move, never credited: Navy @ Army | 2026-12-13 total (Caesars, Kalshi)
 ## 2026-12-13T03:59:10-05:00 — 16 games, 0 leads credited, 1 started games skipped
 ## 2026-12-13T05:16:08-05:00 — 16 games, 0 leads credited, 1 started games skipped
+## 2026-12-13T06:17:00-05:00 — 16 games, 0 leads credited, 1 started games skipped
