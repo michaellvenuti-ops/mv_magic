@@ -34,3 +34,9 @@
 - 2026-12-13: LSU New Orleans Privateers @ Grambling Tigers — first: LSU New Orleans Privateers (3PT, 0:31 in); lead changes 13; final 80-81
 - 2026-12-13: Coppin State Eagles @ West Virginia Mountaineers — first: Coppin State Eagles (3PT, 0:50 in); lead changes 1; final 47-89
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T17:54:08-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 2078 games through 2026-12-13
+- 2026-12-13: LSU Tigers @ Houston Cougars — first: Houston Cougars (2PT, 0:38 in); lead changes 9; final 76-63
+- 2026-12-13: Cleary University Cougars @ Detroit Mercy Titans — first: Detroit Mercy Titans (2PT, 0:49 in); lead changes 0; final 66-90
+- 2026-12-13: Missouri Baptist Spartans @ SIU Edwardsville Cougars — first: SIU Edwardsville Cougars (2PT, 0:19 in); lead changes 2; final 38-109
+- 2026-12-13: Abilene Christian Wildcats @ Utah Utes — first: Abilene Christian Wildcats (2PT, 0:53 in); lead changes 5; final 96-100
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
