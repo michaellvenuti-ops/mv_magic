@@ -40,3 +40,8 @@
 - 2026-12-13: Missouri Baptist Spartans @ SIU Edwardsville Cougars — first: SIU Edwardsville Cougars (2PT, 0:19 in); lead changes 2; final 38-109
 - 2026-12-13: Abilene Christian Wildcats @ Utah Utes — first: Abilene Christian Wildcats (2PT, 0:53 in); lead changes 5; final 96-100
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T18:27:27-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2081 games through 2026-12-13
+- 2026-12-13: Alabama State Hornets @ Auburn Tigers — first: Auburn Tigers (3PT, 1:01 in); lead changes 2; final 44-88
+- 2026-12-13: Northeastern Huskies @ Vermont Catamounts — first: Vermont Catamounts (2PT, 0:23 in); lead changes 9; final 76-69
+- 2026-12-13: Eastern Washington Eagles @ Portland Pilots — first: Portland Pilots (2PT, 0:42 in); lead changes 3; final 89-72
+- note: 3 final(s) UNVERIFIED this run — left out, retried next run.
