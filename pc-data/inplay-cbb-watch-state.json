@@ -1650,7 +1650,8 @@
    "pregame_total": 144.5,
    "alerted_at": "2026-12-12T19:41:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 144.5 -111 \u2014 Mississippi St at Marquette (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 144.5 (gap -12.5, bar 5) | H1 66 | as of 19:41:02 ET"
+   "alert_detail": "PLAY: Under 144.5 -111 \u2014 Mississippi St at Marquette (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 144.5 (gap -12.5, bar 5) | H1 66 | as of 19:41:02 ET",
+   "final": true
   },
   "401921690": {
    "matchup": "Missouri at Nebraska",
@@ -1699,7 +1700,8 @@
   "401920862": {
    "matchup": "KCU at Marshall",
    "date": "2026-12-13",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920778": {
    "matchup": "Colgate at Iona",
@@ -1779,12 +1781,15 @@
   "401924747": {
    "matchup": "Yale at Santa Barbara",
    "date": "2026-12-13",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Santa Barbara",
    "dog_team": "Yale",
-   "pregame_total": 136.5
+   "pregame_total": 136.5,
+   "alerted_at": "2026-12-12T20:48:05",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 128.5 \u2014 Yale at Santa Barbara (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 128.5 (gap -20.5, bar 5) | H1 54 | as of 20:48:03 ET"
   },
   "401921178": {
    "matchup": "IU Indy at Loyola Chicago",
@@ -1821,17 +1826,17 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 13.5,
+   "spread": 12.5,
    "fav_team": "San Jos\u00e9 St",
    "dog_team": "Southern Utah",
-   "pregame_total": 149.5
+   "pregame_total": 150.5
   },
   "401909766": {
    "matchup": "C Arkansas at Colorado",
    "date": "2026-12-13",
    "alerted": false,
    "fav": "home",
-   "spread": 11.5,
+   "spread": 12.5,
    "fav_team": "Colorado",
    "dog_team": "C Arkansas",
    "pregame_total": 148.5
