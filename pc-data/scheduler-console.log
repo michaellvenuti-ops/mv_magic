@@ -24252,3 +24252,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 06:35:56 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 414154 snapshots / 3045 events, feeds ok 6 fail 0
 [2026-12-13 06:38:27 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72,
 [2026-12-13 06:38:27 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-13 06:39:34 ET] sync_to_github.py: OK in 67s —   ok: team-total-middles-board-pc.html
+[2026-12-13 06:39:46 ET] notify.py: OK in 12s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 06:41:18 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 414343 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 06:46:20 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 189 events (54 with odds), db total 414532 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 06:48:11 ET] dh_game_middles.py: OK in 81s — GAME MIDDLE: NFL TB Buccaneers BAL Ravens Today 1:00 PM / Today 1:00 PM / table / Recv Yds R. Bateman Under 25.5 / Alt Recv Yds R. Bateman Over 9.5 / table | Be
+[2026-12-13 06:51:55 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 134s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 06:51:55 ET] syncing to GitHub (regular 10-minute sync)
