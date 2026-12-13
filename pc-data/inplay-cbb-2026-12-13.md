@@ -23,3 +23,5 @@ NEW IN-PLAY CBB: PLAY: Over 150.5 — Coppin St at West Virginia (2ND BITE) | 1H
 NEW IN-PLAY CBB: PLAY: Over 158.5 — Abilene Chrstn at Utah (2ND BITE) | 1H total 83 cleared implied 1H line 70.75 by +12.2; pace proj 166.0 vs live total 158.5 -- take the Over again at the half | H1 83 | as of 15:58:02 ET
 ## 2026-12-13 16:28:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 146.5 -110 — LSU at Houston (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 146.5 (gap -8.5, bar 5) | H1 69 | as of 16:28:03 ET
+## 2026-12-13 16:47:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 173.5 -110 — Lipscomb at E Kentucky (2ND BITE) | 1H total 89 cleared implied 1H line 79.75 by +9.2; pace proj 178.0 vs live total 173.5 -- take the Over again at the half | H1 89 | as of 16:47:02 ET
