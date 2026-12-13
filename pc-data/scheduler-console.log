@@ -24079,3 +24079,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 02:41:10 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-13; skipping.
 [2026-12-13 02:41:11 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-13 02:41:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 02:42:57 ET] sync_to_github.py: OK in 106s —   ok: team-total-middles-board-pc.html
+[2026-12-13 02:43:09 ET] notify.py: OK in 12s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 02:46:07 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 148s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 02:46:51 ET] hung_number.py: FAILED (exit 2) in 43s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 02:46:53 ET] rlm.py: OK in 3s
+[2026-12-13 02:48:07 ET] odds_recorder.py: OK in 44s — SUMMARY: recorded 189 events (54 with odds), db total 410185 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 02:48:10 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 02:53:50 ET] dh_key_number_middles.py: OK in 159s — key-number-middles: 99 basketball rows excluded (football-only rule).
+[2026-12-13 02:53:50 ET] syncing to GitHub (regular 10-minute sync)
