@@ -131,3 +131,9 @@
 - 2026-12-12: South Florida Bulls @ Dayton Flyers — first: Dayton Flyers (2PT, 1:23 in); lead changes 13; final 81-77
 - 2026-12-12: Massachusetts Minutemen @ Kent State Golden Flashes — first: Kent State Golden Flashes (2PT, 0:12 in); lead changes 4; final 71-75
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T22:11:21-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 2047 games through 2026-12-12
+- 2026-12-12: IU Indianapolis Jaguars @ Loyola Chicago Ramblers — first: IU Indianapolis Jaguars (2PT, 0:12 in); lead changes 5; final 66-69
+- 2026-12-12: Southern Illinois Salukis @ Little Rock Trojans — first: Little Rock Trojans (2PT, 0:02 in); lead changes 13; final 99-93
+- 2026-12-12: Yale Bulldogs @ UC Santa Barbara Gauchos — first: UC Santa Barbara Gauchos (2PT, 0:15 in); lead changes 2; final 51-60
+- 2026-12-12: Puget Sound Loggers @ Seattle U Redhawks — first: Seattle U Redhawks (2PT, 0:27 in); lead changes 0; final 48-85
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
