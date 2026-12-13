@@ -1004,7 +1004,8 @@
   "401928846": {
    "matchup": "Kent St Tusc at Ohio",
    "date": "2026-12-13",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401928805": {
    "matchup": "Cleary at Detroit Mercy",
@@ -1132,12 +1133,15 @@
   "401920352": {
    "matchup": "Pepperdine at Sacramento St",
    "date": "2026-12-13",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Pepperdine",
    "dog_team": "Sacramento St",
-   "pregame_total": 155.5
+   "pregame_total": 155.5,
+   "alerted_at": "2026-12-13T17:57:02",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 157.5 -115 \u2014 Pepperdine at Sacramento St (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 17:57:01 ET"
   },
   "401919789": {
    "matchup": "Le Moyne at Fairfield",
@@ -1160,7 +1164,7 @@
    "spread": 31.5,
    "fav_team": "Iowa",
    "dog_team": "W Illinois",
-   "pregame_total": 132.5
+   "pregame_total": 133.5
   },
   "401909779": {
    "matchup": "NC Central at Iowa State",
