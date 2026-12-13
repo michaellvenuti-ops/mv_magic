@@ -24179,3 +24179,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 04:54:52 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 189 events (54 with odds), db total 412453 snapshots / 3045 events, feeds ok 6 fail 0
 [2026-12-13 04:58:36 ET] dh_key_number_middles.py: OK in 164s — key-number-middles: 41 basketball rows excluded (football-only rule).
 [2026-12-13 04:58:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 05:00:19 ET] sync_to_github.py: OK in 102s —   ok: team-total-middles-board-pc.html
+[2026-12-13 05:00:19 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 05:01:05 ET] odds_recorder.py: OK in 16s — SUMMARY: recorded 189 events (54 with odds), db total 412642 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 05:01:25 ET] dh_arbitrage.py: OK in 20s — ARBITRAGE: NHL TB Lightning STL Blues Today 8:00 PM / Today 8:00 PM / table / Shots J. Carlson Under 2.5 / Shots J. Carlson 3+ / table | DraftKings | Bet365
+[2026-12-13 05:01:45 ET] dh_kalshi_poly_arb.py: OK in 20s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-13 05:02:04 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NCAAF Memphis Louisiana Tech Jan-02 3:30 PM / Jan-02 3:30 PM / table / Total Under 59.5 / Alt Total Over 59.5 / table | BetRivers | Bet365
+[2026-12-13 05:05:18 ET] dh_basketball_key_middles.py: OK in 193s — basketball-key-middles: no new basketball middles.
+[2026-12-13 05:13:12 ET] hung_number.py: FAILED (exit 2) in 474s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 05:14:17 ET] rlm.py: OK in 63s
+[2026-12-13 05:16:09 ET] leader_follower.py: OK in 111s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 05:16:09 ET] syncing to GitHub (regular 10-minute sync)
