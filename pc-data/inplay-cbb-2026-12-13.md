@@ -39,3 +39,5 @@ NEW IN-PLAY CBB: PLAY: Under 143.5 -115 — Le Moyne at Fairfield (PACE) | pace 
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — N Dakota St at Illinois St (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 141.5 (gap -7.5, bar 5) | H1 67 | as of 17:47:01 ET
 ## 2026-12-13 17:49:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 156.5 -120 — UT Arlington at Arkansas (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 156.5 (gap -8.5, bar 5) | H1 74 | as of 17:49:06 ET
+## 2026-12-13 17:57:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 157.5 -115 — Pepperdine at Sacramento St (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 157.5 (gap -5.5, bar 5) | H1 76 | as of 17:57:01 ET
