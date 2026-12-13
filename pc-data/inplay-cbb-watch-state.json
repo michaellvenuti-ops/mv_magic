@@ -862,12 +862,15 @@
   "401921136": {
    "matchup": "USC at Texas Tech",
    "date": "2026-12-13",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 6.5,
    "fav_team": "Texas Tech",
    "dog_team": "USC",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "alerted_at": "2026-12-13T14:54:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 143.5 \u2014 USC at Texas Tech (TRAILING FAVE) | pregame favorite Texas Tech trails at half (USC leads); pace is slow (proj 140.0 vs live 143.5) \u2014 the comeback-fave rule bets Over anyway | H1 70 | as of 14:54:03 ET"
   },
   "401928837": {
    "matchup": "Frostburg St at Akron",
@@ -990,7 +993,7 @@
    "date": "2026-12-13",
    "alerted": false,
    "fav": "away",
-   "spread": 3.5,
+   "spread": 4.5,
    "fav_team": "Drexel",
    "dog_team": "NJIT",
    "pregame_total": 134.5
