@@ -4,3 +4,5 @@
 - 2026-12-12: Charlotte Hornets @ Washington Wizards — first: Charlotte Hornets (2PT, 0:37 in); lead changes 6; final 96-90
 ## 2026-12-12T22:11:14-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 345 games through 2026-12-12
 - 2026-12-12: Orlando Magic @ Philadelphia 76ers — first: Orlando Magic (3PT, 0:22 in); lead changes 0; final 118-100
+## 2026-12-12T22:43:15-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 346 games through 2026-12-12
+- 2026-12-12: Golden State Warriors @ Cleveland Cavaliers — first: Golden State Warriors (FT, 0:43 in); lead changes 6; final 116-106
