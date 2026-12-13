@@ -151,3 +151,5 @@ NEW IN-PLAY CBB: PLAY: Over 142.5 — C Arkansas at Colorado (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Under 146.5 — Southern Utah at San José St (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 146.5 (gap -8.5, bar 5) | H1 69 | as of 21:50:01 ET
 ## 2026-12-12 22:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 159.5 — North Dakota at CSU Northridge (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 159.5 (gap -17.5, bar 5) | H1 71 | as of 22:52:02 ET
+## 2026-12-12 22:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 190.5 — Winthrop at Utah State (2ND BITE) | 1H total 101 cleared implied 1H line 87.25 by +13.8; pace proj 202.0 vs live total 190.5 -- take the Over again at the half | H1 101 | as of 22:56:03 ET
