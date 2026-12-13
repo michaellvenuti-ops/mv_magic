@@ -117,3 +117,5 @@ NEW IN-PLAY CBB: PLAY: Under 148.5 — Idaho at S Dakota St (PACE) | pace proj 1
 NEW IN-PLAY CBB: PLAY: Under 155.5 -111 — Miami at Texas (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 155.5 (gap -9.5, bar 5) | H1 73 | as of 18:40:02 ET
 ## 2026-12-12 18:52:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 -110 — FIU at Xavier (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 139.5 (gap -31.5, bar 5) | H1 54 | as of 18:52:02 ET
+## 2026-12-12 19:32:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 163.5 — DePaul at Saint Louis (2ND BITE) | 1H total 84 cleared implied 1H line 74.75 by +9.2; pace proj 168.0 vs live total 163.5 -- take the Over again at the half | H1 84 | as of 19:32:05 ET
