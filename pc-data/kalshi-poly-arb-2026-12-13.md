@@ -15,3 +15,4 @@ NEW PAIR: NFL TB Buccaneers BAL Ravens Today 1:00 PM / Today 1:00 PM / table / R
 (end of new/changed pairs — deliverable list below)
 NFL TB Buccaneers BAL Ravens Today 1:00 PM / Today 1:00 PM / table / Receptions J. McMillan Over 1.5 / Alt Receptions J. McMillan 2+ / table | Kalshi | Bet365 :: {'leg1': {'side': '-129.7 $1,000 Kalshi Receptions J. McMillan Over 1.5', 'price': '-129.7', 'book': 'Kalshi', 'stake': 1000.0}, 'leg2': {'side': '+150 $708 Bet365 Alt Receptions J. McMillan 2+', 'price': '+150', 'book': 'Bet365', 'stake': 708.0}, 'arb_risk': False, 'first_reported': '2026-12-13T10:11:57-05:00', 'last_seen': '2026-12-13', 'profit_pct': 3.63}
 ## 2026-12-13T11:12:28-05:00 — kalshi-poly-arb: 100 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-13T13:16:56-05:00 — kalshi-poly-arb: 96 complete pairs read, 0 NEW/CHANGED delivered
