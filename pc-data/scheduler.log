@@ -24885,3 +24885,18 @@
 [2026-12-13 17:44:51 ET] rlm.py: OK in 2s
 [2026-12-13 17:44:53 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-13 17:46:23 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 17:47:25 ET] sync_to_github.py: OK in 62s —   ok: team-total-middles-board-pc.html
+[2026-12-13 17:47:25 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 17:48:57 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (52 with odds), db total 428880 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 17:51:12 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 134s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 17:53:30 ET] dh_sog_middles.py: OK in 108s — - 0 deliverables this run
+[2026-12-13 17:53:31 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 10 team-games with two-sided ladders, 1 qualifying straddles, 1 new, 0 changed.
+[2026-12-13 17:53:32 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 202 total tallied.
+[2026-12-13 17:53:33 ET] nba_first_score.py: OK in 1s — nba-first-score: 1 new, 0 unverified, 351 total tallied.
+[2026-12-13 17:54:05 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (52 with odds), db total 428992 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 17:54:06 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 519 total tallied.
+[2026-12-13 17:54:08 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 4 new, 2 unverified, 2078 total tallied.
+[2026-12-13 17:54:10 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 17:54:10 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 17:54:11 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 2 game(s) refreshed, 0 deliverable change(s).
+[2026-12-13 17:57:41 ET] syncing to GitHub (regular 10-minute sync)
