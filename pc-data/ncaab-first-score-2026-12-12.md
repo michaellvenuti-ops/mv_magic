@@ -140,3 +140,8 @@
 ## 2026-12-12T22:43:18-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2048 games through 2026-12-12
 - 2026-12-12: Kansas Jayhawks @ UConn Huskies — first: UConn Huskies (2PT, 0:49 in); lead changes 4; final 77-84
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T23:15:54-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2051 games through 2026-12-12
+- 2026-12-12: Stanton Elks @ UC San Diego Tritons — first: UC San Diego Tritons (FT, 0:41 in); lead changes 2; final 57-91
+- 2026-12-12: Southern Utah Thunderbirds @ San José State Spartans — first: San José State Spartans (3PT, 1:04 in); lead changes 0; final 71-82
+- 2026-12-12: Central Arkansas Bears @ Colorado Buffaloes — first: Central Arkansas Bears (2PT, 0:15 in); lead changes 8; final 72-70
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
