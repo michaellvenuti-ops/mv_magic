@@ -24682,3 +24682,11 @@
 [2026-12-13 14:24:12 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
 [2026-12-13 14:24:59 ET] odds_recorder.py: OK in 17s — SUMMARY: recorded 112 events (73 with odds), db total 425184 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 14:25:59 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 14:27:41 ET] sync_to_github.py: OK in 102s —   ok: team-total-middles-board-pc.html
+[2026-12-13 14:27:54 ET] notify.py: OK in 13s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 14:30:05 ET] dh_game_middles.py: OK in 101s — game-middles: no new qualifying middles.
+[2026-12-13 14:31:17 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 112 events (73 with odds), db total 425296 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 14:34:08 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 141s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 14:35:20 ET] hung_number.py: FAILED (exit 2) in 71s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 14:37:50 ET] dh_sog_middles.py: OK in 120s — - 0 deliverables this run
+[2026-12-13 14:37:50 ET] syncing to GitHub (regular 10-minute sync)
