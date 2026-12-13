@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Under 124.5 -120 — Drexel at NJIT (PACE) | pace proj 10
 NEW IN-PLAY CBB: PLAY: Over 169.5 — E Washington at Portland (TRAILING FAVE) | pregame favorite Portland trails at half (E Washington leads); pace agrees (proj 170.0 vs live 169.5) — comeback-fave Over | H1 85 | as of 16:55:02 ET
 ## 2026-12-13 17:00:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 153.5 — Northeastern at Vermont (TRAILING FAVE) | pregame favorite Vermont trails at half (Northeastern leads); pace agrees (proj 156.0 vs live 153.5) — comeback-fave Over | H1 78 | as of 17:00:02 ET
+## 2026-12-13 17:42:13 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 143.5 -115 — Le Moyne at Fairfield (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 143.5 (gap -7.5, bar 5) | H1 68 | as of 17:42:09 ET
