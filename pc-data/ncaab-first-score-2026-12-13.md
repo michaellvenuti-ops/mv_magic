@@ -8,3 +8,7 @@
 - 2026-12-12: SE Louisiana Lions @ Hawai'i Rainbow Warriors — first: Hawai'i Rainbow Warriors (FT, 1:54 in); lead changes 2; final 55-81
 - 2026-12-12: Santa Clara Broncos @ Murray State Racers — first: Santa Clara Broncos (3PT, 1:06 in); lead changes 1; final 65-83
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T14:40:19-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2060 games through 2026-12-13
+- 2026-12-13: Western Carolina Catamounts @ Virginia Cavaliers — first: Virginia Cavaliers (FT, 0:29 in); lead changes 4; final 54-92
+- 2026-12-13: Alcorn State Braves @ Florida Gulf Coast Eagles — first: Alcorn State Braves (3PT, 0:38 in); lead changes 7; final 76-87
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
