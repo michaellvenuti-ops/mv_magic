@@ -55,3 +55,9 @@ NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 
 (end of new builds — full list below)
 NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Atts K. Monangai — Over 14.5 Kalshi +154 ($91) / Under 17.5 theScore +110 ($109) — both win 15, 16, 17 — land +$260.04, miss +28.90 / +31.14 on ~$200 balanced
 NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
+## 2026-12-13T11:32:13-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NFL BUF Bills GB Packers Today 8:20 PM — Pass Yds J. Love — Over 263.5 FanDuel -113 ($104) / Under 266.5 Bet105 +105 ($96) — both win 264, 265, 266 — land +$192.84, miss -3.20 / -3.96 on ~$200 balanced
+(end of new builds — full list below)
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Atts K. Monangai — Over 14.5 Kalshi +154 ($91) / Under 17.5 theScore +110 ($109) — both win 15, 16, 17 — land +$260.04, miss +28.90 / +31.14 on ~$200 balanced
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
+NFL BUF Bills GB Packers Today 8:20 PM — Pass Yds J. Love — Over 263.5 FanDuel -113 ($104) / Under 266.5 Bet105 +105 ($96) — both win 264, 265, 266 — land +$192.84, miss -3.20 / -3.96 on ~$200 balanced
