@@ -23832,3 +23832,23 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-12 22:25:48 ET] dh_key_number_middles.py: OK in 164s — key-number-middles: 65 basketball rows excluded (football-only rule).
 [2026-12-12 22:27:00 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 143 events (16 with odds), db total 403693 snapshots / 2994 events, feeds ok 6 fail 0
 [2026-12-12 22:29:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-12 22:31:39 ET] sync_to_github.py: OK in 129s —   ok: team-total-middles-board-pc.html
+[2026-12-12 22:31:39 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-12 22:32:12 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 143 events (16 with odds), db total 403836 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 22:33:54 ET] hung_number.py: FAILED (exit 2) in 43s — write state. Re-run with --dump and send the dump file.
+[2026-12-12 22:33:58 ET] rlm.py: OK in 3s
+[2026-12-12 22:34:01 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-12 22:37:42 ET] dh_basketball_key_middles.py: OK in 162s — BASKETBALL MIDDLE (NCAAB spread, modeled 191.2%): NCAAB Loyola Marymount McNeese Dec-13 7:00 PM / Dec-13 7:00 PM / table / Moneyline McNeese / Spread Loyola Mar
+[2026-12-12 22:38:16 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 143 events (16 with odds), db total 403979 snapshots / 2994 events, feeds ok 6 fail 0
+[2026-12-12 22:38:17 ET] steam_side.py: OK in 2s — steam-side: 1 games, no new flags (silent).
+[2026-12-12 22:40:24 ET] dh_prop_middles.py: OK in 67s — prop-middles: no new/changed qualifying middles.
+[2026-12-12 22:43:12 ET] dh_sog_middles.py: OK in 108s — - 0 deliverables this run
+[2026-12-12 22:43:13 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Buffalo 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-12 22:43:14 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-12 22:43:15 ET] nba_first_score.py: OK in 1s — nba-first-score: 1 new, 0 unverified, 346 total tallied.
+[2026-12-12 22:43:16 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 514 total tallied.
+[2026-12-12 22:43:18 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 2 unverified, 2048 total tallied.
+[2026-12-12 22:43:19 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-12 22:43:20 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-12; skipping.
+[2026-12-12 22:43:21 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-12 22:43:21 ET] syncing to GitHub (regular 10-minute sync)
