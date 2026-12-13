@@ -155,3 +155,5 @@ NEW IN-PLAY CBB: PLAY: Under 159.5 — North Dakota at CSU Northridge (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 190.5 — Winthrop at Utah State (2ND BITE) | 1H total 101 cleared implied 1H line 87.25 by +13.8; pace proj 202.0 vs live total 190.5 -- take the Over again at the half | H1 101 | as of 22:56:03 ET
 ## 2026-12-12 22:58:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 150.5 -120 — Sam Houston at Nevada (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 150.5 (gap -8.5, bar 5) | H1 71 | as of 22:58:02 ET
+## 2026-12-12 23:01:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 147.5 -107 — Gonzaga at Creighton (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 147.5 (gap -15.5, bar 5) | H1 66 | as of 23:01:02 ET
