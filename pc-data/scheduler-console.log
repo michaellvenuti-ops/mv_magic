@@ -24360,3 +24360,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 08:20:23 ET] odds_recorder.py: OK in 34s — SUMMARY: recorded 189 events (54 with odds), db total 416989 snapshots / 3045 events, feeds ok 6 fail 0
 [2026-12-13 08:23:18 ET] dh_game_middles.py: OK in 85s — GAME MIDDLE: NFL CHI Bears MIA Dolphins Today 1:00 PM / Today 1:00 PM / table / Rush Yds K. Monangai Under 77.5 / Alt Rush Yds K. Monangai 70+ / table | BetRive
 [2026-12-13 08:23:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 08:26:42 ET] sync_to_github.py: OK in 174s —   ok: team-total-middles-board-pc.html
+[2026-12-13 08:26:59 ET] notify.py: OK in 17s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 08:28:07 ET] odds_recorder.py: OK in 39s — SUMMARY: recorded 189 events (54 with odds), db total 417178 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 08:32:21 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 133s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 08:33:53 ET] odds_recorder.py: OK in 32s — SUMMARY: recorded 189 events (54 with odds), db total 417367 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 08:37:35 ET] dh_key_number_middles.py: OK in 161s — key-number-middles: 74 basketball rows excluded (football-only rule).
+[2026-12-13 08:37:35 ET] syncing to GitHub (regular 10-minute sync)
