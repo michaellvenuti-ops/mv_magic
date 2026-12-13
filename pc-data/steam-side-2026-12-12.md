@@ -26,3 +26,4 @@ NEW FLAG: FBS Navy @ Army | 2026-12-12 — FanDuel still dealing total 37.5 on O
 ## 2026-12-12T22:07:45-05:00 — 1 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-12T22:38:17-05:00 — 1 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-12T23:12:01-05:00 — 1 games, 0 steam events, 0 NEW flags, 1 started games skipped
+## 2026-12-12T23:46:31-05:00 — 1 games, 0 steam events, 0 NEW flags, 1 started games skipped
