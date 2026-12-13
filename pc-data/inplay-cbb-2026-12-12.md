@@ -127,3 +127,5 @@ NEW IN-PLAY CBB: PLAY: Over 137.5 — Colgate at Iona (TRAILING FAVE) | pregame 
 NEW IN-PLAY CBB: PLAY: Under 154.5 — UAB at Western KY (PACE) | pace proj 148.0 (H1 74 x 2) vs live total 154.5 (gap -6.5, bar 5) | H1 74 | as of 19:48:03 ET
 ## 2026-12-12 19:51:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 145.5 -115 — Samford at Presbyterian (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 145.5 (gap -11.5, bar 5) | H1 67 | as of 19:51:02 ET
+## 2026-12-12 19:51:40 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 163.5 — Siena at UAlbany (PACE) | pace proj 146.0 (H1 73 x 2) vs live total 163.5 (gap -17.5, bar 5) | H1 73 | as of 19:51:02 ET
