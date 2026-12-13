@@ -147,3 +147,5 @@ NEW IN-PLAY CBB: PLAY: Under 161.5 -110 — IU Indy at Loyola Chicago (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 148.5 -107 — Kansas at UConn (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 148.5 (gap -6.5, bar 5) | H1 71 | as of 21:13:02 ET
 ## 2026-12-12 21:47:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 142.5 — C Arkansas at Colorado (TRAILING FAVE) | pregame favorite Colorado trails at half (C Arkansas leads); pace is slow (proj 124.0 vs live 142.5) — the comeback-fave rule bets Over anyway | H1 62 | as of 21:47:01 ET
+## 2026-12-12 21:50:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 146.5 — Southern Utah at San José St (PACE) | pace proj 138.0 (H1 69 x 2) vs live total 146.5 (gap -8.5, bar 5) | H1 69 | as of 21:50:01 ET
