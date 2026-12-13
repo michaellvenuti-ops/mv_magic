@@ -115,3 +115,19 @@
 - 2026-12-12: Elon Phoenix @ Richmond Spiders — first: Elon Phoenix (FT, 0:36 in); lead changes 5; final 68-87
 - 2026-12-12: Florida International Panthers @ Xavier Musketeers — first: Xavier Musketeers (2PT, 0:38 in); lead changes 0; final 73-92
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T21:34:25-05:00 -- NCAAB FIRST SCORE (PC): 14 new final(s) tallied; season 2043 games through 2026-12-12
+- 2026-12-12: Missouri Tigers @ Nebraska Cornhuskers — first: Missouri Tigers (2PT, 0:50 in); lead changes 1; final 75-83
+- 2026-12-12: Canisius Golden Griffins @ Duquesne Dukes — first: Duquesne Dukes (2PT, 0:24 in); lead changes 4; final 67-85
+- 2026-12-12: Miami Hurricanes @ Texas Longhorns — first: Texas Longhorns (2PT, 0:25 in); lead changes 12; final 80-85
+- 2026-12-12: Saint Mary's Gaels @ New Mexico Lobos — first: Saint Mary's Gaels (3PT, 0:39 in); lead changes 9; final 91-92
+- 2026-12-12: DePaul Blue Demons @ Saint Louis Billikens — first: DePaul Blue Demons (2PT, 0:25 in); lead changes 3; final 84-86
+- 2026-12-12: Mississippi State Bulldogs @ Marquette Golden Eagles — first: Mississippi State Bulldogs (3PT, 0:26 in); lead changes 1; final 59-73
+- 2026-12-12: Samford Bulldogs @ Presbyterian Blue Hose — first: Presbyterian Blue Hose (2PT, 0:36 in); lead changes 0; final 57-73
+- 2026-12-12: SUNY Oneonta Red Dragons @ Marist Red Foxes — first: Marist Red Foxes (2PT, 0:21 in); lead changes 2; final 49-77
+- 2026-12-12: Siena Saints @ UAlbany Great Danes — first: Siena Saints (2PT, 1:34 in); lead changes 0; final 104-72
+- 2026-12-12: Kentucky Christian Knights @ Marshall Thundering Herd — first: Marshall Thundering Herd (2PT, 0:45 in); lead changes 2; final 70-115
+- 2026-12-12: Colgate Raiders @ Iona Gaels — first: Iona Gaels (3PT, 0:47 in); lead changes 4; final 48-69
+- 2026-12-12: UAB Blazers @ Western Kentucky Hilltoppers — first: UAB Blazers (FT, 0:27 in); lead changes 1; final 68-89
+- 2026-12-12: South Florida Bulls @ Dayton Flyers — first: Dayton Flyers (2PT, 1:23 in); lead changes 13; final 81-77
+- 2026-12-12: Massachusetts Minutemen @ Kent State Golden Flashes — first: Kent State Golden Flashes (2PT, 0:12 in); lead changes 4; final 71-75
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
