@@ -22,3 +22,8 @@
 NEW BUILD: NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
 (end of new builds — full list below)
 NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
+## 2026-12-13T07:09:47-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Atts K. Monangai — Over 14.5 Kalshi +154 ($91) / Under 17.5 theScore +110 ($109) — both win 15, 16, 17 — land +$260.04, miss +28.90 / +31.14 on ~$200 balanced
+(end of new builds — full list below)
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Atts K. Monangai — Over 14.5 Kalshi +154 ($91) / Under 17.5 theScore +110 ($109) — both win 15, 16, 17 — land +$260.04, miss +28.90 / +31.14 on ~$200 balanced
