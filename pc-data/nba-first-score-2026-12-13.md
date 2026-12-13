@@ -1,2 +1,4 @@
 ## 2026-12-13T00:27:51-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 349 games through 2026-12-12
 - 2026-12-12: Denver Nuggets @ Utah Jazz — first: Denver Nuggets (3PT, 0:44 in); lead changes 0; final 137-123
+## 2026-12-13T01:02:15-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 350 games through 2026-12-12
+- 2026-12-12: Atlanta Hawks @ Portland Trail Blazers — first: Portland Trail Blazers (3PT, 0:31 in); lead changes 1; final 121-114
