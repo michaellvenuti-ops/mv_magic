@@ -42,3 +42,5 @@
 - 0 deliverables this run
 ## 2026-12-13T13:33:23-05:00 — sog-middles: 498 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
 - 0 deliverables this run
+## 2026-12-13T14:05:21-05:00 — sog-middles: 494 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
