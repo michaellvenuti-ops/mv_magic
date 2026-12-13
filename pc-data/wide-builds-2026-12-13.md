@@ -72,3 +72,11 @@ NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 
 NFL NO Saints CAR Panthers Today 1:00 PM — Recv Yds D. Waller — Over 19.5 Polymarket Intl. +1900 ($17) / Under 22.5 FanDuel -113 ($183) — both win 20, 21, 22 — land +$484.95, miss +144.95 / +140.00 on ~$200 balanced
 NFL NO Saints CAR Panthers Today 1:00 PM — Rush Yds C. Hubbard — Over 89.5 Kalshi +118 ($92) / Under 92.5 BetRivers -115 ($108) — both win 90, 91, 92 — land +$202.47, miss +1.91 / +0.56 on ~$200 balanced
 NFL NO Saints CAR Panthers Today 1:00 PM — Pass Yds B. Young — Over 249.5 Bally Bet +114 ($93) / Under 253.5 HardRock -115 ($107) — both win 250, 251, 252, 253 — land +$199.06, miss +0.04 / -0.98 on ~$200 balanced
+## 2026-12-13T12:35:17-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NFL BUF Bills GB Packers Today 8:20 PM — Pass Yds J. Love — Over 263.5 FanDuel -113 ($104) / Under 266.5 Bet105 +105 ($96) — both win 264, 265, 266 — land +$192.84, miss -3.20 / -3.96 on ~$200 balanced
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Atts K. Monangai — Over 14.5 Kalshi +154 ($91) / Under 17.5 theScore +110 ($109) — both win 15, 16, 17 — land +$260.04, miss +28.90 / +31.14 on ~$200 balanced
+NFL CHI Bears MIA Dolphins Today 1:00 PM — Rush Yds K. Monangai — Over 69.5 Kalshi +109 ($98) / Under 73.5 Caesars +100 ($102) — both win 70, 71, 72, 73 — land +$208.82, miss +4.00 / +4.82 on ~$200 balanced
+NFL NO Saints CAR Panthers Today 1:00 PM — Pass Yds B. Young — Over 249.5 Bally Bet +114 ($93) / Under 253.5 HardRock -115 ($107) — both win 250, 251, 252, 253 — land +$199.06, miss +0.04 / -0.98 on ~$200 balanced
+NFL NO Saints CAR Panthers Today 1:00 PM — Recv Yds D. Waller — Over 19.5 Polymarket Intl. +1900 ($17) / Under 22.5 FanDuel -113 ($183) — both win 20, 21, 22 — land +$484.95, miss +144.95 / +140.00 on ~$200 balanced
+NFL NO Saints CAR Panthers Today 1:00 PM — Rush Yds C. Hubbard — Over 89.5 Kalshi +118 ($92) / Under 92.5 BetRivers -115 ($108) — both win 90, 91, 92 — land +$202.47, miss +1.91 / +0.56 on ~$200 balanced
