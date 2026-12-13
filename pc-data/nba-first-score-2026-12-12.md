@@ -8,3 +8,5 @@
 - 2026-12-12: Golden State Warriors @ Cleveland Cavaliers — first: Golden State Warriors (FT, 0:43 in); lead changes 6; final 116-106
 ## 2026-12-12T23:15:50-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 347 games through 2026-12-12
 - 2026-12-12: New York Knicks @ Miami Heat — first: New York Knicks (FT, 0:18 in); lead changes 3; final 98-104
+## 2026-12-12T23:49:42-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 348 games through 2026-12-12
+- 2026-12-12: Minnesota Timberwolves @ Phoenix Suns — first: Minnesota Timberwolves (3PT, 0:21 in); lead changes 0; final 131-119
