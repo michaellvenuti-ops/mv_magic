@@ -24590,3 +24590,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 12:12:29 ET] dh_arbitrage.py: OK in 15s — ARBITRAGE: NFL TEN Titans DET Lions Today 1:00 PM / Today 1:00 PM / table / Receptions A. St. Brown Under 7.5 / Alt Receptions A. St. Brown 8+ / table | BetMGM 
 [2026-12-13 12:14:10 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 71s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
 [2026-12-13 12:14:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 12:15:20 ET] sync_to_github.py: OK in 69s —   ok: team-total-middles-board-pc.html
+[2026-12-13 12:15:30 ET] notify.py: OK in 11s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 12:16:02 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (90 with odds), db total 422832 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 12:17:46 ET] dh_game_middles.py: OK in 74s — game-middles: no new qualifying middles.
+[2026-12-13 12:19:33 ET] dh_low_holds.py: FAILED (exit 2) in 76s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-13 12:21:05 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (90 with odds), db total 422944 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 12:23:18 ET] dh_nhl_totals_middles.py: OK in 13s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-13 12:27:13 ET] dh_sog_middles.py: OK in 115s — - 0 deliverables this run
+[2026-12-13 12:27:13 ET] syncing to GitHub (regular 10-minute sync)
