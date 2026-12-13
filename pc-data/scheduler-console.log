@@ -24698,3 +24698,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 14:03:02 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (75 with odds), db total 424736 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 14:05:31 ET] dh_sog_middles.py: OK in 119s — - 0 deliverables this run
 [2026-12-13 14:05:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 14:06:36 ET] sync_to_github.py: OK in 65s —   ok: team-total-middles-board-pc.html
+[2026-12-13 14:06:37 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 14:07:08 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 28 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Baltimore 22.5/24.5 sits at -3.0c vs +EV
+[2026-12-13 14:07:09 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 193 total tallied.
+[2026-12-13 14:07:10 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 350 total tallied.
+[2026-12-13 14:07:11 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 518 total tallied.
+[2026-12-13 14:07:13 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 1 unverified, 2058 total tallied.
+[2026-12-13 14:07:14 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 14:07:14 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 14:07:15 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 2 game(s) refreshed, 0 deliverable change(s).
+[2026-12-13 14:08:18 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (73 with odds), db total 424848 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 14:13:30 ET] dh_key_number_middles.py: OK in 163s — key-number-middles: 173 basketball rows excluded (football-only rule).
+[2026-12-13 14:14:04 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 112 events (73 with odds), db total 424960 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 14:14:20 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA TOR Raptors OKC Thunder Today 3:45 PM / Today 3:45 PM / table / Pts+Ast+Rbs A. Mara 20+ / Pts+Ast+Rbs A. Mara Over 19.5 / table | Bet365 | Kalshi
+[2026-12-13 14:14:21 ET] wide_builds.py: OK in 1s — NEW BUILD: NBA TOR Raptors OKC Thunder Today 3:45 PM — Pts+Ast+Rbs A. Mara — Over 19.5 Kalshi +120 ($91) / Under 24.5 DraftKings -118 ($109) — both win 20, 21, 
+[2026-12-13 14:14:21 ET] syncing to GitHub (wide-builds banked new builds)
