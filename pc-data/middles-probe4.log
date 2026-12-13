@@ -1,0 +1,45 @@
+dh_common: profile busy, waiting 30s...
+dh_common: profile busy, waiting 30s...
+dh_common: profile busy, waiting 30s...
+dh_common: profile busy, waiting 30s...
+dh_common: profile busy, waiting 30s...
+signed_in=True
+page-size select count=1 text='100'
+page-size probe failed: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator(".mat-mdc-paginator-page-size-select .mat-mdc-select").first
+    - locator resolved to <mat-select tabindex="0" role="combobox" id="mat-select-2" aria-invalid="false" aria-expanded="false" aria-required="false" aria-disabled="false" class="mat-mdc-select" aria-haspopup="listbox" hidesingleselectionindicator="" aria-labelledby=" mat-paginator-page-size-label-0">…</mat-select>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="mat-mdc-paginator-touch-target"></div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="mat-mdc-paginator-touch-target"></div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    8 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="mat-mdc-paginator-touch-target"></div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+page 1: label='1 – 100 of 6.7M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed
+  goto_next=True
+page 2: label='101 – 200 of 6.7M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed cdk-focused cdk-mouse-focused
+  goto_next=True
+page 3: label='201 – 300 of 6.7M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed cdk-focused cdk-mouse-focused
+  goto_next=True
+page 4: label='301 – 400 of 6.7M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed cdk-focused cdk-mouse-focused
+  goto_next=True
+page 5: label='401 – 500 of 6.4M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed cdk-focused cdk-mouse-focused
+  goto_next=False
+page 6: label='401 – 500 of 6.4M+' aria-disabled=None cls=mdc-icon-button mat-mdc-icon-button mat-mdc-button-base mat-mdc-tooltip-trigger mat-mdc-paginator-navigation-next mat-mdc-button-disabled-interactive mat-unthemed cdk-focused cdk-mouse-focused
