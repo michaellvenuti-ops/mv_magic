@@ -23974,3 +23974,13 @@
 [2026-12-13 01:34:15 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-13; skipping.
 [2026-12-13 01:34:16 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-13 01:34:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 01:36:52 ET] sync_to_github.py: OK in 156s —   ok: team-total-middles-board-pc.html
+[2026-12-13 01:36:53 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-13 01:38:08 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 189 events (54 with odds), db total 408295 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 01:40:58 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 171s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 01:43:40 ET] hung_number.py: FAILED (exit 2) in 42s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 01:43:43 ET] rlm.py: OK in 3s
+[2026-12-13 01:43:46 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 01:44:59 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 189 events (54 with odds), db total 408484 snapshots / 3045 events, feeds ok 6 fail 0
+[2026-12-13 01:48:11 ET] dh_key_number_middles.py: OK in 162s — key-number-middles: 77 basketball rows excluded (football-only rule).
+[2026-12-13 01:48:11 ET] syncing to GitHub (regular 10-minute sync)
