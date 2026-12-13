@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Over 143.5 — USC at Texas Tech (TRAILING FAVE) | pregam
 NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — Alabama A&M at Georgia (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 135.5 (gap -21.5, bar 5) | H1 57 | as of 14:55:02 ET
 ## 2026-12-13 15:54:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 150.5 — Coppin St at West Virginia (2ND BITE) | 1H total 85 cleared implied 1H line 64.75 by +20.2; pace proj 170.0 vs live total 150.5 -- take the Over again at the half | H1 85 | as of 15:54:02 ET
+## 2026-12-13 15:58:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 158.5 — Abilene Chrstn at Utah (2ND BITE) | 1H total 83 cleared implied 1H line 70.75 by +12.2; pace proj 166.0 vs live total 158.5 -- take the Over again at the half | H1 83 | as of 15:58:02 ET
