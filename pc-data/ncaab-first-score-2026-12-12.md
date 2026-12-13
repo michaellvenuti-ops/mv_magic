@@ -137,3 +137,6 @@
 - 2026-12-12: Yale Bulldogs @ UC Santa Barbara Gauchos — first: UC Santa Barbara Gauchos (2PT, 0:15 in); lead changes 2; final 51-60
 - 2026-12-12: Puget Sound Loggers @ Seattle U Redhawks — first: Seattle U Redhawks (2PT, 0:27 in); lead changes 0; final 48-85
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-12T22:43:18-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2048 games through 2026-12-12
+- 2026-12-12: Kansas Jayhawks @ UConn Huskies — first: UConn Huskies (2PT, 0:49 in); lead changes 4; final 77-84
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
