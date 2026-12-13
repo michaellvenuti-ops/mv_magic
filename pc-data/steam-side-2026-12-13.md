@@ -3,3 +3,6 @@
 ## 2026-12-13T01:24:55-05:00 — 1 games, 0 steam events, 0 NEW flags
 ## 2026-12-13T01:56:55-05:00 — 1 games, 0 steam events, 0 NEW flags
 ## 2026-12-13T02:31:32-05:00 — 1 games, 0 steam events, 0 NEW flags
+## 2026-12-13T03:34:48-05:00 — 1 games, 1 steam events, 2 NEW flags
+NEW FLAG: FBS Navy @ Army | 2026-12-13 — BetMGM still dealing spread 3.5 on Army (pre-move median 3.5, now 2.5)
+NEW FLAG: FBS Navy @ Army | 2026-12-13 — Fanatics still dealing spread 3.5 on Army (pre-move median 3.5, now 2.5)
