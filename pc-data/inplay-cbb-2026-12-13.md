@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Under 111.5 — American at MD Eastern (PACE) | pace proj
 NEW IN-PLAY CBB: PLAY: Over 143.5 — USC at Texas Tech (TRAILING FAVE) | pregame favorite Texas Tech trails at half (USC leads); pace is slow (proj 140.0 vs live 143.5) — the comeback-fave rule bets Over anyway | H1 70 | as of 14:54:03 ET
 ## 2026-12-13 14:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 135.5 -120 — Alabama A&M at Georgia (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 135.5 (gap -21.5, bar 5) | H1 57 | as of 14:55:02 ET
+## 2026-12-13 15:54:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 150.5 — Coppin St at West Virginia (2ND BITE) | 1H total 85 cleared implied 1H line 64.75 by +20.2; pace proj 170.0 vs live total 150.5 -- take the Over again at the half | H1 85 | as of 15:54:02 ET
