@@ -25157,3 +25157,22 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 21:27:47 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 432912 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 21:30:48 ET] dh_basketball_key_middles.py: OK in 151s — basketball-key-middles: no new basketball middles.
 [2026-12-13 21:30:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 21:32:02 ET] sync_to_github.py: OK in 74s —   ok: team-total-middles-board-pc.html
+[2026-12-13 21:32:03 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-13 21:33:51 ET] dh_game_middles.py: OK in 79s — game-middles: no new qualifying middles.
+[2026-12-13 21:35:05 ET] dh_prop_middles.py: OK in 74s — prop-middles: no new/changed qualifying middles.
+[2026-12-13 21:36:13 ET] odds_recorder.py: OK in 38s — SUMMARY: recorded 112 events (41 with odds), db total 433024 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:36:30 ET] dh_low_holds.py: OK in 17s — LOW-HOLDS: NHL BUF Sabres OTT Senators Dec-14 2:00 PM / Dec-14 2:00 PM / table / Moneyline OTT Senators / Moneyline BUF Sabres / table | BetMGM | ProphetX
+[2026-12-13 21:38:40 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 129s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-13 21:40:54 ET] dh_sog_middles.py: OK in 105s — - 0 deliverables this run
+[2026-12-13 21:40:57 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs +
+[2026-12-13 21:40:58 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 205 total tallied.
+[2026-12-13 21:40:59 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 354 total tallied.
+[2026-12-13 21:41:32 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 433136 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:41:34 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
+[2026-12-13 21:41:35 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 521 total tallied.
+[2026-12-13 21:41:37 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 2092 total tallied.
+[2026-12-13 21:41:39 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 21:41:39 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 21:41:40 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-13 21:42:10 ET] syncing to GitHub (regular 10-minute sync)
