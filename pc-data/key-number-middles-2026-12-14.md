@@ -29,3 +29,4 @@ KEY 6 WIN+PUSH: NCAAF South Alabama Fresno St. Dec-16 7:30 PM / Dec-16 7:30 PM /
 ## 2026-12-14T15:30:52-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 599 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T16:03:49-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 599 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T16:36:55-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 596 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-14T17:10:01-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 599 + 0 rows parsed, qualifying only below — 0 NEW middles
