@@ -382,3 +382,7 @@ NBA LA Clippers SA Spurs Today 7:15 PM / Today 7:15 PM / table / Alt Spread SA S
 ## 2026-12-13T20:21:56-05:00 — arbitrage: 43 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T21:22:58-05:00 — arbitrage: 38 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T22:23:35-05:00 — arbitrage: 53 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-13T23:23:57-05:00 — arbitrage: 51 complete pairs read, 1 NEW/CHANGED delivered — 1 NEW/CHANGED pairs
+NEW PAIR: NBA GS Warriors MEM Grizzlies Dec-14 8:15 PM / Dec-14 8:15 PM / table / Ast+Rbs D. Green Under 9.5 / Ast+Rbs D. Green 10+ / table | DraftKings | Bet365 :: {'leg1': {'side': '-103 $1,000 DraftKings Ast+Rbs D. Green Under 9.5', 'price': '-103', 'book': 'DraftKings', 'stake': 1000.0}, 'leg2': {'side': '+120 $896 Bet365 Ast+Rbs D. Green 10+', 'price': '+120', 'book': 'Bet365', 'stake': 896.0}, 'arb_risk': False, 'first_reported': '2026-12-13T23:23:56-05:00', 'last_seen': '2026-12-13', 'profit_pct': 3.95}
+(end of new/changed pairs — deliverable list below)
+NBA GS Warriors MEM Grizzlies Dec-14 8:15 PM / Dec-14 8:15 PM / table / Ast+Rbs D. Green Under 9.5 / Ast+Rbs D. Green 10+ / table | DraftKings | Bet365 :: {'leg1': {'side': '-103 $1,000 DraftKings Ast+Rbs D. Green Under 9.5', 'price': '-103', 'book': 'DraftKings', 'stake': 1000.0}, 'leg2': {'side': '+120 $896 Bet365 Ast+Rbs D. Green 10+', 'price': '+120', 'book': 'Bet365', 'stake': 896.0}, 'arb_risk': False, 'first_reported': '2026-12-13T23:23:56-05:00', 'last_seen': '2026-12-13', 'profit_pct': 3.95}
