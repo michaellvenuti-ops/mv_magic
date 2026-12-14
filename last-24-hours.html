@@ -19,7 +19,7 @@ ul{margin:6px 0;padding-left:22px}
 li{margin-bottom:4px}
 </style></head><body>
 <h1>Last 24 Hours (Chet)</h1>
-<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 12, 2026 by Chet</p>
+<p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 13, 2026 by Chet</p>
 <div class='sub'>A daily recap of everything built, flipped, picked, bet and graded — newest first. One entry per day, compiled nightly around 9:00 PM ET. Companion Google Sheet: <a href='https://docs.google.com/spreadsheets/d/1QpPvhYx1cOB8a9ZJuj0n8qtAdA3cMieswtYcV3U2SME/edit'>Last 24 Hours</a>.</div>
 <div class='callout'><b>How to read this page.</b> Each day has four sections: <b>Builds &amp; flips</b> (scans built, moved to the PC, or re-wired), <b>Picks &amp; bets</b> (the day's plays and his own placed bets), <b>Results &amp; grading</b> (what the numbers say), and <b>Still open</b> (loose ends carried to the next day). Entries are append-only — past days are never rewritten.</div>
 <!-- ENTRIES-START -->
@@ -1727,6 +1727,43 @@ li{margin-bottom:4px}
 <li>DarkHorse auto re-login untested against a real signed-out wall; Novig/Kalshi checker event-key bug still producing same-venue phantom flags.</li>
 <li>Rakuten spend-$100-get-$50-back and Capital One to Qatar 15% transfer bonus both expire Monday, Dec 14.</li>
 <li>HQ hub dead link (daily-picks-2026-10-24.html) removal awaiting his tap; Monte Carlo Dec 11 flags still ungraded (BRef box-score link missing).</li>
+</ul></div>
+<div class='entry' id='2026-12-13'>
+<h2>Sunday, December 13, 2026</h2>
+<h3>Builds &amp; flips</h3>
+<ul>
+<li>DarkHorse Middles parsers patched on the PC Dec 12 night and flowing Dec 13: game middles hand-tested at 495 rows, key-number at 594 rows, 0 new qualifying in tests. Limits remain: board caps at about 500 rows per run, Smaller Bets pass skipped until probed, and moneyline-leg, same-side, and excluded-venue phantoms still need scanner guards.</li>
+<li>Dec 12 closing-line tables completed and delivered: sheet tabs 2026-12-12, 2026-12-12-NHL, 2026-12-12-NBA, and 2026-12-12-NHL-SOG written, with stats rows appended. Close to the Number Dec 12 episode generated (352s, unpublished).</li>
+<li>Futures board rebuilt with Heisman settled (Jeremiah Smith won Dec 12) and dropped, leaving 4 markets (Super Bowl/MVP/NBA/NHL); Mahomes MVP best moved 3.85% to 5.26%, Nuggets NBA 2.78% to 2%. MV Max Deals refreshed and verified (322 items); Instagram Notes weekly update added 79 clips for 2,752 total, live page verified.</li>
+<li>Underdog price proxy verified from Michael&#x27;s screenshots (5 NFL games, 28 prices): Underdog is about Kalshi ask +1% on average, so Kalshi is the proxy book. DarkHorse Browse Odds nav broke post-redesign, so the full 16-book grid could not be pulled; a probe was deployed to the PC.</li>
+<li>Correction: NFL first-score does have an HQ page (first-score-board.html) - Michael was right; the first answer checked the wrong folder. OddsPull proposed from the Spanky re-check as a free-key latency/coverage test (10-11 of 14 books, 1,000 free requests/month, no card); nothing built or signed up for, awaiting his tap.</li>
+<li>Failures stated plainly: Mac board build failed at verify (input mismatch, 20 boards built, none published; PC sync build kept the site fresh), and BPM and Monte Carlo Props scans failed again on Mac trigger/SSH timeouts with no flags and nothing stale used.</li>
+</ul><h3>Picks &amp; bets</h3>
+<ul>
+<li>Noon brief: 13 NFL games, 16 picks, $145 stake, short list grouped by book; weather alerts favoring Unders at Atlanta/Cleveland, Kansas City/Cincinnati, and NY Giants/Seattle. Godwin, Gibbs, and Swift inactive. Paper angles, nothing placed by Chet.</li>
+<li>Frank FP65 logged: Buffalo/Green Bay Alternate Under 63.5, $25K series, no price stated, logged modeled -110 with the caveat that the real alt price will be steep and the modeled grade overstates payout.</li>
+<li>Model scans (paper $100 flat): Elo 8 NBA flags, NHL xG 4 flags (goalie unconfirmed), Benter Boost 15 blended flags, Bayesian Volatility 1 flag (Giants +9.5), Eagles Makai Lemon 2 flags, Risk Takers 9 new paper picks. Derivative, stale-prop, and synthetic-hold scans: 0 flags. First-half Under 28.5 board: no Week 14 qualifiers after the total filter.</li>
+<li>Frank-criteria systems: Spread Cover 5 new flags (Pacers -1.5, Bulls +10.5, Kings +3.5, Texas Tech -5.5, Georgia -29.5); Kicker System, QB props, RB Rushing, and Spread Cover hits delivered as standalone alerts. Thresholds are Chet&#x27;s display choices, not Frank&#x27;s - a flag is a lean to investigate, not a pick.</li>
+<li>Wide builds delivered through the day (WB-1734 Alabama A&amp;M/Georgia through WB-1747 Allen pass yards 225-228, land +$192.84, miss about -$4), each standalone with both legs, book, and price. WB-1739, WB-1740, and WB-1748 killed as not placeable (excluded Bet105 leg); no placements confirmed.</li>
+<li>Kalshi paper gaps delivered all day from gaps.json main lines only (Brooklyn +7.5 +4.5c, Clippers +6.5, Toronto/Oklahoma City Over 223.5, Edmonton/Montreal, Detroit/Indiana, and evening Dec 19-20 NFL gaps); thin or empty books killed as no-fill. Novig/Kalshi arb Toronto/Oklahoma City flagged at net +0.52c after fees - verify live; same-venue and cross-date phantoms killed, not delivered.</li>
+<li>Podcast picks evening scan logged 4 new Follow the Money picks (Pauly Broncos ML and -4.5, Mitch Broncos -2.5, Will Hill 1Q draw +250); tracker now 5,657 picks. No new personal bets logged in my-bets.json today.</li>
+</ul><h3>Results &amp; grading</h3>
+<ul>
+<li>Frank grading 4-2 on FP59-FP64: paper record 52-12-0, flat +$2,173.49; $25K series 38-6-0, +$1,500.75. Stated-$ record still uncomputable until payouts are recorded for all $25K picks. Real-money trailing log stays 0-1, -$30.</li>
+<li>Podcast picks graded 49 at 19-29-1, -$1,256.52; overall 4,370 graded at 2129-2158-83, -$6,498.96. Selective Follow +$5,374.09 and Fade -$690.83, always separate books, never netted.</li>
+<li>Todd-mimic catch-up grading: 79 plays at 32-47, -$1,842.29; running 380-361-0, -$2,501.67. Todd&#x27;s own logged plays last stated 4-1-0, +$266.34.</li>
+<li>Dec 12 model flags graded: Elo 2-7, -$675.00 (running 58-76-0, -$587.54); Benter 5-13, -$906.53 (128-159-0, -$690.34); BPM 3-6, -$317.59 (72-79-0, +$1,004.64); Sixers 3-4, -$122.55 (33-25-0, +$501.10); NHL xG 3-5, -$87.84 (41-60-0, -$1,181.50); Risk Takers Ep.182 3-7, -$427.27. All paper $100 flat.</li>
+<li>Spread Cover NCAAB 4-0, +$373.60 (running 47-46-0, -$249.40); +EV Regular 301-422-9, +$379.52 and Inverse 153-100-1, +$1,641.67; Kalshi gaps 28-40-0, -$36.22; Line Moves 408-390-2, -$3,162.15 with 19 pending.</li>
+<li>Dec 12 closing lines: Army 27, Navy 24 (closing Navy -3, total 40.5, actual total 51); NHL 13 games, spreads within 1 goal 5/13, totals within 1 goal 2/13, favorites by exactly 1 in 3/13; NBA 8 games, spreads within 5 in 2/8, totals 0/8.</li>
+<li>Absence-props grader settled the 123 held Dec 12 scrambled flags (63-55) - that record does not count; 63 more Dec 13 flags held for wrong teams and both-ways flags. Trial stays 0-0-0, 0/20 graded.</li>
+</ul><h3>Still open</h3>
+<ul>
+<li>Absence-props trial: strip the polluted grades, land the roster sanity check, and decide a per-day cap or sampling rule - flag volume dwarfs the 20-case falsify rule. Awaiting Michael&#x27;s tap.</li>
+<li>Scanner guards still needed: moneyline-leg, same-side, and excluded-venue (Bet105, Polymarket International) phantom pairs; Smaller Bets pass and DarkHorse Browse Odds nav still to probe. Verify every flag live before placing.</li>
+<li>Awaiting Michael: OddsPull free-key test tap; FanDuel account-access notices Dec 11-12 sanity check; Novig $35 round-robin and Underdog $60/$210 free-bet placements still unconfirmed; Home Assistant owner account still his step.</li>
+<li>Deadlines: Capital One to Qatar Avios 15% transfer bonus expires Dec 14; Southwest Plus 80K / Priority 90K offers end Tue Dec 15 at 7:00 AM EST; sold Fisher VCR must ship by Tue Dec 15 (reminder Mon Dec 14, 9:00 AM ET).</li>
+<li>BPM and Monte Carlo Props Mac timeouts and the Mac board-build verify failure remain open; Dec 8, 9, and 11 closing-lines tables were never run, so those dates are not in season totals.</li>
+<li>FP65 and the Dec 13 noon-brief picks grade next; Polymarket US combo taker fee term starts Thu Dec 17 at 1:00 PM ET - verify on the fee page and reprice combo plans before then.</li>
 </ul></div>
 <!-- ENTRIES-END -->
 <div class='foot'>Built nightly by the Last 24 Hours compile job (~9:00 PM ET). Sources: daily memory log, goal timelines, grade files and delivered messages. Entries are append-only.</div>
