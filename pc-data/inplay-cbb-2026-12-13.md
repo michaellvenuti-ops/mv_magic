@@ -47,3 +47,5 @@ NEW IN-PLAY CBB: PLAY: Under 126.5 -110 — W Illinois at Iowa (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Under 130.5 -120 — NC Central at Iowa State (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 130.5 (gap -14.5, bar 5) | H1 58 | as of 18:49:02 ET
 ## 2026-12-13 19:50:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 137.5 — McNeese at LMU (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 137.5 (gap -11.5, bar 5) | H1 63 | as of 19:50:02 ET
+## 2026-12-13 20:55:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 170.5 — UCLA at Washington (2ND BITE) | 1H total 91 cleared implied 1H line 72.25 by +18.8; pace proj 182.0 vs live total 170.5 -- take the Over again at the half | H1 91 | as of 20:55:01 ET
