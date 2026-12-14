@@ -380,3 +380,4 @@ NBA LA Clippers SA Spurs Today 7:15 PM / Today 7:15 PM / table / Spread LA Clipp
 NBA LA Clippers SA Spurs Today 7:15 PM / Today 7:15 PM / table / Alt Spread SA Spurs -7.5 / Alt Spread LA Clippers +7.5 / table | BetMGM | DraftKings Predictions :: {'leg1': {'side': '+100 $1,000 BetMGM Alt Spread SA Spurs -7.5', 'price': '+100', 'book': 'BetMGM', 'stake': 1000.0}, 'leg2': {'side': '+122.2 $940.94 DraftKings Predictions Alt Spread LA Clippers +7.5', 'price': '+122.2', 'book': 'DraftKings Predictions', 'stake': 940.94}, 'arb_risk': False, 'first_reported': '2026-12-13T18:17:53-05:00', 'last_seen': '2026-12-13', 'profit_pct': 3.04}
 ## 2026-12-13T19:20:38-05:00 — arbitrage: 37 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T20:21:56-05:00 — arbitrage: 43 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-13T21:22:58-05:00 — arbitrage: 38 complete pairs read, 0 NEW/CHANGED delivered
