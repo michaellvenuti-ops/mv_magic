@@ -29332,18 +29332,32 @@
    "winner": "Iowa Hawkeyes"
   },
   {
-   "date": "2026-12-14",
    "away": "Justice Lions",
-   "home": "Northern Arizona Lumberjacks",
+   "date": "2026-12-14",
+   "final": "65-93",
    "first": "Northern Arizona Lumberjacks",
+   "first_elapsed_sec": 93,
+   "first_kind": "2PT",
+   "first_side": "home",
+   "home": "Northern Arizona Lumberjacks",
+   "lead_changes": 0,
+   "seq": "0-2>2-2>2-4>2-6>4-6>4-7>4-8>6-8>6-10>6-13>6-14>6-16>8-16>8-17>8-18>8-20>9-20>10-20>10-22>12-22>14-22>15-22>15-25>15-27>15-30>18-30>18-33>18-35>18-36>18-37>20-37>23-37>23-38>23-39>23-40>25-40>26-40>26-42>29-42>31-42>31-44>33-44>33-46>33-48>33-49>33-51>35-51>35-53>37-53>37-56>39-56>39-58>39-60>39-62>39-65>41-65>42-65>42-68>44-68>44-70>44-71>45-71>46-71>46-73>46-75>46-77>46-79>46-82>47-82>48-82>48-84>50-84>50-86>52-86>54-86>56-86>56-88>58-88>59-88>60-88>61-88>61-91>63-91>64-91>65-91>65-92>65-93",
+   "ties": 1,
+   "winner": "Northern Arizona Lumberjacks"
+  },
+  {
+   "date": "2026-12-14",
+   "away": "Mount Aloysius Mounties",
+   "home": "Mercyhurst Lakers",
+   "first": "Mercyhurst Lakers",
    "first_side": "home",
    "first_kind": "2PT",
-   "first_elapsed_sec": 93,
-   "winner": "Northern Arizona Lumberjacks",
-   "seq": "0-2>2-2>2-4>2-6>4-6>4-7>4-8>6-8>6-10>6-13>6-14>6-16>8-16>8-17>8-18>8-20>9-20>10-20>10-22>12-22>14-22>15-22>15-25>15-27>15-30>18-30>18-33>18-35>18-36>18-37>20-37>23-37>23-38>23-39>23-40>25-40>26-40>26-42>29-42>31-42>31-44>33-44>33-46>33-48>33-49>33-51>35-51>35-53>37-53>37-56>39-56>39-58>39-60>39-62>39-65>41-65>42-65>42-68>44-68>44-70>44-71>45-71>46-71>46-73>46-75>46-77>46-79>46-82>47-82>48-82>48-84>50-84>50-86>52-86>54-86>56-86>56-88>58-88>59-88>60-88>61-88>61-91>63-91>64-91>65-91>65-92>65-93",
-   "lead_changes": 0,
-   "ties": 1,
-   "final": "65-93"
+   "first_elapsed_sec": 127,
+   "winner": "Mercyhurst Lakers",
+   "seq": "0-2>1-2>3-2>3-4>3-6>3-9>5-9>5-10>5-11>5-15>5-12>5-13>5-17>5-20>5-22>5-23>5-24>7-24>9-24>9-27>11-27>11-29>13-29>13-31>15-31>18-31>18-33>20-33>22-33>22-35>22-36>22-38>23-38>24-38>24-40>25-40>26-40>26-43>26-46>28-46>28-47>30-47>30-49>30-51>30-52>30-54>32-54>32-56>32-58>35-58>35-60>37-60>37-63>40-63>40-65>40-66>42-66>42-67>42-68>42-70>45-70>45-73>45-75>45-76>48-76>48-78>48-80>48-81>48-82>48-84>51-84>51-87",
+   "lead_changes": 2,
+   "ties": 0,
+   "final": "51-87"
   },
   {
    "away": "Queens University Royals",
@@ -32370,18 +32384,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Mercyhurst Lakers": {
-   "gp": 12,
-   "scored_first": 4,
+   "gp": 13,
+   "scored_first": 5,
    "kinds": {
     "3PT": 0,
-    "2PT": 2,
+    "2PT": 3,
     "FT": 2
    },
-   "won_when_first": 3,
+   "won_when_first": 4,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 33.3,
-   "win_pct_when_first": 75.0,
+   "scored_first_pct": 38.5,
+   "win_pct_when_first": 80.0,
    "win_pct_when_not_first": 37.5,
    "won_by_one_when_first_pct": 0.0
   },
@@ -39536,23 +39550,39 @@
    "win_pct_when_first": 0.0,
    "win_pct_when_not_first": null,
    "won_by_one_when_first_pct": 0.0
+  },
+  "Mount Aloysius Mounties": {
+   "gp": 1,
+   "scored_first": 0,
+   "kinds": {
+    "3PT": 0,
+    "2PT": 0,
+    "FT": 0
+   },
+   "won_when_first": 0,
+   "won_when_not_first": 0,
+   "won_by_one_when_first": 0,
+   "scored_first_pct": 0.0,
+   "win_pct_when_first": null,
+   "win_pct_when_not_first": 0.0,
+   "won_by_one_when_first_pct": null
   }
  },
  "league": {
-  "games": 2097,
-  "home_scored_first": 1246,
-  "first_team_won": 1322,
+  "games": 2098,
+  "home_scored_first": 1247,
+  "first_team_won": 1323,
   "first_team_won_by_one": 22,
   "first_team_won_by_one_pct": 1.0,
   "kinds": {
    "3PT": 622,
-   "2PT": 1256,
+   "2PT": 1257,
    "FT": 219
   },
   "avg_lead_changes": 3.79,
   "median_first_score_sec": 32,
   "home_scored_first_pct": 59.4,
-  "first_team_win_pct": 63.0
+  "first_team_win_pct": 63.1
  },
  "lead_change_team_avgs": {
   "Alabama State Hornets": {
@@ -40496,9 +40526,9 @@
    "avg_per_game": 2.0
   },
   "Mercyhurst Lakers": {
-   "games": 12,
-   "lead_changes": 56,
-   "avg_per_game": 4.67
+   "games": 13,
+   "lead_changes": 58,
+   "avg_per_game": 4.46
   },
   "Notre Dame Fighting Irish": {
    "games": 12,
@@ -42734,6 +42764,11 @@
    "games": 1,
    "lead_changes": 1,
    "avg_per_game": 1.0
+  },
+  "Mount Aloysius Mounties": {
+   "games": 1,
+   "lead_changes": 2,
+   "avg_per_game": 2.0
   }
  }
 }
