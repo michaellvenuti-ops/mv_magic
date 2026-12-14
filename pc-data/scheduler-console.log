@@ -25756,3 +25756,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 08:05:05 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
 [2026-12-14 08:05:06 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-14 08:05:06 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 08:06:43 ET] sync_to_github.py: OK in 97s —   ok: team-total-middles-board-pc.html
+[2026-12-14 08:06:43 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 08:11:19 ET] dh_key_number_middles.py: OK in 156s — key-number-middles: 263 basketball rows excluded (football-only rule).
+[2026-12-14 08:11:51 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 443292 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 08:11:52 ET] fetch_nba_snapshot.py: OK in 1s — snapshot: 30 teams, 11 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-14.json
+[2026-12-14 08:14:23 ET] nba_overs_daily.py: OK in 1s — }
+[2026-12-14 08:14:28 ET] nhl_totals_scan.py: OK in 5s — NHL TOTALS FLAG UNDER: EDM @ MTL — predicted 5.31 vs book 6.5 (-130)
+[2026-12-14 08:14:30 ET] total_projectors_scan.py: FAILED (exit 2) in 2s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
+[2026-12-14 08:14:32 ET] spread_cover_daily.py: OK in 2s — spread-cover: games {'NBA': 11, 'NCAAB': 11}, new 0, moved 0, baselines 22.
+[2026-12-14 08:17:34 ET] dh_basketball_key_middles.py: OK in 152s — basketball-key-middles: no new basketball middles.
+[2026-12-14 08:17:34 ET] syncing to GitHub (regular 10-minute sync)
