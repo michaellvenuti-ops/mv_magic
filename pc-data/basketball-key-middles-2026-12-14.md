@@ -22,3 +22,4 @@ NEW MIDDLE: NCAAB SPREAD SPANKY baseline: NCAAB Queens NC Sacred Heart Today 11:
 (end of new middles — full qualifying list below)
 NCAAB SPREAD [SPANKY] ~6.7%: NCAAB Queens NC Sacred Heart Today 11:00 AM / Today 11:00 AM / table / Spread Sacred Heart +7.5 / Alt Spread Queens NC -6 / table | Bally Bet | Bet365 window [7, 6] :: -109 $1,000 Bally Bet Spread Sacred Heart +7.5, Bally Bet, -109 / +100 $959 Bet365 Alt Spread Queens NC -6, Bet365, 100
 ## 2026-12-14T10:06:27-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 589 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-14T10:39:56-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 578 + 0 rows parsed, qualifying only below — 0 NEW middles
