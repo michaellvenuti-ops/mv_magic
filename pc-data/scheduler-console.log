@@ -25045,3 +25045,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 19:34:09 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-13 19:34:40 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL BUF Bills GB Packers Today 8:20 PM — Pass Yds J. Allen — Over 224.5 Bet365 +105 ($96) / Under 228.5 BetParx -113 ($104) — both win 225, 226, 227,
 [2026-12-13 19:34:40 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-13 19:36:07 ET] sync_to_github.py: OK in 87s —   ok: team-total-middles-board-pc.html
+[2026-12-13 19:36:21 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 19:36:53 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 112 events (45 with odds), db total 430784 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 19:43:25 ET] dh_key_number_middles.py: OK in 152s — key-number-middles: 82 basketball rows excluded (football-only rule).
+[2026-12-13 19:43:27 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 19:43:59 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 112 events (45 with odds), db total 430896 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 19:44:55 ET] hung_number.py: FAILED (exit 2) in 56s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 19:46:25 ET] syncing to GitHub (regular 10-minute sync)
