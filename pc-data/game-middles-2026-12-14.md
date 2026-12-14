@@ -134,3 +134,4 @@ NEW MIDDLE: NBA TOR Raptors CHA Hornets Today 7:15 PM / Today 7:15 PM / table / 
 (end of new middles — full qualifying list below)
 NBA TOR Raptors CHA Hornets Today 7:15 PM / Today 7:15 PM / table / Moneyline TOR Raptors / Alt Spread CHA Hornets +1 / table | Bally Bet | Bet105 w107.0 :: {'side': '-108 $1,000 Bally Bet Moneyline TOR Raptors', 'line': -108.0, 'price': '-108', 'book': 'Bally Bet', 'stake': 1000.0} / {'side': '-101 $968 Bet105 Alt Spread CHA Hornets +1', 'line': 1.0, 'price': '-101', 'book': 'Bet105', 'stake': 968.0}
 ## 2026-12-14T17:48:00-05:00 — game-middles: 495 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-14T18:22:44-05:00 — game-middles: 494 + 0 rows parsed (qualifying only) — 0 NEW middles
