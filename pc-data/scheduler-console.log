@@ -25132,3 +25132,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 21:04:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (42 with odds), db total 432464 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 21:05:14 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 33s — nhl-totals-middles: preset AND filter switches failed (panel did not open) — no rows read. No state written.
 [2026-12-13 21:05:14 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 21:06:12 ET] sync_to_github.py: OK in 58s —   ok: team-total-middles-board-pc.html
+[2026-12-13 21:06:13 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-13 21:09:01 ET] dh_sog_middles.py: OK in 108s — - 0 deliverables this run
+[2026-12-13 21:09:03 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs +
+[2026-12-13 21:09:04 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 205 total tallied.
+[2026-12-13 21:09:05 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 354 total tallied.
+[2026-12-13 21:10:29 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 112 events (42 with odds), db total 432576 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:10:30 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
+[2026-12-13 21:10:32 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 520 total tallied.
+[2026-12-13 21:10:34 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 2 unverified, 2092 total tallied.
+[2026-12-13 21:10:35 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 21:10:36 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 21:10:36 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-13 21:15:39 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 432688 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:16:39 ET] syncing to GitHub (regular 10-minute sync)
