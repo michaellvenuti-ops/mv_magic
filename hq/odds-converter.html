@@ -91,7 +91,8 @@
   <!-- 2. BET 1 vs BET 2 vs ... -->
   <div class="card" id="sec-vs">
     <h2>2. Bet 1 vs Bet 2 — Side by Side</h2>
-    <p class="desc">Like running the calculator twice: Bet 1 on the left, Bet 2 next to it, same screen. Hit <b>Add bet</b> for Bet 3, Bet 4 and so on — panels build to the right (scroll sideways on a phone). Each side can be a cash bet (stake back on a win) or a bonus / free bet (profit only, nothing lost if it loses). The table below shows the net $ for every win/lose combination.</p>
+    <p class="desc">Like running the calculator twice: Bet 1 on the left, Bet 2 next to it, same screen. Hit <b>Add bet</b> for Bet 3, Bet 4 and so on — panels build to the right (scroll sideways on a phone). Each side can be a cash bet (stake back on a win) or a bonus / free bet (profit only, nothing lost if it loses). With <b>Opposite sides</b> checked (the usual hedge), the table shows only the outcomes that can actually happen: Bet 1 wins, Bet 2 wins, or a <b>tie / push</b> — settled by each book's rule (exchanges pay 50¢ a contract, sportsbooks refund). Uncheck it for independent bets.</p>
+    <label style="display:flex;gap:10px;align-items:center;text-transform:none;letter-spacing:0;font-size:16px;color:var(--text);margin:10px 0"><input type="checkbox" id="v-opposite" checked style="width:22px;height:22px"> Opposite sides of the same game (hedge)</label>
     <div class="vsstrip" id="v-panels"></div>
     <button type="button" class="addbet" id="v-add">+ Add bet</button>
     <button type="button" class="balancebtn" id="v-balance">Balance stakes — make both opposite outcomes net equal (2 bets)</button>
@@ -431,16 +432,19 @@ function kelly(){
 }
 
 /* ---- 2. Bet 1 vs Bet 2 vs ... ---- */
+const BOOKS=['Any Book','Bally Bet','Bet105','Bet365','BetMGM','BetParx','BetRivers','BroThrow','Caesars','DraftKings','DraftKings Predictions','Fanatics-NJ','FanDuel','HardRock','Kalshi','Novig','Polymarket Intl.','Polymarket US','Underdog'];
+const EXCHANGE50=new Set(['Kalshi','Novig','Polymarket US','Polymarket Intl.','Underdog','DraftKings Predictions']);
 let bets=[
-  {label:'Underdog Bucks',stake:'210',price:'3.45x',type:'bonus'},
-  {label:'Novig Memphis',stake:'391.02',price:'76¢',type:'cash'}
+  {book:'Underdog',label:'Bucks',stake:'210',price:'3.45x',type:'bonus'},
+  {book:'Novig',label:'Memphis',stake:'391.02',price:'76¢',type:'cash'}
 ];
 function renderPanels(){
   const wrap=$('v-panels');wrap.innerHTML='';
   bets.forEach((b,i)=>{
     const d=document.createElement('div');d.className='panel';
     d.innerHTML='<h3>Bet '+(i+1)+(bets.length>1?' <button type="button" class="rm">Remove</button>':'')+'</h3>'+
-      '<label>Label</label><div class="field"><input class="v-label" style="font-size:16px"></div>'+
+      '<label>Book</label><div class="field"><select class="v-book" style="font-size:16px;background:transparent;color:inherit;border:0;width:100%;padding:4px 0">'+BOOKS.map(x=>'<option>'+x+'</option>').join('')+'</select></div>'+
+      '<div style="height:12px"></div><label>Team / side</label><div class="field"><input class="v-label" style="font-size:16px" placeholder="e.g. 49ers"></div>'+
       '<div style="height:12px"></div><label>Stake</label>'+
       '<div class="field"><span class="unit">$</span><input class="v-stake" inputmode="decimal"></div>'+
       '<div style="height:12px"></div><label>Price (any format)</label>'+
@@ -450,9 +454,11 @@ function renderPanels(){
       '<div class="out"><div class="box"><div class="num v-towin">—</div><div class="lbl">To win (profit)</div></div>'+
       '<div class="box"><div class="num v-payout">—</div><div class="lbl">Payout</div></div></div>';
     wrap.appendChild(d);
+    d.querySelector('.v-book').value=b.book||'Any Book';
     d.querySelector('.v-label').value=b.label;
     d.querySelector('.v-stake').value=b.stake;
     d.querySelector('.v-price').value=b.price;
+    d.querySelector('.v-book').addEventListener('change',e=>{b.book=e.target.value;vsCalc()});
     d.querySelector('.v-label').addEventListener('input',e=>{b.label=e.target.value;vsCalc()});
     d.querySelector('.v-stake').addEventListener('input',e=>{b.stake=e.target.value;vsCalc()});
     d.querySelector('.v-price').addEventListener('input',e=>{b.price=e.target.value;vsCalc()});
@@ -475,8 +481,11 @@ function vCalcSide(b,panel){
   const profit=stake*(1/p-1);
   panel.querySelector('.v-towin').textContent=money(profit);
   panel.querySelector('.v-payout').textContent=money(b.type==='bonus'?profit:stake+profit);
-  return {stake,p,profit,loss:b.type==='bonus'?0:-stake,type:b.type,
-          label:(b.label||'').trim()||'Bet'};
+  const exch=EXCHANGE50.has(b.book);
+  const tieNet=b.type==='bonus'?(exch?stake*0.5/p:0):(exch?stake*(0.5/p-1):0);
+  const team=(b.label||'').trim();
+  return {stake,p,profit,loss:b.type==='bonus'?0:-stake,type:b.type,tieNet,exch,book:b.book||'Any Book',
+          label:((b.book&&b.book!=='Any Book')?b.book+' ':'')+(team||'Bet')};
 }
 function vsCalc(){
   const panels=[...$('v-panels').children];
@@ -489,7 +498,14 @@ function vsCalc(){
     return;
   }
   const n=sides.length,combos=[];
-  for(let mask=(1<<n)-1;mask>=0;mask--){
+  const opposite=$('v-opposite').checked&&n===2;
+  if(opposite){
+    const[a,b]=sides;
+    combos.push({net:a.profit+b.loss,label:a.label+' wins, '+b.label+' loses'});
+    combos.push({net:a.loss+b.profit,label:a.label+' loses, '+b.label+' wins'});
+    combos.push({net:a.tieNet+b.tieNet,label:'🤝 Tie / push — '+a.book+(a.exch?' pays 50¢':' refunds')+', '+b.book+(b.exch?' pays 50¢':' refunds')});
+  }
+  for(let mask=opposite?-1:(1<<n)-1;mask>=0;mask--){
     let net=0;const parts=[];
     sides.forEach((sd,i)=>{
       const win=(mask>>(n-1-i))&1;
@@ -520,10 +536,10 @@ function vsCalc(){
     lock.className='lockbanner on';
     lock.textContent='🔒 Locked profit: '+money(minNet)+' guaranteed in every outcome'+conv;
   }else{lock.className='lockbanner';lock.textContent='';}
-  $('v-note').innerHTML=n+' bets, '+combos.length+' outcomes'+(capped?' (showing the 8 worst and 8 best of '+combos.length+')':'')+
+  $('v-note').innerHTML=(opposite?'Opposite sides — only 3 outcomes can happen (the both-lose row is impossible and no longer counted)':n+' bets, '+combos.length+' outcomes')+(capped?' (showing the 8 worst and 8 best of '+combos.length+')':'')+
     '. Worst case <b>'+money(minNet)+'</b>, best case <b>'+money(maxNet)+'</b>, cash staked <b>'+money(cashStaked)+'</b>'+
     (bonusTotal>0?', bonus money <b>'+money(bonusTotal)+'</b> (profit only, loses nothing)':'')+'.'+
-    (n===2&&Math.abs(combos[1].net-combos[2].net)>0.01?' Hit <b>Balance stakes</b> to equalize the two opposite outcomes by adjusting Bet 2.':'');
+    (n===2&&Math.abs(combos[0].net-combos[1].net)>0.01?' Hit <b>Balance stakes</b> to equalize the two opposite outcomes by adjusting Bet 2.':'');
 }
 function vBalance(){
   if(bets.length!==2){$('v-note').innerHTML='Balance stakes works with exactly 2 bets — remove down to two, or size the extra bets by hand.';return}
@@ -537,11 +553,12 @@ function vBalance(){
   renderPanels();
 }
 $('v-add').addEventListener('click',()=>{
-  bets.push({label:'Bet '+(bets.length+1),stake:'100',price:'-110',type:'cash'});
+  bets.push({book:'Any Book',label:'Bet '+(bets.length+1),stake:'100',price:'-110',type:'cash'});
   renderPanels();
   $('v-panels').scrollLeft=$('v-panels').scrollWidth;
 });
 $('v-balance').addEventListener('click',vBalance);
+$('v-opposite').addEventListener('change',vsCalc);
 
 /* wire up */
 ['t-a','t-b'].forEach(id=>$(id).addEventListener('input',twoSided));
