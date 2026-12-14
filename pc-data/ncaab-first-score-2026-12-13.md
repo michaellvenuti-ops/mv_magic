@@ -61,3 +61,6 @@
 - 2026-12-13: North Carolina Central Eagles @ Iowa State Cyclones — first: Iowa State Cyclones (2PT, 0:54 in); lead changes 0; final 42-93
 - 2026-12-13: Western Illinois Leathernecks @ Iowa Hawkeyes — first: Western Illinois Leathernecks (3PT, 0:55 in); lead changes 1; final 49-76
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T21:10:34-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2092 games through 2026-12-13
+- 2026-12-13: McNeese Cowboys @ Loyola Marymount Lions — first: Loyola Marymount Lions (3PT, 0:47 in); lead changes 1; final 75-56
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
