@@ -69,3 +69,7 @@ NFL PIT Steelers JAX Jaguars Today 8:15 PM — Pass Yds M. Rudolph — Over 179.
 (end of new builds — full list below)
 NBA MIA Heat CHI Bulls Today 8:15 PM — Points M. Buzelis — Over 14.5 Polymarket US +109 ($97) / Under 17.5 Bet365 -105 ($103) — both win 15, 16, 17 — land +$203.83, miss +1.10 / +2.73 on ~$200 balanced
 NFL PIT Steelers JAX Jaguars Today 8:15 PM — Pass Yds M. Rudolph — Over 179.5 Bally Bet +108 ($95) / Under 184.5 FanDuel -113 ($105) — both win 180, 181, 182, 183, 184 — land +$195.52, miss -2.08 / -2.40 on ~$200 balanced
+## 2026-12-14T15:01:53-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NBA MIA Heat CHI Bulls Today 8:15 PM — Points M. Buzelis — Over 14.5 Polymarket US +109 ($97) / Under 17.5 Bet365 -105 ($103) — both win 15, 16, 17 — land +$203.83, miss +1.10 / +2.73 on ~$200 balanced
+NFL PIT Steelers JAX Jaguars Today 8:15 PM — Pass Yds M. Rudolph — Over 179.5 Bally Bet +108 ($95) / Under 184.5 FanDuel -113 ($105) — both win 180, 181, 182, 183, 184 — land +$195.52, miss -2.08 / -2.40 on ~$200 balanced
