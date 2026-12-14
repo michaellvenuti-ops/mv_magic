@@ -25673,3 +25673,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 06:41:40 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 112 events (41 with odds), db total 441836 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-14 06:43:30 ET] dh_game_middles.py: OK in 80s — game-middles: no new qualifying middles.
 [2026-12-14 06:44:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 06:46:20 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-14 06:46:20 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 06:47:17 ET] odds_recorder.py: OK in 27s — SUMMARY: recorded 112 events (41 with odds), db total 441948 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 06:48:14 ET] dh_arbitrage.py: OK in 27s — ARBITRAGE: NBA NO Pelicans LA Lakers Today 10:15 PM / Today 10:15 PM / table / Points Y. Missi Under 5.5 / Alt Points Y. Missi 6+ / table | Bet365 | Caesars
+[2026-12-14 06:51:01 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 137s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 06:51:47 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-14 06:52:55 ET] odds_recorder.py: OK in 38s — SUMMARY: recorded 112 events (41 with odds), db total 442060 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 06:52:56 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
+[2026-12-14 06:54:39 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 06:58:10 ET] dh_sog_middles.py: OK in 120s — - 0 deliverables this run
+[2026-12-14 06:58:10 ET] syncing to GitHub (regular 10-minute sync)
