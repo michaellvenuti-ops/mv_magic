@@ -26108,3 +26108,19 @@
 [2026-12-14 14:36:27 ET] dh_basketball_key_middles.py: OK in 184s — basketball-key-middles: no new basketball middles.
 [2026-12-14 14:38:39 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 98 events (66 with odds), db total 449022 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 14:40:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 14:42:18 ET] sync_to_github.py: OK in 98s —   ok: team-total-middles-board-pc.html
+[2026-12-14 14:42:18 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 14:45:16 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 148s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 14:45:19 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-14 14:46:34 ET] dh_prop_middles.py: OK in 75s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 14:47:56 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 98 events (66 with odds), db total 449120 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 14:50:05 ET] dh_sog_middles.py: OK in 129s — - 0 deliverables this run
+[2026-12-14 14:50:07 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Cleveland 20.5/24.5 sits at -2.6c vs +EV
+[2026-12-14 14:50:08 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 14:50:09 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 14:50:10 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 522 total tallied.
+[2026-12-14 14:50:11 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2097 total tallied.
+[2026-12-14 14:50:12 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 14:50:13 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 14:50:13 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-14 14:52:44 ET] syncing to GitHub (regular 10-minute sync)
