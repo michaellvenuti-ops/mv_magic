@@ -48,3 +48,4 @@ CLEAN NFL CHI Bears MIA Dolphins Today 1:00 PM / Today 1:00 PM / table / Rush Yd
 ## 2026-12-13T18:15:15-05:00 — prop-middles: 9 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 490 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-13T18:50:10-05:00 — prop-middles: 26 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 462 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-13T19:23:01-05:00 — prop-middles: 25 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 466 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-13T19:54:53-05:00 — prop-middles: 14 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 477 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
