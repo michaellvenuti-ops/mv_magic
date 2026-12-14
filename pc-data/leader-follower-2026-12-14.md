@@ -11,3 +11,5 @@
 ## 2026-12-14T11:53:27-05:00 — 24 games, 0 leads credited, 14 started games skipped
 ## 2026-12-14T13:02:02-05:00 — 24 games, 0 leads credited, 14 started games skipped
 ## 2026-12-14T14:11:09-05:00 — 24 games, 0 leads credited, 14 started games skipped
+## 2026-12-14T15:12:06-05:00 — no-follow: FanDuel Steelers @ Jaguars | 2026-12-14 spread (only 1 followed)
+## 2026-12-14T15:12:07-05:00 — 24 games, 0 leads credited, 14 started games skipped
