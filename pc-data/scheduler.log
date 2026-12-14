@@ -26005,3 +26005,24 @@
 [2026-12-14 12:52:55 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
 [2026-12-14 12:56:03 ET] dh_basketball_key_middles.py: OK in 188s — BASKETBALL MIDDLE (NBA spread, modeled 172.3%): NBA ATL Hawks PHO Suns Today 9:15 PM / Today 9:15 PM / table / Moneyline PHO Suns / Alt Spread ATL Hawks +1 / ta
 [2026-12-14 12:56:03 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 12:57:53 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-14 12:58:14 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-14 12:59:30 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 98 events (67 with odds), db total 447567 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 13:01:56 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 146s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 13:01:59 ET] rlm.py: OK in 3s
+[2026-12-14 13:02:03 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-14 13:02:04 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-14 13:02:54 ET] dh_arbitrage.py: OK in 19s — arbitrage: no new qualifying pairs (silent).
+[2026-12-14 13:04:11 ET] dh_prop_middles.py: OK in 77s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 13:05:27 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (67 with odds), db total 447665 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 13:05:53 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 26s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-14 13:08:08 ET] dh_sog_middles.py: OK in 135s — - 0 deliverables this run
+[2026-12-14 13:08:10 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs 
+[2026-12-14 13:08:11 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 13:08:12 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 13:08:13 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 522 total tallied.
+[2026-12-14 13:08:15 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2095 total tallied.
+[2026-12-14 13:08:16 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 13:08:16 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 13:08:17 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-14 13:08:17 ET] syncing to GitHub (regular 10-minute sync)
