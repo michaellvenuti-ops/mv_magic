@@ -25071,3 +25071,13 @@
 [2026-12-13 20:37:54 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
 [2026-12-13 20:40:26 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 112 events (42 with odds), db total 432016 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 20:42:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 20:43:33 ET] sync_to_github.py: OK in 67s —   ok: team-total-middles-board-pc.html
+[2026-12-13 20:43:39 ET] notify.py: OK in 6s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 20:45:44 ET] hung_number.py: FAILED (exit 2) in 34s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 20:46:16 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 112 events (42 with odds), db total 432128 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 20:49:29 ET] dh_key_number_middles.py: FAILED (exit 2) in 192s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-13 20:49:30 ET] steam_side.py: OK in 1s — steam-side: 1 games, no new flags (silent).
+[2026-12-13 20:51:32 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (42 with odds), db total 432240 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 20:53:34 ET] rlm.py: OK in 2s
+[2026-12-13 20:53:36 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-13 20:53:36 ET] syncing to GitHub (regular 10-minute sync)
