@@ -18,3 +18,7 @@
 ## 2026-12-14T09:51:48-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 590 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T10:25:13-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 586 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T10:57:52-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 564 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-14T11:32:15-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 470 + 0 rows parsed, qualifying only below — 1 NEW middles
+NEW MIDDLE: KEY 6 WIN+PUSH: NCAAF South Alabama Fresno St. Dec-16 7:30 PM / Dec-16 7:30 PM / table / Spread South Alabama +6 / Alt Spread Fresno St. -5 / table | DraftKings | Fanatics-NJ win+push [5, 6]; both-win none :: -110 $1,000 DraftKings Spread South Alabama +6, DraftKings, -110 / +105 $931 Fanatics-NJ Alt Spread Fresno St. -5, Fanatics-NJ, 105
+(end of new middles — full qualifying list below)
+KEY 6 WIN+PUSH: NCAAF South Alabama Fresno St. Dec-16 7:30 PM / Dec-16 7:30 PM / table / Spread South Alabama +6 / Alt Spread Fresno St. -5 / table | DraftKings | Fanatics-NJ win+push [5, 6]; both-win none :: -110 $1,000 DraftKings Spread South Alabama +6, DraftKings, -110 / +105 $931 Fanatics-NJ Alt Spread Fresno St. -5, Fanatics-NJ, 105
