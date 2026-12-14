@@ -8290,20 +8290,20 @@
    "winner": "Minnesota Wild"
   },
   {
-   "date": "2026-12-13",
    "away": "Anaheim Ducks",
-   "home": "Toronto Maple Leafs",
+   "date": "2026-12-13",
+   "final": "4-3",
    "first": "Toronto Maple Leafs",
+   "first_elapsed_sec": 49,
+   "first_scorer": "Auston Matthews",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Auston Matthews",
-   "first_elapsed_sec": 49,
-   "winner": "Anaheim Ducks",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>3-1>3-2>3-3>4-3",
+   "home": "Toronto Maple Leafs",
    "lead_changes": 1,
+   "seq": "0-1>1-1>2-1>3-1>3-2>3-3>4-3",
+   "shootout": false,
    "ties": 2,
-   "final": "4-3"
+   "winner": "Anaheim Ducks"
   },
   {
    "away": "Boston Bruins",
@@ -8336,6 +8336,22 @@
    "shootout": false,
    "ties": 1,
    "winner": "New York Rangers"
+  },
+  {
+   "date": "2026-12-13",
+   "away": "Tampa Bay Lightning",
+   "home": "St. Louis Blues",
+   "first": "Tampa Bay Lightning",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Jake Guentzel",
+   "first_elapsed_sec": 1142,
+   "winner": "Tampa Bay Lightning",
+   "shootout": false,
+   "seq": "1-0>1-1>1-2>2-2>3-2>4-2>5-2>6-2>7-2",
+   "lead_changes": 2,
+   "ties": 2,
+   "final": "7-2"
   }
  ],
  "tally": {
@@ -8564,20 +8580,20 @@
    "won_by_one_when_first_pct": 28.6
   },
   "Tampa Bay Lightning": {
-   "gp": 31,
-   "scored_first": 16,
+   "gp": 32,
+   "scored_first": 17,
    "strengths": {
-    "EV": 11,
+    "EV": 12,
     "PP": 5,
     "SH": 0
    },
-   "won_when_first": 14,
+   "won_when_first": 15,
    "won_when_not_first": 3,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 51.6,
-   "win_pct_when_first": 87.5,
+   "scored_first_pct": 53.1,
+   "win_pct_when_first": 88.2,
    "win_pct_when_not_first": 20.0,
-   "won_by_one_when_first_pct": 18.8
+   "won_by_one_when_first_pct": 17.6
   },
   "New York Rangers": {
    "gp": 32,
@@ -8676,7 +8692,7 @@
    "won_by_one_when_first_pct": 7.1
   },
   "St. Louis Blues": {
-   "gp": 33,
+   "gp": 34,
    "scored_first": 17,
    "strengths": {
     "EV": 12,
@@ -8686,9 +8702,9 @@
    "won_when_first": 10,
    "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 51.5,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 58.8,
-   "win_pct_when_not_first": 43.8,
+   "win_pct_when_not_first": 41.2,
    "won_by_one_when_first_pct": 11.8
   },
   "Dallas Stars": {
@@ -8853,22 +8869,22 @@
   }
  },
  "league": {
-  "games": 521,
-  "games_with_goal": 519,
+  "games": 522,
+  "games_with_goal": 520,
   "shootouts": 41,
   "home_scored_first": 252,
-  "first_team_won": 340,
+  "first_team_won": 341,
   "first_team_won_by_one": 107,
   "first_team_won_by_one_pct": 20.6,
   "strengths": {
-   "EV": 406,
+   "EV": 407,
    "PP": 105,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
   "median_first_goal_sec": 888,
-  "home_scored_first_pct": 48.6,
-  "first_team_win_pct": 65.5
+  "home_scored_first_pct": 48.5,
+  "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -8942,9 +8958,9 @@
    "avg_per_game": 0.41
   },
   "Tampa Bay Lightning": {
-   "games": 31,
-   "lead_changes": 6,
-   "avg_per_game": 0.19
+   "games": 32,
+   "lead_changes": 8,
+   "avg_per_game": 0.25
   },
   "New York Rangers": {
    "games": 32,
@@ -8977,9 +8993,9 @@
    "avg_per_game": 0.56
   },
   "St. Louis Blues": {
-   "games": 33,
-   "lead_changes": 17,
-   "avg_per_game": 0.52
+   "games": 34,
+   "lead_changes": 19,
+   "avg_per_game": 0.56
   },
   "Dallas Stars": {
    "games": 31,
