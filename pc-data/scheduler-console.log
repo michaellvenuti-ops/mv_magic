@@ -26271,3 +26271,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 16:39:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (66 with odds), db total 450786 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 16:39:56 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL PIT Steelers JAX Jaguars Today 8:15 PM — Rush Yds J. Dobbins — Over 11.5 Bally Bet -109 ($102) / Under 14.5 HardRock +100 ($98) — both win 12, 13
 [2026-12-14 16:39:57 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-14 16:40:53 ET] sync_to_github.py: OK in 55s —   ok: team-total-middles-board-pc.html
+[2026-12-14 16:41:02 ET] notify.py: OK in 9s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-14 16:42:24 ET] dh_game_middles.py: OK in 82s — game-middles: no new qualifying middles.
+[2026-12-14 16:43:02 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-14 16:45:48 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 98 events (66 with odds), db total 450884 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 16:51:58 ET] dh_basketball_key_middles.py: OK in 160s — basketball-key-middles: no new basketball middles.
+[2026-12-14 16:51:59 ET] syncing to GitHub (regular 10-minute sync)
