@@ -25424,3 +25424,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 01:58:05 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
 [2026-12-14 02:01:58 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 143s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-14 02:01:58 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 02:03:26 ET] sync_to_github.py: OK in 88s —   ok: team-total-middles-board-pc.html
+[2026-12-14 02:03:27 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 02:04:43 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 112 events (41 with odds), db total 437580 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 02:04:45 ET] rlm.py: OK in 3s
+[2026-12-14 02:04:47 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
+[2026-12-14 02:06:45 ET] dh_sog_middles.py: OK in 117s — - 0 deliverables this run
+[2026-12-14 02:06:45 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs +
+[2026-12-14 02:06:46 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 02:06:47 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 02:06:48 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 522 total tallied.
+[2026-12-14 02:06:50 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 1 unverified, 2094 total tallied.
+[2026-12-14 02:06:51 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 02:06:51 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 02:06:52 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-14 02:09:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 437692 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 02:13:54 ET] syncing to GitHub (regular 10-minute sync)
