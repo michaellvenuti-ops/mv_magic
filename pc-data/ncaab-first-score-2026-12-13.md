@@ -64,3 +64,6 @@
 ## 2026-12-13T21:10:34-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2092 games through 2026-12-13
 - 2026-12-13: McNeese Cowboys @ Loyola Marymount Lions — first: Loyola Marymount Lions (3PT, 0:47 in); lead changes 1; final 75-56
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T22:16:17-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2093 games through 2026-12-13
+- 2026-12-13: UCLA Bruins @ Washington Huskies — first: UCLA Bruins (2PT, 1:35 in); lead changes 2; final 91-78
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
