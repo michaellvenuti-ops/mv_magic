@@ -5,3 +5,5 @@
 - 2026-12-13: Boston Bruins @ Carolina Hurricanes — first goal: Carolina Hurricanes (EV, Jordan Staal, 18:15 in); lead changes 0; final 1-4
 ## 2026-12-13T21:10:32-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 520 games through 2026-12-13
 - 2026-12-13: Columbus Blue Jackets @ New York Rangers — first goal: Columbus Blue Jackets (PP, Luca Del Bel Belluz, 15:24 in); lead changes 1; final 1-2
+## 2026-12-13T21:41:35-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 521 games through 2026-12-13
+- 2026-12-13: Anaheim Ducks @ Toronto Maple Leafs — first goal: Toronto Maple Leafs (EV, Auston Matthews, 0:49 in); lead changes 1; final 4-3
