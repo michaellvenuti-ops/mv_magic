@@ -12,3 +12,4 @@
 ## 2026-12-14T06:32:14-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 600 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T07:05:07-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 600 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-14T07:38:00-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 600 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-14T08:11:18-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 591 + 0 rows parsed, qualifying only below — 0 NEW middles
