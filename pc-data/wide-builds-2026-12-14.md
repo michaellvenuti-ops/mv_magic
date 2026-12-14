@@ -28,3 +28,7 @@
 (end of new builds — full list below)
 ## 2026-12-14T07:59:18-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
+## 2026-12-14T08:32:06-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NFL PIT Steelers JAX Jaguars Today 8:15 PM — Pass Yds M. Rudolph — Over 179.5 Bally Bet +108 ($95) / Under 184.5 FanDuel -113 ($105) — both win 180, 181, 182, 183, 184 — land +$195.52, miss -2.08 / -2.40 on ~$200 balanced
+(end of new builds — full list below)
+NFL PIT Steelers JAX Jaguars Today 8:15 PM — Pass Yds M. Rudolph — Over 179.5 Bally Bet +108 ($95) / Under 184.5 FanDuel -113 ($105) — both win 180, 181, 182, 183, 184 — land +$195.52, miss -2.08 / -2.40 on ~$200 balanced
