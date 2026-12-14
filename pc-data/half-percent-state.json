@@ -522,7 +522,16 @@
    }
   },
   "2026-12-11": {
-   "grade": null,
+   "grade": {
+    "entry": 12.449999809265137,
+    "exit_price": 12.39,
+    "exit_time": "09:30 ET",
+    "note": "target and stop both inside one 5-min bar \u2014 stop assumed first (conservative)",
+    "outcome": "LOSS",
+    "pl": -50.0,
+    "stop": 12.39,
+    "target": 12.51
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Premarket momentum \u2014 +5.58% this morning on 2,328,288 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
@@ -541,12 +550,16 @@
     "ticker": "AAL",
     "vol": 2328288
    }
+  },
+  "2026-12-14": {
+   "kind": "no_pick",
+   "reason": "nothing cleared the bar (price $10-$500, cap >$1B, premarket +3% to +12%, spread <= 1%, volume bar). Near misses: ORCL (premarket move +2.27% under +3%); ABVX (premarket move -0.10% under +3%); KMTS (premarket move +0.37% under +3%); RIG (price $4.62 outside $10-$500)"
   }
  },
  "meta": {
   "record": {
-   "losses": 1,
-   "modeled_pl": 50.0,
+   "losses": 2,
+   "modeled_pl": 0.0,
    "no_data": 0,
    "no_trades": 19,
    "time_exits": 0,
