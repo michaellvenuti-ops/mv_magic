@@ -24998,3 +24998,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 18:50:44 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (48 with odds), db total 430000 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-13 18:57:27 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 133s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-13 18:57:27 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 18:58:32 ET] sync_to_github.py: OK in 65s —   ok: team-total-middles-board-pc.html
+[2026-12-13 18:58:43 ET] notify.py: OK in 12s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-13 18:59:16 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (48 with odds), db total 430112 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 19:01:07 ET] dh_sog_middles.py: OK in 111s — - 0 deliverables this run
+[2026-12-13 19:01:07 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 10 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Buffalo 21.5/24.5 sits at -2.3c vs +EV.
+[2026-12-13 19:01:10 ET] nfl_first_score.py: OK in 3s — nfl-first-score: 0 new, 0 unverified, 202 total tallied.
+[2026-12-13 19:01:15 ET] nba_first_score.py: OK in 6s — nba-first-score: 0 new, 0 unverified, 352 total tallied.
+[2026-12-13 19:01:18 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 0 new, 0 unverified, 519 total tallied.
+[2026-12-13 19:01:35 ET] ncaab_first_score.py: OK in 17s — ncaab-first-score: 7 new, 2 unverified, 2088 total tallied.
+[2026-12-13 19:01:37 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 19:01:37 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 19:01:38 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-13 19:04:40 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (47 with odds), db total 430224 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 19:04:41 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL BUF Bills GB Packers Today 8:20 PM — Rush Yds J. Jacobs — Over 54.5 Bet105 +101 ($97) / Under 57.5 BetParx -113 ($103) — both win 55, 56, 57 — la
+[2026-12-13 19:04:41 ET] syncing to GitHub (wide-builds banked new builds)
