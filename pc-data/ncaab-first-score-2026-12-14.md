@@ -4,3 +4,5 @@
 - 2026-12-14: Queens University Royals @ Sacred Heart Pioneers — first: Queens University Royals (FT, 1:14 in); lead changes 0; final 89-85
 ## 2026-12-14T14:16:07-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2097 games through 2026-12-14
 - 2026-12-14: Justice Lions @ Northern Arizona Lumberjacks — first: Northern Arizona Lumberjacks (2PT, 1:33 in); lead changes 0; final 65-93
+## 2026-12-14T15:25:29-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2098 games through 2026-12-14
+- 2026-12-14: Mount Aloysius Mounties @ Mercyhurst Lakers — first: Mercyhurst Lakers (2PT, 2:07 in); lead changes 2; final 51-87
