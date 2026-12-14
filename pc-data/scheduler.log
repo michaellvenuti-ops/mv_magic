@@ -25826,3 +25826,7 @@
 [2026-12-14 09:47:43 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
 [2026-12-14 09:51:50 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 210 basketball rows excluded (football-only rule).
 [2026-12-14 09:51:50 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 09:54:12 ET] sync_to_github.py: FAILED (exit 1) in 142s —   FAILED: pc-data/sog-middles-2026-12-14.md (HTTP 0: {'error': 'RemoteDisconnected: Remote end closed connection without response'})
+[2026-12-14 09:54:44 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 444860 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 09:55:04 ET] promo_watch.py: OK in 21s — promo-watch: 13 listed, 0 new, 0 converter attempt(s).
+[2026-12-14 09:55:04 ET] syncing to GitHub (regular 10-minute sync)
