@@ -25,3 +25,4 @@ NBA BOS Celtics BKN Nets Today 3:15 PM / Today 3:15 PM / table / Alt Points J. T
 ## 2026-12-13T17:21:55-05:00 — kalshi-poly-arb: 81 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T18:22:45-05:00 — kalshi-poly-arb: 96 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-13T19:24:00-05:00 — kalshi-poly-arb: 43 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-13T20:25:19-05:00 — kalshi-poly-arb: 46 complete pairs read, 0 NEW/CHANGED delivered
