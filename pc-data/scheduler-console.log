@@ -26212,3 +26212,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 15:43:04 ET] odds_recorder.py: OK in 193s — SUMMARY: recorded 98 events (66 with odds), db total 449904 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 15:46:11 ET] dh_basketball_key_middles.py: OK in 157s — basketball-key-middles: no new basketball middles.
 [2026-12-14 15:46:11 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 15:48:20 ET] sync_to_github.py: OK in 129s —   ok: team-total-middles-board-pc.html
+[2026-12-14 15:48:20 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 15:48:59 ET] odds_recorder.py: OK in 9s — SUMMARY: recorded 98 events (66 with odds), db total 450002 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 15:51:13 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 133s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 15:51:15 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-14 15:54:26 ET] dh_prop_middles.py: OK in 70s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 15:56:12 ET] odds_recorder.py: OK in 76s — SUMMARY: recorded 98 events (66 with odds), db total 450100 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 15:58:32 ET] dh_sog_middles.py: OK in 110s — - 0 deliverables this run
+[2026-12-14 15:58:33 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Cleveland 20.5/24.5 sits at -2.6c vs +EV
+[2026-12-14 15:58:34 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 15:58:35 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 15:58:36 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 522 total tallied.
+[2026-12-14 15:58:39 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2098 total tallied.
+[2026-12-14 15:58:40 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 15:58:40 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 15:58:42 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-14 15:58:42 ET] syncing to GitHub (regular 10-minute sync)
