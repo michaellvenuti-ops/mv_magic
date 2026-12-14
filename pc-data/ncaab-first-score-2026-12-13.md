@@ -67,3 +67,6 @@
 ## 2026-12-13T22:16:17-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2093 games through 2026-12-13
 - 2026-12-13: UCLA Bruins @ Washington Huskies — first: UCLA Bruins (2PT, 1:35 in); lead changes 2; final 91-78
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T23:53:49-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2094 games through 2026-12-13
+- 2026-12-13: Kent State Tuscarawas Golden Eagles @ Ohio Bobcats — first: Ohio Bobcats (3PT, 0:34 in); lead changes 0; final 51-113
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
