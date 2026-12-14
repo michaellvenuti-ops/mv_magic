@@ -54,3 +54,6 @@
 - 2026-12-13: Central Connecticut Blue Devils @ Loyola Maryland Greyhounds — first: Loyola Maryland Greyhounds (3PT, 0:23 in); lead changes 2; final 53-69
 - 2026-12-13: Le Moyne Dolphins @ Fairfield Stags — first: Fairfield Stags (2PT, 1:37 in); lead changes 0; final 63-75
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T19:34:05-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2089 games through 2026-12-13
+- 2026-12-13: Pepperdine Waves @ Sacramento State Hornets — first: Sacramento State Hornets (2PT, 0:44 in); lead changes 11; final 76-63
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
