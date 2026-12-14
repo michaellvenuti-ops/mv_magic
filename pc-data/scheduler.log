@@ -25186,3 +25186,19 @@
 [2026-12-13 22:39:53 ET] dh_prop_middles.py: OK in 67s — prop-middles: no new/changed qualifying middles.
 [2026-12-13 22:43:37 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 134s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-13 22:43:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 22:45:03 ET] sync_to_github.py: OK in 86s —   ok: team-total-middles-board-pc.html
+[2026-12-13 22:45:03 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 22:45:35 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 434256 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 22:45:36 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-13.md)
+[2026-12-13 22:47:54 ET] dh_sog_middles.py: OK in 108s — - 0 deliverables this run
+[2026-12-13 22:47:56 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs +
+[2026-12-13 22:47:57 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 205 total tallied.
+[2026-12-13 22:47:58 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 355 total tallied.
+[2026-12-13 22:47:59 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 521 total tallied.
+[2026-12-13 22:49:32 ET] hung_number.py: FAILED (exit 2) in 64s — write state. Re-run with --dump and send the dump file.
+[2026-12-13 22:49:34 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 2 unverified, 2093 total tallied.
+[2026-12-13 22:49:35 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-13 22:49:35 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-13; skipping.
+[2026-12-13 22:49:36 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-13 22:50:38 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 434368 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 22:55:08 ET] syncing to GitHub (regular 10-minute sync)
