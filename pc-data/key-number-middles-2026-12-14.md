@@ -22,3 +22,4 @@
 NEW MIDDLE: KEY 6 WIN+PUSH: NCAAF South Alabama Fresno St. Dec-16 7:30 PM / Dec-16 7:30 PM / table / Spread South Alabama +6 / Alt Spread Fresno St. -5 / table | DraftKings | Fanatics-NJ win+push [5, 6]; both-win none :: -110 $1,000 DraftKings Spread South Alabama +6, DraftKings, -110 / +105 $931 Fanatics-NJ Alt Spread Fresno St. -5, Fanatics-NJ, 105
 (end of new middles — full qualifying list below)
 KEY 6 WIN+PUSH: NCAAF South Alabama Fresno St. Dec-16 7:30 PM / Dec-16 7:30 PM / table / Spread South Alabama +6 / Alt Spread Fresno St. -5 / table | DraftKings | Fanatics-NJ win+push [5, 6]; both-win none :: -110 $1,000 DraftKings Spread South Alabama +6, DraftKings, -110 / +105 $931 Fanatics-NJ Alt Spread Fresno St. -5, Fanatics-NJ, 105
+## 2026-12-14T12:05:44-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 583 + 0 rows parsed, qualifying only below — 0 NEW middles
