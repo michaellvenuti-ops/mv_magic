@@ -45,3 +45,12 @@
 - 2026-12-13: Northeastern Huskies @ Vermont Catamounts — first: Vermont Catamounts (2PT, 0:23 in); lead changes 9; final 76-69
 - 2026-12-13: Eastern Washington Eagles @ Portland Pilots — first: Portland Pilots (2PT, 0:42 in); lead changes 3; final 89-72
 - note: 3 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T19:01:35-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 2088 games through 2026-12-13
+- 2026-12-13: UT Arlington Mavericks @ Arkansas Razorbacks — first: Arkansas Razorbacks (2PT, 1:26 in); lead changes 2; final 71-101
+- 2026-12-13: Drexel Dragons @ NJIT Highlanders — first: Drexel Dragons (3PT, 0:18 in); lead changes 0; final 62-50
+- 2026-12-13: Lipscomb Bisons @ Eastern Kentucky Colonels — first: Lipscomb Bisons (2PT, 0:38 in); lead changes 11; final 103-105
+- 2026-12-13: Texas State Bobcats @ North Texas Mean Green — first: Texas State Bobcats (2PT, 0:22 in); lead changes 0; final 83-73
+- 2026-12-13: North Dakota State Bison @ Illinois State Redbirds — first: Illinois State Redbirds (3PT, 0:41 in); lead changes 0; final 73-94
+- 2026-12-13: Central Connecticut Blue Devils @ Loyola Maryland Greyhounds — first: Loyola Maryland Greyhounds (3PT, 0:23 in); lead changes 2; final 53-69
+- 2026-12-13: Le Moyne Dolphins @ Fairfield Stags — first: Fairfield Stags (2PT, 1:37 in); lead changes 0; final 63-75
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
