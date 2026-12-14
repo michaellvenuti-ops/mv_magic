@@ -25414,3 +25414,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 01:46:14 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 437392 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-14 01:46:18 ET] steam_side.py: OK in 3s — steam-side: 1 games, no new flags (silent).
 [2026-12-14 01:48:18 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 01:50:21 ET] sync_to_github.py: OK in 123s —   ok: team-total-middles-board-pc.html
+[2026-12-14 01:50:21 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 01:50:52 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
+[2026-12-14 01:53:38 ET] dh_basketball_key_middles.py: OK in 166s — basketball-key-middles: no new basketball middles.
+[2026-12-14 01:54:48 ET] odds_recorder.py: OK in 40s — SUMMARY: recorded 76 events (41 with odds), db total 437468 snapshots / 3091 events, feeds ok 5 fail 1
+[2026-12-14 01:56:10 ET] dh_game_middles.py: OK in 82s — game-middles: no new qualifying middles.
+[2026-12-14 01:56:52 ET] hung_number.py: FAILED (exit 2) in 42s — write state. Re-run with --dump and send the dump file.
+[2026-12-14 01:58:05 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 02:01:58 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 143s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 02:01:58 ET] syncing to GitHub (regular 10-minute sync)
