@@ -25544,3 +25544,17 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 04:26:21 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
 [2026-12-14 04:29:02 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 112 events (41 with odds), db total 439596 snapshots / 3091 events, feeds ok 6 fail 0
 [2026-12-14 04:32:02 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 04:33:38 ET] sync_to_github.py: OK in 95s —   ok: team-total-middles-board-pc.html
+[2026-12-14 04:33:38 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 04:34:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (41 with odds), db total 439708 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 04:36:38 ET] dh_game_middles.py: OK in 148s — game-middles: no new qualifying middles.
+[2026-12-14 04:36:43 ET] rlm.py: OK in 5s
+[2026-12-14 04:36:45 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-14 04:39:33 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 138s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 04:40:41 ET] odds_recorder.py: OK in 38s — SUMMARY: recorded 112 events (41 with odds), db total 439820 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-14 04:41:55 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
+[2026-12-14 04:44:11 ET] dh_sog_middles.py: OK in 106s — - 0 deliverables this run
+[2026-12-14 04:44:13 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 4 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 23.5/24.5 sits at -2.5c vs +
+[2026-12-14 04:44:14 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 04:44:15 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 04:44:15 ET] syncing to GitHub (regular 10-minute sync)
