@@ -25123,3 +25123,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-13 20:53:34 ET] rlm.py: OK in 2s
 [2026-12-13 20:53:36 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (16 games, 0 new leads, no book at 3 yet).
 [2026-12-13 20:53:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-13 20:54:35 ET] sync_to_github.py: OK in 58s —   ok: team-total-middles-board-pc.html
+[2026-12-13 20:54:35 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-13 20:58:16 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 191s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-13 20:58:48 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (42 with odds), db total 432352 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:00:04 ET] dh_game_middles.py: FAILED (exit 2) in 76s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-13 21:01:08 ET] dh_prop_middles.py: OK in 64s — prop-middles: no new/changed qualifying middles.
+[2026-12-13 21:04:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 112 events (42 with odds), db total 432464 snapshots / 3091 events, feeds ok 6 fail 0
+[2026-12-13 21:05:14 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 33s — nhl-totals-middles: preset AND filter switches failed (panel did not open) — no rows read. No state written.
+[2026-12-13 21:05:14 ET] syncing to GitHub (regular 10-minute sync)
