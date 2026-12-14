@@ -57,3 +57,7 @@
 ## 2026-12-13T19:34:05-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2089 games through 2026-12-13
 - 2026-12-13: Pepperdine Waves @ Sacramento State Hornets — first: Sacramento State Hornets (2PT, 0:44 in); lead changes 11; final 76-63
 - note: 2 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-13T20:05:53-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2091 games through 2026-12-13
+- 2026-12-13: North Carolina Central Eagles @ Iowa State Cyclones — first: Iowa State Cyclones (2PT, 0:54 in); lead changes 0; final 42-93
+- 2026-12-13: Western Illinois Leathernecks @ Iowa Hawkeyes — first: Western Illinois Leathernecks (3PT, 0:55 in); lead changes 1; final 49-76
+- note: 2 final(s) UNVERIFIED this run — left out, retried next run.
