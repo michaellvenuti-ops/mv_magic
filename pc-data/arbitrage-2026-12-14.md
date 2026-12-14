@@ -124,3 +124,4 @@ NEW PAIR: NBA MIL Bucks DAL Mavericks Today 8:15 PM / Today 8:15 PM / table / Al
 (end of new/changed pairs — deliverable list below)
 NBA MIL Bucks DAL Mavericks Today 8:15 PM / Today 8:15 PM / table / Alt Rbnds P. Nance 5+ / Rebounds P. Nance Under 4.5 / table | Bet365 | BetMGM :: {'leg1': {'side': '+100 $1,000 Bet365 Alt Rbnds P. Nance 5+', 'price': '+100', 'book': 'Bet365', 'stake': 1000.0}, 'leg2': {'side': '+120 $909 BetMGM Rebounds P. Nance Under 4.5', 'price': '+120', 'book': 'BetMGM', 'stake': 909.0}, 'arb_risk': False, 'first_reported': '2026-12-14T16:13:38-05:00', 'last_seen': '2026-12-14', 'profit_pct': 4.76}
 ## 2026-12-14T17:14:59-05:00 — arbitrage: 99 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-14T18:17:38-05:00 — arbitrage: 81 complete pairs read, 0 NEW/CHANGED delivered
