@@ -2,3 +2,5 @@
 - 2026-12-12: Georgia Tech Yellow Jackets @ Florida Gators — first: Florida Gators (2PT, 1:23 in); lead changes 6; final 77-92
 ## 2026-12-14T13:41:40-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2096 games through 2026-12-14
 - 2026-12-14: Queens University Royals @ Sacred Heart Pioneers — first: Queens University Royals (FT, 1:14 in); lead changes 0; final 89-85
+## 2026-12-14T14:16:07-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2097 games through 2026-12-14
+- 2026-12-14: Justice Lions @ Northern Arizona Lumberjacks — first: Northern Arizona Lumberjacks (2PT, 1:33 in); lead changes 0; final 65-93
