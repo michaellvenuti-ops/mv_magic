@@ -26237,3 +26237,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 16:06:31 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (66 with odds), db total 450296 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 16:07:54 ET] dh_game_middles.py: OK in 83s — GAME MIDDLE: NFL PIT Steelers JAX Jaguars Today 8:15 PM / Today 8:15 PM / table / Rush Yds J. Dobbins Over 11.5 / Rush Yds J. Dobbins Under 14.5 / table | Bally
 [2026-12-14 16:10:54 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 16:12:36 ET] sync_to_github.py: OK in 103s —   ok: team-total-middles-board-pc.html
+[2026-12-14 16:12:47 ET] notify.py: OK in 11s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-14 16:13:20 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (66 with odds), db total 450394 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 16:13:40 ET] dh_arbitrage.py: OK in 21s — ARBITRAGE: NBA MIL Bucks DAL Mavericks Today 8:15 PM / Today 8:15 PM / table / Alt Rbnds P. Nance 5+ / Rebounds P. Nance Under 4.5 / table | Bet365 | BetMGM
+[2026-12-14 16:13:55 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-14 16:13:58 ET] rlm.py: OK in 2s
+[2026-12-14 16:14:01 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-14 16:19:12 ET] dh_basketball_key_middles.py: OK in 161s — basketball-key-middles: no new basketball middles.
+[2026-12-14 16:19:46 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 98 events (66 with odds), db total 450492 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 16:23:33 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 137s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-14 16:23:36 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-14 16:23:36 ET] syncing to GitHub (regular 10-minute sync)
