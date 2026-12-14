@@ -13,3 +13,5 @@
 - 2026-12-13: Los Angeles Chargers @ Las Vegas Raiders — first: Los Angeles Chargers; lead changes 0; final 41-18
 - 2026-12-13: Los Angeles Rams @ San Francisco 49ers — first: Los Angeles Rams; lead changes 1; final 12-27
 - 2026-12-13: New York Giants @ Seattle Seahawks — first: Seattle Seahawks; lead changes 0; final 10-38
+## 2026-12-13T23:52:40-05:00 -- NFL FIRST SCORE (PC): 1 new final(s) tallied; season 206 games through 2026-12-13
+- 2026-12-13: Buffalo Bills @ Green Bay Packers — first: Green Bay Packers; lead changes 3; final 40-37
