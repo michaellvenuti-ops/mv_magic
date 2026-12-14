@@ -8,3 +8,5 @@
 - 2026-12-13: Toronto Raptors @ Oklahoma City Thunder — first: Toronto Raptors (3PT, 0:14 in); lead changes 5; final 110-116
 ## 2026-12-13T20:05:50-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 353 games through 2026-12-13
 - 2026-12-13: Detroit Pistons @ Indiana Pacers — first: Indiana Pacers (2PT, 0:12 in); lead changes 4; final 108-122
+## 2026-12-13T20:37:17-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 354 games through 2026-12-13
+- 2026-12-13: Houston Rockets @ Chicago Bulls — first: Chicago Bulls (2PT, 0:21 in); lead changes 8; final 107-115
