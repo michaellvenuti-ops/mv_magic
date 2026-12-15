@@ -14,3 +14,7 @@
 ## 2026-12-14T23:25:28-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 363 games through 2026-12-14
 - 2026-12-14: New York Knicks @ Houston Rockets — first: New York Knicks (2PT, 0:31 in); lead changes 6; final 113-107
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-14T23:59:45-05:00 -- NBA FIRST SCORE (PC): 2 new final(s) tallied; season 365 games through 2026-12-14
+- 2026-12-14: Atlanta Hawks @ Phoenix Suns — first: Phoenix Suns (3PT, 0:18 in); lead changes 2; final 106-124
+- 2026-12-14: Minnesota Timberwolves @ Utah Jazz — first: Minnesota Timberwolves (3PT, 0:17 in); lead changes 0; final 119-115
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
