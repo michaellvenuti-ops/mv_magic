@@ -48,3 +48,4 @@ KEY 3: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spre
 ## 2026-12-15T08:06:34-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 548 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-15T08:40:03-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 598 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-15T09:12:55-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 599 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-15T09:48:24-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 595 + 0 rows parsed, qualifying only below — 0 NEW middles
