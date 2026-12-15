@@ -1,2 +1,6 @@
 ## 2026-12-15T00:31:54-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2111 games through 2026-12-14
 - 2026-12-14: Arizona State Sun Devils @ Oregon State Beavers — first: Oregon State Beavers (2PT, 0:38 in); lead changes 6; final 81-83
+## 2026-12-15T14:03:53-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2114 games through 2026-12-15
+- 2026-12-15: Regis College Pride @ Stonehill Skyhawks — first: Regis College Pride (FT, 0:53 in); lead changes 1; final 46-100
+- 2026-12-15: LeTourneau Yellow Jackets @ UT Arlington Mavericks — first: UT Arlington Mavericks (2PT, 1:13 in); lead changes 0; final 60-102
+- 2026-12-15: Bryan Lions @ Samford Bulldogs — first: Samford Bulldogs (FT, 0:20 in); lead changes 0; final 51-86
