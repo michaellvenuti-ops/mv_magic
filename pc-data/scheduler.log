@@ -27054,3 +27054,20 @@
 [2026-12-15 08:13:42 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 142s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-15 08:13:45 ET] fetch_nba_snapshot.py: OK in 3s — snapshot: 30 teams, 2 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-15.json
 [2026-12-15 08:13:45 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 08:15:33 ET] sync_to_github.py: OK in 108s —   ok: team-total-middles-board-pc.html
+[2026-12-15 08:15:33 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 08:16:55 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 98 events (40 with odds), db total 463036 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:16:56 ET] nba_overs_daily.py: OK in 1s — }
+[2026-12-15 08:17:01 ET] nhl_totals_scan.py: OK in 5s — NHL TOTALS FLAG UNDER: SEA @ NSH — predicted 5.48 vs book 6.5 (-118)
+[2026-12-15 08:17:03 ET] total_projectors_scan.py: FAILED (exit 2) in 3s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
+[2026-12-15 08:17:07 ET] spread_cover_daily.py: OK in 3s — spread-cover: games {'NBA': 2, 'NCAAB': 36}, new 0, moved 0, baselines 38.
+[2026-12-15 08:18:16 ET] dh_arbitrage.py: OK in 39s — ARBITRAGE: NBA SA Spurs CLE Cavaliers Today 8:15 PM / Today 8:15 PM / table / Pts+Ast+Rbs S. Castle Under 32.5 / Pts+Ast+Rbs S. Castle 33+ / table | Bet365 | Fa
+[2026-12-15 08:19:04 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-15 08:21:41 ET] dh_basketball_key_middles.py: OK in 158s — basketball-key-middles: no new basketball middles.
+[2026-12-15 08:21:45 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 08:22:58 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 98 events (40 with odds), db total 463134 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:23:17 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NFL DET Lions MIN Vikings Dec-20 8:20 PM / Dec-20 8:20 PM / table / Alt Spread DET Lions +9.5 / Alt Spread MIN Vikings -9.5 / table | DraftKings | Fa
+[2026-12-15 08:23:19 ET] rlm.py: OK in 2s
+[2026-12-15 08:23:54 ET] leader_follower.py: OK in 5s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 08:27:08 ET] dh_prop_middles.py: OK in 74s — prop-middles: no new/changed qualifying middles.
+[2026-12-15 08:27:09 ET] syncing to GitHub (regular 10-minute sync)
