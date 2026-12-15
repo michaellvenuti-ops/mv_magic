@@ -26468,3 +26468,13 @@
 [2026-12-14 20:50:55 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
 [2026-12-14 20:52:28 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (50 with odds), db total 454510 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 20:56:28 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 20:57:31 ET] sync_to_github.py: OK in 64s —   ok: team-total-middles-board-pc.html
+[2026-12-14 20:57:32 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 20:58:04 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 98 events (50 with odds), db total 454608 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:58:05 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
+[2026-12-14 21:01:36 ET] dh_key_number_middles.py: FAILED (exit 2) in 211s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-14 21:03:21 ET] dh_game_middles.py: FAILED (exit 2) in 74s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-14 21:04:46 ET] dh_prop_middles.py: FAILED (exit 2) in 86s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-14 21:06:34 ET] odds_recorder.py: OK in 78s — SUMMARY: recorded 98 events (48 with odds), db total 454706 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 21:08:58 ET] dh_sog_middles.py: FAILED (exit 2) in 144s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-14 21:08:59 ET] syncing to GitHub (regular 10-minute sync)
