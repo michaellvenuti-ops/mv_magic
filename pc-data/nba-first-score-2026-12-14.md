@@ -6,3 +6,8 @@
 ## 2026-12-14T22:19:37-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 359 games through 2026-12-14
 - 2026-12-14: Washington Wizards @ Boston Celtics — first: Boston Celtics (3PT, 0:19 in); lead changes 0; final 103-134
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-14T22:54:17-05:00 -- NBA FIRST SCORE (PC): 3 new final(s) tallied; season 362 games through 2026-12-14
+- 2026-12-14: Miami Heat @ Chicago Bulls — first: Miami Heat (2PT, 0:20 in); lead changes 14; final 125-120
+- 2026-12-14: Milwaukee Bucks @ Dallas Mavericks — first: Milwaukee Bucks (3PT, 0:17 in); lead changes 1; final 104-119
+- 2026-12-14: Golden State Warriors @ Memphis Grizzlies — first: Memphis Grizzlies (FT, 0:15 in); lead changes 14; final 129-135
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
