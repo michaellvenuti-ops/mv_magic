@@ -13,3 +13,5 @@ NEW IN-PLAY CBB: PLAY: Under 158.5 -120 — Winthrop at Wyoming (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Under 148.5 -120 — Denver at Utah Tech (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 148.5 (gap -14.5, bar 5) | H1 67 | as of 21:41:05 ET
 ## 2026-12-14 21:44:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 179.5 -115 — Santa Clara at McNeese (TRAILING FAVE) | pregame favorite Santa Clara trails at half (McNeese leads); pace agrees (proj 196.0 vs live 179.5) — comeback-fave Over | H1 98 | as of 21:44:01 ET
+## 2026-12-14 21:49:02 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -120 — CA Baptist at UC Davis (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 138.5 (gap -18.5, bar 5) | H1 60 | as of 21:49:01 ET
