@@ -26987,3 +26987,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 06:10:59 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 06:11:00 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-15 06:11:00 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 06:13:03 ET] sync_to_github.py: OK in 123s —   ok: team-total-middles-board-pc.html
+[2026-12-15 06:13:04 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 06:14:16 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 98 events (40 with odds), db total 461370 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 06:14:50 ET] dh_arbitrage.py: OK in 33s — arbitrage: no new qualifying pairs (silent).
+[2026-12-15 06:15:08 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-15 06:15:26 ET] dh_low_holds.py: OK in 18s — LOW-HOLDS: NFL CHI Bears BUF Bills Dec-19 8:20 PM / Dec-19 8:20 PM / table / Rush Atts K. Monangai Under 10.5 / Rush Atts K. Monangai Over 10.5 / table | Caesar
+[2026-12-15 06:15:29 ET] rlm.py: OK in 4s
+[2026-12-15 06:15:32 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 06:19:34 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (40 with odds), db total 461468 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 06:26:08 ET] dh_key_number_middles.py: OK in 183s — key-number-middles: 93 basketball rows excluded (football-only rule).
+[2026-12-15 06:26:08 ET] syncing to GitHub (regular 10-minute sync)
