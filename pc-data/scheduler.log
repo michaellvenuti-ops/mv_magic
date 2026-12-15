@@ -26504,3 +26504,20 @@
 [2026-12-14 21:28:25 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
 [2026-12-14 21:35:12 ET] dh_key_number_middles.py: FAILED (exit 2) in 197s — key-number-middles: zero middles parsed — send a dump back. No state written.
 [2026-12-14 21:35:12 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 21:36:54 ET] sync_to_github.py: OK in 101s —   ok: team-total-middles-board-pc.html
+[2026-12-14 21:36:54 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 21:38:13 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 98 events (44 with odds), db total 455098 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 21:39:41 ET] dh_low_holds.py: FAILED (exit 2) in 88s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-14 21:40:57 ET] dh_game_middles.py: FAILED (exit 2) in 75s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-14 21:42:11 ET] dh_prop_middles.py: FAILED (exit 2) in 74s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-14 21:43:57 ET] dh_sog_middles.py: FAILED (exit 2) in 77s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-14 21:45:09 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 98 events (44 with odds), db total 455196 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 21:45:41 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 34 team-games with two-sided ladders, 1 qualifying straddles, 0 new, 0 changed.
+[2026-12-14 21:45:42 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 21:45:43 ET] nba_first_score.py: OK in 1s — nba-first-score: 3 new, 1 unverified, 358 total tallied.
+[2026-12-14 21:45:44 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 523 total tallied.
+[2026-12-14 21:45:46 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 2 new, 0 unverified, 2103 total tallied.
+[2026-12-14 21:45:47 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 21:45:48 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 21:45:49 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-14 21:47:19 ET] syncing to GitHub (regular 10-minute sync)
