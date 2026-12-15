@@ -73,3 +73,4 @@ NEW MIDDLE: KEY 6: NCAAF Memphis Louisiana Tech Jan-02 3:30 PM / Jan-02 3:30 PM 
 (end of new middles — full qualifying list below)
 KEY 6: NCAAF Memphis Louisiana Tech Jan-02 3:30 PM / Jan-02 3:30 PM / table / Spread Memphis -5.5 / Spread Louisiana Tech +6.5 / table | BetMGM | Novig both-win [6] :: -108 $1,000 BetMGM Spread Memphis -5.5, BetMGM, -108 / +108.3 $938.87 Novig Spread Louisiana Tech +6.5, Novig, 108
 KEY 6: NCAAF Memphis Louisiana Tech Jan-02 3:30 PM / Jan-02 3:30 PM / table / Spread Memphis -5.5 / Spread Louisiana Tech +6.5 / table | BetMGM | FanDuel both-win [6] :: -108 $1,000 BetMGM Spread Memphis -5.5, BetMGM, -108 / +102 $953 FanDuel Spread Louisiana Tech +6.5, FanDuel, 102
+## 2026-12-15T14:47:10-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 567 + 0 rows parsed, qualifying only below — 0 NEW middles
