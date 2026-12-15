@@ -27060,3 +27060,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 07:26:46 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (40 with odds), db total 462350 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-15 07:32:33 ET] dh_key_number_middles.py: FAILED (exit 2) in 198s — key-number-middles: zero middles parsed — send a dump back. No state written.
 [2026-12-15 07:32:34 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 07:34:16 ET] sync_to_github.py: OK in 103s —   ok: team-total-middles-board-pc.html
+[2026-12-15 07:34:17 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 07:35:31 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (40 with odds), db total 462448 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:35:33 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 07:37:39 ET] dh_game_middles.py: FAILED (exit 2) in 126s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-15 07:39:57 ET] dh_nhl_totals_middles.py: OK in 18s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-15 07:41:12 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (40 with odds), db total 462546 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:47:57 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 195s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-15 07:48:01 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 07:48:01 ET] syncing to GitHub (regular 10-minute sync)
