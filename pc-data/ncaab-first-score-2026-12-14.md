@@ -16,3 +16,7 @@
 ## 2026-12-14T22:19:40-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2105 games through 2026-12-14
 - 2026-12-14: Tuskegee Golden Tigers @ Southern Miss Golden Eagles — first: Tuskegee Golden Tigers (2PT, 1:04 in); lead changes 1; final 43-70
 - 2026-12-14: Buena Vista Beavers @ South Dakota State Jackrabbits — first: South Dakota State Jackrabbits (3PT, 0:37 in); lead changes 2; final 39-93
+## 2026-12-14T22:54:20-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2108 games through 2026-12-14
+- 2026-12-14: Winthrop Eagles @ Wyoming Cowboys — first: Wyoming Cowboys (3PT, 0:36 in); lead changes 14; final 79-88
+- 2026-12-14: Denver Pioneers @ Utah Tech Trailblazers — first: Denver Pioneers (2PT, 0:23 in); lead changes 1; final 78-89
+- 2026-12-14: California Baptist Lancers @ UC Davis Aggies — first: UC Davis Aggies (2PT, 0:25 in); lead changes 2; final 53-71
