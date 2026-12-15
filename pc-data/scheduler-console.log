@@ -27085,3 +27085,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 07:58:16 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 07:58:17 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-15 07:59:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 08:01:50 ET] sync_to_github.py: OK in 123s —   ok: team-total-middles-board-pc.html
+[2026-12-15 08:01:51 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 08:03:04 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 98 events (40 with odds), db total 462840 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:06:37 ET] dh_key_number_middles.py: OK in 183s — key-number-middles: 124 basketball rows excluded (football-only rule).
+[2026-12-15 08:07:09 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 08:09:05 ET] dh_game_middles.py: OK in 86s — game-middles: no new qualifying middles.
+[2026-12-15 08:10:19 ET] odds_recorder.py: OK in 44s — SUMMARY: recorded 98 events (40 with odds), db total 462938 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:10:50 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 08:13:42 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 142s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 08:13:45 ET] fetch_nba_snapshot.py: OK in 3s — snapshot: 30 teams, 2 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-15.json
+[2026-12-15 08:13:45 ET] syncing to GitHub (regular 10-minute sync)
