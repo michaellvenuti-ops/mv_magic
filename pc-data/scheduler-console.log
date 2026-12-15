@@ -27070,3 +27070,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 07:47:57 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 195s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
 [2026-12-15 07:48:01 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
 [2026-12-15 07:48:01 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 07:49:39 ET] sync_to_github.py: OK in 97s —   ok: team-total-middles-board-pc.html
+[2026-12-15 07:49:39 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 07:50:52 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 98 events (40 with odds), db total 462644 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:55:29 ET] dh_prop_middles.py: FAILED (exit 2) in 97s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-15 07:56:46 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 98 events (40 with odds), db total 462742 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:58:08 ET] dh_sog_middles.py: FAILED (exit 2) in 82s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-15 07:58:10 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Denver 20.5/24.5 sits at -4.6c vs +EV.
+[2026-12-15 07:58:11 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 07:58:12 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 07:58:13 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 07:58:15 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2111 total tallied.
+[2026-12-15 07:58:16 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 07:58:16 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 07:58:17 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-15 07:59:48 ET] syncing to GitHub (regular 10-minute sync)
