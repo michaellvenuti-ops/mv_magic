@@ -10,3 +10,6 @@
 - 2026-12-14: Towson Tigers @ Howard Bison — first: Towson Tigers (2PT, 1:10 in); lead changes 14; final 78-49
 - 2026-12-14: Northwestern State Demons @ UT Martin Skyhawks — first: UT Martin Skyhawks (2PT, 0:05 in); lead changes 7; final 72-65
 - 2026-12-14: Stetson Hatters @ Cincinnati Bearcats — first: Cincinnati Bearcats (3PT, 1:32 in); lead changes 0; final 64-89
+## 2026-12-14T21:45:46-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2103 games through 2026-12-14
+- 2026-12-14: Charleston Cougars @ Belmont Bruins — first: Charleston Cougars (2PT, 1:14 in); lead changes 11; final 74-81
+- 2026-12-14: Cameron Aggies @ Wichita State Shockers — first: Wichita State Shockers (3PT, 0:29 in); lead changes 0; final 65-102
