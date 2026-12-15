@@ -1,7 +1,31 @@
-dh_common: profile busy, waiting 30s...
-dh_common: profile busy, waiting 30s...
-dh_common: profile busy, waiting 30s...
-dh_common: profile busy, waiting 30s...
-dh_common: profile busy, waiting 30s...
-positive-ev: inverse pass over 0 plays; 0 Browse Odds rows extracted
-positive-ev: 0 new plays (0 game-total UNDERs retired, inverse still tracked); 0 CSV rows (regular + inverse) in C:\Users\venut\pc-scans\data\positive-ev-2026-12-14.csv. Import into the Positive EV Tracker sheet.
+Traceback (most recent call last):
+  File "C:\Users\venut\pc-scans\dh_positive_ev.py", line 624, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\venut\pc-scans\dh_positive_ev.py", line 446, in main
+    if not signed_in(page, FINDER_URLS["middles"]):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venut\pc-scans\dh_common.py", line 158, in signed_in
+    if _signed_in_once(page, url):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venut\pc-scans\dh_common.py", line 114, in _signed_in_once
+    page.goto(url, timeout=PAGE_TIMEOUT_MS, wait_until="domcontentloaded")
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\sync_api\_generated.py", line 18528, in goto
+    self._sync(
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_page.py", line 564, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_frame.py", line 157, in goto
+    await self._channel.send(
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venut\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
+
