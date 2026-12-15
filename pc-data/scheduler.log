@@ -26989,3 +26989,14 @@
 [2026-12-15 07:00:49 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 98 events (40 with odds), db total 462056 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-15 07:04:37 ET] dh_game_middles.py: FAILED (exit 2) in 78s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
 [2026-12-15 07:04:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 07:06:13 ET] sync_to_github.py: OK in 96s —   ok: team-total-middles-board-pc.html
+[2026-12-15 07:06:14 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 07:06:47 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 98 events (40 with odds), db total 462154 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:08:25 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 07:09:21 ET] dh_nhl_totals_middles.py: OK in 26s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-15 07:14:35 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 194s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-15 07:14:39 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 07:15:51 ET] odds_recorder.py: OK in 43s — SUMMARY: recorded 98 events (40 with odds), db total 462252 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:17:05 ET] dh_arbitrage.py: FAILED (exit 2) in 74s — arbitrage: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-15 07:18:20 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 74s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-15 07:18:20 ET] syncing to GitHub (regular 10-minute sync)
