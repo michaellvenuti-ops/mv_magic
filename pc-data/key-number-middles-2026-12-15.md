@@ -62,3 +62,4 @@ NEW MIDDLE: KEY 3 WIN+PUSH: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1
 (end of new middles — full qualifying list below)
 KEY 3 WIN+PUSH: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spread HOU Texans -1.5 / Alt Spread JAX Jaguars +3 / table | Bet365 | Bally Bet win+push [3]; both-win [2] :: -107 $1,000 Bet365 Spread HOU Texans -1.5, Bet365, -107 / +102 $958 Bally Bet Alt Spread JAX Jaguars +3, Bally Bet, 102
 KEY 3 WIN+PUSH: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spread HOU Texans -1.5 / Alt Spread JAX Jaguars +3 / table | Bet365 | Fanatics-NJ win+push [3]; both-win [2] :: -107 $1,000 Bet365 Spread HOU Texans -1.5, Bet365, -107 / +100 $967 Fanatics-NJ Alt Spread JAX Jaguars +3, Fanatics-NJ, 100
+## 2026-12-15T12:12:18-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 490 + 0 rows parsed, qualifying only below — 0 NEW middles
