@@ -26432,3 +26432,15 @@
 [2026-12-14 20:15:20 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
 [2026-12-14 20:18:36 ET] dh_arbitrage.py: OK in 16s — ARBITRAGE: NBA MIN Timberwolves UTA Jazz Today 9:15 PM / Today 9:15 PM / table / Blocks J. Jackson Over 2.5 / Blocks J. Jackson 3+ / table | Kalshi | Bet365
 [2026-12-14 20:18:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 20:20:07 ET] sync_to_github.py: OK in 92s —   ok: team-total-middles-board-pc.html
+[2026-12-14 20:20:23 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-14 20:20:55 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (52 with odds), db total 454020 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:22:10 ET] dh_kalshi_poly_arb.py: FAILED (exit 2) in 75s — kalshi-poly-arb: zero rows parsed from DarkHorse — raw page dumped to None. Send the dump back for a parser patch. No state written, no prices invented.
+[2026-12-14 20:22:43 ET] rlm.py: OK in 2s
+[2026-12-14 20:22:45 ET] leader_follower.py: OK in 2s — leader-follower: logging phase (24 games, 0 new leads, no book at 3 yet).
+[2026-12-14 20:27:29 ET] dh_key_number_middles.py: FAILED (exit 2) in 194s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-14 20:28:03 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 98 events (52 with odds), db total 454118 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:28:05 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-14.md)
+[2026-12-14 20:29:19 ET] dh_game_middles.py: FAILED (exit 2) in 74s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-14 20:31:01 ET] dh_prop_middles.py: FAILED (exit 2) in 72s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
+[2026-12-14 20:31:01 ET] syncing to GitHub (regular 10-minute sync)
