@@ -156,3 +156,4 @@ NCAAB Pacific New Mexico St. Today 8:30 PM / Today 8:30 PM / table / Moneyline N
 ## 2026-12-15T14:44:14-05:00 — game-middles: 446 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-15T15:44:09-05:00 — game-middles: 490 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-15T16:35:56-05:00 — game-middles: 489 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-15T17:33:37-05:00 — game-middles: 482 + 0 rows parsed (qualifying only) — 0 NEW middles
