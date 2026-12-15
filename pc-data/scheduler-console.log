@@ -27412,3 +27412,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 16:00:16 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 16:00:17 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-15 16:00:17 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 16:04:53 ET] sync_to_github.py: OK in 275s —   ok: team-total-middles-board-pc.html
+[2026-12-15 16:05:17 ET] notify.py: OK in 25s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 16:11:00 ET] odds_recorder.py: OK in 313s — SUMMARY: recorded 124 events (90 with odds), db total 466582 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 16:12:32 ET] dh_arbitrage.py: OK in 91s — arbitrage: no new qualifying pairs (silent).
+[2026-12-15 16:12:56 ET] dh_kalshi_poly_arb.py: OK in 24s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-15 16:13:22 ET] dh_low_holds.py: OK in 25s — LOW-HOLDS: NCAAB Siena Monmouth Today 5:00 PM / Today 5:00 PM / table / Alt Spread Siena -3.5 / Alt Spread Monmouth +3.5 / table | DraftKings | Bally Bet
+[2026-12-15 16:16:39 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 197s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 16:21:15 ET] dh_basketball_key_middles.py: FAILED (exit 1) in 275s —   - <launched> pid=3612
+[2026-12-15 16:21:37 ET] steam_side.py: OK in 22s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 16:25:32 ET] dh_prop_middles.py: FAILED (exit 1) in 235s —   - <launched> pid=11872
+[2026-12-15 16:25:33 ET] syncing to GitHub (regular 10-minute sync)
