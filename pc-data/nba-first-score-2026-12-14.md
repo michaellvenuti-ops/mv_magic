@@ -11,3 +11,6 @@
 - 2026-12-14: Milwaukee Bucks @ Dallas Mavericks — first: Milwaukee Bucks (3PT, 0:17 in); lead changes 1; final 104-119
 - 2026-12-14: Golden State Warriors @ Memphis Grizzlies — first: Memphis Grizzlies (FT, 0:15 in); lead changes 14; final 129-135
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-14T23:25:28-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 363 games through 2026-12-14
+- 2026-12-14: New York Knicks @ Houston Rockets — first: New York Knicks (2PT, 0:31 in); lead changes 6; final 113-107
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
