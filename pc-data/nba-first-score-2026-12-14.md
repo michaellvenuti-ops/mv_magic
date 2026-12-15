@@ -3,3 +3,6 @@
 - 2026-12-14: Brooklyn Nets @ Detroit Pistons — first: Brooklyn Nets (2PT, 0:35 in); lead changes 12; final 108-106
 - 2026-12-14: Philadelphia 76ers @ Orlando Magic — first: Orlando Magic (2PT, 0:20 in); lead changes 8; final 101-133
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-14T22:19:37-05:00 -- NBA FIRST SCORE (PC): 1 new final(s) tallied; season 359 games through 2026-12-14
+- 2026-12-14: Washington Wizards @ Boston Celtics — first: Boston Celtics (3PT, 0:19 in); lead changes 0; final 103-134
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
