@@ -27023,3 +27023,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 06:47:45 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-15 06:49:58 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 98 events (40 with odds), db total 461860 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-15 06:52:58 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 06:54:37 ET] sync_to_github.py: OK in 99s —   ok: team-total-middles-board-pc.html
+[2026-12-15 06:54:37 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 06:55:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (40 with odds), db total 461958 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 06:59:05 ET] dh_key_number_middles.py: OK in 175s — key-number-middles: 133 basketball rows excluded (football-only rule).
+[2026-12-15 06:59:38 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 07:00:49 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 98 events (40 with odds), db total 462056 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 07:04:37 ET] dh_game_middles.py: FAILED (exit 2) in 78s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-15 07:04:37 ET] syncing to GitHub (regular 10-minute sync)
