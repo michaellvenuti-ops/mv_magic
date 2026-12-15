@@ -27457,3 +27457,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 17:01:01 ET] wide_builds.py: OK in 3s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
 [2026-12-15 17:02:01 ET] odds_recorder.py: OK in 30s — SUMMARY: recorded 124 events (90 with odds), db total 467202 snapshots / 3181 events, feeds ok 6 fail 0
 [2026-12-15 17:06:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 17:14:16 ET] sync_to_github.py: OK in 486s —   ok: team-total-middles-board-pc.html
+[2026-12-15 17:14:23 ET] notify.py: OK in 6s — notify: nothing new banked, no ping sent.
+[2026-12-15 17:22:24 ET] odds_recorder.py: OK in 451s — SUMMARY: recorded 124 events (88 with odds), db total 467326 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 17:26:04 ET] dh_arbitrage.py: FAILED (exit 1) in 220s —   - <launched> pid=11832
+[2026-12-15 17:29:24 ET] dh_kalshi_poly_arb.py: FAILED (exit 1) in 200s —   - <launched> pid=8248
+[2026-12-15 17:32:01 ET] dh_low_holds.py: OK in 157s — LOW-HOLDS: NHL SEA Kraken NSH Predators Today 8:00 PM / Today 8:00 PM / table / Points F. Gaudreau Under 0.5 / Points F. Gaudreau 1+ / table | DraftKings | Bet3
+[2026-12-15 17:34:24 ET] dh_game_middles.py: OK in 143s — game-middles: no new qualifying middles.
+[2026-12-15 17:39:27 ET] dh_key_number_middles.py: OK in 303s — key-number-middles: 138 basketball rows excluded (football-only rule).
+[2026-12-15 17:42:31 ET] dh_sog_middles.py: OK in 184s — - 0 deliverables this run
+[2026-12-15 17:42:37 ET] syncing to GitHub (regular 10-minute sync)
