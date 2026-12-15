@@ -17,3 +17,5 @@ NEW TODD PLAY: 1st Half Total 74.5 -114 :: raw: "@everyone Ov74.5 -114 1h Wyomin
 NEW TODD PLAY: Spread -5.5 -130 :: raw: "@everyone jags -5.5 -130" :: msg 1582220066760560653 :: posted 2026-12-15T02:17:40.143Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-14 21:54:05 ET — 1 NEW Todd play
 NEW TODD PLAY: Moneyline -127 :: raw: "@everyone jags 3q ml -127..risk 1 for .79" :: msg 1582229182304493670 :: posted 2026-12-15T02:53:53.458Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-14 22:32:32 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 78.5 -110 :: raw: "@everyone ov78.5 -110 1h oreg st" :: msg 1582238780406898810 :: posted 2026-12-15T03:32:01.824Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
