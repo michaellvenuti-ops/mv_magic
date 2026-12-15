@@ -27137,3 +27137,22 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 08:47:38 ET] futures_board.py: OK in 12s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-15.json (5 markets).
 [2026-12-15 08:58:40 ET] yahoo_brief.py: OK in 662s — SUMMARY: signed_in=True, rows=150, matched=37, lanes={'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 22, 'sportsbook': 11}, errors=37
 [2026-12-15 08:58:40 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 09:00:26 ET] sync_to_github.py: OK in 106s —   ok: team-total-middles-board-pc.html
+[2026-12-15 09:00:27 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-15 09:01:39 ET] odds_recorder.py: OK in 42s — SUMMARY: recorded 98 events (40 with odds), db total 463526 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 09:04:27 ET] dh_basketball_key_middles.py: OK in 168s — basketball-key-middles: no new basketball middles.
+[2026-12-15 09:04:31 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 09:05:40 ET] dh_prop_middles.py: OK in 70s — prop-middles: no new/changed qualifying middles.
+[2026-12-15 09:05:47 ET] half_percent.py: OK in 7s — half-percent: PICK ABVX ref $75.33 target $75.71 stop $74.95
+[2026-12-15 09:08:12 ET] dh_sog_middles.py: OK in 115s — - 0 deliverables this run
+[2026-12-15 09:08:13 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Denver 20.5/24.5 sits at -3.6c vs +EV.
+[2026-12-15 09:08:14 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 09:08:15 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 09:08:16 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 09:08:17 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2111 total tallied.
+[2026-12-15 09:08:18 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 09:08:19 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 09:08:20 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-15 09:08:52 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (40 with odds), db total 463624 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 09:12:57 ET] dh_key_number_middles.py: OK in 155s — key-number-middles: 284 basketball rows excluded (football-only rule).
+[2026-12-15 09:12:57 ET] syncing to GitHub (regular 10-minute sync)
