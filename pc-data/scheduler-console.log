@@ -26502,3 +26502,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-14 20:41:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (50 with odds), db total 454314 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-14 20:44:57 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 191s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
 [2026-12-14 20:44:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 20:46:03 ET] sync_to_github.py: OK in 66s —   ok: team-total-middles-board-pc.html
+[2026-12-14 20:46:03 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 20:46:50 ET] dh_nhl_totals_middles.py: OK in 17s — DarkHorse check unavailable (account in use in another browser) — nhl-totals-middles skipped, no prices invented.
+[2026-12-14 20:46:52 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-14 20:47:24 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (50 with odds), db total 454412 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:50:55 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-14 20:52:28 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (50 with odds), db total 454510 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:56:28 ET] syncing to GitHub (regular 10-minute sync)
