@@ -1,0 +1,1 @@
+## 2026-12-15T00:27:47-05:00 — prop-middles: 13 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 487 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
