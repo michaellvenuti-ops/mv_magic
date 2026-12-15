@@ -17,3 +17,6 @@
 ## 2026-12-15T12:13:36-05:00 — 25 games, 0 leads credited
 ## 2026-12-15T14:01:10-05:00 — 25 games, 0 leads credited
 ## 2026-12-15T16:39:08-05:00 — 25 games, 0 leads credited
+## 2026-12-15T18:00:01-05:00 — pack move, never credited: Lions @ Vikings | 2026-12-15 spread (Caesars, Kalshi, bet365)
+## 2026-12-15T18:00:02-05:00 — 25 games, 1 leads credited, 1 started games skipped
+LEAD: DraftKings on Lions @ Vikings | 2026-12-15 (spread)
