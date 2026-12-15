@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Over 179.5 -115 — Santa Clara at McNeese (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Under 138.5 -120 — CA Baptist at UC Davis (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 138.5 (gap -18.5, bar 5) | H1 60 | as of 21:49:01 ET
 ## 2026-12-14 22:54:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 156.5 — Arizona St at Oregon St (TRAILING FAVE) | pregame favorite Arizona St trails at half (Oregon St leads); pace is slow (proj 146.0 vs live 156.5) — the comeback-fave rule bets Over anyway | H1 73 | as of 22:54:01 ET
+## 2026-12-14 22:54:27 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 162.5 — N Colorado at Stanford (2ND BITE) | 1H total 86 cleared implied 1H line 72.75 by +13.2; pace proj 172.0 vs live total 162.5 -- take the Over again at the half | H1 86 | as of 22:54:01 ET
