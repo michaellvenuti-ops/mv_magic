@@ -27114,3 +27114,21 @@
 [2026-12-15 09:08:52 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (40 with odds), db total 463624 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-15 09:12:57 ET] dh_key_number_middles.py: OK in 155s — key-number-middles: 284 basketball rows excluded (football-only rule).
 [2026-12-15 09:12:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 09:14:36 ET] sync_to_github.py: OK in 99s —   ok: team-total-middles-board-pc.html
+[2026-12-15 09:14:52 ET] notify.py: OK in 16s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 09:15:24 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (40 with odds), db total 463722 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 09:15:25 ET] wide_builds.py: OK in 1s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 09:16:41 ET] dh_game_middles.py: OK in 76s — game-middles: no new qualifying middles.
+[2026-12-15 09:17:16 ET] hung_number.py: FAILED (exit 2) in 35s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 09:17:18 ET] nba_overs_grade_run.py: OK in 2s — }
+[2026-12-15 09:17:19 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 9-17-0, $-718.71 (inverse money only where an opposite price was recorded)
+[2026-12-15 09:17:20 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-15 09:20:15 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 145s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 09:21:29 ET] odds_recorder.py: OK in 44s — SUMMARY: recorded 98 events (40 with odds), db total 463820 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 09:21:54 ET] dh_arbitrage.py: OK in 25s — ARBITRAGE: NCAAB Gardner-Webb Wake Forest Today 9:00 PM / Today 9:00 PM / table / Alt Spread Gardner-Webb +34.5 / Alt Spread Wake Forest -34.5 / table | DraftKi
+[2026-12-15 09:22:13 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-15 09:23:32 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NCAAF Kennesaw St. Tulsa Today 5:30 PM / Today 5:30 PM / table / 1st Half Tulsa / 1st Half Kennesaw St. / table | BetMGM | DraftKings
+[2026-12-15 09:24:10 ET] rlm.py: OK in 8s
+[2026-12-15 09:24:13 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 09:24:15 ET] futures_pairs.py: OK in 2s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
+[2026-12-15 09:24:45 ET] syncing to GitHub (regular 10-minute sync)
