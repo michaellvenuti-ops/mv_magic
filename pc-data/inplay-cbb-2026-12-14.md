@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 141.5 -110 — Towson at Howard (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Under 136.5 -110 — Stetson at Cincinnati (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 136.5 (gap -16.5, bar 5) | H1 60 | as of 20:08:01 ET
 ## 2026-12-14 20:18:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 153.5 — Charleston at Belmont (TRAILING FAVE) | pregame favorite Charleston trails at half (Belmont leads); pace is slow (proj 148.0 vs live 153.5) — the comeback-fave rule bets Over anyway | H1 74 | as of 20:18:01 ET
+## 2026-12-14 21:25:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 158.5 -120 — Winthrop at Wyoming (PACE) | pace proj 152.0 (H1 76 x 2) vs live total 158.5 (gap -6.5, bar 5) | H1 76 | as of 21:25:04 ET
