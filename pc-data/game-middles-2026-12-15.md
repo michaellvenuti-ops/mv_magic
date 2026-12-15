@@ -52,3 +52,4 @@ NFL IND Colts TEN Titans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spread TEN Ti
 ## 2026-12-15T02:02:55-05:00 — game-middles: 487 + 0 rows parsed (qualifying only) — 0 NEW middles
 NFL IND Colts TEN Titans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spread TEN Titans +1 / Moneyline IND Colts / table | Bet105 | FanDuel w99.0 :: {'side': '-111 $1,000 Bet105 Spread TEN Titans +1', 'line': 1.0, 'price': '-111', 'book': 'Bet105', 'stake': 1000.0} / {'side': '+100 $950 FanDuel Moneyline IND Colts', 'line': 100.0, 'price': '100', 'book': 'FanDuel', 'stake': 950.0}
 ## 2026-12-15T02:37:09-05:00 — game-middles: 500 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-15T03:42:30-05:00 — game-middles: 498 + 0 rows parsed (qualifying only) — 0 NEW middles
