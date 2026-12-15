@@ -22,3 +22,5 @@
 - 2026-12-14: California Baptist Lancers @ UC Davis Aggies — first: UC Davis Aggies (2PT, 0:25 in); lead changes 2; final 53-71
 ## 2026-12-14T23:25:30-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2109 games through 2026-12-14
 - 2026-12-14: Santa Clara Broncos @ McNeese Cowboys — first: Santa Clara Broncos (3PT, 0:18 in); lead changes 3; final 84-86
+## 2026-12-14T23:59:48-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2110 games through 2026-12-14
+- 2026-12-14: Northern Colorado Bears @ Stanford Cardinal — first: Stanford Cardinal (FT, 0:56 in); lead changes 2; final 80-92
