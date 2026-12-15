@@ -1,5 +1,5 @@
 {
- "through": "2026-12-13",
+ "through": "2026-12-14",
  "games": [
   {
    "away": "New England Patriots",
@@ -1942,14 +1942,14 @@
    "ties": 0
   },
   {
-   "date": "2026-12-13",
    "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
+   "date": "2026-12-13",
+   "final": "40-37",
    "first": "Green Bay Packers",
-   "seq": "0-3>7-3>7-10>7-17>7-23>13-23>13-30>20-30>27-30>27-37>34-37>40-37",
+   "home": "Green Bay Packers",
    "lead_changes": 3,
-   "ties": 0,
-   "final": "40-37"
+   "seq": "0-3>7-3>7-10>7-17>7-23>13-23>13-30>20-30>27-30>27-37>34-37>40-37",
+   "ties": 0
   },
   {
    "away": "Chicago Bears",
@@ -2060,6 +2060,16 @@
    "lead_changes": 0,
    "seq": "0-7>0-14>7-14>7-17>10-17>10-24>10-31>17-31>24-31",
    "ties": 0
+  },
+  {
+   "date": "2026-12-14",
+   "away": "Pittsburgh Steelers",
+   "home": "Jacksonville Jaguars",
+   "first": "Pittsburgh Steelers",
+   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "9-27"
   }
  ],
  "tally": {
@@ -2141,13 +2151,13 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Pittsburgh Steelers": {
-   "gp": 12,
-   "scored_first": 6,
+   "gp": 13,
+   "scored_first": 7,
    "won_when_first": 5,
    "won_when_not_first": 3,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 50.0,
-   "win_pct_when_first": 83.3,
+   "scored_first_pct": 53.8,
+   "win_pct_when_first": 71.4,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2229,14 +2239,14 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Jacksonville Jaguars": {
-   "gp": 12,
+   "gp": 13,
    "scored_first": 10,
    "won_when_first": 7,
-   "won_when_not_first": 1,
+   "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 83.3,
+   "scored_first_pct": 76.9,
    "win_pct_when_first": 70.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 66.7,
    "won_by_one_when_first_pct": 0.0
   },
   "Dallas Cowboys": {
@@ -2417,15 +2427,15 @@
   }
  },
  "league": {
-  "games": 206,
-  "games_with_goal": 206,
+  "games": 207,
+  "games_with_goal": 207,
   "home_scored_first": 111,
   "first_team_won": 131,
   "first_team_won_by_one": 3,
-  "first_team_won_by_one_pct": 1.5,
+  "first_team_won_by_one_pct": 1.4,
   "avg_lead_changes": 1.21,
-  "home_scored_first_pct": 53.9,
-  "first_team_win_pct": 63.6
+  "home_scored_first_pct": 53.6,
+  "first_team_win_pct": 63.3
  },
  "lead_changes": [
   {
@@ -4369,14 +4379,14 @@
    "ties": 0
   },
   {
-   "date": "2026-12-13",
    "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
+   "date": "2026-12-13",
+   "final": "40-37",
    "first": "Green Bay Packers",
-   "seq": "0-3>7-3>7-10>7-17>7-23>13-23>13-30>20-30>27-30>27-37>34-37>40-37",
+   "home": "Green Bay Packers",
    "lead_changes": 3,
-   "ties": 0,
-   "final": "40-37"
+   "seq": "0-3>7-3>7-10>7-17>7-23>13-23>13-30>20-30>27-30>27-37>34-37>40-37",
+   "ties": 0
   },
   {
    "away": "Chicago Bears",
@@ -4487,6 +4497,16 @@
    "lead_changes": 0,
    "seq": "0-7>0-14>7-14>7-17>10-17>10-24>10-31>17-31>24-31",
    "ties": 0
+  },
+  {
+   "date": "2026-12-14",
+   "away": "Pittsburgh Steelers",
+   "home": "Jacksonville Jaguars",
+   "first": "Pittsburgh Steelers",
+   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "9-27"
   }
  ],
  "lead_change_team_avgs": {
@@ -4526,8 +4546,8 @@
    "avg_per_game": 0.54
   },
   "Pittsburgh Steelers": {
-   "games": 12,
-   "lead_changes": 12,
+   "games": 13,
+   "lead_changes": 13,
    "avg_per_game": 1.0
   },
   "Baltimore Ravens": {
@@ -4566,9 +4586,9 @@
    "avg_per_game": 1.38
   },
   "Jacksonville Jaguars": {
-   "games": 12,
-   "lead_changes": 10,
-   "avg_per_game": 0.83
+   "games": 13,
+   "lead_changes": 11,
+   "avg_per_game": 0.85
   },
   "Dallas Cowboys": {
    "games": 13,
