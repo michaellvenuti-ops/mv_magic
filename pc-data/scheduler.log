@@ -26444,3 +26444,19 @@
 [2026-12-14 20:29:19 ET] dh_game_middles.py: FAILED (exit 2) in 74s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
 [2026-12-14 20:31:01 ET] dh_prop_middles.py: FAILED (exit 2) in 72s — prop-middles: zero player-prop middles parsed (0 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state written.
 [2026-12-14 20:31:01 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-14 20:32:22 ET] sync_to_github.py: OK in 81s —   ok: team-total-middles-board-pc.html
+[2026-12-14 20:32:23 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-14 20:34:04 ET] dh_low_holds.py: FAILED (exit 2) in 71s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-14 20:35:21 ET] dh_sog_middles.py: FAILED (exit 2) in 77s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-14 20:35:23 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-14 20:35:23 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 206 total tallied.
+[2026-12-14 20:35:24 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 1 unverified, 355 total tallied.
+[2026-12-14 20:35:25 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 523 total tallied.
+[2026-12-14 20:35:26 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2098 total tallied.
+[2026-12-14 20:35:27 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-14 20:35:27 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-14; skipping.
+[2026-12-14 20:35:29 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: 3 game(s) refreshed, 0 deliverable change(s).
+[2026-12-14 20:36:43 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (52 with odds), db total 454216 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:41:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 98 events (50 with odds), db total 454314 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-14 20:44:57 ET] dh_basketball_key_middles.py: FAILED (exit 2) in 191s — basketball-key-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-14 20:44:57 ET] syncing to GitHub (regular 10-minute sync)
