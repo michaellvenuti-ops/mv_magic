@@ -27113,3 +27113,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 08:23:54 ET] leader_follower.py: OK in 5s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
 [2026-12-15 08:27:08 ET] dh_prop_middles.py: OK in 74s — prop-middles: no new/changed qualifying middles.
 [2026-12-15 08:27:09 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 08:29:14 ET] sync_to_github.py: OK in 125s —   ok: team-total-middles-board-pc.html
+[2026-12-15 08:29:29 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 08:31:20 ET] odds_recorder.py: OK in 80s — SUMMARY: recorded 98 events (40 with odds), db total 463232 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:33:25 ET] dh_sog_middles.py: OK in 125s — - 0 deliverables this run
+[2026-12-15 08:33:27 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Denver 20.5/24.5 sits at -3.6c vs +EV.
+[2026-12-15 08:33:28 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 08:33:29 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 08:33:30 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 08:33:32 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2111 total tallied.
+[2026-12-15 08:33:33 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 08:33:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 08:33:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-15 08:37:22 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 98 events (40 with odds), db total 463330 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 08:40:06 ET] dh_key_number_middles.py: OK in 164s — key-number-middles: 88 basketball rows excluded (football-only rule).
+[2026-12-15 08:40:06 ET] syncing to GitHub (regular 10-minute sync)
