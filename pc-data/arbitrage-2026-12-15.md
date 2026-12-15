@@ -71,3 +71,4 @@ NEW PAIR: NBA SA Spurs CLE Cavaliers Today 8:15 PM / Today 8:15 PM / table / Poi
 (end of new/changed pairs — deliverable list below)
 NBA SA Spurs CLE Cavaliers Today 8:15 PM / Today 8:15 PM / table / Points J. Champagnie Over 9.5 / Points J. Champagnie Over 9.5 / table | Bet365 | Kalshi :: {'leg1': {'side': '+100 $1,000 Bet365 Points J. Champagnie Over 9.5', 'price': '+100', 'book': 'Bet365', 'stake': 1000.0}, 'leg2': {'side': '+112.8 $939.99 Kalshi Points J. Champagnie Over 9.5', 'price': '+112.8', 'book': 'Kalshi', 'stake': 939.99}, 'arb_risk': False, 'first_reported': '2026-12-15T11:36:31-05:00', 'last_seen': '2026-12-15', 'profit_pct': 3.09}
 ## 2026-12-15T12:39:34-05:00 — arbitrage: 97 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-15T13:50:49-05:00 — arbitrage: 94 complete pairs read, 0 NEW/CHANGED delivered
