@@ -11,3 +11,5 @@ NEW TODD PLAY: Total 154 -110 :: raw: "@everyone ov154 -110 Belmont (at the half
 NEW TODD PLAY: Total 130.5 -112 :: raw: "@everyone un130.5 -112 ut martin (edited) Monday, December 14, 2026 at 8:50 PM" :: msg 1582213158393749665 :: posted 2026-12-15T01:50:13.060Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-14 20:53:24 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 16.5 -136 :: raw: "@everyone un16.5 -136 1h jags ..risk 1 for .75" :: msg 1582213872717275208 :: posted 2026-12-15T01:53:03.368Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-14 21:10:52 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 74.5 -114 :: raw: "@everyone Ov74.5 -114 1h Wyoming" :: msg 1582218271875137627 :: posted 2026-12-15T02:10:32.209Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
