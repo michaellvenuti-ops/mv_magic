@@ -8,3 +8,6 @@
 ## 2026-12-15T07:22:22-05:00 — pack move, never credited: Colts @ Titans | 2026-12-15 spread (Caesars, DraftKings)
 ## 2026-12-15T07:22:22-05:00 — 25 games, 0 leads credited
 ## 2026-12-15T08:23:54-05:00 — 25 games, 0 leads credited
+## 2026-12-15T09:24:12-05:00 — pack move, never credited: Jaguars @ Texans | 2026-12-15 spread (BetMGM, Caesars, DraftKings, FanDuel, Hard Rock, Kalshi, bet365)
+## 2026-12-15T09:24:12-05:00 — pack move, never credited: Jaguars @ Texans | 2026-12-15 total (BetMGM, Caesars, DraftKings, Hard Rock, bet365)
+## 2026-12-15T09:24:13-05:00 — 25 games, 0 leads credited
