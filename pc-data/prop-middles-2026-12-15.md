@@ -12,3 +12,4 @@
 ## 2026-12-15T09:05:38-05:00 — prop-middles: 11 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 488 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-15T09:42:53-05:00 — prop-middles: 10 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 485 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-15T10:14:06-05:00 — prop-middles: 8 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 487 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-15T10:47:31-05:00 — prop-middles: 8 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 479 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
