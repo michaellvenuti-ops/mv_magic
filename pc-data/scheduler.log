@@ -27181,3 +27181,18 @@
 [2026-12-15 10:17:16 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 10:17:18 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-15 10:17:18 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 10:19:43 ET] sync_to_github.py: OK in 145s —   ok: team-total-middles-board-pc.html
+[2026-12-15 10:19:43 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 10:20:59 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 98 events (40 with odds), db total 464604 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 10:21:01 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 10:24:24 ET] dh_key_number_middles.py: OK in 203s — key-number-middles: 193 basketball rows excluded (football-only rule).
+[2026-12-15 10:25:17 ET] hung_number.py: FAILED (exit 2) in 53s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 10:26:38 ET] dh_arbitrage.py: OK in 50s — arbitrage: no new qualifying pairs (silent).
+[2026-12-15 10:27:29 ET] dh_kalshi_poly_arb.py: OK in 52s — KALSHI-POLY-ARB: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Spread HOU Texans -1.5 / Alt Spread JAX Jaguars +2.5 / table | Bet365 | Po
+[2026-12-15 10:27:57 ET] dh_low_holds.py: OK in 27s — LOW-HOLDS: NBA DEN Nuggets POR Trail Blazers Today 11:15 PM / Today 11:15 PM / table / Alt Total Over 232 / Alt Total Under 232 / table | Bet365 | ProphetX
+[2026-12-15 10:29:13 ET] dh_game_middles.py: OK in 76s — GAME MIDDLE: NFL JAX Jaguars HOU Texans Dec-20 1:00 PM / Dec-20 1:00 PM / table / Moneyline HOU Texans / Alt Spread JAX Jaguars +1.5 / table | Bet365 | Polymark
+[2026-12-15 10:29:16 ET] rlm.py: OK in 4s
+[2026-12-15 10:29:19 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 10:30:38 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 98 events (40 with odds), db total 464702 snapshots / 3123 events, feeds ok 6 fail 0
+[2026-12-15 10:33:44 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 186s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 10:33:44 ET] syncing to GitHub (regular 10-minute sync)
