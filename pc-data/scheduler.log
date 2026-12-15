@@ -27294,3 +27294,24 @@
 [2026-12-15 13:22:13 ET] steam_side.py: OK in 8s — steam-side: 9 games, no new flags (silent).
 [2026-12-15 13:25:18 ET] dh_prop_middles.py: OK in 185s — prop-middles: no new/changed qualifying middles.
 [2026-12-15 13:25:19 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 13:39:25 ET] sync_to_github.py: OK in 846s —   ok: team-total-middles-board-pc.html
+[2026-12-15 13:41:54 ET] notify.py: OK in 148s — notify: nothing new banked, no ping sent.
+[2026-12-15 13:49:29 ET] odds_recorder.py: OK in 424s — SUMMARY: recorded 124 events (88 with odds), db total 465962 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 13:51:02 ET] dh_arbitrage.py: OK in 92s — arbitrage: no new qualifying pairs (silent).
+[2026-12-15 13:51:32 ET] dh_kalshi_poly_arb.py: OK in 29s — KALSHI-POLY-ARB: NBA DEN Nuggets POR Trail Blazers Today 11:15 PM / Today 11:15 PM / table / Points S. Henderson Over 14.5 / Points S. Henderson Over 14.5 / tab
+[2026-12-15 13:51:38 ET] wide_builds.py: OK in 4s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 13:52:07 ET] dh_low_holds.py: OK in 29s — LOW-HOLDS: NHL WPG Jets STL Blues Today 8:00 PM / Today 8:00 PM / table / Points P. Buchnevich 1+ / Points P. Buchnevich Under 0.5 / table | DraftKings | Bally 
+[2026-12-15 13:54:33 ET] dh_game_middles.py: OK in 145s — game-middles: no new qualifying middles.
+[2026-12-15 14:00:46 ET] dh_key_number_middles.py: OK in 373s — key-number-middles: 151 basketball rows excluded (football-only rule).
+[2026-12-15 14:01:06 ET] rlm.py: OK in 20s
+[2026-12-15 14:01:10 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 14:03:34 ET] dh_sog_middles.py: FAILED (exit 1) in 144s —   - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
+[2026-12-15 14:03:44 ET] dh_team_total_middles.py: OK in 10s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Dallas 17.5/21.5 sits at -3.2c vs +EV.
+[2026-12-15 14:03:47 ET] nfl_first_score.py: OK in 3s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 14:03:50 ET] nba_first_score.py: OK in 3s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 14:03:51 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 14:03:54 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 3 new, 0 unverified, 2114 total tallied.
+[2026-12-15 14:03:55 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 14:03:56 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 14:03:57 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-15 14:03:57 ET] syncing to GitHub (regular 10-minute sync)
