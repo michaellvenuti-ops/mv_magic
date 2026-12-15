@@ -29430,6 +29430,20 @@
    "winner": "Mercyhurst Lakers"
   },
   {
+   "date": "2026-12-14",
+   "away": "Northern Colorado Bears",
+   "home": "Stanford Cardinal",
+   "first": "Stanford Cardinal",
+   "first_side": "home",
+   "first_kind": "FT",
+   "first_elapsed_sec": 56,
+   "winner": "Stanford Cardinal",
+   "seq": "0-1>0-3>0-4>2-4>4-4>4-7>6-7>8-7>8-8>8-9>8-11>8-13>8-14>11-14>11-16>11-18>13-18>14-18>14-20>17-20>17-23>17-25>17-27>17-29>17-31>20-31>20-33>20-36>22-36>22-39>23-39>23-40>23-41>24-41>25-41>25-42>25-43>25-45>28-45>28-47>30-47>30-49>31-49>31-51>33-51>35-51>35-52>35-53>38-53>38-56>41-56>41-58>41-60>43-60>44-60>45-60>45-62>45-63>48-63>48-66>48-68>48-70>50-70>51-70>51-71>53-71>56-71>58-71>58-73>60-73>60-74>60-75>60-76>61-76>62-76>62-78>64-78>65-78>66-78>66-80>66-82>66-83>69-83>69-85>69-87>71-87>71-89>71-90>73-90>74-90>77-90>77-92>80-92",
+   "lead_changes": 2,
+   "ties": 2,
+   "final": "80-92"
+  },
+  {
    "away": "Northwestern State Demons",
    "date": "2026-12-14",
    "final": "72-65",
@@ -29458,18 +29472,18 @@
    "winner": "Queens University Royals"
   },
   {
-   "date": "2026-12-14",
    "away": "Santa Clara Broncos",
-   "home": "McNeese Cowboys",
+   "date": "2026-12-14",
+   "final": "84-86",
    "first": "Santa Clara Broncos",
-   "first_side": "away",
-   "first_kind": "3PT",
    "first_elapsed_sec": 18,
-   "winner": "McNeese Cowboys",
-   "seq": "3-0>5-0>8-0>8-2>8-5>8-7>11-7>11-10>14-10>15-10>15-13>18-13>18-16>20-16>20-19>23-19>24-19>25-19>25-21>25-23>25-26>25-29>28-29>28-31>30-31>32-31>32-34>32-36>32-39>34-39>34-42>37-42>37-44>40-44>40-46>40-49>42-49>42-51>42-54>43-54>44-54>44-56>44-58>44-60>46-60>48-60>48-62>51-62>51-64>51-67>52-67>53-67>53-69>55-69>58-69>58-70>58-71>60-71>60-72>60-73>60-76>61-76>62-76>63-76>63-77>63-78>65-78>65-79>65-80>67-80>68-80>68-81>69-81>70-81>70-82>70-83>71-83>73-83>75-83>77-83>79-83>81-83>81-84>81-85>84-85>84-86",
+   "first_kind": "3PT",
+   "first_side": "away",
+   "home": "McNeese Cowboys",
    "lead_changes": 3,
+   "seq": "3-0>5-0>8-0>8-2>8-5>8-7>11-7>11-10>14-10>15-10>15-13>18-13>18-16>20-16>20-19>23-19>24-19>25-19>25-21>25-23>25-26>25-29>28-29>28-31>30-31>32-31>32-34>32-36>32-39>34-39>34-42>37-42>37-44>40-44>40-46>40-49>42-49>42-51>42-54>43-54>44-54>44-56>44-58>44-60>46-60>48-60>48-62>51-62>51-64>51-67>52-67>53-67>53-69>55-69>58-69>58-70>58-71>60-71>60-72>60-73>60-76>61-76>62-76>63-76>63-77>63-78>65-78>65-79>65-80>67-80>68-80>68-81>69-81>70-81>70-82>70-83>71-83>73-83>75-83>77-83>79-83>81-83>81-84>81-85>84-85>84-86",
    "ties": 0,
-   "final": "84-86"
+   "winner": "McNeese Cowboys"
   },
   {
    "away": "Stetson Hatters",
@@ -34234,7 +34248,7 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Northern Colorado Bears": {
-   "gp": 9,
+   "gp": 10,
    "scored_first": 5,
    "kinds": {
     "3PT": 1,
@@ -34244,9 +34258,9 @@
    "won_when_first": 3,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 55.6,
+   "scored_first_pct": 50.0,
    "win_pct_when_first": 60.0,
-   "win_pct_when_not_first": 50.0,
+   "win_pct_when_not_first": 40.0,
    "won_by_one_when_first_pct": 0.0
   },
   "Arizona State Sun Devils": {
@@ -34282,18 +34296,18 @@
    "won_by_one_when_first_pct": 0.0
   },
   "Stanford Cardinal": {
-   "gp": 10,
-   "scored_first": 6,
+   "gp": 11,
+   "scored_first": 7,
    "kinds": {
     "3PT": 3,
     "2PT": 3,
-    "FT": 0
+    "FT": 1
    },
-   "won_when_first": 4,
+   "won_when_first": 5,
    "won_when_not_first": 2,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 60.0,
-   "win_pct_when_first": 66.7,
+   "scored_first_pct": 63.6,
+   "win_pct_when_first": 71.4,
    "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -39771,15 +39785,15 @@
   }
  },
  "league": {
-  "games": 2109,
-  "home_scored_first": 1253,
-  "first_team_won": 1329,
+  "games": 2110,
+  "home_scored_first": 1254,
+  "first_team_won": 1330,
   "first_team_won_by_one": 22,
   "first_team_won_by_one_pct": 1.0,
   "kinds": {
    "3PT": 627,
    "2PT": 1263,
-   "FT": 219
+   "FT": 220
   },
   "avg_lead_changes": 3.8,
   "median_first_score_sec": 32,
@@ -41258,9 +41272,9 @@
    "avg_per_game": 5.36
   },
   "Northern Colorado Bears": {
-   "games": 9,
-   "lead_changes": 20,
-   "avg_per_game": 2.22
+   "games": 10,
+   "lead_changes": 22,
+   "avg_per_game": 2.2
   },
   "Arizona State Sun Devils": {
    "games": 9,
@@ -41273,9 +41287,9 @@
    "avg_per_game": 3.55
   },
   "Stanford Cardinal": {
-   "games": 10,
-   "lead_changes": 46,
-   "avg_per_game": 4.6
+   "games": 11,
+   "lead_changes": 48,
+   "avg_per_game": 4.36
   },
   "Omaha Mavericks": {
    "games": 11,
