@@ -153,3 +153,4 @@ NEW MIDDLE: NCAAB Pacific New Mexico St. Today 8:30 PM / Today 8:30 PM / table /
 NCAAB Pacific New Mexico St. Today 8:30 PM / Today 8:30 PM / table / Moneyline New Mexico St. / Spread Pacific +1.5 / table | Bet365 | Novig w113.5 :: {'side': '-115 $1,000 Bet365 Moneyline New Mexico St.', 'line': -115.0, 'price': '-115', 'book': 'Bet365', 'stake': 1000.0} / {'side': '+108.9 $908.79 Novig Spread Pacific +1.5', 'line': 1.5, 'price': '108', 'book': 'Novig', 'stake': 908.79}
 ## 2026-12-15T12:43:36-05:00 — game-middles: 483 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-15T13:53:41-05:00 — game-middles: 386 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-15T14:44:14-05:00 — game-middles: 446 + 0 rows parsed (qualifying only) — 0 NEW middles
