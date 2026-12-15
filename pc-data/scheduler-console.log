@@ -27307,3 +27307,23 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 12:32:23 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
 [2026-12-15 12:34:46 ET] dh_prop_middles.py: OK in 142s — prop-middles: no new/changed qualifying middles.
 [2026-12-15 12:34:46 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 12:37:13 ET] sync_to_github.py: OK in 147s —   ok: team-total-middles-board-pc.html
+[2026-12-15 12:37:13 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-15 12:38:37 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 124 events (88 with odds), db total 465590 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 12:39:38 ET] dh_arbitrage.py: OK in 60s — arbitrage: no new qualifying pairs (silent).
+[2026-12-15 12:41:34 ET] dh_sog_middles.py: OK in 116s — - 0 deliverables this run
+[2026-12-15 12:41:38 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-15 12:41:38 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 12:41:40 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 12:41:41 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 12:41:43 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2111 total tallied.
+[2026-12-15 12:41:44 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 12:41:45 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 12:41:46 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-15 12:41:50 ET] podcast_transcribe.py: OK in 4s — SUMMARY: discover days=2 added=5 queued_total=183
+[2026-12-15 12:41:51 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=183, limit=1)
+[2026-12-15 12:43:47 ET] dh_game_middles.py: OK in 86s — game-middles: no new qualifying middles.
+[2026-12-15 12:44:22 ET] odds_recorder.py: OK in 5s — SUMMARY: recorded 124 events (88 with odds), db total 465714 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 12:47:06 ET] dh_key_number_middles.py: OK in 164s — key-number-middles: 153 basketball rows excluded (football-only rule).
+[2026-12-15 12:51:53 ET] hung_number.py: FAILED (exit 2) in 257s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 12:51:54 ET] syncing to GitHub (regular 10-minute sync)
