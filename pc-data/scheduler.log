@@ -27224,3 +27224,23 @@
 [2026-12-15 11:00:31 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 98 events (40 with odds), db total 465094 snapshots / 3123 events, feeds ok 6 fail 0
 [2026-12-15 11:02:10 ET] dh_game_middles.py: OK in 99s — game-middles: no new qualifying middles.
 [2026-12-15 11:02:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 11:26:45 ET] sync_to_github.py: FAILED (exit 1) in 1474s —   FAILED: pc-data/upset-lane.log (HTTP 0: {'error': 'URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:2402)>'})
+[2026-12-15 11:34:28 ET] odds_recorder.py: OK in 432s — SUMMARY: recorded 124 events (88 with odds), db total 465218 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 11:36:59 ET] dh_arbitrage.py: OK in 150s — ARBITRAGE: NBA SA Spurs CLE Cavaliers Today 8:15 PM / Today 8:15 PM / table / Points J. Champagnie Over 9.5 / Points J. Champagnie Over 9.5 / table | Bet365 | K
+[2026-12-15 11:37:03 ET] wide_builds.py: OK in 4s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 11:40:50 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 227s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 11:45:06 ET] dh_basketball_key_middles.py: OK in 254s — basketball-key-middles: no new basketball middles.
+[2026-12-15 11:45:59 ET] hung_number.py: FAILED (exit 2) in 54s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 11:46:10 ET] steam_side.py: OK in 11s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 11:47:20 ET] dh_prop_middles.py: FAILED (exit 1) in 69s —   - [pid=7584] <gracefully close end>
+[2026-12-15 11:51:50 ET] dh_sog_middles.py: OK in 270s — - 0 deliverables this run
+[2026-12-15 11:51:53 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Denver 20.5/24.5 sits at -3.6c vs +EV.
+[2026-12-15 11:51:54 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 11:51:56 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 11:51:57 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 11:52:01 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 0 new, 0 unverified, 2111 total tallied.
+[2026-12-15 11:52:03 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 11:52:04 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 11:52:05 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-15 12:01:03 ET] costco_gold.py: OK in 538s — SUMMARY: 8 items, prices 0/8, in-stock flags: 0, rate_limited: ['2095085'], errors: 2
+[2026-12-15 12:01:04 ET] syncing to GitHub (regular 10-minute sync)
