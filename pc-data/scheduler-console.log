@@ -27382,3 +27382,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 14:52:31 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 14:52:32 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-15 14:52:33 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 15:01:02 ET] sync_to_github.py: OK in 509s —   ok: team-total-middles-board-pc.html
+[2026-12-15 15:02:17 ET] notify.py: OK in 73s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 15:03:47 ET] odds_recorder.py: OK in 59s — SUMMARY: recorded 124 events (90 with odds), db total 466334 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 15:04:35 ET] dh_arbitrage.py: OK in 49s — ARBITRAGE: NHL TOR Maple Leafs MIN Wild Today 8:00 PM / Today 8:00 PM / table / Points R. Hartman Under 0.5 / Points R. Hartman 1+ / table | BetMGM | Bet365
+[2026-12-15 15:04:54 ET] dh_kalshi_poly_arb.py: OK in 19s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-15 15:05:25 ET] dh_low_holds.py: OK in 31s — LOW-HOLDS: NCAAB Youngstown St. Ole Miss Today 7:00 PM / Today 7:00 PM / table / Moneyline Ole Miss / Moneyline Youngstown St. / table | DraftKings | ProphetX
+[2026-12-15 15:09:06 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 221s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-15 15:13:54 ET] dh_basketball_key_middles.py: FAILED (exit 1) in 288s —   - <launched> pid=11732
+[2026-12-15 15:14:14 ET] rlm.py: FAILED (exit 1) in 19s — requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.scoresandodds.com/nfl/odds
+[2026-12-15 15:14:16 ET] leader_follower.py: FAILED (exit 1) in 2s — requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://www.scoresandodds.com/nfl/odds
+[2026-12-15 15:14:21 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 15:17:07 ET] dh_prop_middles.py: FAILED (exit 2) in 167s — prop-middles: zero player-prop middles parsed (490 game-line rows dropped by prop filter) — run with a dump and send it back for a parser patch. No state writte
+[2026-12-15 15:17:07 ET] syncing to GitHub (regular 10-minute sync)
