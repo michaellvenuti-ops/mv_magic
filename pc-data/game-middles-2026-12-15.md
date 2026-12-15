@@ -157,3 +157,7 @@ NCAAB Pacific New Mexico St. Today 8:30 PM / Today 8:30 PM / table / Moneyline N
 ## 2026-12-15T15:44:09-05:00 — game-middles: 490 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-15T16:35:56-05:00 — game-middles: 489 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-15T17:33:37-05:00 — game-middles: 482 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-15T18:15:01-05:00 — game-middles: 487 + 0 rows parsed (qualifying only) — 1 NEW middles
+NEW MIDDLE: NFL MIA Dolphins GB Packers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass Yds J. Love Under 286.5 / Alt Pass Yds J. Love 275+ / table | FanDuel | Bet365 w11.5 :: {'side': '-114 $1,000 FanDuel Pass Yds J. Love Under 286.5', 'line': 286.5, 'price': '-114', 'book': 'FanDuel', 'stake': 1000.0} / {'side': '+105 $916 Bet365 Alt Pass Yds J. Love 275+', 'line': 275.0, 'price': '105', 'book': 'Bet365', 'stake': 916.0}
+(end of new middles — full qualifying list below)
+NFL MIA Dolphins GB Packers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass Yds J. Love Under 286.5 / Alt Pass Yds J. Love 275+ / table | FanDuel | Bet365 w11.5 :: {'side': '-114 $1,000 FanDuel Pass Yds J. Love Under 286.5', 'line': 286.5, 'price': '-114', 'book': 'FanDuel', 'stake': 1000.0} / {'side': '+105 $916 Bet365 Alt Pass Yds J. Love 275+', 'line': 275.0, 'price': '105', 'book': 'Bet365', 'stake': 916.0}
