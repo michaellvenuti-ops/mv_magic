@@ -21,3 +21,5 @@ NEW TODD PLAY: Moneyline -127 :: raw: "@everyone jags 3q ml -127..risk 1 for .79
 NEW TODD PLAY: 1st Half Total 78.5 -110 :: raw: "@everyone ov78.5 -110 1h oreg st" :: msg 1582238780406898810 :: posted 2026-12-15T03:32:01.824Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-14 22:54:33 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 69.5 -130 :: raw: "@everyone un69.5 -130 n Colorado team total" :: msg 1582244408647229501 :: posted 2026-12-15T03:54:23.701Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-14 22:55:16 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 68.5 :: raw: "I would do un68.5 at lower vig if I didn’t get this 69.5" :: msg 1582244594332999683 :: posted 2026-12-15T03:55:07.972Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
