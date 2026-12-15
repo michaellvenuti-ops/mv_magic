@@ -3,3 +3,5 @@
 NEW TODD PLAY: Total 82.5 -110 :: raw: "@everyone ov82.5 -110 tt queens (at the Hal" :: msg 1582079657681879063 :: posted 2026-12-14T16:59:44.010Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-14 19:30:43 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 69.5 -118 :: raw: "@everyone ov69.5 -118 utmartin 1h (edited) Monday, December 14, 2026 at 7:30 PM" :: msg 1582193054024999046 :: posted 2026-12-15T00:30:19.805Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-14 19:34:36 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 72.5 -104 :: raw: "@everyone ov72.5 -104 1h Howard" :: msg 1582194044552093748 :: posted 2026-12-15T00:34:15.965Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
