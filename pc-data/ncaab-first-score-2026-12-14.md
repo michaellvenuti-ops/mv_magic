@@ -13,3 +13,6 @@
 ## 2026-12-14T21:45:46-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2103 games through 2026-12-14
 - 2026-12-14: Charleston Cougars @ Belmont Bruins — first: Charleston Cougars (2PT, 1:14 in); lead changes 11; final 74-81
 - 2026-12-14: Cameron Aggies @ Wichita State Shockers — first: Wichita State Shockers (3PT, 0:29 in); lead changes 0; final 65-102
+## 2026-12-14T22:19:40-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2105 games through 2026-12-14
+- 2026-12-14: Tuskegee Golden Tigers @ Southern Miss Golden Eagles — first: Tuskegee Golden Tigers (2PT, 1:04 in); lead changes 1; final 43-70
+- 2026-12-14: Buena Vista Beavers @ South Dakota State Jackrabbits — first: South Dakota State Jackrabbits (3PT, 0:37 in); lead changes 2; final 39-93
