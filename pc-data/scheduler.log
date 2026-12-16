@@ -28280,3 +28280,14 @@
 [2026-12-16 13:45:57 ET] dh_low_holds.py: OK in 20s — LOW-HOLDS: NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Alt Spread TOR Raptors -1 / Alt Spread SA Spurs +1 / table | Bet365 | Fanatics-NJ
 [2026-12-16 13:47:17 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 137 events (117 with odds), db total 480285 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 13:50:17 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 13:52:39 ET] sync_to_github.py: OK in 142s —   ok: team-total-middles-board-pc.html
+[2026-12-16 13:52:52 ET] notify.py: OK in 13s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 13:53:25 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (117 with odds), db total 480422 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 13:54:52 ET] dh_game_middles.py: OK in 87s — game-middles: no new qualifying middles.
+[2026-12-16 13:55:58 ET] hung_number.py: FAILED (exit 2) in 36s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 13:56:03 ET] rlm.py: OK in 4s
+[2026-12-16 13:56:07 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 13:58:56 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 14:01:17 ET] odds_recorder.py: OK in 111s — SUMMARY: recorded 137 events (117 with odds), db total 480559 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 14:05:04 ET] dh_basketball_key_middles.py: OK in 166s — BASKETBALL MIDDLE (NBA spread, modeled 205.3%): NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Alt Spread TOR Raptors +1 / Moneyline SA Spurs 
+[2026-12-16 14:05:04 ET] syncing to GitHub (regular 10-minute sync)
