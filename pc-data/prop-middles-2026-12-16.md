@@ -20,3 +20,4 @@ NEW MIDDLE: CLEAN NFL NY Jets ARI Cardinals Dec-20 4:05 PM / Dec-20 4:05 PM / ta
 (end of new/changed middles — full qualifying list below)
 CLEAN NFL NY Jets ARI Cardinals Dec-20 4:05 PM / Dec-20 4:05 PM / table / Pass Yds C. Beck Under 204.5 / Pass Yds C. Beck Over 199.5 / table | FanDuel | ProphetX w5.0 :: {'leg1': {'side': '-114 $1,000 FanDuel Pass Yds C. Beck Under 204.5', 'line': 204.5, 'price': '-114', 'book': 'FanDuel', 'stake': 1000.0}, 'leg2': {'side': '+131.2 $823.42 ProphetX Pass Yds C. Beck Over 199.5', 'line': 199.5, 'price': '131', 'book': 'ProphetX', 'stake': 823.42}}
 ## 2026-12-16T14:41:17-05:00 — prop-middles: 3 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 483 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-16T15:14:34-05:00 — prop-middles: 3 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 481 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
