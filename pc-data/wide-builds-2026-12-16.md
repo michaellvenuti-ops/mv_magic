@@ -53,3 +53,10 @@ NCAAB Louisiana Tech Troy Today 8:30 PM — Total — Over 131.5 Polymarket US -
 NBA SA Spurs TOR Raptors Today 7:45 PM — Points S. Castle — Over 19.5 FanDuel +138 ($89) / Under 22.5 Bet365 -110 ($111) — both win 20, 21, 22 — land +$223.73, miss +11.91 / +11.82 on ~$200 balanced
 NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
 NCAAB Louisiana Tech Troy Today 8:30 PM — Total — Over 131.5 Polymarket US -101 ($97) / Under 135.5 Bet365 -115 ($103) — both win 132, 133, 134, 135 — land +$185.60, miss -7.43 / -6.96 on ~$200 balanced
+## 2026-12-16T10:25:33-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NBA MIA Heat MEM Grizzlies Today 8:15 PM — Total — Over 223.5 ProphetX -132 ($109) / Under 227.5 Bet365 +111 ($91) — both win 224, 225, 226, 227 — land +$183.59, miss -7.99 / -8.42 on ~$200 balanced
+(end of new builds — full list below)
+NBA SA Spurs TOR Raptors Today 7:45 PM — Points S. Castle — Over 19.5 FanDuel +138 ($89) / Under 22.5 Bet365 -110 ($111) — both win 20, 21, 22 — land +$223.73, miss +11.91 / +11.82 on ~$200 balanced
+NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
+NCAAB Louisiana Tech Troy Today 8:30 PM — Total — Over 131.5 Polymarket US -101 ($97) / Under 135.5 Bet365 -115 ($103) — both win 132, 133, 134, 135 — land +$185.60, miss -7.43 / -6.96 on ~$200 balanced
+NBA MIA Heat MEM Grizzlies Today 8:15 PM — Total — Over 223.5 ProphetX -132 ($109) / Under 227.5 Bet365 +111 ($91) — both win 224, 225, 226, 227 — land +$183.59, miss -7.99 / -8.42 on ~$200 balanced
