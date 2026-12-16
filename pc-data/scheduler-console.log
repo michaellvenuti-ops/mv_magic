@@ -28355,3 +28355,10 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 14:25:00 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 137 events (117 with odds), db total 480970 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 14:25:03 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL NY Jets ARI Cardinals Dec-20 4:05 PM — Pass Yds C. Beck — Over 199.5 ProphetX +131 ($90) / Under 204.5 FanDuel -114 ($110) — both win 200, 201, 2
 [2026-12-16 14:25:03 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-16 14:26:01 ET] sync_to_github.py: OK in 58s —   ok: team-total-middles-board-pc.html
+[2026-12-16 14:26:13 ET] notify.py: OK in 13s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 14:28:29 ET] dh_game_middles.py: OK in 106s — GAME MIDDLE: NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Moneyline TOR Raptors / Alt Spread SA Spurs +1.5 / table | Bet365 | Fanatics-NJ — 
+[2026-12-16 14:31:14 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 134s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 14:32:39 ET] odds_recorder.py: OK in 55s — SUMMARY: recorded 137 events (117 with odds), db total 481107 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 14:37:46 ET] dh_basketball_key_middles.py: OK in 157s — basketball-key-middles: no new basketball middles.
+[2026-12-16 14:37:46 ET] syncing to GitHub (regular 10-minute sync)
