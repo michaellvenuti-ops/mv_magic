@@ -35,3 +35,5 @@ NEW IN-PLAY CBB: PLAY: Under 120.5 -120 — Incarnate Word at Texas Tech (PACE) 
 NEW IN-PLAY CBB: PLAY: Over 168.5 -120 — East Texas A&M at C Arkansas (2ND BITE) | 1H total 88 cleared implied 1H line 71.75 by +16.2; pace proj 176.0 vs live total 168.5 -- take the Over again at the half | H1 88 | as of 20:32:11 ET
 ## 2026-12-15 20:48:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 164.5 — Auburn at MTSU (TRAILING FAVE) | pregame favorite MTSU trails at half (Auburn leads); pace agrees (proj 178.0 vs live 164.5) — comeback-fave Over | H1 89 | as of 20:48:03 ET
+## 2026-12-15 20:48:31 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 -115 — Mount St Marys at Creighton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 20:48:03 ET
