@@ -18,3 +18,6 @@ NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90)
 ## 2026-12-16T05:27:00-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
 NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
+## 2026-12-16T05:57:36-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
