@@ -51,3 +51,5 @@ NEW IN-PLAY CBB: PLAY: Under 133.5 -120 — Sam Houston at Omaha (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 123.5 -110 — Clemson at South Carolina (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 123.5 (gap -15.5, bar 5) | H1 54 | as of 21:50:04 ET
 ## 2026-12-15 21:53:10 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 155.5 -115 — Cal Poly at Colorado (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 155.5 (gap -5.5, bar 5) | H1 75 | as of 21:53:05 ET
+## 2026-12-15 21:56:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 167.5 -115 — Weber St at BYU (PACE) | pace proj 162.0 (H1 81 x 2) vs live total 167.5 (gap -5.5, bar 5) | H1 81 | as of 21:56:02 ET
