@@ -28289,3 +28289,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 13:13:05 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (117 with odds), db total 479600 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 13:13:07 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL NY Jets ARI Cardinals Dec-20 4:05 PM — Recv Yds B. Hall — Over 19.5 Bet365 +105 ($96) / Under 24.5 Caesars -110 ($104) — both win 20, 21, 22, 23,
 [2026-12-16 13:13:07 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-16 13:14:21 ET] sync_to_github.py: OK in 74s —   ok: team-total-middles-board-pc.html
+[2026-12-16 13:14:58 ET] notify.py: OK in 37s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 13:19:22 ET] odds_recorder.py: OK in 53s — SUMMARY: recorded 137 events (117 with odds), db total 479737 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 13:22:10 ET] dh_game_middles.py: OK in 109s — GAME MIDDLE: NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / 1st Half TOR Raptors +0.5 / 1st Half SA Spurs / table | Bet365 | Bet105 — window 1
+[2026-12-16 13:26:06 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 175s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 13:26:06 ET] syncing to GitHub (regular 10-minute sync)
