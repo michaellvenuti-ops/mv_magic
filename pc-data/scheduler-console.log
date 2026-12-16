@@ -28071,3 +28071,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 09:20:42 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 475811 snapshots / 3197 events, feeds ok 6 fail 0
 [2026-12-16 09:20:44 ET] wide_builds.py: OK in 1s — NEW BUILD: NCAAB Louisiana Tech Troy Today 8:30 PM — Total — Over 131.5 Polymarket US -101 ($97) / Under 135.5 Bet365 -115 ($103) — both win 132, 133, 134, 135 
 [2026-12-16 09:20:44 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-16 09:21:50 ET] sync_to_github.py: OK in 66s —   ok: team-total-middles-board-pc.html
+[2026-12-16 09:22:06 ET] notify.py: OK in 16s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 09:23:25 ET] dh_game_middles.py: OK in 79s — GAME MIDDLE: NBA MIA Heat MEM Grizzlies Today 8:15 PM / Today 8:15 PM / table / 1st Half MIA Heat / 1st Half MEM Grizzlies +0.5 / table | Caesars | Bet105 — win
+[2026-12-16 09:26:04 ET] dh_key_number_middles.py: OK in 160s — key-number-middles: 183 basketball rows excluded (football-only rule).
+[2026-12-16 09:26:07 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-16 09:27:15 ET] dh_prop_middles.py: OK in 68s — prop-middles: no new/changed qualifying middles.
+[2026-12-16 09:27:17 ET] nba_overs_grade_run.py: OK in 1s — }
+[2026-12-16 09:27:18 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 10-17-0, $-620.67 (inverse money only where an opposite price was recorded)
+[2026-12-16 09:27:19 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-16 09:28:57 ET] odds_recorder.py: OK in 69s — SUMMARY: recorded 125 events (56 with odds), db total 475936 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 09:29:00 ET] futures_pairs.py: OK in 2s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
+[2026-12-16 09:29:31 ET] half_percent.py: OK in 1s — half-percent recheck: FAIL — CBRS cancelled (price $117.87 is below the plan stop $118.53 at 9:28 AM); delivery banked.
+[2026-12-16 09:32:01 ET] syncing to GitHub (regular 10-minute sync)
