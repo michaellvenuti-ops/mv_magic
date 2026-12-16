@@ -43,7 +43,9 @@ const BUILTIN=[
  {id:'muse-windows-pc',title:'Install Muse for Windows on the PC',
   steps:'Pair the PC so Chet can use it like OpenAI\'s Skydive (screen/app control) and compare the two.<ol><li>Install Muse for Windows from the Microsoft Store</li><li>Sign in with the same account as your phone</li><li>Settings → Computer use ON (leave approvals on ask-first)</li><li>Turn on Run on startup</li><li>Tell Chet "done" so he can verify the pairing</li></ol>Don\'t touch DarkHorse or the scans during setup.'},
  {id:'sata-raid-bay',title:'SATA RAID bay for ~10 drives',
-  steps:'About ten 2TB/4TB SATA drives in one bay/enclosure. Research options during Christmas week off; decide the use case first (audiobooks/Jellyfin media likely).'}
+  steps:'About ten 2TB/4TB SATA drives in one bay/enclosure. Research options during Christmas week off; decide the use case first (audiobooks/Jellyfin media likely).'},
+ {id:'multi-bay-ide-converter',title:'Pick up a multi-bay IDE converter',
+  steps:'Dual-bay IDE+SATA dock, toaster style — pop drives in and out. Walmart $34.58–$39.99 (Dec 16, 2026). FIDECO dual-bay on Amazon (~$25 Prime) is SATA-only, no IDE. Held off buying Dec 16.<ol><li>Cheapest single universal IDE+SATA USB kit: eBay $14.72, free shipping</li><li>SATA data cables: eBay 10-pack $10.99 / Temu 6-pack $4.90 (order minimum)</li><li>Amazon: Unitek USB 3.0 kit $29.47, FIDECO $26.09, same-day Prime</li></ol>'}
 ];
 let state={checked:{},added:[]};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.checked&&Array.isArray(s.added))state=s;}catch(e){}
