@@ -39,3 +39,5 @@ NEW IN-PLAY CBB: PLAY: Over 164.5 — Auburn at MTSU (TRAILING FAVE) | pregame f
 NEW IN-PLAY CBB: PLAY: Under 150.5 -115 — Mount St Marys at Creighton (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 150.5 (gap -22.5, bar 5) | H1 64 | as of 20:48:03 ET
 ## 2026-12-15 20:51:11 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 139.5 — Drake at Evansville (TRAILING FAVE) | pregame favorite Drake trails at half (Evansville leads); pace is slow (proj 122.0 vs live 139.5) — the comeback-fave rule bets Over anyway | H1 61 | as of 20:51:10 ET
+## 2026-12-15 20:54:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 143.5 -110 — UC San Diego at St Thomas (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 143.5 (gap -23.5, bar 5) | H1 60 | as of 20:54:03 ET
