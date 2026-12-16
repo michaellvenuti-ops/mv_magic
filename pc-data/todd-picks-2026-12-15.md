@@ -23,3 +23,5 @@ NEW TODD PLAY: 1st Half Total 70.5 -128 :: raw: "@everyone ov70.5 -128 1h c ark"
 NEW TODD PLAY: Total 149.5 -120 :: raw: "@everyone ov149.5 -120 northern ky" :: msg 1582571343340118108 :: posted 2026-12-16T01:33:31.006Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 20:37:35 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 88.5 -105 :: raw: "@everyone ov88.5 -105 tt cent ark (at the half" :: msg 1582572226039910622 :: posted 2026-12-16T01:37:01.458Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 20:56:34 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 50.5 -128 :: raw: "@everyone ov50.5 tt byu -128 1h (pregame" :: msg 1582576798191845407 :: posted 2026-12-16T01:55:11.544Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
