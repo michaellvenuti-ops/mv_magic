@@ -556,7 +556,16 @@
    "reason": "nothing cleared the bar (price $10-$500, cap >$1B, premarket +3% to +12%, spread <= 1%, volume bar). Near misses: ORCL (premarket move +2.27% under +3%); ABVX (premarket move -0.10% under +3%); KMTS (premarket move +0.37% under +3%); RIG (price $4.62 outside $10-$500)"
   },
   "2026-12-15": {
-   "grade": null,
+   "grade": {
+    "entry": 75.75,
+    "exit_price": 75.37,
+    "exit_time": "09:30 ET",
+    "note": "target and stop both inside one 5-min bar \u2014 stop assumed first (conservative)",
+    "outcome": "LOSS",
+    "pl": -50.0,
+    "stop": 75.37,
+    "target": 76.13
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-14, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
@@ -575,12 +584,27 @@
     "ticker": "ABVX",
     "vol": 62257
    }
+  },
+  "2026-12-16": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Premarket momentum \u2014 +9.32% this morning on 658,708 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
+    "company": "Cerebras Systems Inc. Class A Common Stock",
+    "entry": 119.13,
+    "mcap": 26480076800,
+    "pct": 9.32,
+    "stop": 118.53,
+    "target": 119.73,
+    "ticker": "CBRS",
+    "vol": 658708
+   }
   }
  },
  "meta": {
   "record": {
-   "losses": 2,
-   "modeled_pl": 0.0,
+   "losses": 3,
+   "modeled_pl": -50.0,
    "no_data": 0,
    "no_trades": 19,
    "time_exits": 0,
