@@ -11,3 +11,5 @@ NEW TODD PLAY: 1st Half Total 40.5 -140 :: raw: "@everyone ov40.5 -140 oh st 1h 
 NEW TODD PLAY: 1st Half Total 46.5 :: raw: "@everyone ole miss ov46.5 tt 1h even" :: msg 1582554516623196181 :: posted 2026-12-16T00:26:39.204Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 19:32:31 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 66 -116 :: raw: "@everyone ov66 -116 1h Indiana st" :: msg 1582555957844648061 :: posted 2026-12-16T00:32:22.818Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 19:51:26 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 171.5 -104 :: raw: "@everyone ov171.5 -104 oh state" :: msg 1582560467098931343 :: posted 2026-12-16T00:50:17.908Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
