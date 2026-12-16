@@ -28544,3 +28544,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 17:34:38 ET] odds_recorder.py: OK in 6s — SUMMARY: recorded 137 events (117 with odds), db total 484943 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 17:40:14 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 281 basketball rows excluded (football-only rule).
 [2026-12-16 17:40:14 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 17:41:55 ET] sync_to_github.py: OK in 100s —   ok: team-total-middles-board-pc.html
+[2026-12-16 17:41:55 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-16 17:42:28 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (117 with odds), db total 485080 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 17:42:29 ET] wide_builds.py: OK in 1s — wide_builds: 5 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
+[2026-12-16 17:43:44 ET] dh_game_middles.py: OK in 75s — game-middles: no new qualifying middles.
+[2026-12-16 17:43:47 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-16 17:46:29 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 132s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 17:48:07 ET] odds_recorder.py: OK in 37s — SUMMARY: recorded 137 events (117 with odds), db total 485217 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 17:48:53 ET] dh_arbitrage.py: OK in 17s — ARBITRAGE: NBA WAS Wizards BOS Celtics Today 7:15 PM / Today 7:15 PM / table / Alt 3PT FGs J. Walsh 1+ / 3PT FGs J. Walsh Under 0.5 / table | Bet365 | BetRivers
+[2026-12-16 17:49:10 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-16 17:51:01 ET] dh_low_holds.py: OK in 21s — LOW-HOLDS: NFL BAL Ravens PIT Steelers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Alt Spread PIT Steelers +9.5 / Alt Spread BAL Ravens -9.5 / table | DraftKings 
+[2026-12-16 17:52:01 ET] syncing to GitHub (regular 10-minute sync)
