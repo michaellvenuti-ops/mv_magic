@@ -28509,3 +28509,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 16:57:28 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-16; skipping.
 [2026-12-16 16:57:29 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-16 16:59:59 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 17:01:50 ET] sync_to_github.py: OK in 111s —   ok: team-total-middles-board-pc.html
+[2026-12-16 17:01:56 ET] notify.py: OK in 6s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 17:02:29 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 137 events (117 with odds), db total 484258 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 17:03:07 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 17:03:39 ET] rlm.py: OK in 2s
+[2026-12-16 17:03:42 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 17:07:15 ET] dh_key_number_middles.py: OK in 154s — key-number-middles: 340 basketball rows excluded (football-only rule).
+[2026-12-16 17:07:48 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (117 with odds), db total 484395 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 17:07:50 ET] wide_builds.py: OK in 1s — wide_builds: 5 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
+[2026-12-16 17:09:08 ET] dh_game_middles.py: OK in 78s — game-middles: no new qualifying middles.
+[2026-12-16 17:09:11 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-16 17:14:21 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 130s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 17:14:21 ET] syncing to GitHub (regular 10-minute sync)
