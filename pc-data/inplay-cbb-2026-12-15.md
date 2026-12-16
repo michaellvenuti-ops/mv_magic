@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Over 140.5 — Delaware at Duquesne (TRAILING FAVE) | pre
 NEW IN-PLAY CBB: PLAY: Over 138.5 — UT Rio Grande at Dayton (TRAILING FAVE) | pregame favorite Dayton trails at half (UT Rio Grande leads); pace is slow (proj 126.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 19:49:04 ET
 ## 2026-12-15 19:51:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 151.5 -110 — Campbell at Duke (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 151.5 (gap -9.5, bar 5) | H1 71 | as of 19:51:06 ET
+## 2026-12-15 19:51:33 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 149.5 — Delaware St at UConn (2ND BITE) | 1H total 75 cleared implied 1H line 69.75 by +5.2; pace proj 150.0 vs live total 149.5 -- take the Over again at the half | H1 75 | as of 19:51:06 ET
