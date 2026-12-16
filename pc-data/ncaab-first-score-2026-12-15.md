@@ -6,3 +6,6 @@
 - 2026-12-15: Bryan Lions @ Samford Bulldogs — first: Samford Bulldogs (FT, 0:20 in); lead changes 0; final 51-86
 ## 2026-12-15T14:52:29-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2115 games through 2026-12-15
 - 2026-12-15: Allen Yellow Jackets @ Presbyterian Blue Hose — first: Presbyterian Blue Hose (3PT, 0:22 in); lead changes 0; final 65-107
+## 2026-12-15T19:04:53-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2117 games through 2026-12-15
+- 2026-12-15: Texas College Steers @ Prairie View A&M Panthers — first: Prairie View A&M Panthers (3PT, 0:22 in); lead changes 0; final 51-103
+- 2026-12-15: North Alabama Lions @ Morehead State Eagles — first: North Alabama Lions (3PT, 0:29 in); lead changes 1; final 69-80
