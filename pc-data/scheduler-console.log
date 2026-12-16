@@ -27575,3 +27575,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 20:52:21 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 20:52:22 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-15 20:52:23 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 21:00:16 ET] sync_to_github.py: OK in 474s —   ok: team-total-middles-board-pc.html
+[2026-12-15 21:00:37 ET] notify.py: OK in 20s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 21:08:41 ET] odds_recorder.py: OK in 451s — SUMMARY: recorded 124 events (51 with odds), db total 468442 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 21:12:27 ET] dh_arbitrage.py: FAILED (exit 1) in 226s —   - <launched> pid=10504
+[2026-12-15 21:13:02 ET] wide_builds.py: OK in 28s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 21:17:14 ET] dh_nhl_totals_middles.py: FAILED (exit 1) in 251s —   - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
+[2026-12-15 21:21:57 ET] dh_key_number_middles.py: OK in 283s — key-number-middles: 155 basketball rows excluded (football-only rule).
+[2026-12-15 21:25:54 ET] hung_number.py: FAILED (exit 2) in 235s — write state. Re-run with --dump and send the dump file.
+[2026-12-15 21:29:24 ET] dh_sog_middles.py: OK in 209s — - 0 deliverables this run
+[2026-12-15 21:29:24 ET] syncing to GitHub (regular 10-minute sync)
