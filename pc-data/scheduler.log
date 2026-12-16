@@ -27676,3 +27676,12 @@
 [2026-12-16 01:54:56 ET] podcast_transcribe.py: OK in 4s — SUMMARY: discover days=2 added=6 queued_total=188
 [2026-12-16 01:54:57 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=188, limit=5)
 [2026-12-16 01:54:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 01:59:07 ET] sync_to_github.py: OK in 250s —   ok: team-total-middles-board-pc.html
+[2026-12-16 01:59:30 ET] notify.py: OK in 23s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 02:14:01 ET] odds_recorder.py: OK in 783s — SUMMARY: recorded 125 events (56 with odds), db total 469686 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 02:21:12 ET] dh_kalshi_poly_arb.py: FAILED (exit 1) in 429s —   - navigating to "https://darkhorseodds.com/arbitrage", waiting until "domcontentloaded"
+[2026-12-16 02:23:22 ET] dh_low_holds.py: OK in 130s — LOW-HOLDS: NCAAB Mercyhurst Northwestern Today 8:00 PM / Today 8:00 PM / table / Alt Total Under 139.5 / Alt Total Over 139.5 / table | DraftKings | Bet365
+[2026-12-16 02:24:16 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 54s — nhl-totals-middles: preset AND filter switches failed (panel did not open) — no rows read. No state written.
+[2026-12-16 02:29:26 ET] dh_key_number_middles.py: OK in 309s — key-number-middles: 160 basketball rows excluded (football-only rule).
+[2026-12-16 02:33:19 ET] dh_sog_middles.py: OK in 231s — - 0 deliverables this run
+[2026-12-16 02:33:22 ET] syncing to GitHub (regular 10-minute sync)
