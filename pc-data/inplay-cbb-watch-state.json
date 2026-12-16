@@ -813,7 +813,8 @@
   "401929043": {
    "matchup": "Westminster MO at Lindenwood",
    "date": "2026-12-16",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401926110": {
    "matchup": "N Kentucky at ETSU",
@@ -897,7 +898,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-15T19:46:34",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 138.5 -115 \u2014 NC Central at High Point (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 138.5 (gap -8.5, bar 5) | H1 65 | as of 19:46:07 ET"
+   "alert_detail": "PLAY: Under 138.5 -115 \u2014 NC Central at High Point (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 138.5 (gap -8.5, bar 5) | H1 65 | as of 19:46:07 ET",
+   "final": true
   },
   "401920206": {
    "matchup": "C Connecticut at VCU",
@@ -1013,12 +1015,15 @@
   "401922511": {
    "matchup": "Drake at Evansville",
    "date": "2026-12-16",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 3.5,
    "fav_team": "Drake",
    "dog_team": "Evansville",
-   "pregame_total": 143.5
+   "pregame_total": 143.5,
+   "alerted_at": "2026-12-15T20:51:12",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 139.5 \u2014 Drake at Evansville (TRAILING FAVE) | pregame favorite Drake trails at half (Evansville leads); pace is slow (proj 122.0 vs live 139.5) \u2014 the comeback-fave rule bets Over anyway | H1 61 | as of 20:51:10 ET"
   },
   "401921039": {
    "matchup": "Jackson St at Tulsa",
