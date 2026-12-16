@@ -41,7 +41,9 @@ const BUILTIN=[
  {id:'checks-it-smoothie',title:'Broham Checks It smoothie videos',
   steps:'Make short fact-check videos from Jeff Primack\'s <i>Conquering Any Disease</i>, starting with the book\'s smoothie.<ol><li>Create the @brohamchecksit accounts (Instagram first, on your phone)</li><li>Send Chet photos of the contents page + smoothie/recipe pages</li><li>Write the first script</li><li>Film it</li><li>Get Costco ingredient prices for the cost-per-serving ending</li></ol>'},
  {id:'muse-windows-pc',title:'Install Muse for Windows on the PC',
-  steps:'Pair the PC so Chet can use it like OpenAI\'s Skydive (screen/app control) and compare the two.<ol><li>Install Muse for Windows from the Microsoft Store</li><li>Sign in with the same account as your phone</li><li>Settings → Computer use ON (leave approvals on ask-first)</li><li>Turn on Run on startup</li><li>Tell Chet "done" so he can verify the pairing</li></ol>Don\'t touch DarkHorse or the scans during setup.'}
+  steps:'Pair the PC so Chet can use it like OpenAI\'s Skydive (screen/app control) and compare the two.<ol><li>Install Muse for Windows from the Microsoft Store</li><li>Sign in with the same account as your phone</li><li>Settings → Computer use ON (leave approvals on ask-first)</li><li>Turn on Run on startup</li><li>Tell Chet "done" so he can verify the pairing</li></ol>Don\'t touch DarkHorse or the scans during setup.'},
+ {id:'sata-raid-bay',title:'SATA RAID bay for ~10 drives',
+  steps:'About ten 2TB/4TB SATA drives in one bay/enclosure. Research options during Christmas week off; decide the use case first (audiobooks/Jellyfin media likely).'}
 ];
 let state={checked:{},added:[]};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.checked&&Array.isArray(s.added))state=s;}catch(e){}
