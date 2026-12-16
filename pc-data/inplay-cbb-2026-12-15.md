@@ -17,3 +17,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Iona at Charlotte (2ND BITE) | 1H total 83
 NEW IN-PLAY CBB: PLAY: Over 140.5 — Delaware at Duquesne (TRAILING FAVE) | pregame favorite Duquesne trails at half (Delaware leads); pace is slow (proj 134.0 vs live 140.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 19:49:04 ET
 ## 2026-12-15 19:49:58 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 138.5 — UT Rio Grande at Dayton (TRAILING FAVE) | pregame favorite Dayton trails at half (UT Rio Grande leads); pace is slow (proj 126.0 vs live 138.5) — the comeback-fave rule bets Over anyway | H1 63 | as of 19:49:04 ET
+## 2026-12-15 19:51:08 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 151.5 -110 — Campbell at Duke (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 151.5 (gap -9.5, bar 5) | H1 71 | as of 19:51:06 ET
