@@ -17310,7 +17310,8 @@
    "fav": "away",
    "spread": 6.5,
    "fav_team": "Siena",
-   "dog_team": "Monmouth"
+   "dog_team": "Monmouth",
+   "final": true
   },
   "401920968": {
    "sport": "NCAAB",
@@ -17388,7 +17389,7 @@
    "spread": 11.5,
    "fav_team": "UIC",
    "dog_team": "Indiana St",
-   "live_ml": -398,
+   "live_ml": -468,
    "ml_bucket": "strong"
   },
   "401922057": {
@@ -17431,7 +17432,9 @@
    "fav": "home",
    "spread": 20.5,
    "fav_team": "Seton Hall",
-   "dog_team": "UNC Greensboro"
+   "dog_team": "UNC Greensboro",
+   "live_ml": -1050,
+   "ml_bucket": "strong"
   },
   "401920418": {
    "sport": "NCAAB",
@@ -17467,13 +17470,21 @@
    "sport": "NCAAB",
    "matchup": "UT Rio Grande at Dayton",
    "date": "2026-12-16",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 13.5,
    "fav_team": "Dayton",
    "dog_team": "UT Rio Grande",
-   "live_ml": -810,
-   "ml_bucket": "strong"
+   "live_ml": -110,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-15T19:30:04",
+   "board_read_at": "2026-12-15T19:30:03",
+   "alert_expires_at": "2026-12-15T19:33:04",
+   "alert_detail": "7:58 - 1st Half",
+   "alert_fav_score": 11,
+   "alert_dog_score": 26,
+   "alert_ml": -110,
+   "ml_read_at": "2026-12-15T19:30:03"
   },
   "401909713": {
    "sport": "NCAAB",
@@ -17553,7 +17564,7 @@
    "date": "2026-12-16",
    "alerted": false,
    "fav": "home",
-   "spread": 22.5,
+   "spread": 21.5,
    "fav_team": "Tulsa",
    "dog_team": "Jackson St"
   },
@@ -17623,7 +17634,7 @@
    "date": "2026-12-16",
    "alerted": false,
    "fav": "away",
-   "spread": 6.5,
+   "spread": 7.5,
    "fav_team": "Sam Houston",
    "dog_team": "Omaha"
   },
@@ -17673,7 +17684,7 @@
    "date": "2026-12-16",
    "alerted": false,
    "fav": "home",
-   "spread": 29.5,
+   "spread": 28.5,
    "fav_team": "Wake Forest",
    "dog_team": "Gardner-Webb"
   },
@@ -17683,7 +17694,7 @@
    "date": "2026-12-16",
    "alerted": false,
    "fav": "home",
-   "spread": 15.5,
+   "spread": 14.5,
    "fav_team": "Seattle U",
    "dog_team": "Austin Peay"
   },
