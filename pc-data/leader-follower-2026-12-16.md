@@ -8,3 +8,5 @@
 ## 2026-12-16T10:19:08-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-16T11:50:16-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-16T12:53:47-05:00 — 25 games, 0 leads credited, 1 started games skipped
+## 2026-12-16T13:56:06-05:00 — pack move, never credited: Colts @ Titans | 2026-12-16 spread (BetMGM, Caesars, DraftKings, FanDuel, bet365)
+## 2026-12-16T13:56:07-05:00 — 25 games, 0 leads credited, 1 started games skipped
