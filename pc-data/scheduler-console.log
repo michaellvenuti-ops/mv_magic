@@ -28151,3 +28151,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 10:34:11 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 125 events (56 with odds), db total 477186 snapshots / 3197 events, feeds ok 6 fail 0
 [2026-12-16 10:35:19 ET] dh_prop_middles.py: OK in 68s — prop-middles: no new/changed qualifying middles.
 [2026-12-16 10:36:49 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 10:38:21 ET] sync_to_github.py: OK in 91s —   ok: team-total-middles-board-pc.html
+[2026-12-16 10:38:30 ET] notify.py: OK in 9s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 10:39:32 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 125 events (56 with odds), db total 477311 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 10:44:05 ET] totals_scan.py: OK in 3s — totals: no new flags (silent).
+[2026-12-16 10:44:08 ET] correlated_parlay.py: OK in 3s — correlated-parlay: 8 candidates banked; no priced flags (SGP pricing unavailable or below fair).
+[2026-12-16 10:44:38 ET] dh_derivative_ev.py: OK in 30s — derivative-ev: 0 new derivative plays (shared +EV state; cap 8/day).
+[2026-12-16 10:45:10 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 477436 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 10:50:20 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 130s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 10:50:20 ET] syncing to GitHub (regular 10-minute sync)
