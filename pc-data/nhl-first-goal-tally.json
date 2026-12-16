@@ -8434,20 +8434,20 @@
    "winner": "San Jose Sharks"
   },
   {
-   "date": "2026-12-15",
    "away": "Calgary Flames",
-   "home": "Buffalo Sabres",
+   "date": "2026-12-15",
+   "final": "3-4",
    "first": "Buffalo Sabres",
+   "first_elapsed_sec": 772,
+   "first_scorer": "Jason Zucker",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Jason Zucker",
-   "first_elapsed_sec": 772,
-   "winner": "Buffalo Sabres",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2>1-3>2-3>3-3>3-4",
+   "home": "Buffalo Sabres",
    "lead_changes": 0,
+   "seq": "0-1>0-2>1-2>1-3>2-3>3-3>3-4",
+   "shootout": false,
    "ties": 1,
-   "final": "3-4"
+   "winner": "Buffalo Sabres"
   },
   {
    "away": "Carolina Hurricanes",
@@ -8482,20 +8482,36 @@
    "winner": "Boston Bruins"
   },
   {
-   "date": "2026-12-15",
    "away": "Los Angeles Kings",
-   "home": "Detroit Red Wings",
+   "date": "2026-12-15",
+   "final": "0-3",
    "first": "Detroit Red Wings",
+   "first_elapsed_sec": 1999,
+   "first_scorer": "Viktor Arvidsson",
    "first_side": "home",
    "first_strength": "PP",
-   "first_scorer": "Viktor Arvidsson",
-   "first_elapsed_sec": 1999,
-   "winner": "Detroit Red Wings",
-   "shootout": false,
-   "seq": "0-1>0-2>0-3",
+   "home": "Detroit Red Wings",
    "lead_changes": 0,
+   "seq": "0-1>0-2>0-3",
+   "shootout": false,
    "ties": 0,
-   "final": "0-3"
+   "winner": "Detroit Red Wings"
+  },
+  {
+   "date": "2026-12-15",
+   "away": "New York Islanders",
+   "home": "Utah Mammoth",
+   "first": "New York Islanders",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Brayden Schenn",
+   "first_elapsed_sec": 1116,
+   "winner": "New York Islanders",
+   "shootout": false,
+   "seq": "1-0>1-1>1-2>2-2>3-2",
+   "lead_changes": 2,
+   "ties": 2,
+   "final": "3-2"
   },
   {
    "away": "New York Rangers",
@@ -8514,68 +8530,84 @@
    "winner": "New York Rangers"
   },
   {
-   "date": "2026-12-15",
    "away": "Seattle Kraken",
-   "home": "Nashville Predators",
+   "date": "2026-12-15",
+   "final": "8-2",
    "first": "Nashville Predators",
+   "first_elapsed_sec": 1132,
+   "first_scorer": "Ryan O'Reilly",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Ryan O'Reilly",
-   "first_elapsed_sec": 1132,
-   "winner": "Seattle Kraken",
-   "shootout": false,
+   "home": "Nashville Predators",
+   "lead_changes": 1,
    "seq": "0-1>1-1>2-1>3-1>4-1>4-2>5-2>6-2>7-2>8-2",
+   "shootout": false,
+   "ties": 1,
+   "winner": "Seattle Kraken"
+  },
+  {
+   "away": "Tampa Bay Lightning",
+   "date": "2026-12-15",
+   "final": "2-6",
+   "first": "Pittsburgh Penguins",
+   "first_elapsed_sec": 619,
+   "first_scorer": "Samuel Girard",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Pittsburgh Penguins",
+   "lead_changes": 0,
+   "seq": "0-1>0-2>1-2>1-3>1-4>1-5>2-5>2-6",
+   "shootout": false,
+   "ties": 0,
+   "winner": "Pittsburgh Penguins"
+  },
+  {
+   "away": "Toronto Maple Leafs",
+   "date": "2026-12-15",
+   "final": "2-3",
+   "first": "Minnesota Wild",
+   "first_elapsed_sec": 1117,
+   "first_scorer": "Ryan Hartman",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Minnesota Wild",
+   "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>2-2>2-3",
+   "shootout": false,
+   "ties": 2,
+   "winner": "Minnesota Wild"
+  },
+  {
+   "date": "2026-12-15",
+   "away": "Washington Capitals",
+   "home": "Dallas Stars",
+   "first": "Dallas Stars",
+   "first_side": "home",
+   "first_strength": "PP",
+   "first_scorer": "Mikko Rantanen",
+   "first_elapsed_sec": 473,
+   "winner": "Washington Capitals",
+   "shootout": false,
+   "seq": "0-1>1-1>2-1>3-1",
    "lead_changes": 1,
    "ties": 1,
-   "final": "8-2"
+   "final": "3-1"
   },
   {
-   "date": "2026-12-15",
-   "away": "Tampa Bay Lightning",
-   "home": "Pittsburgh Penguins",
-   "first": "Pittsburgh Penguins",
-   "first_side": "home",
-   "first_strength": "EV",
-   "first_scorer": "Samuel Girard",
-   "first_elapsed_sec": 619,
-   "winner": "Pittsburgh Penguins",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2>1-3>1-4>1-5>2-5>2-6",
-   "lead_changes": 0,
-   "ties": 0,
-   "final": "2-6"
-  },
-  {
-   "date": "2026-12-15",
-   "away": "Toronto Maple Leafs",
-   "home": "Minnesota Wild",
-   "first": "Minnesota Wild",
-   "first_side": "home",
-   "first_strength": "EV",
-   "first_scorer": "Ryan Hartman",
-   "first_elapsed_sec": 1117,
-   "winner": "Minnesota Wild",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>2-3",
-   "lead_changes": 2,
-   "ties": 2,
-   "final": "2-3"
-  },
-  {
-   "date": "2026-12-15",
    "away": "Winnipeg Jets",
-   "home": "St. Louis Blues",
+   "date": "2026-12-15",
+   "final": "2-1",
    "first": "Winnipeg Jets",
+   "first_elapsed_sec": 1906,
+   "first_scorer": "Alex Iafallo",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Alex Iafallo",
-   "first_elapsed_sec": 1906,
-   "winner": "Winnipeg Jets",
-   "shootout": true,
-   "seq": "1-0>1-1",
+   "home": "St. Louis Blues",
    "lead_changes": 0,
+   "seq": "1-0>1-1",
+   "shootout": true,
    "ties": 1,
-   "final": "2-1"
+   "winner": "Winnipeg Jets"
   }
  ],
  "tally": {
@@ -8628,7 +8660,7 @@
    "won_by_one_when_first_pct": 18.8
   },
   "Utah Mammoth": {
-   "gp": 35,
+   "gp": 36,
    "scored_first": 14,
    "strengths": {
     "EV": 9,
@@ -8638,9 +8670,9 @@
    "won_when_first": 11,
    "won_when_not_first": 8,
    "won_by_one_when_first": 6,
-   "scored_first_pct": 40.0,
+   "scored_first_pct": 38.9,
    "win_pct_when_first": 78.6,
-   "win_pct_when_not_first": 38.1,
+   "win_pct_when_not_first": 36.4,
    "won_by_one_when_first_pct": 42.9
   },
   "Edmonton Oilers": {
@@ -8932,23 +8964,23 @@
    "won_by_one_when_first_pct": 11.8
   },
   "Dallas Stars": {
-   "gp": 31,
-   "scored_first": 18,
+   "gp": 32,
+   "scored_first": 19,
    "strengths": {
     "EV": 15,
-    "PP": 3,
+    "PP": 4,
     "SH": 0
    },
    "won_when_first": 15,
    "won_when_not_first": 5,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 58.1,
-   "win_pct_when_first": 83.3,
+   "scored_first_pct": 59.4,
+   "win_pct_when_first": 78.9,
    "win_pct_when_not_first": 38.5,
-   "won_by_one_when_first_pct": 22.2
+   "won_by_one_when_first_pct": 21.1
   },
   "Washington Capitals": {
-   "gp": 30,
+   "gp": 31,
    "scored_first": 15,
    "strengths": {
     "EV": 13,
@@ -8956,11 +8988,11 @@
     "SH": 0
    },
    "won_when_first": 10,
-   "won_when_not_first": 7,
+   "won_when_not_first": 8,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 50.0,
+   "scored_first_pct": 48.4,
    "win_pct_when_first": 66.7,
-   "win_pct_when_not_first": 46.7,
+   "win_pct_when_not_first": 50.0,
    "won_by_one_when_first_pct": 13.3
   },
   "Carolina Hurricanes": {
@@ -9028,20 +9060,20 @@
    "won_by_one_when_first_pct": 26.3
   },
   "New York Islanders": {
-   "gp": 31,
-   "scored_first": 18,
+   "gp": 32,
+   "scored_first": 19,
    "strengths": {
-    "EV": 16,
+    "EV": 17,
     "PP": 2,
     "SH": 0
    },
-   "won_when_first": 12,
+   "won_when_first": 13,
    "won_when_not_first": 2,
-   "won_by_one_when_first": 6,
-   "scored_first_pct": 58.1,
-   "win_pct_when_first": 66.7,
+   "won_by_one_when_first": 7,
+   "scored_first_pct": 59.4,
+   "win_pct_when_first": 68.4,
    "win_pct_when_not_first": 15.4,
-   "won_by_one_when_first_pct": 33.3
+   "won_by_one_when_first_pct": 36.8
   },
   "Ottawa Senators": {
    "gp": 36,
@@ -9093,16 +9125,16 @@
   }
  },
  "league": {
-  "games": 536,
-  "games_with_goal": 534,
+  "games": 538,
+  "games_with_goal": 536,
   "shootouts": 43,
-  "home_scored_first": 262,
-  "first_team_won": 351,
-  "first_team_won_by_one": 112,
-  "first_team_won_by_one_pct": 21.0,
+  "home_scored_first": 263,
+  "first_team_won": 352,
+  "first_team_won_by_one": 113,
+  "first_team_won_by_one_pct": 21.1,
   "strengths": {
-   "EV": 419,
-   "PP": 107,
+   "EV": 420,
+   "PP": 108,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
@@ -9127,9 +9159,9 @@
    "avg_per_game": 0.45
   },
   "Utah Mammoth": {
-   "games": 35,
-   "lead_changes": 19,
-   "avg_per_game": 0.54
+   "games": 36,
+   "lead_changes": 21,
+   "avg_per_game": 0.58
   },
   "Edmonton Oilers": {
    "games": 35,
@@ -9222,14 +9254,14 @@
    "avg_per_game": 0.54
   },
   "Dallas Stars": {
-   "games": 31,
-   "lead_changes": 14,
-   "avg_per_game": 0.45
+   "games": 32,
+   "lead_changes": 15,
+   "avg_per_game": 0.47
   },
   "Washington Capitals": {
-   "games": 30,
-   "lead_changes": 20,
-   "avg_per_game": 0.67
+   "games": 31,
+   "lead_changes": 21,
+   "avg_per_game": 0.68
   },
   "Carolina Hurricanes": {
    "games": 32,
@@ -9252,9 +9284,9 @@
    "avg_per_game": 0.67
   },
   "New York Islanders": {
-   "games": 31,
-   "lead_changes": 9,
-   "avg_per_game": 0.29
+   "games": 32,
+   "lead_changes": 11,
+   "avg_per_game": 0.34
   },
   "Ottawa Senators": {
    "games": 36,
