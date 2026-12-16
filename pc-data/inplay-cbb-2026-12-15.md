@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Under 156.5 -125 — Youngstown St at Ole Miss (PACE) | p
 NEW IN-PLAY CBB: PLAY: Over 131.5 — UNC Greensboro at Seton Hall (TRAILING FAVE) | pregame favorite Seton Hall trails at half (UNC Greensboro leads); pace is slow (proj 128.0 vs live 131.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 19:44:29 ET
 ## 2026-12-15 19:46:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 133.5 — UNC Greensboro at Seton Hall (TRAILING FAVE) | pregame favorite Seton Hall trails at half (UNC Greensboro leads); pace is slow (proj 128.0 vs live 133.5) — the comeback-fave rule bets Over anyway | H1 64 | as of 19:46:07 ET
+## 2026-12-15 19:46:34 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — NC Central at High Point (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 138.5 (gap -8.5, bar 5) | H1 65 | as of 19:46:07 ET
