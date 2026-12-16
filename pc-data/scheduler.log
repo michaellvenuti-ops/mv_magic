@@ -28203,3 +28203,14 @@
 [2026-12-16 12:30:23 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=5 queued_total=193
 [2026-12-16 12:32:13 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 137 events (117 with odds), db total 478778 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 12:32:13 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 12:34:03 ET] sync_to_github.py: OK in 111s —   ok: team-total-middles-board-pc.html
+[2026-12-16 12:34:04 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-16 12:38:12 ET] dh_key_number_middles.py: OK in 188s — key-number-middles: 292 basketball rows excluded (football-only rule).
+[2026-12-16 12:38:15 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-16 12:38:16 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=193, limit=1)
+[2026-12-16 12:39:54 ET] odds_recorder.py: OK in 69s — SUMMARY: recorded 137 events (117 with odds), db total 478915 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 12:42:31 ET] dh_arbitrage.py: OK in 67s — ARBITRAGE: NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Pts+Ast+Rbs R. Barrett Under 24.5 / Pts+Ast+Rbs R. Barrett 25+ / table | DraftKings 
+[2026-12-16 12:42:48 ET] dh_kalshi_poly_arb.py: OK in 17s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-16 12:42:52 ET] wide_builds.py: OK in 3s — wide_builds: 4 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
+[2026-12-16 12:43:41 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NBA NY Knicks NO Pelicans Today 8:15 PM / Today 8:15 PM / table / Pts+Rbs J. Brunson Under 29.5 / Pts+Rbs J. Brunson 30+ / table | Caesars | Bet365
+[2026-12-16 12:44:13 ET] syncing to GitHub (regular 10-minute sync)
