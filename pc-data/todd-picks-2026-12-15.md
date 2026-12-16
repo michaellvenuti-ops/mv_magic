@@ -9,3 +9,5 @@ NEW TODD PLAY: Todd play (in-play CBB) -120 :: raw: "@everyone Kennesaw -3 -120 
 NEW TODD PLAY: 1st Half Total 40.5 -140 :: raw: "@everyone ov40.5 -140 oh st 1h tt ..risk 1" :: msg 1582542059355766899 :: posted 2026-12-15T23:37:09.160Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 19:28:48 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 46.5 :: raw: "@everyone ole miss ov46.5 tt 1h even" :: msg 1582554516623196181 :: posted 2026-12-16T00:26:39.204Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 19:32:31 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 66 -116 :: raw: "@everyone ov66 -116 1h Indiana st" :: msg 1582555957844648061 :: posted 2026-12-16T00:32:22.818Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
