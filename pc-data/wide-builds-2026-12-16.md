@@ -8,3 +8,7 @@
 (end of new builds — full list below)
 ## 2026-12-16T03:47:37-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
+## 2026-12-16T04:17:48-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
+(end of new builds — full list below)
+NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
