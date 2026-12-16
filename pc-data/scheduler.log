@@ -27815,3 +27815,12 @@
 [2026-12-16 05:32:54 ET] dh_basketball_key_middles.py: OK in 159s — basketball-key-middles: no new basketball middles.
 [2026-12-16 05:36:09 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 125 events (56 with odds), db total 472061 snapshots / 3197 events, feeds ok 6 fail 0
 [2026-12-16 05:36:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 05:38:20 ET] sync_to_github.py: OK in 101s —   ok: team-total-middles-board-pc.html
+[2026-12-16 05:38:21 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-16 05:41:23 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 472186 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 05:42:32 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 05:42:35 ET] rlm.py: OK in 3s
+[2026-12-16 05:42:38 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 05:45:53 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 165s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 05:47:12 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 125 events (56 with odds), db total 472311 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 05:48:42 ET] syncing to GitHub (regular 10-minute sync)
