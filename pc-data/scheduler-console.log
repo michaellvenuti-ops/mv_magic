@@ -28084,3 +28084,9 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 09:29:00 ET] futures_pairs.py: OK in 2s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
 [2026-12-16 09:29:31 ET] half_percent.py: OK in 1s — half-percent recheck: FAIL — CBRS cancelled (price $117.87 is below the plan stop $118.53 at 9:28 AM); delivery banked.
 [2026-12-16 09:32:01 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 09:33:54 ET] sync_to_github.py: OK in 113s —   ok: team-total-middles-board-pc.html
+[2026-12-16 09:34:14 ET] notify.py: OK in 20s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 09:34:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 476061 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 09:39:48 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 476186 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 09:45:33 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 135s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 09:45:33 ET] syncing to GitHub (regular 10-minute sync)
