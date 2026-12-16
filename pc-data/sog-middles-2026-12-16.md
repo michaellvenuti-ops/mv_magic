@@ -44,3 +44,5 @@
 - 0 deliverables this run
 ## 2026-12-16T15:18:15-05:00 — sog-middles: 474 full-size + 0 smaller-bets rows parsed (filter=off — Market Type switch did not flip) (compact: qualifying only below) — 0 NEW/CHANGED middles
 - 0 deliverables this run
+## 2026-12-16T15:51:32-05:00 — sog-middles: 488 full-size + 0 smaller-bets rows parsed (filter=on) (compact: qualifying only below) — 0 NEW/CHANGED middles
+- 0 deliverables this run
