@@ -55,3 +55,5 @@ NEW IN-PLAY CBB: PLAY: Under 155.5 -115 — Cal Poly at Colorado (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Under 167.5 -115 — Weber St at BYU (PACE) | pace proj 162.0 (H1 81 x 2) vs live total 167.5 (gap -5.5, bar 5) | H1 81 | as of 21:56:02 ET
 ## 2026-12-15 21:57:17 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 114.5 -115 — Pacific at New Mexico St (PACE) | pace proj 82.0 (H1 41 x 2) vs live total 114.5 (gap -32.5, bar 5) | H1 41 | as of 21:57:15 ET
+## 2026-12-15 22:53:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 — Austin Peay at Seattle U (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 22:53:04 ET
