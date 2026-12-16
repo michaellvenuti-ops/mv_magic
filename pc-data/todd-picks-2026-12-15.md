@@ -35,3 +35,5 @@ NEW TODD PLAY: Moneyline -150 :: raw: "@everyone South Carolina ml -150 ..risk 1
 NEW TODD PLAY: Total 91.5 -130 :: raw: "@everyone ov91.5 -130 tt new Mex (at the half" :: msg 1582594777424334940 :: posted 2026-12-16T03:06:38.127Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 22:34:50 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 37.5 -115 :: raw: "@everyone ov37.5 -115 1h tt Seattle" :: msg 1582601393301102703 :: posted 2026-12-16T03:32:55.475Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 22:56:29 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 124.5 -118 :: raw: "@everyone un124.5 -118 Clem" :: msg 1582606928738259038 :: posted 2026-12-16T03:54:55.226Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
