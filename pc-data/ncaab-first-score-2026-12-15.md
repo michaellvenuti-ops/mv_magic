@@ -9,3 +9,5 @@
 ## 2026-12-15T19:04:53-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2117 games through 2026-12-15
 - 2026-12-15: Texas College Steers @ Prairie View A&M Panthers — first: Prairie View A&M Panthers (3PT, 0:22 in); lead changes 0; final 51-103
 - 2026-12-15: North Alabama Lions @ Morehead State Eagles — first: North Alabama Lions (3PT, 0:29 in); lead changes 1; final 69-80
+## 2026-12-15T20:00:30-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2118 games through 2026-12-15
+- 2026-12-15: Siena Saints @ Monmouth Hawks — first: Siena Saints (2PT, 1:52 in); lead changes 12; final 78-77
