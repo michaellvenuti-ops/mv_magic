@@ -14,3 +14,9 @@
 - Running record: 2W-3L-0T-19NT, modeled P/L $-50.00 on $10,000 flat modeled size.
 - Strategy source: The Half Percent Club reel (DfX8wkcxURK). The creator's streak / YTD claims are UNVERIFIED.
 - Also screened, did not clear: HEI (premarket move -4.34% under +3%); JBL (premarket move +20.67% over the +12% cap (fade territory - v2)); NDSN (premarket move +2.40% under +3%); LEN (premarket move -0.78% under +3%); TTC (spread 14.82% over 1%).
+## 2026-12-16T09:29:31-05:00 — Half Percent Club: 1 candidate CANCELLED at the 9:28 AM re-check
+- PICK CANCELLED: CBRS (Cerebras Systems Inc. Class A Common Stock) — do NOT trade it today. Stand down before the bell.
+- Re-check at 9:28 AM ET (Nasdaq quote info): $117.87 (+8.17% vs prior close). Fail reason: price $117.87 is below the plan stop $118.53 at 9:28 AM.
+- This morning's plan was entry $119.13, target $119.73, stop $118.53. The v3 pre-bell re-check killed it — head-fake protection working as designed.
+- The cancelled pick grades NO TRADE tomorrow morning (excluded from the record, no modeled P/L).
+- Running record: 2W-3L-0T-19NT, modeled P/L $-50.00 on $10,000 flat modeled size.
