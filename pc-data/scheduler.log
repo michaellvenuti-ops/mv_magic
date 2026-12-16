@@ -27752,3 +27752,13 @@
 [2026-12-16 04:26:41 ET] dh_basketball_key_middles.py: OK in 188s — BASKETBALL MIDDLE (NCAAB spread, SPANKY baseline): NCAAB Longwood Elon Today 7:00 PM / Today 7:00 PM / table / Alt Spread Longwood +4 / Alt Spread Elon -2.5 / t
 [2026-12-16 04:28:36 ET] odds_recorder.py: OK in 86s — SUMMARY: recorded 125 events (56 with odds), db total 470811 snapshots / 3197 events, feeds ok 6 fail 0
 [2026-12-16 04:30:06 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 04:31:56 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-16 04:32:14 ET] notify.py: OK in 17s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 04:33:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 125 events (56 with odds), db total 470936 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 04:39:56 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 159s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 04:41:13 ET] odds_recorder.py: OK in 47s — SUMMARY: recorded 125 events (56 with odds), db total 471061 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 04:41:44 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 04:41:47 ET] rlm.py: OK in 3s
+[2026-12-16 04:41:50 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 04:44:57 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 190 basketball rows excluded (football-only rule).
+[2026-12-16 04:44:57 ET] syncing to GitHub (regular 10-minute sync)
