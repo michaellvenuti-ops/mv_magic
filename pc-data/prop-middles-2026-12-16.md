@@ -22,3 +22,4 @@ CLEAN NFL NY Jets ARI Cardinals Dec-20 4:05 PM / Dec-20 4:05 PM / table / Pass Y
 ## 2026-12-16T14:41:17-05:00 — prop-middles: 3 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 483 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-16T15:14:34-05:00 — prop-middles: 3 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 481 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-16T15:49:16-05:00 — prop-middles: 3 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 485 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-16T16:20:35-05:00 — prop-middles: 7 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 474 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
