@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broham's To-Do List</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:16px}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:28px;margin:8px 0 4px}
+.sub{color:var(--muted);margin:0 0 18px;font-size:14px;line-height:1.5}
+.count{color:var(--muted);font-size:14px;margin:0 0 12px}
+.item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.item input[type=checkbox]{width:34px;height:34px;min-width:34px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer}
+.item label{font-size:19px;font-weight:700;line-height:1.35;cursor:pointer}
+.item .steps{color:var(--muted);font-size:15px;line-height:1.55;margin-top:6px}
+.item .steps ol{margin:6px 0 0;padding-left:22px}
+.item.done label,.item.done .steps{text-decoration:line-through;opacity:.55}
+.del{margin-left:auto;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;font-size:18px;line-height:1;padding:8px 11px;cursor:pointer}
+.del:hover{border-color:#f85149;color:#f85149}
+.addrow{display:flex;gap:10px;margin-top:20px}
+.addrow input{flex:1;background:var(--card);border:2px solid var(--accent);border-radius:10px;color:var(--text);font-size:17px;padding:13px;min-width:0}
+.addrow button{background:var(--accent);border:none;border-radius:10px;color:#0d1117;font-size:17px;font-weight:800;padding:13px 20px;cursor:pointer}
+.note{color:var(--muted);font-size:13px;line-height:1.6;margin-top:16px}
+a{color:var(--accent)}
+</style></head><body><div class="wrap">
+<h1>✅ Broham's To-Do List</h1>
+<p class="sub">Check things off as you finish them, same as the audiobooks. Started Dec 16, 2026.</p>
+<p class="count" id="count"></p>
+<div id="list"></div>
+<div class="addrow">
+<input id="newitem" type="text" placeholder="Add something to do…" autocomplete="off">
+<button id="addbtn" type="button">Add</button>
+</div>
+<p class="note">Checks and items you add here save in <b>this browser</b> only. To add something permanently for every device, just tell Chet and he'll put it on the page.</p>
+<p class="note"><a href="search.html">🔎 Search HQ</a></p>
+</div>
+<script>
+const KEY='broham-todo-v1';
+const BUILTIN=[
+ {id:'checks-it-smoothie',title:'Broham Checks It smoothie videos',
+  steps:'Make short fact-check videos from Jeff Primack\'s <i>Conquering Any Disease</i>, starting with the book\'s smoothie.<ol><li>Create the @brohamchecksit accounts (Instagram first, on your phone)</li><li>Send Chet photos of the contents page + smoothie/recipe pages</li><li>Write the first script</li><li>Film it</li><li>Get Costco ingredient prices for the cost-per-serving ending</li></ol>'},
+ {id:'muse-windows-pc',title:'Install Muse for Windows on the PC',
+  steps:'Pair the PC so Chet can use it like OpenAI\'s Skydive (screen/app control) and compare the two.<ol><li>Install Muse for Windows from the Microsoft Store</li><li>Sign in with the same account as your phone</li><li>Settings → Computer use ON (leave approvals on ask-first)</li><li>Turn on Run on startup</li><li>Tell Chet "done" so he can verify the pairing</li></ol>Don\'t touch DarkHorse or the scans during setup.'}
+];
+let state={checked:{},added:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.checked&&Array.isArray(s.added))state=s;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){
+ const list=document.getElementById('list');list.innerHTML='';
+ const all=BUILTIN.concat(state.added.map(a=>({id:a.id,title:esc(a.title),steps:'',added:true})));
+ let done=0;
+ all.forEach(it=>{
+  const isDone=!!state.checked[it.id];if(isDone)done++;
+  const div=document.createElement('div');div.className='item'+(isDone?' done':'');
+  div.innerHTML='<input type="checkbox" id="cb-'+it.id+'" '+(isDone?'checked':'')+'>'+
+   '<div><label for="cb-'+it.id+'">'+it.title+'</label>'+
+   (it.steps?'<div class="steps">'+it.steps+'</div>':'')+'</div>'+
+   (it.added?'<button class="del" type="button" title="Delete this item" aria-label="Delete this item">✕</button>':'');
+  div.querySelector('input').addEventListener('change',e=>{
+   state.checked[it.id]=e.target.checked;save();render();
+  });
+  const del=div.querySelector('.del');
+  if(del)del.addEventListener('click',()=>{
+   state.added=state.added.filter(a=>a.id!==it.id);
+   delete state.checked[it.id];save();render();
+  });
+  list.appendChild(div);
+ });
+ document.getElementById('count').textContent=done+' of '+all.length+' done'+(done===all.length&&all.length?' — all clear! 🎉':'');
+}
+function addItem(){
+ const inp=document.getElementById('newitem');const t=inp.value.trim();if(!t)return;
+ state.added.push({id:'added-'+Date.now(),title:t});inp.value='';save();render();
+}
+document.getElementById('addbtn').addEventListener('click',addItem);
+document.getElementById('newitem').addEventListener('keydown',e=>{if(e.key==='Enter')addItem();});
+render();
+</script></body></html>
