@@ -27,3 +27,5 @@ NEW IN-PLAY CBB: PLAY: Under 113.5 -115 — C Connecticut at VCU (PACE) | pace p
 NEW IN-PLAY CBB: PLAY: Over 144.5 — North Carolina at NC State (TRAILING FAVE) | pregame favorite NC State trails at half (North Carolina leads); pace is slow (proj 130.0 vs live 144.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 19:54:03 ET
 ## 2026-12-15 19:54:29 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 157.5 -115 — Drexel at Pitt (2ND BITE) | 1H total 82 cleared implied 1H line 69.75 by +12.2; pace proj 164.0 vs live total 157.5 -- take the Over again at the half | H1 82 | as of 19:54:03 ET
+## 2026-12-15 20:13:35 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Miss Valley St at Mississippi St (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 20:13:32 ET
