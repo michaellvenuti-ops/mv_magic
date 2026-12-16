@@ -27515,3 +27515,21 @@
 [2026-12-15 20:22:37 ET] dh_key_number_middles.py: OK in 250s — key-number-middles: 145 basketball rows excluded (football-only rule).
 [2026-12-15 20:27:13 ET] dh_sog_middles.py: FAILED (exit 1) in 275s —   - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
 [2026-12-15 20:27:14 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 20:33:09 ET] sync_to_github.py: OK in 354s —   ok: team-total-middles-board-pc.html
+[2026-12-15 20:33:55 ET] notify.py: OK in 47s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 20:36:44 ET] odds_recorder.py: OK in 138s — SUMMARY: recorded 124 events (52 with odds), db total 468318 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 20:41:52 ET] dh_game_middles.py: FAILED (exit 1) in 308s —   - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
+[2026-12-15 20:47:32 ET] dh_basketball_key_middles.py: OK in 340s — BASKETBALL MIDDLE (NBA spread, modeled 181.3%): NBA UTA Jazz CHI Bulls Dec-16 8:15 PM / Dec-16 8:15 PM / table / Moneyline CHI Bulls / Alt Spread UTA Jazz +1 / 
+[2026-12-15 20:47:53 ET] rlm.py: OK in 20s
+[2026-12-15 20:47:58 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-15 20:48:00 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-15 20:51:34 ET] dh_prop_middles.py: OK in 214s — prop-middles: no new/changed qualifying middles.
+[2026-12-15 20:51:58 ET] dh_team_total_middles.py: OK in 24s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Denver 20.5/24.5 sits at -3.6c vs +EV.
+[2026-12-15 20:52:01 ET] nfl_first_score.py: OK in 2s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-15 20:52:05 ET] nba_first_score.py: OK in 5s — nba-first-score: 0 new, 0 unverified, 367 total tallied.
+[2026-12-15 20:52:07 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 527 total tallied.
+[2026-12-15 20:52:19 ET] ncaab_first_score.py: OK in 13s — ncaab-first-score: 6 new, 0 unverified, 2124 total tallied.
+[2026-12-15 20:52:21 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-15 20:52:21 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
+[2026-12-15 20:52:22 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-15 20:52:23 ET] syncing to GitHub (regular 10-minute sync)
