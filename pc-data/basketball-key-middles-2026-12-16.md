@@ -236,3 +236,4 @@ NEW MIDDLE: NCAAB TOTAL SPANKY baseline: NCAAB Oakland Toledo Today 7:00 PM / To
 (end of new middles — full qualifying list below)
 NCAAB TOTAL [SPANKY] ~4.6%: NCAAB Oakland Toledo Today 7:00 PM / Today 7:00 PM / table / Total Over 153.5 / Alt Total Under 156 / table | Bet365 | ProphetX window [154, 155, 156] :: -107 $1,000 Bet365 Total Over 153.5, Bet365, -107 / +102.6 $966.90 ProphetX Alt Total Under 156, ProphetX, 102
 NCAAB TOTAL [SPANKY] ~4.6%: NCAAB Oakland Toledo Today 7:00 PM / Today 7:00 PM / table / Total Over 153.5 / Alt Total Under 156 / table | Bet365 | ProphetX window [154, 155, 156] :: -107 $1,000 Bet365 Total Over 153.5, Bet365, -107 / +102.6 $966.90 ProphetX Alt Total Under 156, ProphetX, 102
+## 2026-12-16T17:25:53-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 575 + 0 rows parsed, qualifying only below — 0 NEW middles
