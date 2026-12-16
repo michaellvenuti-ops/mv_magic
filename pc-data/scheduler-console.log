@@ -27547,3 +27547,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-15 20:00:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 20:00:35 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-15 20:00:35 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 20:05:52 ET] sync_to_github.py: OK in 317s —   ok: team-total-middles-board-pc.html
+[2026-12-15 20:06:13 ET] notify.py: OK in 21s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 20:09:46 ET] odds_recorder.py: OK in 183s — SUMMARY: recorded 124 events (55 with odds), db total 468194 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-15 20:13:16 ET] dh_kalshi_poly_arb.py: FAILED (exit 1) in 210s —   - <launched> pid=9516
+[2026-12-15 20:13:26 ET] wide_builds.py: OK in 7s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-15.md)
+[2026-12-15 20:17:00 ET] dh_low_holds.py: FAILED (exit 1) in 214s —   3 × [pid=4464][err] [4464:8204:1215/201644.092:ERROR:ui\compositor\compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (77
+[2026-12-15 20:18:27 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 88s — nhl-totals-middles: League switch did not flip (switch-role=?, header-parent=?).
+[2026-12-15 20:22:37 ET] dh_key_number_middles.py: OK in 250s — key-number-middles: 145 basketball rows excluded (football-only rule).
+[2026-12-15 20:27:13 ET] dh_sog_middles.py: FAILED (exit 1) in 275s —   - navigating to "https://darkhorseodds.com/middles", waiting until "domcontentloaded"
+[2026-12-15 20:27:14 ET] syncing to GitHub (regular 10-minute sync)
