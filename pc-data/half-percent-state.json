@@ -594,6 +594,14 @@
     "entry": 119.13,
     "mcap": 26480076800,
     "pct": 9.32,
+    "recheck": {
+     "checked_at": "2026-12-16T09:29:31-05:00",
+     "gap_pct": 8.17,
+     "price": 117.87,
+     "reason": "price $117.87 is below the plan stop $118.53 at 9:28 AM",
+     "result": "fail"
+    },
+    "status": "cancelled",
     "stop": 118.53,
     "target": 119.73,
     "ticker": "CBRS",
