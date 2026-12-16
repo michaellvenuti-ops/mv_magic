@@ -31,3 +31,5 @@ NEW IN-PLAY CBB: PLAY: Over 157.5 -115 — Drexel at Pitt (2ND BITE) | 1H total 
 NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Miss Valley St at Mississippi St (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 20:13:32 ET
 ## 2026-12-15 20:19:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 120.5 -120 — Incarnate Word at Texas Tech (PACE) | pace proj 104.0 (H1 52 x 2) vs live total 120.5 (gap -16.5, bar 5) | H1 52 | as of 20:19:03 ET
+## 2026-12-15 20:32:13 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 168.5 -120 — East Texas A&M at C Arkansas (2ND BITE) | 1H total 88 cleared implied 1H line 71.75 by +16.2; pace proj 176.0 vs live total 168.5 -- take the Over again at the half | H1 88 | as of 20:32:11 ET
