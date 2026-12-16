@@ -28044,3 +28044,25 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 08:48:22 ET] futures_board.py: OK in 8s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-16.json (5 markets).
 [2026-12-16 09:05:04 ET] yahoo_brief.py: OK in 1002s — SUMMARY: signed_in=True, rows=163, matched=54, lanes={'urgent': 1, 'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 37, 'sportsbook': 13}, errors=
 [2026-12-16 09:05:04 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 09:08:06 ET] sync_to_github.py: OK in 182s —   ok: team-total-middles-board-pc.html
+[2026-12-16 09:08:20 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 09:09:49 ET] odds_recorder.py: OK in 59s — SUMMARY: recorded 125 events (56 with odds), db total 475686 snapshots / 3197 events, feeds ok 6 fail 0
+[2026-12-16 09:10:18 ET] dh_arbitrage.py: OK in 30s — ARBITRAGE: NCAAB Louisiana Tech Troy Today 8:30 PM / Today 8:30 PM / table / Alt Total Over 129.5 / Alt Total Under 130.5 / table | Caesars | Bet365
+[2026-12-16 09:10:34 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-16 09:10:51 ET] dh_low_holds.py: OK in 17s — low-holds: no new qualifying pairs (silent).
+[2026-12-16 09:13:01 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 130s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 09:15:37 ET] dh_basketball_key_middles.py: OK in 157s — BASKETBALL MIDDLE (NCAAB total, SPANKY baseline): NCAAB Louisiana Tech Troy Today 8:30 PM / Today 8:30 PM / table / Total Over 130.5 / Alt Total Under 133 / tab
+[2026-12-16 09:16:10 ET] hung_number.py: FAILED (exit 2) in 32s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 09:16:12 ET] rlm.py: OK in 3s
+[2026-12-16 09:16:15 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 09:18:04 ET] dh_sog_middles.py: OK in 109s — - 0 deliverables this run
+[2026-12-16 09:18:05 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Jacksonville 21.5/24.5 sits at -3.3c vs 
+[2026-12-16 09:18:06 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-16 09:18:07 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 369 total tallied.
+[2026-12-16 09:18:08 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 538 total tallied.
+[2026-12-16 09:18:09 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2156 total tallied.
+[2026-12-16 09:18:10 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-16 09:18:11 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-16; skipping.
+[2026-12-16 09:18:12 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-16 09:18:18 ET] half_percent.py: OK in 7s — half-percent: PICK CBRS ref $119.13 target $119.73 stop $118.53
+[2026-12-16 09:18:18 ET] syncing to GitHub (regular 10-minute sync)
