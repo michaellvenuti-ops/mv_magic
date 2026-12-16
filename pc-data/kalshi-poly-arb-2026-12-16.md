@@ -21,3 +21,4 @@ NCAAB Longwood Elon Today 7:00 PM / Today 7:00 PM / table / Moneyline Elon / Mon
 NCAAB Longwood Elon Today 7:00 PM / Today 7:00 PM / table / Moneyline Longwood / Alt Spread Longwood +1 / table | Kalshi | Bet365 :: {'leg1': {'side': '-133.1 $1,000 Kalshi Moneyline Longwood', 'price': '-133.1', 'book': 'Kalshi', 'stake': 1000.0}, 'leg2': {'side': '+160 $673 Bet365 Alt Spread Longwood +1', 'price': '+160', 'book': 'Bet365', 'stake': 673.0}, 'arb_risk': False, 'first_reported': '2026-12-16T04:52:26-05:00', 'last_seen': '2026-12-16', 'profit_pct': 4.59}
 ## 2026-12-16T05:55:19-05:00 — kalshi-poly-arb: 99 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-16T06:59:01-05:00 — kalshi-poly-arb: 99 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-16T08:05:01-05:00 — kalshi-poly-arb: 99 complete pairs read, 0 NEW/CHANGED delivered
