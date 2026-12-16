@@ -27617,3 +27617,13 @@
 [2026-12-15 23:46:23 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-15; skipping.
 [2026-12-15 23:46:24 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-15 23:46:25 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-15 23:51:49 ET] sync_to_github.py: OK in 324s —   ok: team-total-middles-board-pc.html
+[2026-12-15 23:52:25 ET] notify.py: OK in 36s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-15 23:57:45 ET] odds_recorder.py: OK in 290s — SUMMARY: recorded 124 events (40 with odds), db total 469186 snapshots / 3181 events, feeds ok 6 fail 0
+[2026-12-16 00:00:59 ET] dh_arbitrage.py: FAILED (exit 1) in 194s —   - <launched> pid=9436
+[2026-12-16 00:01:07 ET] wide_builds.py: OK in 4s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
+[2026-12-16 00:04:48 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 221s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 00:08:32 ET] dh_key_number_middles.py: FAILED (exit 1) in 224s —   - <launched> pid=9476
+[2026-12-16 00:10:56 ET] hung_number.py: FAILED (exit 2) in 144s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 00:15:47 ET] dh_sog_middles.py: OK in 291s — - 0 deliverables this run
+[2026-12-16 00:15:48 ET] syncing to GitHub (regular 10-minute sync)
