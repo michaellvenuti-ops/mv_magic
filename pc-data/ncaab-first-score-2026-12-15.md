@@ -44,3 +44,12 @@
 - 2026-12-15: Morgan State Bears @ Maryland Terrapins — first: Maryland Terrapins (2PT, 0:15 in); lead changes 6; final 51-95
 - 2026-12-15: Florida A&M Rattlers @ Saint Louis Billikens — first: Saint Louis Billikens (2PT, 1:02 in); lead changes 10; final 51-93
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-15T23:46:20-05:00 -- NCAAB FIRST SCORE (PC): 8 new final(s) tallied; season 2155 games through 2026-12-15
+- 2026-12-15: Weber State Wildcats @ BYU Cougars — first: BYU Cougars (2PT, 0:11 in); lead changes 0; final 57-106
+- 2026-12-15: Auburn Tigers @ Middle Tennessee Blue Raiders — first: Auburn Tigers (3PT, 0:27 in); lead changes 0; final 87-64
+- 2026-12-15: Sam Houston Bearkats @ Omaha Mavericks — first: Sam Houston Bearkats (3PT, 0:27 in); lead changes 6; final 71-67
+- 2026-12-15: Mercer Bears @ New Mexico Lobos — first: Mercer Bears (3PT, 1:11 in); lead changes 5; final 77-92
+- 2026-12-15: Clemson Tigers @ South Carolina Gamecocks — first: South Carolina Gamecocks (3PT, 0:46 in); lead changes 13; final 66-57
+- 2026-12-15: Pacific Tigers @ New Mexico State Aggies — first: Pacific Tigers (3PT, 0:34 in); lead changes 5; final 52-55
+- 2026-12-15: Cal Poly Mustangs @ Colorado Buffaloes — first: Colorado Buffaloes (2PT, 3:08 in); lead changes 0; final 79-99
+- 2026-12-15: Gardner-Webb Runnin' Bulldogs @ Wake Forest Demon Deacons — first: Gardner-Webb Runnin' Bulldogs (2PT, 1:18 in); lead changes 1; final 61-96
