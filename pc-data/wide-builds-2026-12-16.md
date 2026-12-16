@@ -30,3 +30,7 @@ NBA SA Spurs TOR Raptors Today 7:45 PM — Points S. Castle — Over 19.5 FanDue
 (end of new builds — full list below)
 NBA SA Spurs TOR Raptors Today 7:45 PM — Points S. Castle — Over 19.5 FanDuel +138 ($89) / Under 22.5 Bet365 -110 ($111) — both win 20, 21, 22 — land +$223.73, miss +11.91 / +11.82 on ~$200 balanced
 NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
+## 2026-12-16T07:37:22-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NBA SA Spurs TOR Raptors Today 7:45 PM — Points S. Castle — Over 19.5 FanDuel +138 ($89) / Under 22.5 Bet365 -110 ($111) — both win 20, 21, 22 — land +$223.73, miss +11.91 / +11.82 on ~$200 balanced
+NCAAB Longwood Elon Today 7:00 PM — Spread — Elon -1.5 DraftKings +114 ($90) / Longwood +5.5 Bet365 -135 ($110) — both win 2, 3, 4, 5 — land +$184.08, miss -8.52 / -7.40 on ~$200 balanced
