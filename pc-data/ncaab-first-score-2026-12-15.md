@@ -18,3 +18,20 @@
 - 2026-12-15: Stony Brook Seawolves @ Ohio State Buckeyes — first: Ohio State Buckeyes (2PT, 0:14 in); lead changes 0; final 76-99
 - 2026-12-15: Bluefield Ramblin' Rams @ Radford Highlanders — first: Radford Highlanders (3PT, 1:07 in); lead changes 0; final 43-93
 - 2026-12-15: Lesley Lynx @ Holy Cross Crusaders — first: Lesley Lynx (2PT, 0:18 in); lead changes 1; final 42-90
+## 2026-12-15T21:52:01-05:00 -- NCAAB FIRST SCORE (PC): 16 new final(s) tallied; season 2140 games through 2026-12-15
+- 2026-12-15: Mount St. Mary's Mountaineers @ Creighton Bluejays — first: Creighton Bluejays (3PT, 0:13 in); lead changes 2; final 53-85
+- 2026-12-15: Campbell Fighting Camels @ Duke Blue Devils — first: Duke Blue Devils (3PT, 0:42 in); lead changes 0; final 69-80
+- 2026-12-15: Delaware State Hornets @ UConn Huskies — first: UConn Huskies (3PT, 0:21 in); lead changes 0; final 54-97
+- 2026-12-15: Incarnate Word Cardinals @ Texas Tech Red Raiders — first: Texas Tech Red Raiders (3PT, 0:42 in); lead changes 0; final 35-79
+- 2026-12-15: Northern Kentucky Norse @ East Tennessee State Buccaneers — first: East Tennessee State Buccaneers (3PT, 0:29 in); lead changes 0; final 66-84
+- 2026-12-15: Indiana State Sycamores @ UIC Flames — first: UIC Flames (2PT, 1:19 in); lead changes 2; final 64-79
+- 2026-12-15: Iona Gaels @ Charlotte 49ers — first: Charlotte 49ers (3PT, 0:15 in); lead changes 0; final 71-84
+- 2026-12-15: Delaware Blue Hens @ Duquesne Dukes — first: Duquesne Dukes (2PT, 1:42 in); lead changes 3; final 71-68
+- 2026-12-15: UNC Greensboro Spartans @ Seton Hall Pirates — first: UNC Greensboro Spartans (3PT, 0:49 in); lead changes 5; final 61-76
+- 2026-12-15: Central Connecticut Blue Devils @ VCU Rams — first: VCU Rams (FT, 1:46 in); lead changes 0; final 38-67
+- 2026-12-15: North Carolina Tar Heels @ NC State Wolfpack — first: North Carolina Tar Heels (2PT, 1:14 in); lead changes 2; final 86-84
+- 2026-12-15: UT Rio Grande Valley Vaqueros @ Dayton Flyers — first: Dayton Flyers (2PT, 1:32 in); lead changes 4; final 55-67
+- 2026-12-15: Drexel Dragons @ Pittsburgh Panthers — first: Pittsburgh Panthers (3PT, 1:18 in); lead changes 6; final 67-93
+- 2026-12-15: Our Lady of the Lake Saints @ UTSA Roadrunners — first: UTSA Roadrunners (2PT, 0:41 in); lead changes 0; final 55-85
+- 2026-12-15: East Texas A&M Lions @ Central Arkansas Bears — first: East Texas A&M Lions (FT, 0:19 in); lead changes 13; final 87-93
+- 2026-12-15: Mississippi Valley State Delta Devils @ Mississippi State Bulldogs — first: Mississippi State Bulldogs (2PT, 0:55 in); lead changes 0; final 47-85
