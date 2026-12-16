@@ -35,3 +35,12 @@
 - 2026-12-15: Our Lady of the Lake Saints @ UTSA Roadrunners — first: UTSA Roadrunners (2PT, 0:41 in); lead changes 0; final 55-85
 - 2026-12-15: East Texas A&M Lions @ Central Arkansas Bears — first: East Texas A&M Lions (FT, 0:19 in); lead changes 13; final 87-93
 - 2026-12-15: Mississippi Valley State Delta Devils @ Mississippi State Bulldogs — first: Mississippi State Bulldogs (2PT, 0:55 in); lead changes 0; final 47-85
+## 2026-12-15T22:50:18-05:00 -- NCAAB FIRST SCORE (PC): 7 new final(s) tallied; season 2147 games through 2026-12-15
+- 2026-12-15: Milwaukee Panthers @ Little Rock Trojans — first: Little Rock Trojans (2PT, 0:35 in); lead changes 6; final 69-84
+- 2026-12-15: LeMoyne-Owen Magicians @ Alabama A&M Bulldogs — first: Alabama A&M Bulldogs (2PT, 3:30 in); lead changes 0; final 34-82
+- 2026-12-15: Drake Bulldogs @ Evansville Purple Aces — first: Drake Bulldogs (2PT, 0:46 in); lead changes 10; final 79-74
+- 2026-12-15: Jackson State Tigers @ Tulsa Golden Hurricane — first: Tulsa Golden Hurricane (3PT, 0:35 in); lead changes 0; final 66-86
+- 2026-12-15: UC San Diego Tritons @ St. Thomas Tommies — first: UC San Diego Tritons (2PT, 0:14 in); lead changes 3; final 63-81
+- 2026-12-15: Morgan State Bears @ Maryland Terrapins — first: Maryland Terrapins (2PT, 0:15 in); lead changes 6; final 51-95
+- 2026-12-15: Florida A&M Rattlers @ Saint Louis Billikens — first: Saint Louis Billikens (2PT, 1:02 in); lead changes 10; final 51-93
+- note: 1 final(s) UNVERIFIED this run — left out, retried next run.
