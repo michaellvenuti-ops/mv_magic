@@ -11,3 +11,10 @@
 - 2026-12-15: North Alabama Lions @ Morehead State Eagles — first: North Alabama Lions (3PT, 0:29 in); lead changes 1; final 69-80
 ## 2026-12-15T20:00:30-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2118 games through 2026-12-15
 - 2026-12-15: Siena Saints @ Monmouth Hawks — first: Siena Saints (2PT, 1:52 in); lead changes 12; final 78-77
+## 2026-12-15T20:52:18-05:00 -- NCAAB FIRST SCORE (PC): 6 new final(s) tallied; season 2124 games through 2026-12-15
+- 2026-12-15: Youngstown State Penguins @ Ole Miss Rebels — first: Ole Miss Rebels (3PT, 0:25 in); lead changes 0; final 64-94
+- 2026-12-15: Westminster (MO) Blue Jays @ Lindenwood Lions — first: Lindenwood Lions (2PT, 0:24 in); lead changes 4; final 48-104
+- 2026-12-15: North Carolina Central Eagles @ High Point Panthers — first: High Point Panthers (2PT, 0:27 in); lead changes 2; final 58-86
+- 2026-12-15: Stony Brook Seawolves @ Ohio State Buckeyes — first: Ohio State Buckeyes (2PT, 0:14 in); lead changes 0; final 76-99
+- 2026-12-15: Bluefield Ramblin' Rams @ Radford Highlanders — first: Radford Highlanders (3PT, 1:07 in); lead changes 0; final 43-93
+- 2026-12-15: Lesley Lynx @ Holy Cross Crusaders — first: Lesley Lynx (2PT, 0:18 in); lead changes 1; final 42-90
