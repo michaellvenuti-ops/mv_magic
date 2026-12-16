@@ -37,3 +37,5 @@ NEW TODD PLAY: Total 91.5 -130 :: raw: "@everyone ov91.5 -130 tt new Mex (at the
 NEW TODD PLAY: 1st Half Total 37.5 -115 :: raw: "@everyone ov37.5 -115 1h tt Seattle" :: msg 1582601393301102703 :: posted 2026-12-16T03:32:55.475Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 22:56:29 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 124.5 -118 :: raw: "@everyone un124.5 -118 Clem" :: msg 1582606928738259038 :: posted 2026-12-16T03:54:55.226Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 23:04:26 ET — 1 NEW Todd play
+NEW TODD PLAY: Spread +15.5 -122 :: raw: "@everyone buffalo +15.5 -122 cfb (at the half" :: msg 1582609065534558430 :: posted 2026-12-16T04:03:24.678Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
