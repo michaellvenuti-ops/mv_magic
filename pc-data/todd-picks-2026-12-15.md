@@ -17,3 +17,5 @@ NEW TODD PLAY: Total 171.5 -104 :: raw: "@everyone ov171.5 -104 oh state" :: msg
 NEW TODD PLAY: Total 72.5 -106 :: raw: "@everyone ov72.5 -106 tt Vcu (at the half" :: msg 1582562276303442032 :: posted 2026-12-16T00:57:29.256Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-15 19:59:42 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread +5.5 -125 :: raw: "@everyone nc st +5.5 -125 ..risk 1 for .80 (at the half" :: msg 1582562751501439071 :: posted 2026-12-16T00:59:22.552Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-15 20:02:05 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 70.5 -128 :: raw: "@everyone ov70.5 -128 1h c ark" :: msg 1582563332542439587 :: posted 2026-12-16T01:01:41.083Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
