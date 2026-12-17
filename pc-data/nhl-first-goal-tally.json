@@ -1,5 +1,5 @@
 {
- "through": "2026-12-15",
+ "through": "2026-12-16",
  "games": [
   {
    "away": "Buffalo Sabres",
@@ -8498,20 +8498,20 @@
    "winner": "Detroit Red Wings"
   },
   {
-   "date": "2026-12-15",
    "away": "New York Islanders",
-   "home": "Utah Mammoth",
+   "date": "2026-12-15",
+   "final": "3-2",
    "first": "New York Islanders",
+   "first_elapsed_sec": 1116,
+   "first_scorer": "Brayden Schenn",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Brayden Schenn",
-   "first_elapsed_sec": 1116,
-   "winner": "New York Islanders",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>2-2>3-2",
+   "home": "Utah Mammoth",
    "lead_changes": 2,
+   "seq": "1-0>1-1>1-2>2-2>3-2",
+   "shootout": false,
    "ties": 2,
-   "final": "3-2"
+   "winner": "New York Islanders"
   },
   {
    "away": "New York Rangers",
@@ -8578,20 +8578,20 @@
    "winner": "Minnesota Wild"
   },
   {
-   "date": "2026-12-15",
    "away": "Washington Capitals",
-   "home": "Dallas Stars",
+   "date": "2026-12-15",
+   "final": "3-1",
    "first": "Dallas Stars",
+   "first_elapsed_sec": 473,
+   "first_scorer": "Mikko Rantanen",
    "first_side": "home",
    "first_strength": "PP",
-   "first_scorer": "Mikko Rantanen",
-   "first_elapsed_sec": 473,
-   "winner": "Washington Capitals",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>3-1",
+   "home": "Dallas Stars",
    "lead_changes": 1,
+   "seq": "0-1>1-1>2-1>3-1",
+   "shootout": false,
    "ties": 1,
-   "final": "3-1"
+   "winner": "Washington Capitals"
   },
   {
    "away": "Winnipeg Jets",
@@ -8608,6 +8608,22 @@
    "shootout": true,
    "ties": 1,
    "winner": "Winnipeg Jets"
+  },
+  {
+   "date": "2026-12-16",
+   "away": "New York Rangers",
+   "home": "Philadelphia Flyers",
+   "first": "Philadelphia Flyers",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Matvei Michkov",
+   "first_elapsed_sec": 1058,
+   "winner": "Philadelphia Flyers",
+   "shootout": false,
+   "seq": "0-1>0-2>0-3>1-3>2-3>2-4",
+   "lead_changes": 0,
+   "ties": 0,
+   "final": "2-4"
   }
  ],
  "tally": {
@@ -8772,20 +8788,20 @@
    "won_by_one_when_first_pct": 19.0
   },
   "Philadelphia Flyers": {
-   "gp": 34,
-   "scored_first": 14,
+   "gp": 35,
+   "scored_first": 15,
    "strengths": {
-    "EV": 11,
+    "EV": 12,
     "PP": 3,
     "SH": 0
    },
-   "won_when_first": 8,
+   "won_when_first": 9,
    "won_when_not_first": 4,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 41.2,
-   "win_pct_when_first": 57.1,
+   "scored_first_pct": 42.9,
+   "win_pct_when_first": 60.0,
    "win_pct_when_not_first": 20.0,
-   "won_by_one_when_first_pct": 21.4
+   "won_by_one_when_first_pct": 20.0
   },
   "New Jersey Devils": {
    "gp": 34,
@@ -8852,7 +8868,7 @@
    "won_by_one_when_first_pct": 17.6
   },
   "New York Rangers": {
-   "gp": 33,
+   "gp": 34,
    "scored_first": 15,
    "strengths": {
     "EV": 11,
@@ -8862,9 +8878,9 @@
    "won_when_first": 14,
    "won_when_not_first": 4,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 45.5,
+   "scored_first_pct": 44.1,
    "win_pct_when_first": 93.3,
-   "win_pct_when_not_first": 22.2,
+   "win_pct_when_not_first": 21.1,
    "won_by_one_when_first_pct": 26.7
   },
   "Anaheim Ducks": {
@@ -9125,21 +9141,21 @@
   }
  },
  "league": {
-  "games": 538,
-  "games_with_goal": 536,
+  "games": 539,
+  "games_with_goal": 537,
   "shootouts": 43,
-  "home_scored_first": 263,
-  "first_team_won": 352,
+  "home_scored_first": 264,
+  "first_team_won": 353,
   "first_team_won_by_one": 113,
-  "first_team_won_by_one_pct": 21.1,
+  "first_team_won_by_one_pct": 21.0,
   "strengths": {
-   "EV": 420,
+   "EV": 421,
    "PP": 108,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
   "median_first_goal_sec": 889,
-  "home_scored_first_pct": 49.1,
+  "home_scored_first_pct": 49.2,
   "first_team_win_pct": 65.7
  },
  "lead_change_team_avgs": {
@@ -9194,9 +9210,9 @@
    "avg_per_game": 0.59
   },
   "Philadelphia Flyers": {
-   "games": 34,
+   "games": 35,
    "lead_changes": 14,
-   "avg_per_game": 0.41
+   "avg_per_game": 0.4
   },
   "New Jersey Devils": {
    "games": 34,
@@ -9219,9 +9235,9 @@
    "avg_per_game": 0.24
   },
   "New York Rangers": {
-   "games": 33,
+   "games": 34,
    "lead_changes": 11,
-   "avg_per_game": 0.33
+   "avg_per_game": 0.32
   },
   "Anaheim Ducks": {
    "games": 35,
