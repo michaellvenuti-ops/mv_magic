@@ -27,3 +27,5 @@ NEW TODD PLAY: Total 169.5 -110 :: raw: "@everyone un169.5 -110 b green" :: msg 
 NEW TODD PLAY: 1st Half Total 42.5 -130 :: raw: "@everyone ov42.5 -130 1h tt Texas ..risk 1 for .77" :: msg 1582951514253692950 :: posted 2026-12-17T02:44:10.815Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 21:57:49 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 119.5 -130 :: raw: "@everyone un119.5 -130 San Fran" :: msg 1582954894325977163 :: posted 2026-12-17T02:57:36.687Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 22:07:36 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 88.5 -122 :: raw: "@everyone ov88.5 -122 Texas tt (at the half" :: msg 1582957327940587591 :: posted 2026-12-17T03:07:16.906Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
