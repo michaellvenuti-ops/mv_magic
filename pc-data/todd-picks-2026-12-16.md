@@ -15,3 +15,5 @@ NEW TODD PLAY: 1st Half Total 74.5 -114 :: raw: "@everyone ov74.5 -114 1h b gree
 NEW TODD PLAY: Total 169.5 -114 :: raw: "@everyone ov169.5 -114 Alabama (at the half" :: msg 1582924337667907757 :: posted 2026-12-17T00:56:11.412Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 19:59:46 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread -14.5 -128 :: raw: "@everyone wright st -14.5 -128 ..risk 1.1 for .86..(at the half" :: msg 1582925177023365202 :: posted 2026-12-17T00:59:31.530Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 20:07:51 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 156.5 -120 :: raw: "@everyone ov156.5 -120 geo sou ..risk .6 for .5" :: msg 1582927139890667672 :: posted 2026-12-17T01:07:19.514Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
