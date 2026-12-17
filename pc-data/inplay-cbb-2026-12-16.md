@@ -125,3 +125,5 @@ NEW IN-PLAY CBB: PLAY: Under 125.5 -105 — Mercyhurst at Northwestern (PACE) | 
 NEW IN-PLAY CBB: PLAY: Over 127.5 -120 — Bellarmine at S Indiana (TRAILING FAVE) | pregame favorite Bellarmine trails at half (S Indiana leads); pace is slow (proj 110.0 vs live 127.5) — the comeback-fave rule bets Over anyway | H1 55 | as of 20:49:02 ET
 ## 2026-12-16 20:50:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Morehead St at Tennessee (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:50:02 ET
+## 2026-12-16 20:52:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — Winthrop at North Texas (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 152.5 (gap -16.5, bar 5) | H1 68 | as of 20:52:04 ET
