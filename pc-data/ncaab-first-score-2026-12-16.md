@@ -53,3 +53,7 @@
 - 2026-12-16: Winthrop Eagles @ North Texas Mean Green — first: North Texas Mean Green (2PT, 1:07 in); lead changes 4; final 67-74
 - 2026-12-16: Mercyhurst Lakers @ Northwestern Wildcats — first: Northwestern Wildcats (FT, 0:20 in); lead changes 2; final 67-75
 - 2026-12-16: UL Monroe Warhawks @ Louisiana Ragin' Cajuns — first: Louisiana Ragin' Cajuns (2PT, 0:18 in); lead changes 9; final 58-56
+## 2026-12-16T23:15:00-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2205 games through 2026-12-16
+- 2026-12-16: UT Permian Basin Falcons @ UTEP Miners — first: UTEP Miners (3PT, 0:19 in); lead changes 0; final 63-87
+- 2026-12-16: Utah Valley Wolverines @ Boise State Broncos — first: Utah Valley Wolverines (2PT, 0:28 in); lead changes 1; final 53-87
+- 2026-12-16: Long Island University Sharks @ Louisville Cardinals — first: Louisville Cardinals (2PT, 1:05 in); lead changes 2; final 57-73
