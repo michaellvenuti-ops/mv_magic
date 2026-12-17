@@ -139,3 +139,5 @@ NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — Utah Valley at Boise St (PACE) | pac
 NEW IN-PLAY CBB: PLAY: Under 138.5 -107 — Portland at Utah (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 21:50:02 ET
 ## 2026-12-16 21:55:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Long Island at Louisville (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 21:55:02 ET
+## 2026-12-16 22:02:12 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 162.5 -116 — Memphis at Texas (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 162.5 (gap -12.5, bar 5) | H1 75 | as of 22:02:10 ET
