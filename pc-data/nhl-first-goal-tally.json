@@ -8610,20 +8610,20 @@
    "winner": "Winnipeg Jets"
   },
   {
-   "date": "2026-12-16",
    "away": "New York Islanders",
-   "home": "Colorado Avalanche",
+   "date": "2026-12-16",
+   "final": "3-5",
    "first": "New York Islanders",
+   "first_elapsed_sec": 571,
+   "first_scorer": "Matias Maccelli",
    "first_side": "away",
    "first_strength": "EV",
-   "first_scorer": "Matias Maccelli",
-   "first_elapsed_sec": 571,
-   "winner": "Colorado Avalanche",
-   "shootout": false,
-   "seq": "1-0>1-1>1-2>1-3>2-3>2-4>3-4>3-5",
+   "home": "Colorado Avalanche",
    "lead_changes": 1,
+   "seq": "1-0>1-1>1-2>1-3>2-3>2-4>3-4>3-5",
+   "shootout": false,
    "ties": 1,
-   "final": "3-5"
+   "winner": "Colorado Avalanche"
   },
   {
    "away": "New York Rangers",
@@ -8643,19 +8643,35 @@
   },
   {
    "date": "2026-12-16",
-   "away": "Vancouver Canucks",
-   "home": "Anaheim Ducks",
-   "first": "Anaheim Ducks",
+   "away": "San Jose Sharks",
+   "home": "Vegas Golden Knights",
+   "first": "Vegas Golden Knights",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Nikita Nesterenko",
-   "first_elapsed_sec": 857,
-   "winner": "Anaheim Ducks",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>2-3>2-4",
+   "first_scorer": "Jeremy Lauzon",
+   "first_elapsed_sec": 1072,
+   "winner": "San Jose Sharks",
+   "shootout": true,
+   "seq": "0-1>1-1>1-2>2-2>2-3>3-3",
    "lead_changes": 0,
+   "ties": 3,
+   "final": "4-3"
+  },
+  {
+   "away": "Vancouver Canucks",
+   "date": "2026-12-16",
+   "final": "2-4",
+   "first": "Anaheim Ducks",
+   "first_elapsed_sec": 857,
+   "first_scorer": "Nikita Nesterenko",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Anaheim Ducks",
+   "lead_changes": 0,
+   "seq": "0-1>1-1>1-2>2-2>2-3>2-4",
+   "shootout": false,
    "ties": 2,
-   "final": "2-4"
+   "winner": "Anaheim Ducks"
   }
  ],
  "tally": {
@@ -8772,7 +8788,7 @@
    "won_by_one_when_first_pct": 17.6
   },
   "San Jose Sharks": {
-   "gp": 37,
+   "gp": 38,
    "scored_first": 11,
    "strengths": {
     "EV": 10,
@@ -8780,11 +8796,11 @@
     "SH": 0
    },
    "won_when_first": 7,
-   "won_when_not_first": 9,
+   "won_when_not_first": 10,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 29.7,
+   "scored_first_pct": 28.9,
    "win_pct_when_first": 63.6,
-   "win_pct_when_not_first": 34.6,
+   "win_pct_when_not_first": 37.0,
    "won_by_one_when_first_pct": 27.3
   },
   "Minnesota Wild": {
@@ -8932,20 +8948,20 @@
    "won_by_one_when_first_pct": 23.8
   },
   "Vegas Golden Knights": {
-   "gp": 33,
-   "scored_first": 14,
+   "gp": 34,
+   "scored_first": 15,
    "strengths": {
-    "EV": 6,
+    "EV": 7,
     "PP": 6,
     "SH": 2
    },
    "won_when_first": 11,
    "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 42.4,
-   "win_pct_when_first": 78.6,
+   "scored_first_pct": 44.1,
+   "win_pct_when_first": 73.3,
    "win_pct_when_not_first": 36.8,
-   "won_by_one_when_first_pct": 14.3
+   "won_by_one_when_first_pct": 13.3
   },
   "Boston Bruins": {
    "gp": 32,
@@ -9173,22 +9189,22 @@
   }
  },
  "league": {
-  "games": 541,
-  "games_with_goal": 539,
-  "shootouts": 43,
-  "home_scored_first": 265,
+  "games": 542,
+  "games_with_goal": 540,
+  "shootouts": 44,
+  "home_scored_first": 266,
   "first_team_won": 354,
   "first_team_won_by_one": 113,
-  "first_team_won_by_one_pct": 21.0,
+  "first_team_won_by_one_pct": 20.9,
   "strengths": {
-   "EV": 423,
+   "EV": 424,
    "PP": 108,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
   "median_first_goal_sec": 889,
-  "home_scored_first_pct": 49.2,
-  "first_team_win_pct": 65.7
+  "home_scored_first_pct": 49.3,
+  "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -9227,9 +9243,9 @@
    "avg_per_game": 0.59
   },
   "San Jose Sharks": {
-   "games": 37,
+   "games": 38,
    "lead_changes": 21,
-   "avg_per_game": 0.57
+   "avg_per_game": 0.55
   },
   "Minnesota Wild": {
    "games": 36,
@@ -9277,9 +9293,9 @@
    "avg_per_game": 0.61
   },
   "Vegas Golden Knights": {
-   "games": 33,
+   "games": 34,
    "lead_changes": 16,
-   "avg_per_game": 0.48
+   "avg_per_game": 0.47
   },
   "Boston Bruins": {
    "games": 32,
