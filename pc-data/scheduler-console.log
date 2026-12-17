@@ -28723,3 +28723,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 20:44:52 ET] dh_basketball_key_middles.py: OK in 155s — BASKETBALL MIDDLE (NBA spread, modeled 10.5%): NBA LA Lakers MIN Timberwolves Today 9:45 PM / Today 9:45 PM / table / Spread LA Lakers +3.5 / Alt Spread MIN Tim
 [2026-12-16 20:46:32 ET] dh_prop_middles.py: OK in 71s — PROP MIDDLE CLEAN : NFL BAL Ravens PIT Steelers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass+Rush Yds J. Brissett Over 242.5 / Pass+Rush Yds J. Brissett Under
 [2026-12-16 20:46:32 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 20:48:41 ET] sync_to_github.py: OK in 129s —   ok: team-total-middles-board-pc.html
+[2026-12-16 20:48:55 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 20:50:17 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 137 events (65 with odds), db total 488916 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 20:52:11 ET] dh_sog_middles.py: OK in 114s — - 0 deliverables this run
+[2026-12-16 20:52:15 ET] dh_team_total_middles.py: OK in 5s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -3.3c vs
+[2026-12-16 20:52:16 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-16 20:52:19 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 369 total tallied.
+[2026-12-16 20:52:20 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 0 new, 0 unverified, 538 total tallied.
+[2026-12-16 20:52:24 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 8 new, 0 unverified, 2171 total tallied.
+[2026-12-16 20:52:25 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-16 20:52:26 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-16; skipping.
+[2026-12-16 20:52:28 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 1 game(s) refreshed, 0 deliverable change(s).
+[2026-12-16 20:53:16 ET] dh_arbitrage.py: OK in 18s — ARBITRAGE: NBA LA Lakers MIN Timberwolves Today 9:45 PM / Today 9:45 PM / table / Pts+Ast+Rbs Z. Williams Under 9.5 / Pts+Ast+Rbs Z. Williams 10+ / table | Draf
+[2026-12-16 20:53:31 ET] dh_kalshi_poly_arb.py: OK in 15s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-16 20:53:33 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL BAL Ravens PIT Steelers Dec-20 1:00 PM — Pass+Rush Yds J. Brissett — Over 242.5 Caesars -114 ($104) / Under 247.5 BetRivers +104 ($96) — both win
+[2026-12-16 20:53:33 ET] syncing to GitHub (wide-builds banked new builds)
