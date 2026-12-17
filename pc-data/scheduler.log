@@ -28610,3 +28610,19 @@
 [2026-12-16 19:27:07 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-16 19:28:27 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 137 events (85 with odds), db total 487272 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 19:32:27 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 19:34:31 ET] sync_to_github.py: OK in 124s —   ok: team-total-middles-board-pc.html
+[2026-12-16 19:34:48 ET] notify.py: OK in 17s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 19:35:21 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (83 with odds), db total 487409 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 19:38:49 ET] dh_basketball_key_middles.py: OK in 178s — BASKETBALL MIDDLE (NBA spread, modeled 163.2%): NBA LA Lakers MIN Timberwolves Today 9:45 PM / Today 9:45 PM / table / Moneyline MIN Timberwolves / Alt Spread L
+[2026-12-16 19:40:31 ET] dh_prop_middles.py: OK in 72s — PROP MIDDLE CLEAN : NFL BAL Ravens PIT Steelers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass Yds J. Brissett Over 234.5 / Pass Yds J. Brissett Under 239.5 / t
+[2026-12-16 19:41:52 ET] odds_recorder.py: OK in 51s — SUMMARY: recorded 137 events (82 with odds), db total 487546 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 19:45:44 ET] dh_sog_middles.py: OK in 112s — - 0 deliverables this run
+[2026-12-16 19:45:46 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -2.3c vs
+[2026-12-16 19:45:46 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-16 19:45:48 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 369 total tallied.
+[2026-12-16 19:45:49 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 538 total tallied.
+[2026-12-16 19:45:51 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 0 unverified, 2160 total tallied.
+[2026-12-16 19:45:52 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-16 19:45:53 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-16; skipping.
+[2026-12-16 19:45:54 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: 5 game(s) refreshed, 0 deliverable change(s).
+[2026-12-16 19:45:54 ET] syncing to GitHub (regular 10-minute sync)
