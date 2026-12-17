@@ -55,3 +55,8 @@ NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 
 NCAAB Manhattan Wagner Today 7:00 PM — Spread — Wagner -9.5 FanDuel +325 ($45) / Manhattan +14.5 DraftKings -422 ($155) — both win 10, 11, 12, 13, 14 — land +$182.98, miss -8.27 / -8.75 on ~$200 balanced
 NFL BAL Ravens PIT Steelers Dec-20 1:00 PM — Pass Yds J. Brissett — Over 239.5 DraftKings +101 ($98) / Under 244.5 BetRivers -108 ($102) — both win 240, 241, 242, 243, 244 — land +$193.42, miss -3.56 / -3.02 on ~$200 balanced
 NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
+## 2026-12-17T09:52:42-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NCAAB Manhattan Wagner Today 7:00 PM — Spread — Wagner -9.5 FanDuel +325 ($45) / Manhattan +14.5 DraftKings -422 ($155) — both win 10, 11, 12, 13, 14 — land +$182.98, miss -8.27 / -8.75 on ~$200 balanced
+NFL BAL Ravens PIT Steelers Dec-20 1:00 PM — Pass Yds J. Brissett — Over 239.5 DraftKings +101 ($98) / Under 244.5 BetRivers -108 ($102) — both win 240, 241, 242, 243, 244 — land +$193.42, miss -3.56 / -3.02 on ~$200 balanced
+NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
