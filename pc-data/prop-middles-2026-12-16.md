@@ -59,3 +59,4 @@ CLEAN NFL BAL Ravens PIT Steelers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass
 ## 2026-12-16T21:57:02-05:00 — prop-middles: 11 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 483 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-16T22:28:41-05:00 — prop-middles: 7 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 486 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-16T23:01:20-05:00 — prop-middles: 7 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 493 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-16T23:37:23-05:00 — prop-middles: 8 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 492 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
