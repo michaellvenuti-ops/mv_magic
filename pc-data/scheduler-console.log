@@ -29758,3 +29758,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 14:31:41 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 96 events (80 with odds), db total 508698 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 14:33:50 ET] dh_prop_middles.py: OK in 69s — PROP MIDDLE CLEAN : NFL NE Patriots KC Chiefs Dec-21 8:15 PM / Dec-21 8:15 PM / table / Pass Yds T. DeVito Under 171.5 / Pass Yds T. DeVito Over 166.5 / table |
 [2026-12-17 14:35:20 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 14:37:32 ET] sync_to_github.py: OK in 132s —   ok: team-total-middles-board-pc.html
+[2026-12-17 14:37:57 ET] notify.py: OK in 25s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 14:38:30 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (80 with odds), db total 508794 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 14:40:35 ET] dh_sog_middles.py: OK in 125s — - 0 deliverables this run
+[2026-12-17 14:43:55 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 140s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 14:44:28 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 96 events (80 with odds), db total 508890 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 14:50:36 ET] dh_key_number_middles.py: OK in 159s — key-number-middles: 21 basketball rows excluded (football-only rule).
+[2026-12-17 14:50:39 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 14:50:41 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 17.5/20.5 sits at -2.9c vs
+[2026-12-17 14:50:42 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 14:50:42 ET] syncing to GitHub (regular 10-minute sync)
