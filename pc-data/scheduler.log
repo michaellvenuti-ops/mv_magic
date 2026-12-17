@@ -28853,3 +28853,19 @@
 [2026-12-16 23:38:55 ET] odds_recorder.py: OK in 57s — SUMMARY: recorded 137 events (55 with odds), db total 492478 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 23:41:27 ET] dh_sog_middles.py: OK in 123s — - 0 deliverables this run
 [2026-12-16 23:42:58 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 23:44:35 ET] sync_to_github.py: OK in 98s —   ok: team-total-middles-board-pc.html
+[2026-12-16 23:44:36 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-16 23:45:58 ET] odds_recorder.py: OK in 53s — SUMMARY: recorded 137 events (55 with odds), db total 492615 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 23:48:43 ET] dh_key_number_middles.py: OK in 165s — key-number-middles: 26 basketball rows excluded (football-only rule).
+[2026-12-16 23:48:45 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -2.3c vs
+[2026-12-16 23:48:46 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-16 23:48:47 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 381 total tallied.
+[2026-12-16 23:48:49 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 2 new, 0 unverified, 541 total tallied.
+[2026-12-16 23:48:51 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 3 new, 0 unverified, 2208 total tallied.
+[2026-12-16 23:48:52 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-16 23:48:52 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-16; skipping.
+[2026-12-16 23:48:53 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-16 23:51:43 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 137 events (55 with odds), db total 492752 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 23:53:34 ET] dh_game_middles.py: OK in 81s — game-middles: no new qualifying middles.
+[2026-12-16 23:57:01 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 147s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 23:57:01 ET] syncing to GitHub (regular 10-minute sync)
