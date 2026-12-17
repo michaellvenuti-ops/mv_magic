@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Under 148.5 -115 — Akron at Buffalo (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Under 133.5 -110 — UAlbany at St Bonaventure (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 133.5 (gap -25.5, bar 5) | H1 54 | as of 19:47:02 ET
 ## 2026-12-16 19:49:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -115 — Alabama St at West Florida (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 129.5 (gap -11.5, bar 5) | H1 59 | as of 19:49:04 ET
+## 2026-12-16 19:49:31 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 187.5 — FIU at UCF (2ND BITE) | 1H total 104 cleared implied 1H line 85.25 by +18.8; pace proj 208.0 vs live total 187.5 -- take the Over again at the half | H1 104 | as of 19:49:04 ET
