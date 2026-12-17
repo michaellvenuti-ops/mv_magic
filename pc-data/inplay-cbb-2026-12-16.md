@@ -111,3 +111,5 @@ NEW IN-PLAY CBB: PLAY: Over 160.5 — Miami OH at Bowling Green (TRAILING FAVE) 
 NEW IN-PLAY CBB: PLAY: Under 136.5 -120 — SC Upstate at Butler (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 20:09:02 ET
 ## 2026-12-16 20:18:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 173.5 -115 — Lipscomb at Western KY (2ND BITE) | 1H total 87 cleared implied 1H line 81.25 by +5.8; pace proj 174.0 vs live total 173.5 -- take the Over again at the half | H1 87 | as of 20:18:05 ET
+## 2026-12-16 20:30:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 134.5 -110 — SC State at Chattanooga (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 134.5 (gap -22.5, bar 5) | H1 56 | as of 20:30:02 ET
