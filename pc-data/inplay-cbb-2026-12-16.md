@@ -21,3 +21,7 @@ NEW IN-PLAY CBB: PLAY: Over 187.5 — FIU at UCF (2ND BITE) | 1H total 104 clear
 NEW IN-PLAY CBB: PLAY: Over 168.5 — Longwood at Elon (2ND BITE) | 1H total 86 cleared implied 1H line 78.25 by +7.8; pace proj 172.0 vs live total 168.5 -- take the Over again at the half | H1 86 | as of 19:49:04 ET
 ## 2026-12-16 19:50:21 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 125.5 -110 — MD Eastern at Saint Joseph's (PACE) | pace proj 114.0 (H1 57 x 2) vs live total 125.5 (gap -11.5, bar 5) | H1 57 | as of 19:49:04 ET
+## 2026-12-16 19:50:47 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 -120 — SC Upstate at Butler (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 139.5 (gap -21.5, bar 5) | H1 59 | as of 19:49:04 ET
+## 2026-12-16 19:51:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 131.5 -110 — Alabama St at West Florida (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 131.5 (gap -13.5, bar 5) | H1 59 | as of 19:51:02 ET
