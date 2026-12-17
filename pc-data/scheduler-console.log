@@ -28619,3 +28619,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 18:51:35 ET] dh_low_holds.py: OK in 18s — LOW-HOLDS: NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Alt Spread SA Spurs +3 / Alt Spread TOR Raptors -3 / table | Bet365 | Fanatics-NJ
 [2026-12-16 18:53:48 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 133s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-16 18:53:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 18:55:56 ET] sync_to_github.py: OK in 127s —   ok: team-total-middles-board-pc.html
+[2026-12-16 18:56:09 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 18:56:42 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (110 with odds), db total 486724 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 19:01:44 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 137 events (109 with odds), db total 486861 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 19:05:53 ET] dh_basketball_key_middles.py: OK in 159s — BASKETBALL MIDDLE (NBA spread, modeled 15.1%): NBA SA Spurs TOR Raptors Today 7:45 PM / Today 7:45 PM / table / Spread SA Spurs +4.5 / Alt Spread TOR Raptors -1
+[2026-12-16 19:06:53 ET] hung_number.py: FAILED (exit 2) in 30s — write state. Re-run with --dump and send the dump file.
+[2026-12-16 19:06:56 ET] rlm.py: OK in 3s
+[2026-12-16 19:06:59 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-16 19:08:13 ET] dh_prop_middles.py: OK in 74s — prop-middles: no new/changed qualifying middles.
+[2026-12-16 19:08:13 ET] syncing to GitHub (regular 10-minute sync)
