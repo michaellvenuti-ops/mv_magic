@@ -29818,3 +29818,18 @@
 [2026-12-17 16:20:05 ET] odds_recorder.py: OK in 57s — SUMMARY: recorded 96 events (80 with odds), db total 510234 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 16:22:23 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-17 16:22:23 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 16:24:51 ET] sync_to_github.py: OK in 148s —   ok: team-total-middles-board-pc.html
+[2026-12-17 16:25:00 ET] notify.py: OK in 8s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 16:26:27 ET] odds_recorder.py: OK in 57s — SUMMARY: recorded 96 events (80 with odds), db total 510330 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 16:27:04 ET] hung_number.py: FAILED (exit 2) in 36s — write state. Re-run with --dump and send the dump file.
+[2026-12-17 16:27:06 ET] rlm.py: OK in 3s
+[2026-12-17 16:27:09 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-17 16:30:37 ET] dh_key_number_middles.py: OK in 178s — key-number-middles: 50 basketball rows excluded (football-only rule).
+[2026-12-17 16:30:41 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 16:30:42 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -3.3c vs
+[2026-12-17 16:30:43 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 16:31:15 ET] wide_builds.py: OK in 2s — wide_builds: 1 qualifying builds, 0 NEW (banked wide-builds-2026-12-17.md)
+[2026-12-17 16:31:16 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 16:31:17 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 16:32:42 ET] odds_recorder.py: OK in 55s — SUMMARY: recorded 96 events (80 with odds), db total 510426 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 16:35:12 ET] syncing to GitHub (regular 10-minute sync)
