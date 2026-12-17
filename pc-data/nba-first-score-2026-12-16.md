@@ -13,3 +13,7 @@
 - 2026-12-16: Utah Jazz @ Chicago Bulls — first: Utah Jazz (3PT, 0:18 in); lead changes 5; final 96-131
 - 2026-12-16: Sacramento Kings @ Oklahoma City Thunder — first: Oklahoma City Thunder (2PT, 0:55 in); lead changes 16; final 102-113
 - note: 1 final(s) UNVERIFIED this run — left out, retried next run.
+## 2026-12-16T23:14:56-05:00 -- NBA FIRST SCORE (PC): 3 new final(s) tallied; season 381 games through 2026-12-16
+- 2026-12-16: Miami Heat @ Memphis Grizzlies — first: Memphis Grizzlies (3PT, 0:35 in); lead changes 8; final 106-113
+- 2026-12-16: New York Knicks @ New Orleans Pelicans — first: New York Knicks (2PT, 0:22 in); lead changes 18; final 114-113
+- 2026-12-16: Milwaukee Bucks @ Houston Rockets — first: Houston Rockets (2PT, 0:33 in); lead changes 0; final 111-122
