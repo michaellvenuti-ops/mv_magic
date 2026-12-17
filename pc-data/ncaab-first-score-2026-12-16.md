@@ -57,3 +57,7 @@
 - 2026-12-16: UT Permian Basin Falcons @ UTEP Miners — first: UTEP Miners (3PT, 0:19 in); lead changes 0; final 63-87
 - 2026-12-16: Utah Valley Wolverines @ Boise State Broncos — first: Utah Valley Wolverines (2PT, 0:28 in); lead changes 1; final 53-87
 - 2026-12-16: Long Island University Sharks @ Louisville Cardinals — first: Louisville Cardinals (2PT, 1:05 in); lead changes 2; final 57-73
+## 2026-12-16T23:48:51-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2208 games through 2026-12-16
+- 2026-12-16: Louisiana Tech Bulldogs @ Troy Trojans — first: Troy Trojans (3PT, 0:35 in); lead changes 5; final 73-70
+- 2026-12-16: Memphis Tigers @ Texas Longhorns — first: Memphis Tigers (3PT, 0:35 in); lead changes 3; final 76-88
+- 2026-12-16: Portland Pilots @ Utah Utes — first: Utah Utes (2PT, 1:05 in); lead changes 0; final 68-75
