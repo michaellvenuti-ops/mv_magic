@@ -28829,3 +28829,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 22:30:55 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
 [2026-12-16 22:34:50 ET] dh_sog_middles.py: OK in 115s — - 0 deliverables this run
 [2026-12-16 22:34:50 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 22:36:49 ET] sync_to_github.py: OK in 119s —   ok: team-total-middles-board-pc.html
+[2026-12-16 22:36:49 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-16 22:38:22 ET] odds_recorder.py: OK in 63s — SUMMARY: recorded 137 events (56 with odds), db total 491245 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 22:41:19 ET] dh_key_number_middles.py: OK in 176s — key-number-middles: 14 basketball rows excluded (football-only rule).
+[2026-12-16 22:41:22 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 17.5/20.5 sits at -2.9c vs
+[2026-12-16 22:41:22 ET] nfl_first_score.py: OK in 1s — nfl-first-score: outside game window, no NFL events today -- gated exit.
+[2026-12-16 22:41:24 ET] nba_first_score.py: OK in 2s — nba-first-score: 3 new, 1 unverified, 378 total tallied.
+[2026-12-16 22:41:26 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 539 total tallied.
+[2026-12-16 22:41:28 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 6 new, 0 unverified, 2202 total tallied.
+[2026-12-16 22:41:29 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-16 22:41:30 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-16; skipping.
+[2026-12-16 22:41:31 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-16 22:43:16 ET] dh_game_middles.py: OK in 75s — game-middles: no new qualifying middles.
+[2026-12-16 22:43:17 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-16 22:43:51 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 491382 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 22:48:31 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 130s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-16 22:48:31 ET] syncing to GitHub (regular 10-minute sync)
