@@ -18,3 +18,5 @@
 ## 2026-12-17T14:19:12-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-17T15:20:51-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-17T16:27:09-05:00 — 25 games, 0 leads credited, 1 started games skipped
+## 2026-12-17T17:34:22-05:00 — pack move, never credited: Jaguars @ Texans | 2026-12-17 spread (FanDuel, Kalshi, bet365)
+## 2026-12-17T17:34:22-05:00 — 25 games, 0 leads credited, 1 started games skipped
