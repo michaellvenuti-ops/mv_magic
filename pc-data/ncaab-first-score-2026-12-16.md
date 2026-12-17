@@ -6,3 +6,7 @@
 - 2026-12-16: Reinhardt Eagles @ Jacksonville State Gamecocks — first: Reinhardt Eagles (2PT, 1:23 in); lead changes 1; final 50-93
 ## 2026-12-16T19:45:51-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2160 games through 2026-12-16
 - 2026-12-16: Fisher Eagles @ UMass Lowell River Hawks — first: UMass Lowell River Hawks (3PT, 0:36 in); lead changes 0; final 56-133
+## 2026-12-16T20:17:51-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2163 games through 2026-12-16
+- 2026-12-16: Norfolk State Spartans @ Columbia Lions — first: Columbia Lions (2PT, 0:18 in); lead changes 12; final 77-89
+- 2026-12-16: West Georgia Wolves @ Georgia Bulldogs — first: West Georgia Wolves (3PT, 0:16 in); lead changes 3; final 71-90
+- 2026-12-16: Tennessee Wesleyan Bulldogs @ Furman Paladins — first: Tennessee Wesleyan Bulldogs (3PT, 0:48 in); lead changes 1; final 67-106
