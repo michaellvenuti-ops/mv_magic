@@ -16192,7 +16192,8 @@
    "fav": "away",
    "spread": 6.0,
    "fav_team": "App State",
-   "dog_team": "MTSU"
+   "dog_team": "MTSU",
+   "pregame_ml": -6
   },
   "401874408": {
    "sport": "CFB",
@@ -16212,7 +16213,8 @@
    "fav": "away",
    "spread": 3.0,
    "fav_team": "Delaware",
-   "dog_team": "Miami OH"
+   "dog_team": "Miami OH",
+   "pregame_ml": -3
   },
   "401874410": {
    "sport": "CFB",
@@ -16232,7 +16234,8 @@
    "fav": "home",
    "spread": 6.0,
    "fav_team": "Washington",
-   "dog_team": "Arizona St"
+   "dog_team": "Arizona St",
+   "pregame_ml": -6
   },
   "401874412": {
    "sport": "CFB",
@@ -16242,7 +16245,8 @@
    "fav": "away",
    "spread": 3.0,
    "fav_team": "Louisiana",
-   "dog_team": "Jax State"
+   "dog_team": "Jax State",
+   "pregame_ml": -3
   },
   "401874413": {
    "sport": "CFB",
@@ -16272,7 +16276,8 @@
    "fav": "away",
    "spread": 3.0,
    "fav_team": "Liberty",
-   "dog_team": "New Mexico"
+   "dog_team": "New Mexico",
+   "pregame_ml": -3
   },
   "401874415": {
    "sport": "CFB",
@@ -16402,7 +16407,8 @@
    "fav": "home",
    "spread": 7.0,
    "fav_team": "Auburn",
-   "dog_team": "Louisville"
+   "dog_team": "Louisville",
+   "pregame_ml": -7
   },
   "401874428": {
    "sport": "CFB",
@@ -16458,7 +16464,8 @@
    "fav": "home",
    "spread": 3.0,
    "fav_team": "Missouri",
-   "dog_team": "Baylor"
+   "dog_team": "Baylor",
+   "pregame_ml": -3
   },
   "401874320": {
    "sport": "CFB",
@@ -17794,7 +17801,8 @@
    "fav": "home",
    "spread": 3.0,
    "fav_team": "Bills",
-   "dog_team": "Bears"
+   "dog_team": "Bears",
+   "pregame_ml": -3
   },
   "401873133": {
    "sport": "NFL",
@@ -17824,7 +17832,8 @@
    "fav": "home",
    "spread": 3.0,
    "fav_team": "Giants",
-   "dog_team": "Browns"
+   "dog_team": "Browns",
+   "pregame_ml": -3
   },
   "401873128": {
    "sport": "NFL",
@@ -17874,7 +17883,8 @@
    "fav": "home",
    "spread": 3.0,
    "fav_team": "Texans",
-   "dog_team": "Jaguars"
+   "dog_team": "Jaguars",
+   "pregame_ml": -3
   },
   "401873135": {
    "sport": "NFL",
@@ -17894,7 +17904,8 @@
    "fav": "away",
    "spread": 7.0,
    "fav_team": "Broncos",
-   "dog_team": "Raiders"
+   "dog_team": "Raiders",
+   "pregame_ml": -7
   },
   "401873136": {
    "sport": "NFL",
@@ -18421,7 +18432,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "Texas St",
-   "dog_team": "San Francisco"
+   "dog_team": "San Francisco",
+   "final": true
   },
   "401916310": {
    "sport": "NCAAB",
@@ -18507,7 +18519,7 @@
    "date": "2026-12-17",
    "alerted": false,
    "fav": "home",
-   "spread": 27.5,
+   "spread": 26.5,
    "fav_team": "Oregon",
    "dog_team": "Southern"
   },
@@ -18606,7 +18618,8 @@
    "fav": "home",
    "spread": 1.5,
    "fav_team": "Bulls",
-   "dog_team": "Jazz"
+   "dog_team": "Jazz",
+   "final": true
   },
   "401910125": {
    "sport": "NBA",
@@ -18616,7 +18629,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Heat",
-   "dog_team": "Grizzlies"
+   "dog_team": "Grizzlies",
+   "final": true
   },
   "401910126": {
    "sport": "NBA",
@@ -18638,7 +18652,8 @@
    "fav_team": "Thunder",
    "dog_team": "Kings",
    "live_ml": -340,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401910128": {
    "sport": "NBA",
@@ -18659,6 +18674,31 @@
    "spread": 1.5,
    "fav_team": "Lakers",
    "dog_team": "Timberwolves"
+  },
+  "401892942": {
+   "sport": "NHL",
+   "matchup": "Rangers at Flyers",
+   "date": "2026-12-17",
+   "alerted": false,
+   "final": true
+  },
+  "401892943": {
+   "sport": "NHL",
+   "matchup": "Islanders at Avalanche",
+   "date": "2026-12-17",
+   "alerted": false
+  },
+  "401892944": {
+   "sport": "NHL",
+   "matchup": "Canucks at Ducks",
+   "date": "2026-12-17",
+   "alerted": false
+  },
+  "401892945": {
+   "sport": "NHL",
+   "matchup": "Sharks at Golden Knights",
+   "date": "2026-12-17",
+   "alerted": false
   }
  }
 }
