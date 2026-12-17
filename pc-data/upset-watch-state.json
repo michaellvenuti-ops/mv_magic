@@ -16484,7 +16484,7 @@
    "date": "2027-01-02",
    "alerted": false,
    "fav": "away",
-   "spread": 4.0,
+   "spread": 3.5,
    "fav_team": "Oklahoma",
    "dog_team": "Wisconsin"
   },
@@ -17957,7 +17957,8 @@
    "fav_team": "Columbia",
    "dog_team": "Norfolk St",
    "live_ml": -720,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401923450": {
    "sport": "NCAAB",
@@ -17986,7 +17987,8 @@
    "fav_team": "Georgia",
    "dog_team": "West Georgia",
    "live_ml": -10000,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401926136": {
    "sport": "NCAAB",
@@ -18002,7 +18004,8 @@
    "sport": "NCAAB",
    "matchup": "TN Wesleyan at Furman",
    "date": "2026-12-16",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920242": {
    "sport": "NCAAB",
@@ -18308,7 +18311,7 @@
    "date": "2026-12-17",
    "alerted": false,
    "fav": "home",
-   "spread": 15.5,
+   "spread": 14.5,
    "fav_team": "Northwestern",
    "dog_team": "Mercyhurst"
   },
@@ -18320,7 +18323,9 @@
    "fav": "home",
    "spread": 24.5,
    "fav_team": "Oklahoma St",
-   "dog_team": "Oral Roberts"
+   "dog_team": "Oral Roberts",
+   "live_ml": -15000,
+   "ml_bucket": "strong"
   },
   "401911949": {
    "sport": "NCAAB",
@@ -18330,7 +18335,9 @@
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Louisiana",
-   "dog_team": "UL Monroe"
+   "dog_team": "UL Monroe",
+   "live_ml": -475,
+   "ml_bucket": "strong"
   },
   "401911948": {
    "sport": "NCAAB",
@@ -18338,7 +18345,7 @@
    "date": "2026-12-17",
    "alerted": false,
    "fav": "home",
-   "spread": 7.5,
+   "spread": 8.5,
    "fav_team": "Arkansas St",
    "dog_team": "South Alabama"
   },
@@ -18561,10 +18568,10 @@
    "matchup": "Lakers at Timberwolves",
    "date": "2026-12-17",
    "alerted": false,
-   "fav": "home",
+   "fav": "away",
    "spread": 1.5,
-   "fav_team": "Timberwolves",
-   "dog_team": "Lakers"
+   "fav_team": "Lakers",
+   "dog_team": "Timberwolves"
   }
  }
 }
