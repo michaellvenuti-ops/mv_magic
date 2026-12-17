@@ -83,3 +83,4 @@ NEW MIDDLE: NCAAB SPREAD SPANKY baseline: NCAAB Jackson St. Oklahoma Today 9:00 
 (end of new middles — full qualifying list below)
 NCAAB SPREAD [SPANKY] ~1.7%: NCAAB Jackson St. Oklahoma Today 9:00 PM / Today 9:00 PM / table / Alt Spread Jackson St. +26 / Spread Oklahoma -24.5 / table | Bet365 | Novig window [25, 26] :: -110 $1,000 Bet365 Alt Spread Jackson St. +26, Bet365, -110 / +106.2 $940.21 Novig Spread Oklahoma -24.5, Novig, 106
 ## 2026-12-17T14:29:11-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 595 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-17T15:01:54-05:00 — basketball-key-middles (NBA/NCAAB cluster rule, modeled bars: spreads >=10%, totals >=8%; plus SPANKY tier: CBB spreads >=1.5 pts / totals >=2.5 pts at -125 or better): 592 + 0 rows parsed, qualifying only below — 0 NEW middles
