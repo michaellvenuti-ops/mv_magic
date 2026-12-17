@@ -31,3 +31,4 @@ KEY 3: NCAAF Indiana BYU Dec-18 8:00 PM / Dec-18 8:00 PM / table / Alt Spread In
 ## 2026-12-17T10:24:43-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 597 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-17T10:57:25-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 596 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-17T11:31:29-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 596 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-17T12:05:12-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 598 + 0 rows parsed, qualifying only below — 0 NEW middles
