@@ -28986,3 +28986,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 01:06:37 ET] podcast_transcribe.py: OK in 1s — SUMMARY: worker spawned (queued=197, limit=5)
 [2026-12-17 01:12:32 ET] odds_recorder.py: OK in 85s — SUMMARY: recorded 137 events (55 with odds), db total 494396 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-17 01:12:32 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 01:14:23 ET] sync_to_github.py: OK in 111s —   ok: team-total-middles-board-pc.html
+[2026-12-17 01:14:23 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-17 01:17:52 ET] dh_basketball_key_middles.py: OK in 178s — basketball-key-middles: no new basketball middles.
+[2026-12-17 01:19:37 ET] odds_recorder.py: OK in 75s — SUMMARY: recorded 137 events (55 with odds), db total 494533 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 01:20:47 ET] dh_prop_middles.py: OK in 71s — prop-middles: no new/changed qualifying middles.
+[2026-12-17 01:22:43 ET] dh_sog_middles.py: OK in 116s — - 0 deliverables this run
+[2026-12-17 01:24:46 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 494670 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 01:27:23 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 63 basketball rows excluded (football-only rule).
+[2026-12-17 01:27:28 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -2.3c vs
+[2026-12-17 01:27:29 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 01:27:30 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 01:27:31 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 01:27:33 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 0 unverified, 2209 total tallied.
+[2026-12-17 01:27:34 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-17 01:27:34 ET] syncing to GitHub (regular 10-minute sync)
