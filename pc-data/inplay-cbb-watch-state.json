@@ -1469,7 +1469,8 @@
    "pregame_total": 137.5,
    "alerted_at": "2026-12-16T20:49:04",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 127.5 -120 \u2014 Bellarmine at S Indiana (TRAILING FAVE) | pregame favorite Bellarmine trails at half (S Indiana leads); pace is slow (proj 110.0 vs live 127.5) \u2014 the comeback-fave rule bets Over anyway | H1 55 | as of 20:49:02 ET"
+   "alert_detail": "PLAY: Over 127.5 -120 \u2014 Bellarmine at S Indiana (TRAILING FAVE) | pregame favorite Bellarmine trails at half (S Indiana leads); pace is slow (proj 110.0 vs live 127.5) \u2014 the comeback-fave rule bets Over anyway | H1 55 | as of 20:49:02 ET",
+   "final": true
   },
   "401919834": {
    "matchup": "Mercyhurst at Northwestern",
@@ -1495,7 +1496,8 @@
    "pregame_total": 160.5,
    "alerted_at": "2026-12-16T20:45:03",
    "alert_rule": "TRAILING FAVE",
-   "alert_detail": "PLAY: Over 158.5 \u2014 Oral Roberts at Oklahoma St (TRAILING FAVE) | pregame favorite Oklahoma St trails at half (Oral Roberts leads); pace is slow (proj 152.0 vs live 158.5) \u2014 the comeback-fave rule bets Over anyway | H1 76 | as of 20:45:02 ET"
+   "alert_detail": "PLAY: Over 158.5 \u2014 Oral Roberts at Oklahoma St (TRAILING FAVE) | pregame favorite Oklahoma St trails at half (Oral Roberts leads); pace is slow (proj 152.0 vs live 158.5) \u2014 the comeback-fave rule bets Over anyway | H1 76 | as of 20:45:02 ET",
+   "final": true
   },
   "401911949": {
    "matchup": "UL Monroe at Louisiana",
@@ -1566,12 +1568,15 @@
   "401906873": {
    "matchup": "Memphis at Texas",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 16.5,
    "fav_team": "Texas",
    "dog_team": "Memphis",
-   "pregame_total": 160.5
+   "pregame_total": 160.5,
+   "alerted_at": "2026-12-16T22:02:12",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 162.5 -116 \u2014 Memphis at Texas (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 162.5 (gap -12.5, bar 5) | H1 75 | as of 22:02:10 ET"
   },
   "401930159": {
    "matchup": "UT Prmian Basn at UTEP",
