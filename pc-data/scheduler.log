@@ -29041,3 +29041,28 @@
 [2026-12-17 02:45:37 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 137 events (55 with odds), db total 496451 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-17 02:50:40 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 496588 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-17 02:51:10 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 02:52:52 ET] sync_to_github.py: OK in 102s —   ok: team-total-middles-board-pc.html
+[2026-12-17 02:52:52 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-17 02:56:33 ET] dh_basketball_key_middles.py: OK in 161s — basketball-key-middles: no new basketball middles.
+[2026-12-17 02:57:05 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 137 events (55 with odds), db total 496725 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 02:58:16 ET] dh_prop_middles.py: OK in 70s — prop-middles: no new/changed qualifying middles.
+[2026-12-17 03:00:43 ET] dh_sog_middles.py: OK in 118s — - 0 deliverables this run
+[2026-12-17 03:16:49 ET] scheduler started — mirroring Chet's cadence. Ctrl+C to stop.
+[2026-12-17 03:30:58 ET] odds_recorder.py: OK in 849s — SUMMARY: recorded 137 events (55 with odds), db total 496862 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 03:32:10 ET] dh_arbitrage.py: OK in 72s — ARBITRAGE: NBA ATL Hawks DEN Nuggets Today 9:15 PM / Today 9:15 PM / table / Ast+Rbs C. Braun Under 7.5 / Ast+Rbs C. Braun 8+ / table | Caesars | Bet365
+[2026-12-17 03:32:33 ET] dh_kalshi_poly_arb.py: OK in 23s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-17 03:32:36 ET] wide_builds.py: OK in 3s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-17.md)
+[2026-12-17 03:32:56 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NBA POR Trail Blazers IND Pacers Today 7:15 PM / Today 7:15 PM / table / Points J. Morant Under 21.5 / Alt Points J. Morant 22+ / table | Bet365 | Dr
+[2026-12-17 03:34:37 ET] dh_game_middles.py: OK in 102s — game-middles: no new qualifying middles.
+[2026-12-17 03:37:14 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 156s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 03:40:20 ET] dh_key_number_middles.py: OK in 186s — key-number-middles: 64 basketball rows excluded (football-only rule).
+[2026-12-17 03:40:26 ET] steam_side.py: OK in 6s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 03:40:27 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 20.5/24.5 sits at -2.6c vs
+[2026-12-17 03:40:28 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 03:40:29 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 03:40:30 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 03:40:31 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2209 total tallied.
+[2026-12-17 03:40:32 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-17 03:40:33 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-17; skipping.
+[2026-12-17 03:40:34 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-17 03:40:34 ET] syncing to GitHub (regular 10-minute sync)
