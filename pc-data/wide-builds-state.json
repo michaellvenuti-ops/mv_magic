@@ -7924,6 +7924,41 @@
     229
    ]
   },
+  "NBA LA Lakers MIN Timberwolves Today 9:45 PM|Spread|LA Lakers -1.5|MIN Timberwolves +4.5": {
+   "first_reported": "2026-12-16T19:52:27-05:00",
+   "game": "NBA LA Lakers MIN Timberwolves Today 9:45 PM",
+   "game_date": "2026-12-16",
+   "land_profit": 181.91,
+   "last_seen": "2026-12-16",
+   "league": "NBA",
+   "leg1": {
+    "book": "Bet365",
+    "price": 135,
+    "side": "LA Lakers -1.5",
+    "stake": 81.0
+   },
+   "leg2": {
+    "book": "FanDuel",
+    "price": -164,
+    "side": "MIN Timberwolves +4.5",
+    "stake": 119.0
+   },
+   "margin_team": "LA Lakers",
+   "market": "Spread",
+   "miss_pl": {
+    "high": -9.65,
+    "low": -8.44
+   },
+   "push": [],
+   "source_scan": "arbitrage",
+   "tipoff_et": "9:45 PM",
+   "total_staked": 200.0,
+   "window": [
+    2,
+    3,
+    4
+   ]
+  },
   "NBA LA Lakers NO Pelicans Today 8:15 PM|Total|Over 228.5|Under 229": {
    "first_reported": "2026-12-02T05:49:40-05:00",
    "game": "NBA LA Lakers NO Pelicans Today 8:15 PM",
@@ -54366,6 +54401,43 @@
    "tipoff_et": "1:00 PM",
    "total_staked": 200.0,
    "window": []
+  },
+  "NFL BAL Ravens PIT Steelers Dec-20 1:00 PM|Pass Yds J. Brissett|Over 234.5|Under 239.5": {
+   "first_reported": "2026-12-16T19:52:27-05:00",
+   "game": "NFL BAL Ravens PIT Steelers Dec-20 1:00 PM",
+   "game_date": "2026-12-20",
+   "land_profit": 192.95,
+   "last_seen": "2026-12-16",
+   "league": "NFL",
+   "leg1": {
+    "book": "Caesars",
+    "price": -115,
+    "side": "Over 234.5",
+    "stake": 105.0
+   },
+   "leg2": {
+    "book": "BetRivers",
+    "price": 107,
+    "side": "Under 239.5",
+    "stake": 95.0
+   },
+   "margin_team": null,
+   "market": "Pass Yds J. Brissett",
+   "miss_pl": {
+    "high": -3.7,
+    "low": -3.35
+   },
+   "push": [],
+   "source_scan": "game-middles + prop-middles",
+   "tipoff_et": "1:00 PM",
+   "total_staked": 200.0,
+   "window": [
+    235,
+    236,
+    237,
+    238,
+    239
+   ]
   },
   "NFL BUF Bills GB Packers Dec-13 8:20 PM|Total|Over 48.5|Under 49": {
    "first_reported": "2026-12-06T21:37:06-05:00",
