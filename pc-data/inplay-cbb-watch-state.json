@@ -1581,7 +1581,8 @@
    "pregame_total": 160.5,
    "alerted_at": "2026-12-16T22:02:12",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 162.5 -116 \u2014 Memphis at Texas (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 162.5 (gap -12.5, bar 5) | H1 75 | as of 22:02:10 ET"
+   "alert_detail": "PLAY: Under 162.5 -116 \u2014 Memphis at Texas (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 162.5 (gap -12.5, bar 5) | H1 75 | as of 22:02:10 ET",
+   "final": true
   },
   "401930159": {
    "matchup": "UT Prmian Basn at UTEP",
@@ -1634,17 +1635,21 @@
    "pregame_total": 151.5,
    "alerted_at": "2026-12-16T21:50:30",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 138.5 -107 \u2014 Portland at Utah (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 21:50:02 ET"
+   "alert_detail": "PLAY: Under 138.5 -107 \u2014 Portland at Utah (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 21:50:02 ET",
+   "final": true
   },
   "401926075": {
    "matchup": "Southern at Oregon",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 26.5,
    "fav_team": "Oregon",
    "dog_team": "Southern",
-   "pregame_total": 155.5
+   "pregame_total": 155.5,
+   "alerted_at": "2026-12-16T23:28:03",
+   "alert_rule": "2ND BITE",
+   "alert_detail": "PLAY: Over 171.5 \u2014 Southern at Oregon (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 171.5 -- take the Over again at the half | H1 88 | as of 23:28:02 ET"
   }
  }
 }
