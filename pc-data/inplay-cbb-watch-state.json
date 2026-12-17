@@ -1060,7 +1060,8 @@
    "spread": 11.5,
    "fav_team": "Columbia",
    "dog_team": "Norfolk St",
-   "pregame_total": 144.5
+   "pregame_total": 144.5,
+   "final": true
   },
   "401923450": {
    "matchup": "Fisher at UMass Lowell",
@@ -1089,7 +1090,8 @@
    "pregame_total": 163.5,
    "alerted_at": "2026-12-16T18:58:06",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 157.5 -110 \u2014 West Georgia at Georgia (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 18:58:05 ET"
+   "alert_detail": "PLAY: Under 157.5 -110 \u2014 West Georgia at Georgia (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 157.5 (gap -7.5, bar 5) | H1 75 | as of 18:58:05 ET",
+   "final": true
   },
   "401926136": {
    "matchup": "Saint Peter's at Rutgers",
@@ -1107,7 +1109,8 @@
   "401926115": {
    "matchup": "TN Wesleyan at Furman",
    "date": "2026-12-16",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401920242": {
    "matchup": "Dartmouth at Temple",
@@ -1164,12 +1167,15 @@
   "401921725": {
    "matchup": "Alcorn St at Miami",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 47.5,
    "fav_team": "Miami",
    "dog_team": "Alcorn St",
-   "pregame_total": 161.5
+   "pregame_total": 161.5,
+   "alerted_at": "2026-12-16T20:09:04",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 146.5 \u2014 Alcorn St at Miami (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 20:09:02 ET"
   },
   "401921770": {
    "matchup": "N Arizona at West Virginia",
@@ -1307,12 +1313,15 @@
   "401911055": {
    "matchup": "Miami OH at Bowling Green",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Miami OH",
    "dog_team": "Bowling Green",
-   "pregame_total": 156.5
+   "pregame_total": 156.5,
+   "alerted_at": "2026-12-16T20:09:28",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 160.5 \u2014 Miami OH at Bowling Green (TRAILING FAVE) | pregame favorite Miami OH trails at half (Bowling Green leads); pace is slow (proj 152.0 vs live 160.5) \u2014 the comeback-fave rule bets Over anyway | H1 76 | as of 20:09:02 ET"
   },
   "401911054": {
    "matchup": "Ohio at Ball State",
@@ -1357,12 +1366,15 @@
   "401902285": {
    "matchup": "SC Upstate at Butler",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 22.5,
    "fav_team": "Butler",
    "dog_team": "SC Upstate",
-   "pregame_total": 150.5
+   "pregame_total": 150.5,
+   "alerted_at": "2026-12-16T20:09:53",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 136.5 -120 \u2014 SC Upstate at Butler (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 20:09:02 ET"
   },
   "401920981": {
    "matchup": "SC State at Chattanooga",
