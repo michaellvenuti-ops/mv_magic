@@ -127,3 +127,5 @@ NEW IN-PLAY CBB: PLAY: Over 127.5 -120 — Bellarmine at S Indiana (TRAILING FAV
 NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Morehead St at Tennessee (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:50:02 ET
 ## 2026-12-16 20:52:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 152.5 -120 — Winthrop at North Texas (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 152.5 (gap -16.5, bar 5) | H1 68 | as of 20:52:04 ET
+## 2026-12-16 21:17:22 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 126.5 -117 — San Francisco at Texas St (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 126.5 (gap -16.5, bar 5) | H1 55 | as of 21:17:21 ET
