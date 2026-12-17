@@ -121,3 +121,5 @@ NEW IN-PLAY CBB: PLAY: Over 158.5 — Oral Roberts at Oklahoma St (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Under 141.5 -110 — South Alabama at Arkansas St (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 141.5 (gap -21.5, bar 5) | H1 60 | as of 20:45:02 ET
 ## 2026-12-16 20:47:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 125.5 -105 — Mercyhurst at Northwestern (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 125.5 (gap -15.5, bar 5) | H1 55 | as of 20:47:02 ET
+## 2026-12-16 20:49:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 127.5 -120 — Bellarmine at S Indiana (TRAILING FAVE) | pregame favorite Bellarmine trails at half (S Indiana leads); pace is slow (proj 110.0 vs live 127.5) — the comeback-fave rule bets Over anyway | H1 55 | as of 20:49:02 ET
