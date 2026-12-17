@@ -26,3 +26,8 @@ NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 
 ## 2026-12-17T06:06:52-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
 NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
+## 2026-12-17T06:40:09-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NCAAB Manhattan Wagner Today 7:00 PM — Spread — Wagner -9.5 FanDuel +325 ($45) / Manhattan +14.5 DraftKings -422 ($155) — both win 10, 11, 12, 13, 14 — land +$182.98, miss -8.27 / -8.75 on ~$200 balanced
+(end of new builds — full list below)
+NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
+NCAAB Manhattan Wagner Today 7:00 PM — Spread — Wagner -9.5 FanDuel +325 ($45) / Manhattan +14.5 DraftKings -422 ($155) — both win 10, 11, 12, 13, 14 — land +$182.98, miss -8.27 / -8.75 on ~$200 balanced
