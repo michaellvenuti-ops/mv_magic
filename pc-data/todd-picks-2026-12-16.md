@@ -31,3 +31,5 @@ NEW TODD PLAY: Total 119.5 -130 :: raw: "@everyone un119.5 -130 San Fran" :: msg
 NEW TODD PLAY: Total 88.5 -122 :: raw: "@everyone ov88.5 -122 Texas tt (at the half" :: msg 1582957327940587591 :: posted 2026-12-17T03:07:16.906Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 22:47:35 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 113.5 -132 :: raw: "@everyone un113.5 -132 Troy" :: msg 1582967355607228519 :: posted 2026-12-17T03:47:07.688Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 22:57:16 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 84.5 -125 :: raw: "@everyone ov84.5 1h -125 oreg" :: msg 1582969879835975806 :: posted 2026-12-17T03:57:09.511Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
