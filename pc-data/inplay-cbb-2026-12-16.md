@@ -101,3 +101,7 @@ NEW IN-PLAY CBB: PLAY: Under 150.5 — UNC Asheville at Queens (PACE) | pace pro
 NEW IN-PLAY CBB: PLAY: Over 160.5 — Miami OH at Bowling Green (TRAILING FAVE) | pregame favorite Miami OH trails at half (Bowling Green leads); pace is slow (proj 152.0 vs live 160.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:07:02 ET
 ## 2026-12-16 20:08:17 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 146.5 -110 — Jacksonville at Florida St (PACE) | pace proj 134.0 (H1 67 x 2) vs live total 146.5 (gap -12.5, bar 5) | H1 67 | as of 20:07:02 ET
+## 2026-12-16 20:08:42 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 136.5 -120 — SC Upstate at Butler (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 136.5 (gap -18.5, bar 5) | H1 59 | as of 20:07:02 ET
+## 2026-12-16 20:09:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 146.5 — Alcorn St at Miami (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 20:09:02 ET
