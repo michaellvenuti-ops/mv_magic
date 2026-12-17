@@ -29825,3 +29825,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 15:41:54 ET] odds_recorder.py: OK in 63s — SUMMARY: recorded 96 events (80 with odds), db total 509658 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 15:44:16 ET] dh_sog_middles.py: OK in 112s — - 0 deliverables this run
 [2026-12-17 15:44:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 15:46:13 ET] sync_to_github.py: OK in 117s —   ok: team-total-middles-board-pc.html
+[2026-12-17 15:46:21 ET] notify.py: OK in 8s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 15:46:53 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (80 with odds), db total 509754 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 15:49:13 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 15:52:53 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 96 events (80 with odds), db total 509850 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 15:54:40 ET] dh_arbitrage.py: OK in 17s — arbitrage: no new qualifying pairs (silent).
+[2026-12-17 15:54:57 ET] dh_kalshi_poly_arb.py: OK in 16s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-17 15:57:33 ET] dh_key_number_middles.py: OK in 156s — key-number-middles: 23 basketball rows excluded (football-only rule).
+[2026-12-17 15:57:36 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 15:57:37 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -3.3c vs
+[2026-12-17 15:57:38 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 15:57:38 ET] syncing to GitHub (regular 10-minute sync)
