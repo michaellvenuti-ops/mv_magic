@@ -586,7 +586,12 @@
    }
   },
   "2026-12-16": {
-   "grade": null,
+   "grade": {
+    "note": "cancelled at the 9:28 AM re-check (v3 layer 1)",
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "reason": "cancelled_recheck"
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Premarket momentum \u2014 +9.32% this morning on 658,708 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
@@ -607,6 +612,21 @@
     "ticker": "CBRS",
     "vol": 658708
    }
+  },
+  "2026-12-17": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Premarket momentum \u2014 +7.41% this morning on 3,060,903 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
+    "company": "BitMine Immersion Technologies, Inc. Common Stock",
+    "entry": 11.45,
+    "mcap": 6677967872,
+    "pct": 7.41,
+    "stop": 11.39,
+    "target": 11.51,
+    "ticker": "BMNR",
+    "vol": 3060903
+   }
   }
  },
  "meta": {
@@ -614,7 +634,7 @@
    "losses": 3,
    "modeled_pl": -50.0,
    "no_data": 0,
-   "no_trades": 19,
+   "no_trades": 20,
    "time_exits": 0,
    "wins": 2
   }
