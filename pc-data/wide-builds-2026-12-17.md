@@ -16,3 +16,7 @@
 (end of new builds — full list below)
 ## 2026-12-17T04:34:41-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
+## 2026-12-17T05:05:02-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
+(end of new builds — full list below)
+NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds P. Mahomes — Over 229.5 Bally Bet +100 ($98) / Under 234.5 theScore -110 ($102) — both win 230, 231, 232, 233, 234 — land +$190.73, miss -5.27 / -4.00 on ~$200 balanced
