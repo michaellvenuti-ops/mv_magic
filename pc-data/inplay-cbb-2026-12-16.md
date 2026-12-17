@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Under 149.5 -115 — Dartmouth at Temple (PACE) | pace pr
 NEW IN-PLAY CBB: PLAY: Over 170.5 — Sacred Heart at Georgetown (TRAILING FAVE) | pregame favorite Georgetown trails at half (Sacred Heart leads); pace agrees (proj 172.0 vs live 170.5) — comeback-fave Over | H1 86 | as of 19:22:02 ET
 ## 2026-12-16 19:23:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 138.5 -115 — Saint Peter's at Rutgers (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 138.5 (gap -12.5, bar 5) | H1 63 | as of 19:23:03 ET
+## 2026-12-16 19:35:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -115 — Akron at Buffalo (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 148.5 (gap -8.5, bar 5) | H1 70 | as of 19:35:02 ET
