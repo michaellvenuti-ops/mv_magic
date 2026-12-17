@@ -81,3 +81,5 @@ NEW IN-PLAY CBB: PLAY: Over 195.5 — FIU at UCF (2ND BITE) | 1H total 104 clear
 NEW IN-PLAY CBB: PLAY: Under 146.5 — Alcorn St at Miami (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 20:03:02 ET
 ## 2026-12-16 20:03:28 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 131.5 -110 — Alabama St at West Florida (PACE) | pace proj 118.0 (H1 59 x 2) vs live total 131.5 (gap -13.5, bar 5) | H1 59 | as of 20:03:02 ET
+## 2026-12-16 20:03:53 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 173.5 — Stetson at Wright St (2ND BITE) | 1H total 92 cleared implied 1H line 76.75 by +15.2; pace proj 184.0 vs live total 173.5 -- take the Over again at the half | H1 92 | as of 20:03:02 ET
