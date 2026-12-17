@@ -39,3 +39,10 @@
 - 2026-12-16: Jacksonville Dolphins @ Florida State Seminoles — first: Florida State Seminoles (FT, 0:18 in); lead changes 0; final 71-84
 - 2026-12-16: Alabama Crimson Tide @ South Florida Bulls — first: South Florida Bulls (2PT, 0:26 in); lead changes 7; final 102-91
 - 2026-12-16: South Carolina Upstate Spartans @ Butler Bulldogs — first: Butler Bulldogs (2PT, 1:35 in); lead changes 0; final 48-88
+## 2026-12-16T22:03:09-05:00 -- NCAAB FIRST SCORE (PC): 6 new final(s) tallied; season 2196 games through 2026-12-16
+- 2026-12-16: Bellarmine Knights @ Southern Indiana Screaming Eagles — first: Bellarmine Knights (2PT, 0:28 in); lead changes 7; final 67-74
+- 2026-12-16: Morehead State Eagles @ Tennessee Volunteers — first: Tennessee Volunteers (3PT, 0:31 in); lead changes 0; final 41-82
+- 2026-12-16: South Carolina State Bulldogs @ Chattanooga Mocs — first: South Carolina State Bulldogs (2PT, 0:31 in); lead changes 1; final 63-74
+- 2026-12-16: Lipscomb Bisons @ Western Kentucky Hilltoppers — first: Western Kentucky Hilltoppers (2PT, 0:31 in); lead changes 0; final 81-97
+- 2026-12-16: Oral Roberts Golden Eagles @ Oklahoma State Cowboys — first: Oklahoma State Cowboys (2PT, 0:22 in); lead changes 2; final 64-79
+- 2026-12-16: South Alabama Jaguars @ Arkansas State Red Wolves — first: Arkansas State Red Wolves (3PT, 0:25 in); lead changes 4; final 53-83
