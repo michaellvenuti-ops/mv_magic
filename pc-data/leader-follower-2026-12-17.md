@@ -9,3 +9,5 @@
 ## 2026-12-17T06:51:24-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-17T07:54:22-05:00 — 25 games, 0 leads credited, 1 started games skipped
 ## 2026-12-17T09:06:58-05:00 — 25 games, 0 leads credited, 1 started games skipped
+## 2026-12-17T10:10:19-05:00 — pack move, never credited: Jets @ Cardinals | 2026-12-17 spread (FanDuel, bet365)
+## 2026-12-17T10:10:19-05:00 — 25 games, 0 leads credited, 1 started games skipped
