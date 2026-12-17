@@ -8611,18 +8611,50 @@
   },
   {
    "date": "2026-12-16",
+   "away": "New York Islanders",
+   "home": "Colorado Avalanche",
+   "first": "New York Islanders",
+   "first_side": "away",
+   "first_strength": "EV",
+   "first_scorer": "Matias Maccelli",
+   "first_elapsed_sec": 571,
+   "winner": "Colorado Avalanche",
+   "shootout": false,
+   "seq": "1-0>1-1>1-2>1-3>2-3>2-4>3-4>3-5",
+   "lead_changes": 1,
+   "ties": 1,
+   "final": "3-5"
+  },
+  {
    "away": "New York Rangers",
-   "home": "Philadelphia Flyers",
+   "date": "2026-12-16",
+   "final": "2-4",
    "first": "Philadelphia Flyers",
+   "first_elapsed_sec": 1058,
+   "first_scorer": "Matvei Michkov",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Matvei Michkov",
-   "first_elapsed_sec": 1058,
-   "winner": "Philadelphia Flyers",
-   "shootout": false,
-   "seq": "0-1>0-2>0-3>1-3>2-3>2-4",
+   "home": "Philadelphia Flyers",
    "lead_changes": 0,
+   "seq": "0-1>0-2>0-3>1-3>2-3>2-4",
+   "shootout": false,
    "ties": 0,
+   "winner": "Philadelphia Flyers"
+  },
+  {
+   "date": "2026-12-16",
+   "away": "Vancouver Canucks",
+   "home": "Anaheim Ducks",
+   "first": "Anaheim Ducks",
+   "first_side": "home",
+   "first_strength": "EV",
+   "first_scorer": "Nikita Nesterenko",
+   "first_elapsed_sec": 857,
+   "winner": "Anaheim Ducks",
+   "shootout": false,
+   "seq": "0-1>1-1>1-2>2-2>2-3>2-4",
+   "lead_changes": 0,
+   "ties": 2,
    "final": "2-4"
   }
  ],
@@ -8708,7 +8740,7 @@
    "won_by_one_when_first_pct": 17.4
   },
   "Vancouver Canucks": {
-   "gp": 35,
+   "gp": 36,
    "scored_first": 9,
    "strengths": {
     "EV": 5,
@@ -8718,9 +8750,9 @@
    "won_when_first": 3,
    "won_when_not_first": 3,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 25.7,
+   "scored_first_pct": 25.0,
    "win_pct_when_first": 33.3,
-   "win_pct_when_not_first": 11.5,
+   "win_pct_when_not_first": 11.1,
    "won_by_one_when_first_pct": 22.2
   },
   "Florida Panthers": {
@@ -8884,20 +8916,20 @@
    "won_by_one_when_first_pct": 26.7
   },
   "Anaheim Ducks": {
-   "gp": 35,
-   "scored_first": 20,
+   "gp": 36,
+   "scored_first": 21,
    "strengths": {
-    "EV": 12,
+    "EV": 13,
     "PP": 8,
     "SH": 0
    },
-   "won_when_first": 11,
+   "won_when_first": 12,
    "won_when_not_first": 5,
    "won_by_one_when_first": 5,
-   "scored_first_pct": 57.1,
-   "win_pct_when_first": 55.0,
+   "scored_first_pct": 58.3,
+   "win_pct_when_first": 57.1,
    "win_pct_when_not_first": 33.3,
-   "won_by_one_when_first_pct": 25.0
+   "won_by_one_when_first_pct": 23.8
   },
   "Vegas Golden Knights": {
    "gp": 33,
@@ -9076,20 +9108,20 @@
    "won_by_one_when_first_pct": 26.3
   },
   "New York Islanders": {
-   "gp": 32,
-   "scored_first": 19,
+   "gp": 33,
+   "scored_first": 20,
    "strengths": {
-    "EV": 17,
+    "EV": 18,
     "PP": 2,
     "SH": 0
    },
    "won_when_first": 13,
    "won_when_not_first": 2,
    "won_by_one_when_first": 7,
-   "scored_first_pct": 59.4,
-   "win_pct_when_first": 68.4,
+   "scored_first_pct": 60.6,
+   "win_pct_when_first": 65.0,
    "win_pct_when_not_first": 15.4,
-   "won_by_one_when_first_pct": 36.8
+   "won_by_one_when_first_pct": 35.0
   },
   "Ottawa Senators": {
    "gp": 36,
@@ -9124,7 +9156,7 @@
    "won_by_one_when_first_pct": 15.4
   },
   "Colorado Avalanche": {
-   "gp": 32,
+   "gp": 33,
    "scored_first": 16,
    "strengths": {
     "EV": 15,
@@ -9132,24 +9164,24 @@
     "SH": 0
    },
    "won_when_first": 14,
-   "won_when_not_first": 5,
+   "won_when_not_first": 6,
    "won_by_one_when_first": 3,
-   "scored_first_pct": 50.0,
+   "scored_first_pct": 48.5,
    "win_pct_when_first": 87.5,
-   "win_pct_when_not_first": 31.2,
+   "win_pct_when_not_first": 35.3,
    "won_by_one_when_first_pct": 18.8
   }
  },
  "league": {
-  "games": 539,
-  "games_with_goal": 537,
+  "games": 541,
+  "games_with_goal": 539,
   "shootouts": 43,
-  "home_scored_first": 264,
-  "first_team_won": 353,
+  "home_scored_first": 265,
+  "first_team_won": 354,
   "first_team_won_by_one": 113,
   "first_team_won_by_one_pct": 21.0,
   "strengths": {
-   "EV": 421,
+   "EV": 423,
    "PP": 108,
    "SH": 8
   },
@@ -9185,9 +9217,9 @@
    "avg_per_game": 0.31
   },
   "Vancouver Canucks": {
-   "games": 35,
+   "games": 36,
    "lead_changes": 10,
-   "avg_per_game": 0.29
+   "avg_per_game": 0.28
   },
   "Florida Panthers": {
    "games": 34,
@@ -9240,9 +9272,9 @@
    "avg_per_game": 0.32
   },
   "Anaheim Ducks": {
-   "games": 35,
+   "games": 36,
    "lead_changes": 22,
-   "avg_per_game": 0.63
+   "avg_per_game": 0.61
   },
   "Vegas Golden Knights": {
    "games": 33,
@@ -9300,9 +9332,9 @@
    "avg_per_game": 0.67
   },
   "New York Islanders": {
-   "games": 32,
-   "lead_changes": 11,
-   "avg_per_game": 0.34
+   "games": 33,
+   "lead_changes": 12,
+   "avg_per_game": 0.36
   },
   "Ottawa Senators": {
    "games": 36,
@@ -9315,9 +9347,9 @@
    "avg_per_game": 0.79
   },
   "Colorado Avalanche": {
-   "games": 32,
-   "lead_changes": 12,
-   "avg_per_game": 0.38
+   "games": 33,
+   "lead_changes": 13,
+   "avg_per_game": 0.39
   }
  }
 }
