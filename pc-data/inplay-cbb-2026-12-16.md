@@ -119,3 +119,5 @@ NEW IN-PLAY CBB: PLAY: Over 122.5 — UL Monroe at Louisiana (TRAILING FAVE) | p
 NEW IN-PLAY CBB: PLAY: Over 158.5 — Oral Roberts at Oklahoma St (TRAILING FAVE) | pregame favorite Oklahoma St trails at half (Oral Roberts leads); pace is slow (proj 152.0 vs live 158.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:45:02 ET
 ## 2026-12-16 20:45:30 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -110 — South Alabama at Arkansas St (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 141.5 (gap -21.5, bar 5) | H1 60 | as of 20:45:02 ET
+## 2026-12-16 20:47:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 125.5 -105 — Mercyhurst at Northwestern (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 125.5 (gap -15.5, bar 5) | H1 55 | as of 20:47:02 ET
