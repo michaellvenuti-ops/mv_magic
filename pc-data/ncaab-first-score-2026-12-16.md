@@ -46,3 +46,10 @@
 - 2026-12-16: Lipscomb Bisons @ Western Kentucky Hilltoppers — first: Western Kentucky Hilltoppers (2PT, 0:31 in); lead changes 0; final 81-97
 - 2026-12-16: Oral Roberts Golden Eagles @ Oklahoma State Cowboys — first: Oklahoma State Cowboys (2PT, 0:22 in); lead changes 2; final 64-79
 - 2026-12-16: South Alabama Jaguars @ Arkansas State Red Wolves — first: Arkansas State Red Wolves (3PT, 0:25 in); lead changes 4; final 53-83
+## 2026-12-16T22:41:28-05:00 -- NCAAB FIRST SCORE (PC): 6 new final(s) tallied; season 2202 games through 2026-12-16
+- 2026-12-16: San Francisco Dons @ Texas State Bobcats — first: Texas State Bobcats (FT, 1:21 in); lead changes 9; final 64-52
+- 2026-12-16: Texas Southern Tigers @ Minnesota Golden Gophers — first: Minnesota Golden Gophers (3PT, 0:53 in); lead changes 10; final 55-72
+- 2026-12-16: Colorado Christian Cougars @ Denver Pioneers — first: Colorado Christian Cougars (2PT, 0:18 in); lead changes 5; final 40-71
+- 2026-12-16: Winthrop Eagles @ North Texas Mean Green — first: North Texas Mean Green (2PT, 1:07 in); lead changes 4; final 67-74
+- 2026-12-16: Mercyhurst Lakers @ Northwestern Wildcats — first: Northwestern Wildcats (FT, 0:20 in); lead changes 2; final 67-75
+- 2026-12-16: UL Monroe Warhawks @ Louisiana Ragin' Cajuns — first: Louisiana Ragin' Cajuns (2PT, 0:18 in); lead changes 9; final 58-56
