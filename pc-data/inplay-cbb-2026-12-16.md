@@ -141,3 +141,5 @@ NEW IN-PLAY CBB: PLAY: Under 138.5 -107 — Portland at Utah (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Under 141.5 -120 — Long Island at Louisville (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 21:55:02 ET
 ## 2026-12-16 22:02:12 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 162.5 -116 — Memphis at Texas (PACE) | pace proj 150.0 (H1 75 x 2) vs live total 162.5 (gap -12.5, bar 5) | H1 75 | as of 22:02:10 ET
+## 2026-12-16 23:28:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 171.5 — Southern at Oregon (2ND BITE) | 1H total 88 cleared implied 1H line 77.75 by +10.2; pace proj 176.0 vs live total 171.5 -- take the Over again at the half | H1 88 | as of 23:28:02 ET
