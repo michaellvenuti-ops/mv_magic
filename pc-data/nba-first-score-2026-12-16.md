@@ -4,3 +4,7 @@
 - 2026-12-16: LA Clippers @ Charlotte Hornets — first: Charlotte Hornets (2PT, 0:09 in); lead changes 6; final 86-109
 - 2026-12-16: Phoenix Suns @ Detroit Pistons — first: Detroit Pistons (3PT, 0:18 in); lead changes 5; final 120-108
 - 2026-12-16: Golden State Warriors @ Indiana Pacers — first: Golden State Warriors (2PT, 1:00 in); lead changes 5; final 106-129
+## 2026-12-16T22:03:05-05:00 -- NBA FIRST SCORE (PC): 3 new final(s) tallied; season 375 games through 2026-12-16
+- 2026-12-16: Washington Wizards @ Boston Celtics — first: Boston Celtics (FT, 0:19 in); lead changes 18; final 114-119
+- 2026-12-16: Cleveland Cavaliers @ Orlando Magic — first: Cleveland Cavaliers (2PT, 0:17 in); lead changes 4; final 130-112
+- 2026-12-16: San Antonio Spurs @ Toronto Raptors — first: San Antonio Spurs (2PT, 0:20 in); lead changes 10; final 106-93
