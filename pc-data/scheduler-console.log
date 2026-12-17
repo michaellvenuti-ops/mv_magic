@@ -29126,3 +29126,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 04:03:47 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 497410 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-17 04:06:32 ET] dh_game_middles.py: OK in 106s — game-middles: no new qualifying middles.
 [2026-12-17 04:06:32 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 04:08:09 ET] sync_to_github.py: OK in 97s —   ok: team-total-middles-board-pc.html
+[2026-12-17 04:08:09 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-17 04:10:59 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 04:12:22 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 137 events (55 with odds), db total 497547 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 04:15:03 ET] dh_key_number_middles.py: OK in 161s — key-number-middles: 73 basketball rows excluded (football-only rule).
+[2026-12-17 04:15:07 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 04:15:07 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 20.5/24.5 sits at -2.6c vs
+[2026-12-17 04:15:08 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 04:15:09 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 04:15:10 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 04:15:12 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2209 total tallied.
+[2026-12-17 04:15:13 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-17 04:15:13 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-17; skipping.
+[2026-12-17 04:15:14 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-17 04:18:39 ET] odds_recorder.py: OK in 55s — SUMMARY: recorded 137 events (55 with odds), db total 497684 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-17 04:18:39 ET] syncing to GitHub (regular 10-minute sync)
