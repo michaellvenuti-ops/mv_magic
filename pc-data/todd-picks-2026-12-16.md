@@ -9,3 +9,5 @@ NEW TODD PLAY: 1st Half Total 41.5 -135 :: raw: "@everyone ov41.5 -135 tt 1h tem
 NEW TODD PLAY: 1st Half Total 51.5 100 :: raw: "@everyone ov51.5 even 1h tt Miami" :: msg 1582913346083094751 :: posted 2026-12-17T00:12:30.814Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 19:16:20 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 156.5 -114 :: raw: "@everyone ov156.5 Columbia -114 (yes a second bet on same thing" :: msg 1582914260898553897 :: posted 2026-12-17T00:16:08.923Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 19:33:57 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 74.5 -114 :: raw: "@everyone ov74.5 -114 1h b green" :: msg 1582918627613610046 :: posted 2026-12-17T00:33:30.029Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
