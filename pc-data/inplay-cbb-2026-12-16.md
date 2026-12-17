@@ -95,3 +95,5 @@ NEW IN-PLAY CBB: PLAY: Over 173.5 — Stetson at Wright St (2ND BITE) | 1H total
 NEW IN-PLAY CBB: PLAY: Under 150.5 — UNC Asheville at Queens (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 150.5 (gap -18.5, bar 5) | H1 66 | as of 20:05:02 ET
 ## 2026-12-16 20:07:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 146.5 — Alcorn St at Miami (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 146.5 (gap -18.5, bar 5) | H1 64 | as of 20:07:02 ET
+## 2026-12-16 20:07:28 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 — UNC Asheville at Queens (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 150.5 (gap -18.5, bar 5) | H1 66 | as of 20:07:02 ET
