@@ -123,3 +123,5 @@ NEW IN-PLAY CBB: PLAY: Under 141.5 -110 — South Alabama at Arkansas St (PACE) 
 NEW IN-PLAY CBB: PLAY: Under 125.5 -105 — Mercyhurst at Northwestern (PACE) | pace proj 110.0 (H1 55 x 2) vs live total 125.5 (gap -15.5, bar 5) | H1 55 | as of 20:47:02 ET
 ## 2026-12-16 20:49:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 127.5 -120 — Bellarmine at S Indiana (TRAILING FAVE) | pregame favorite Bellarmine trails at half (S Indiana leads); pace is slow (proj 110.0 vs live 127.5) — the comeback-fave rule bets Over anyway | H1 55 | as of 20:49:02 ET
+## 2026-12-16 20:50:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -120 — Morehead St at Tennessee (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:50:02 ET
