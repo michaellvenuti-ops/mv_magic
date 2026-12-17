@@ -29514,3 +29514,18 @@
 [2026-12-17 11:16:45 ET] rlm.py: OK in 4s
 [2026-12-17 11:16:48 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
 [2026-12-17 11:16:48 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 11:19:23 ET] sync_to_github.py: OK in 155s —   ok: team-total-middles-board-pc.html
+[2026-12-17 11:19:42 ET] notify.py: OK in 19s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 11:20:48 ET] odds_recorder.py: OK in 36s — SUMMARY: recorded 96 events (80 with odds), db total 505818 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 11:22:01 ET] dh_prop_middles.py: OK in 73s — PROP MIDDLE CLEAN : NFL BAL Ravens PIT Steelers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Pass Yds J. Brissett Under 245.5 / Alt Pass Yds J. Brissett 240+ / tab
+[2026-12-17 11:23:58 ET] dh_sog_middles.py: OK in 117s — - 0 deliverables this run
+[2026-12-17 11:26:47 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 11:26:52 ET] rb_rushing.py: OK in 5s — qualifiers: 46; flags: 0
+[2026-12-17 11:28:25 ET] odds_recorder.py: OK in 63s — SUMMARY: recorded 96 events (80 with odds), db total 505914 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 11:31:32 ET] dh_key_number_middles.py: OK in 157s — key-number-middles: 95 basketball rows excluded (football-only rule).
+[2026-12-17 11:31:34 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 11:31:35 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 20.5/24.5 sits at -1.6c vs
+[2026-12-17 11:31:35 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 11:31:37 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 11:31:38 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 11:31:38 ET] syncing to GitHub (regular 10-minute sync)
