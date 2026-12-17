@@ -23,3 +23,5 @@ NEW TODD PLAY: Moneyline -136 :: raw: "@everyone ucf -136 ml" :: msg 15829325288
 NEW TODD PLAY: Spread -10.5 -110 :: raw: "@everyone Texas st -10.5 -110" :: msg 1582936523093971075 :: posted 2026-12-17T01:44:36.644Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 20:54:30 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 169.5 -110 :: raw: "@everyone un169.5 -110 b green" :: msg 1582938952846016543 :: posted 2026-12-17T01:54:15.942Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 21:44:25 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 42.5 -130 :: raw: "@everyone ov42.5 -130 1h tt Texas ..risk 1 for .77" :: msg 1582951514253692950 :: posted 2026-12-17T02:44:10.815Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
