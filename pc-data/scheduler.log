@@ -29756,3 +29756,17 @@
 [2026-12-17 15:16:27 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 149s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-17 15:17:54 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 96 events (80 with odds), db total 509370 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 15:17:54 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 15:19:43 ET] sync_to_github.py: OK in 109s —   ok: team-total-middles-board-pc.html
+[2026-12-17 15:19:43 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-17 15:20:46 ET] hung_number.py: FAILED (exit 2) in 32s — write state. Re-run with --dump and send the dump file.
+[2026-12-17 15:20:49 ET] rlm.py: OK in 3s
+[2026-12-17 15:20:51 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-17 15:24:07 ET] dh_key_number_middles.py: OK in 165s — key-number-middles: 26 basketball rows excluded (football-only rule).
+[2026-12-17 15:24:08 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 15:24:10 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 17.5/20.5 sits at -2.9c vs
+[2026-12-17 15:24:11 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 15:25:34 ET] odds_recorder.py: OK in 54s — SUMMARY: recorded 96 events (80 with odds), db total 509466 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 15:25:36 ET] wide_builds.py: OK in 1s — wide_builds: 1 qualifying builds, 0 NEW (banked wide-builds-2026-12-17.md)
+[2026-12-17 15:26:07 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 15:26:08 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 15:30:08 ET] syncing to GitHub (regular 10-minute sync)
