@@ -19,3 +19,23 @@
 - 2026-12-16: UT Martin Skyhawks @ Penn State Nittany Lions — first: Penn State Nittany Lions (2PT, 0:41 in); lead changes 2; final 67-85
 - 2026-12-16: Akron Zips @ Buffalo Bulls — first: Akron Zips (FT, 0:38 in); lead changes 2; final 85-73
 - 2026-12-16: Sacred Heart Pioneers @ Georgetown Hoyas — first: Georgetown Hoyas (2PT, 0:12 in); lead changes 10; final 79-97
+## 2026-12-16T21:27:52-05:00 -- NCAAB FIRST SCORE (PC): 19 new final(s) tallied; season 2190 games through 2026-12-16
+- 2026-12-16: Alcorn State Braves @ Miami Hurricanes — first: Miami Hurricanes (2PT, 0:22 in); lead changes 0; final 56-119
+- 2026-12-16: Miami (OH) RedHawks @ Bowling Green Falcons — first: Bowling Green Falcons (2PT, 0:36 in); lead changes 9; final 86-83
+- 2026-12-16: Ohio Bobcats @ Ball State Cardinals — first: Ohio Bobcats (2PT, 0:44 in); lead changes 6; final 83-78
+- 2026-12-16: Northern Arizona Lumberjacks @ West Virginia Mountaineers — first: Northern Arizona Lumberjacks (2PT, 1:14 in); lead changes 3; final 65-82
+- 2026-12-16: Mid Atlantic Christian Mustangs @ Hampton Pirates — first: Mid Atlantic Christian Mustangs (3PT, 0:20 in); lead changes 1; final 59-122
+- 2026-12-16: Alabama State Hornets @ West Florida Argonauts — first: Alabama State Hornets (3PT, 0:24 in); lead changes 12; final 58-57
+- 2026-12-16: Stetson Hatters @ Wright State Raiders — first: Wright State Raiders (FT, 0:21 in); lead changes 8; final 79-94
+- 2026-12-16: UNC Asheville Bulldogs @ Queens University Royals — first: UNC Asheville Bulldogs (2PT, 0:47 in); lead changes 5; final 58-76
+- 2026-12-16: Florida International Panthers @ UCF Knights — first: Florida International Panthers (3PT, 0:05 in); lead changes 10; final 85-76
+- 2026-12-16: Longwood Lancers @ Elon Phoenix — first: Elon Phoenix (3PT, 0:23 in); lead changes 12; final 85-90
+- 2026-12-16: Maryland Eastern Shore Hawks @ Saint Joseph's Hawks — first: Maryland Eastern Shore Hawks (2PT, 0:49 in); lead changes 1; final 41-77
+- 2026-12-16: Old Dominion Monarchs @ Marshall Thundering Herd — first: Marshall Thundering Herd (3PT, 0:38 in); lead changes 0; final 75-88
+- 2026-12-16: Coastal Carolina Chanticleers @ Georgia Southern Eagles — first: Georgia Southern Eagles (3PT, 0:14 in); lead changes 1; final 90-77
+- 2026-12-16: Charleston Southern Buccaneers @ North Florida Ospreys — first: North Florida Ospreys (2PT, 0:25 in); lead changes 10; final 86-91
+- 2026-12-16: UAlbany Great Danes @ St. Bonaventure Bonnies — first: St. Bonaventure Bonnies (2PT, 0:55 in); lead changes 0; final 60-77
+- 2026-12-16: Canisius Golden Griffins @ Syracuse Orange — first: Syracuse Orange (FT, 0:42 in); lead changes 0; final 47-104
+- 2026-12-16: Jacksonville Dolphins @ Florida State Seminoles — first: Florida State Seminoles (FT, 0:18 in); lead changes 0; final 71-84
+- 2026-12-16: Alabama Crimson Tide @ South Florida Bulls — first: South Florida Bulls (2PT, 0:26 in); lead changes 7; final 102-91
+- 2026-12-16: South Carolina Upstate Spartans @ Butler Bulldogs — first: Butler Bulldogs (2PT, 1:35 in); lead changes 0; final 48-88
