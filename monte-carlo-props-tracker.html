@@ -15,7 +15,7 @@ th{background:#161b22;color:#9da7b3}
 </style></head><body>
 <h1>Monte Carlo Props Tracker</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 17, 2026 by Mac</p>
-<div class="sub">Mack player-prop Monte Carlo sims — NBA live, NFL blocked, MLB out of season. Paper only, $100 flat. Updated 2026-12-17 09:44 AM ET.</div>
+<div class="sub">Mack player-prop Monte Carlo sims — NBA live, NFL blocked, MLB out of season. Paper only, $100 flat. Updated 2026-12-17 01:11 PM ET.</div>
 <div class="box"><b>How it works (Mack, Vol. 2 — player-prop Monte Carlo sims, in Python).</b>
 A SECOND OPINION on props, not a copy of the Sixers Normal model. For each player and each of
 points / rebounds / assists (plus PRA where posted), the sim draws 10,000 versions of tonight:
@@ -42,38 +42,82 @@ the same rejection applies here — the last-10 rate is the flagger.</i></div>
 <tr><td>NFL</td><td>PFR 403 / ESPN gamelog API 404 / ESPN HTML gamelog empty — no proven game-log source (2026-11-23)</td></tr>
 <tr><td>MLB</td><td>Out of season (Nov-Mar) — no games until spring</td></tr>
 </table></div>
-<h2>2026-12-16</h2>
+<h2>2026-12-17</h2>
 <div class="sub">Lines: HaterPicks (best price per side, tracked US books) (opponent-adjusted)</div>
-<h2>Flags today</h2><p>No flags today.</p>
-<h2>Washington Wizards @ Boston Celtics</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<h2>Flags today</h2><div class="wrap"><table><tr><th>Player</th><th>Prop</th><th>Side</th><th>Line</th><th>Price / Book</th><th>Sim mean (sd)</th><th>Model prob</th><th>Edge</th><th>Status</th></tr>
+<tr><td>Deni Avdija</td><td>REB</td><td class="flag">Over</td><td>7.5</td><td>120 DraftKings</td><td>8.8 (sd 4.6)</td><td>57.8%</td><td>+12.4%</td><td></td></tr>
+<tr><td>Deni Avdija</td><td>AST</td><td class="flag">Under</td><td>6.5</td><td>110 DraftKings and 1 other</td><td>6.2 (sd 3.3)</td><td>56.2%</td><td>+8.6%</td><td></td></tr>
+<tr><td>Ja Morant</td><td>PTS</td><td class="flag">Under</td><td>21.5</td><td>-135 BetMGM</td><td>18.1 (sd 5.7)</td><td>74.1%</td><td>+16.7%</td><td></td></tr>
+<tr><td>Ja Morant</td><td>REB</td><td class="flag">Under</td><td>3.5</td><td>-125 theScore Bet and 3 others</td><td>2.8 (sd 1.8)</td><td>66.4%</td><td>+10.8%</td><td></td></tr>
+<tr><td>Ja Morant</td><td>AST</td><td class="flag">Under</td><td>6.5</td><td>-125 theScore Bet</td><td>4.6 (sd 3.1)</td><td>73.8%</td><td>+18.2%</td><td></td></tr>
+<tr><td>Ja Morant</td><td>PRA</td><td class="flag">Under</td><td>31.5</td><td>-125 BetMGM</td><td>25.3 (sd 7.8)</td><td>79.5%</td><td>+23.9%</td><td></td></tr>
+<tr><td>Pascal Siakam</td><td>PTS</td><td class="flag">Under</td><td>22.5</td><td>-118 BetMGM</td><td>20.4 (sd 6.7)</td><td>64.1%</td><td>+10.0%</td><td></td></tr>
+<tr><td>Pascal Siakam</td><td>REB</td><td class="flag">Under</td><td>5.5</td><td>-140 BetMGM</td><td>4.4 (sd 2.2)</td><td>70.0%</td><td>+11.7%</td><td></td></tr>
+<tr><td>Pascal Siakam</td><td>AST</td><td class="flag">Under</td><td>3.5</td><td>-145 Hard Rock</td><td>3.1 (sd 1.3)</td><td>65.2%</td><td>+6.0%</td><td></td></tr>
+<tr><td>Pascal Siakam</td><td>PRA</td><td class="flag">Under</td><td>31.5</td><td>-125 BetMGM</td><td>27.7 (sd 7.0)</td><td>72.0%</td><td>+16.4%</td><td></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>PTS</td><td class="flag">Over</td><td>13.5</td><td>-105 DraftKings and 1 other</td><td>16.3 (sd 7.0)</td><td>64.2%</td><td>+13.0%</td><td></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>AST</td><td class="flag">Under</td><td>1.5</td><td>-175 DraftKings</td><td>1.1 (sd 0.9)</td><td>70.6%</td><td>+7.0%</td><td></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>PRA</td><td class="flag">Over</td><td>18.5</td><td>-120 FanDuel</td><td>21.6 (sd 7.1)</td><td>65.0%</td><td>+10.5%</td><td></td></tr>
+<tr><td>Cooper Flagg</td><td>AST</td><td class="flag">Over</td><td>7.5</td><td>-140 BetMGM</td><td>8.8 (sd 3.0)</td><td>65.7%</td><td>+7.4%</td><td></td></tr>
+<tr><td>Kyrie Irving</td><td>PTS</td><td class="flag">Under</td><td>20.5</td><td>-137 Sleeper</td><td>16.8 (sd 6.7)</td><td>73.2%</td><td>+15.4%</td><td> <span class="tag">QUESTIONABLE</span></td></tr>
+<tr><td>Tyrese Maxey</td><td>PTS</td><td class="flag">Under</td><td>23.5</td><td>-110 Hard Rock</td><td>21.7 (sd 6.1)</td><td>63.3%</td><td>+10.9%</td><td></td></tr>
+<tr><td>Tyrese Maxey</td><td>PRA</td><td class="flag">Under</td><td>31.5</td><td>-105 theScore Bet</td><td>29.9 (sd 8.5)</td><td>59.1%</td><td>+7.8%</td><td></td></tr>
+<tr><td>Joel Embiid</td><td>AST</td><td class="flag">Over</td><td>4.5</td><td>130 FanDuel</td><td>5.1 (sd 2.7)</td><td>57.5%</td><td>+14.0%</td><td></td></tr>
+<tr><td>Joel Embiid</td><td>PRA</td><td class="flag">Over</td><td>32.5</td><td>-120 BetMGM</td><td>35.9 (sd 8.3)</td><td>64.2%</td><td>+9.6%</td><td></td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>PTS</td><td class="flag">Under</td><td>22.5</td><td>-115 Hard Rock</td><td>19.5 (sd 6.1)</td><td>69.7%</td><td>+16.2%</td><td></td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>REB</td><td class="flag">Under</td><td>3.5</td><td>-138 DraftKings</td><td>2.9 (sd 1.2)</td><td>70.3%</td><td>+12.4%</td><td></td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>PRA</td><td class="flag">Under</td><td>28.5</td><td>-105 BetMGM</td><td>25.1 (sd 5.9)</td><td>72.6%</td><td>+21.4%</td><td></td></tr>
+<tr><td>Jamal Murray</td><td>REB</td><td class="flag">Under</td><td>4.5</td><td>-120 BetMGM</td><td>3.3 (sd 1.4)</td><td>81.9%</td><td>+27.4%</td><td></td></tr>
+<tr><td>Jamal Murray</td><td>AST</td><td class="flag">Under</td><td>5.5</td><td>-118 DraftKings</td><td>4.5 (sd 2.2)</td><td>68.5%</td><td>+14.4%</td><td></td></tr>
+<tr><td>Christian Braun</td><td>PTS</td><td class="flag">Over</td><td>12.5</td><td>-115 BetMGM</td><td>13.9 (sd 5.7)</td><td>58.5%</td><td>+5.1%</td><td></td></tr>
+<tr><td>Christian Braun</td><td>AST</td><td class="flag">Over</td><td>2.5</td><td>102 FanDuel</td><td>2.9 (sd 1.2)</td><td>62.0%</td><td>+12.5%</td><td></td></tr>
 </table></div>
-<h2>LA Clippers @ Charlotte Hornets</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<h2>Portland Trail Blazers @ Indiana Pacers</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<tr><td>Deni Avdija</td><td>PTS</td><td>24.5</td><td>7.8</td><td>24.4</td><td>25.5</td><td>Over -108 DraftKings / Under -110 theScore Bet</td><td>42.9%</td><td>-9.1% / +4.8%</td><td>&mdash;</td></tr>
+<tr><td>Deni Avdija</td><td>REB</td><td>8.8</td><td>4.6</td><td>8.1</td><td>7.5</td><td>Over 120 DraftKings / Under -145 Hard Rock</td><td>57.8%</td><td>+12.4% / -17.0%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Deni Avdija</td><td>AST</td><td>6.2</td><td>3.3</td><td>6.4</td><td>6.5</td><td>Over -125 BetMGM / Under 110 DraftKings and 1 other</td><td>43.8%</td><td>-11.7% / +8.6%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Deni Avdija</td><td>PRA</td><td>39.3</td><td>10.5</td><td>38.9</td><td>39.5</td><td>Over -114 DraftKings / Under -110 theScore Bet</td><td>46.5%</td><td>-6.7% / +1.1%</td><td>&mdash;</td></tr>
+<tr><td>Ja Morant</td><td>PTS</td><td>18.1</td><td>5.7</td><td>17.8</td><td>21.5</td><td>Over 100 BetMGM / Under -135 BetMGM</td><td>25.9%</td><td>-24.1% / +16.7%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Ja Morant</td><td>REB</td><td>2.8</td><td>1.8</td><td>2.7</td><td>3.5</td><td>Over 101 DraftKings / Under -125 theScore Bet and 3 others</td><td>33.6%</td><td>-16.1% / +10.8%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Ja Morant</td><td>AST</td><td>4.6</td><td>3.1</td><td>4.3</td><td>6.5</td><td>Over 105 BetMGM / Under -125 theScore Bet</td><td>26.2%</td><td>-22.6% / +18.2%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Ja Morant</td><td>PRA</td><td>25.3</td><td>7.8</td><td>24.8</td><td>31.5</td><td>Over -105 BetMGM / Under -125 BetMGM</td><td>20.5%</td><td>-30.7% / +23.9%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Pascal Siakam</td><td>PTS</td><td>20.4</td><td>6.7</td><td>20.7</td><td>22.5</td><td>Over 100 FanDuel / Under -118 BetMGM</td><td>35.9%</td><td>-14.1% / +10.0%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Pascal Siakam</td><td>REB</td><td>4.4</td><td>2.2</td><td>4.5</td><td>5.5</td><td>Over 115 Hard Rock and 1 other / Under -140 BetMGM</td><td>30.0%</td><td>-16.5% / +11.7%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Pascal Siakam</td><td>AST</td><td>3.1</td><td>1.3</td><td>3.0</td><td>3.5</td><td>Over 130 BetMGM / Under -145 Hard Rock</td><td>34.8%</td><td>-8.7% / +6.0%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Pascal Siakam</td><td>PRA</td><td>27.7</td><td>7.0</td><td>28.2</td><td>31.5</td><td>Over -105 BetMGM / Under -125 BetMGM</td><td>28.1%</td><td>-23.2% / +16.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>PTS</td><td>16.3</td><td>7.0</td><td>16.4</td><td>13.5</td><td>Over -105 DraftKings and 1 other / Under -115 Hard Rock</td><td>64.2%</td><td>+13.0% / -17.7%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>REB</td><td>4.2</td><td>1.5</td><td>4.1</td><td>4.5</td><td>Over 122 DraftKings / Under -140 BetMGM</td><td>40.4%</td><td>-4.6% / +1.3%</td><td>&mdash;</td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>AST</td><td>1.1</td><td>0.9</td><td>1.0</td><td>1.5</td><td>Over 145 BetMGM / Under -175 DraftKings</td><td>29.4%</td><td>-11.4% / +7.0%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Kelly Oubre Jr.</td><td>PRA</td><td>21.6</td><td>7.1</td><td>21.5</td><td>18.5</td><td>Over -120 FanDuel / Under -105 theScore Bet</td><td>65.0%</td><td>+10.5% / -16.3%</td><td><span class="flag">Over</span></td></tr>
 </table></div>
-<h2>Phoenix Suns @ Detroit Pistons</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<h2>Dallas Mavericks @ Philadelphia 76ers</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<tr><td>Cooper Flagg</td><td>PTS</td><td>28.5</td><td>6.0</td><td>28.6</td><td>27.5</td><td>Over -108 FanDuel / Under -112 DraftKings</td><td>54.8%</td><td>+2.9% / -7.6%</td><td>&mdash;</td></tr>
+<tr><td>Cooper Flagg</td><td>REB</td><td>6.6</td><td>1.5</td><td>6.6</td><td>6.5</td><td>Over -114 FanDuel / Under -105 Hard Rock</td><td>50.1%</td><td>-3.2% / -1.3%</td><td>&mdash;</td></tr>
+<tr><td>Cooper Flagg</td><td>AST</td><td>8.8</td><td>3.0</td><td>8.9</td><td>7.5</td><td>Over -140 BetMGM / Under 108 FanDuel</td><td>65.7%</td><td>+7.4% / -13.8%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Cooper Flagg</td><td>PRA</td><td>43.9</td><td>7.6</td><td>44.1</td><td>42.5</td><td>Over -114 FanDuel / Under -107 DraftKings</td><td>55.7%</td><td>+2.4% / -7.4%</td><td>&mdash;</td></tr>
+<tr><td>Kyrie Irving <span class="tag">QUESTIONABLE</span></td><td>PTS</td><td>16.8</td><td>6.7</td><td>17.2</td><td>20.5</td><td>Over -120 Sleeper / Under -137 Sleeper</td><td>26.8%</td><td>-27.7% / +15.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Tyrese Maxey</td><td>PTS</td><td>21.7</td><td>6.1</td><td>21.6</td><td>23.5</td><td>Over -110 theScore Bet / Under -110 Hard Rock</td><td>36.7%</td><td>-15.7% / +10.9%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Tyrese Maxey</td><td>REB</td><td>3.6</td><td>2.7</td><td>3.4</td><td>3.5</td><td>Over 125 Hard Rock / Under -160 Hard Rock and 2 others</td><td>47.9%</td><td>+3.5% / -9.5%</td><td>&mdash;</td></tr>
+<tr><td>Tyrese Maxey</td><td>AST</td><td>4.9</td><td>2.4</td><td>4.7</td><td>4.5</td><td>Over -145 BetMGM / Under 120 theScore Bet</td><td>55.7%</td><td>-3.5% / -1.2%</td><td>&mdash;</td></tr>
+<tr><td>Tyrese Maxey</td><td>PRA</td><td>29.9</td><td>8.5</td><td>29.7</td><td>31.5</td><td>Over -114 FanDuel / Under -105 theScore Bet</td><td>40.9%</td><td>-12.3% / +7.8%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Joel Embiid</td><td>PTS</td><td>21.7</td><td>7.9</td><td>21.5</td><td>20.5</td><td>Over -104 FanDuel / Under -110 theScore Bet</td><td>54.9%</td><td>+3.9% / -7.3%</td><td>&mdash;</td></tr>
+<tr><td>Joel Embiid</td><td>REB</td><td>9.0</td><td>3.8</td><td>8.9</td><td>8.5</td><td>Over -105 BetMGM / Under -115 Hard Rock</td><td>54.6%</td><td>+3.3% / -8.0%</td><td>&mdash;</td></tr>
+<tr><td>Joel Embiid</td><td>AST</td><td>5.1</td><td>2.7</td><td>5.2</td><td>4.5</td><td>Over 130 FanDuel / Under -150 DraftKings</td><td>57.5%</td><td>+14.0% / -17.5%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Joel Embiid</td><td>PRA</td><td>35.9</td><td>8.3</td><td>35.6</td><td>32.5</td><td>Over -120 BetMGM / Under -110 BetMGM</td><td>64.2%</td><td>+9.6% / -16.6%</td><td><span class="flag">Over</span></td></tr>
 </table></div>
-<h2>Golden State Warriors @ Indiana Pacers</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Cleveland Cavaliers @ Orlando Magic</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Dallas Mavericks @ Brooklyn Nets</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>San Antonio Spurs @ Toronto Raptors</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Utah Jazz @ Chicago Bulls</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Miami Heat @ Memphis Grizzlies</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>New York Knicks @ New Orleans Pelicans</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Sacramento Kings @ Oklahoma City Thunder</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-</table></div>
-<h2>Milwaukee Bucks @ Houston Rockets</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
-<tr><td>Kevin Durant</td><td>PTS</td><td>24.0</td><td>7.4</td><td>22.3</td><td>22.5</td><td>Over -120 BetMGM / Under -106 DraftKings</td><td>56.6%</td><td>+2.0% / -8.0%</td><td>&mdash;</td></tr>
-<tr><td>Kevin Durant</td><td>REB</td><td>5.1</td><td>3.1</td><td>5.1</td><td>5.5</td><td>Over 102 FanDuel / Under -125 theScore Bet and 1 other</td><td>43.5%</td><td>-6.0% / +0.9%</td><td>&mdash;</td></tr>
-<tr><td>Kevin Durant</td><td>AST</td><td>4.3</td><td>2.5</td><td>4.3</td><td>4.5</td><td>Over 120 Hard Rock / Under -138 DraftKings</td><td>45.7%</td><td>+0.2% / -3.6%</td><td>&mdash;</td></tr>
-<tr><td>Kevin Durant</td><td>PRA</td><td>34.1</td><td>10.3</td><td>31.7</td><td>32.5</td><td>Over -120 BetMGM / Under -104 FanDuel</td><td>54.7%</td><td>+0.2% / -5.7%</td><td>&mdash;</td></tr>
-</table></div>
-<h2>Los Angeles Lakers @ Minnesota Timberwolves</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<h2>Atlanta Hawks @ Denver Nuggets</h2><div class="wrap"><table><tr><th>Player</th><th>Stat</th><th>Sim mean</th><th>Sim SD</th><th>Last-10 mean</th><th>Line</th><th>Over / Under</th><th>P(Over)</th><th>Edge O / U</th><th>Flag</th></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>PTS</td><td>19.5</td><td>6.1</td><td>18.9</td><td>22.5</td><td>Over -105 theScore Bet / Under -115 Hard Rock</td><td>30.3%</td><td>-20.9% / +16.2%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>REB</td><td>2.9</td><td>1.2</td><td>2.9</td><td>3.5</td><td>Over 110 Hard Rock and 2 others / Under -138 DraftKings</td><td>29.6%</td><td>-18.0% / +12.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>AST</td><td>2.6</td><td>0.8</td><td>2.6</td><td>2.5</td><td>Over -150 theScore Bet / Under 120 Hard Rock and 1 other</td><td>53.2%</td><td>-6.8% / +1.3%</td><td>&mdash;</td></tr>
+<tr><td>Nickeil Alexander-Walker</td><td>PRA</td><td>25.1</td><td>5.9</td><td>24.4</td><td>28.5</td><td>Over -120 theScore Bet / Under -105 BetMGM</td><td>27.4%</td><td>-27.2% / +21.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Jamal Murray</td><td>PTS</td><td>25.2</td><td>10.1</td><td>25.5</td><td>23.5</td><td>Over -118 FanDuel / Under -105 DraftKings and 1 other</td><td>55.8%</td><td>+1.7% / -7.0%</td><td>&mdash;</td></tr>
+<tr><td>Jamal Murray</td><td>REB</td><td>3.3</td><td>1.4</td><td>3.2</td><td>4.5</td><td>Over 107 DraftKings / Under -120 BetMGM</td><td>18.1%</td><td>-30.2% / +27.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Jamal Murray</td><td>AST</td><td>4.5</td><td>2.2</td><td>4.4</td><td>5.5</td><td>Over 102 FanDuel / Under -118 DraftKings</td><td>31.4%</td><td>-18.1% / +14.4%</td><td><span class="flag">Under</span></td></tr>
+<tr><td>Jamal Murray</td><td>PRA</td><td>32.8</td><td>10.4</td><td>33.1</td><td>33.5</td><td>Over -122 FanDuel / Under -105 theScore Bet</td><td>46.0%</td><td>-9.0% / +2.8%</td><td>&mdash;</td></tr>
+<tr><td>Christian Braun</td><td>PTS</td><td>13.9</td><td>5.7</td><td>13.8</td><td>12.5</td><td>Over -115 BetMGM / Under 101 DraftKings</td><td>58.5%</td><td>+5.1% / -8.3%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Christian Braun</td><td>REB</td><td>4.8</td><td>2.2</td><td>4.8</td><td>4.5</td><td>Over -125 BetMGM / Under 106 FanDuel</td><td>55.6%</td><td>+0.0% / -4.1%</td><td>&mdash;</td></tr>
+<tr><td>Christian Braun</td><td>AST</td><td>2.9</td><td>1.2</td><td>2.8</td><td>2.5</td><td>Over 102 FanDuel / Under -110 BetMGM</td><td>62.0%</td><td>+12.5% / -14.4%</td><td><span class="flag">Over</span></td></tr>
+<tr><td>Christian Braun</td><td>PRA</td><td>21.5</td><td>6.9</td><td>21.4</td><td>20.5</td><td>Over -105 BetMGM / Under -109 DraftKings</td><td>54.8%</td><td>+3.6% / -7.0%</td><td>&mdash;</td></tr>
 </table></div>
 <h2>Graded flags</h2><div class="wrap"><table><tr><th>Date</th><th>Player</th><th>Prop</th><th>Side</th><th>Line</th><th>Price</th><th>Actual</th><th>Result</th><th>Money</th></tr>
 <tr><td>2026-12-15</td><td>Ja Morant</td><td>PRA</td><td>Under</td><td>29.5</td><td>-106 FanDuel</td><td>32.0</td><td class="loss">L</td><td>$-100.00</td></tr>
