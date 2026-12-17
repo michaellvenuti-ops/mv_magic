@@ -3,3 +3,5 @@
 NEW TODD PLAY: Total 150.5 -120 :: raw: "@everyone ov150.5 -120 Columbia (at the half" :: msg 1582905714370674761 :: posted 2026-12-16T23:42:11.272Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-16 18:59:23 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 64.5 -110 :: raw: "@everyone ov64.5 -110 1h Rutgers" :: msg 1582910027683856435 :: posted 2026-12-16T23:59:19.646Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-16 19:03:47 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 41.5 -135 :: raw: "@everyone ov41.5 -135 tt 1h temple ..risk 1 for .74 (edited) Wednesday, December 16, 2026 at 7:03 PM" :: msg 1582911041698799637 :: posted 2026-12-17T00:03:21.406Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
