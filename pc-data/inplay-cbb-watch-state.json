@@ -1104,7 +1104,8 @@
    "pregame_total": 135.5,
    "alerted_at": "2026-12-16T19:23:04",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 138.5 -115 \u2014 Saint Peter's at Rutgers (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 138.5 (gap -12.5, bar 5) | H1 63 | as of 19:23:03 ET"
+   "alert_detail": "PLAY: Under 138.5 -115 \u2014 Saint Peter's at Rutgers (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 138.5 (gap -12.5, bar 5) | H1 63 | as of 19:23:03 ET",
+   "final": true
   },
   "401926115": {
    "matchup": "TN Wesleyan at Furman",
@@ -1151,7 +1152,8 @@
    "pregame_total": 143.5,
    "alerted_at": "2026-12-16T19:35:03",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 148.5 -115 \u2014 Akron at Buffalo (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 148.5 (gap -8.5, bar 5) | H1 70 | as of 19:35:02 ET"
+   "alert_detail": "PLAY: Under 148.5 -115 \u2014 Akron at Buffalo (PACE) | pace proj 140.0 (H1 70 x 2) vs live total 148.5 (gap -8.5, bar 5) | H1 70 | as of 19:35:02 ET",
+   "final": true
   },
   "401909521": {
    "matchup": "Sacred Heart at Georgetown",
@@ -1458,12 +1460,15 @@
   "401911949": {
    "matchup": "UL Monroe at Louisiana",
    "date": "2026-12-17",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 10.5,
    "fav_team": "Louisiana",
    "dog_team": "UL Monroe",
-   "pregame_total": 131.5
+   "pregame_total": 131.5,
+   "alerted_at": "2026-12-16T20:44:04",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 122.5 \u2014 UL Monroe at Louisiana (TRAILING FAVE) | pregame favorite Louisiana trails at half (UL Monroe leads); pace is slow (proj 110.0 vs live 122.5) \u2014 the comeback-fave rule bets Over anyway | H1 55 | as of 20:44:03 ET"
   },
   "401911948": {
    "matchup": "South Alabama at Arkansas St",
