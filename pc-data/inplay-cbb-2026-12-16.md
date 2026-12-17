@@ -115,3 +115,5 @@ NEW IN-PLAY CBB: PLAY: Over 173.5 -115 — Lipscomb at Western KY (2ND BITE) | 1
 NEW IN-PLAY CBB: PLAY: Under 134.5 -110 — SC State at Chattanooga (PACE) | pace proj 112.0 (H1 56 x 2) vs live total 134.5 (gap -22.5, bar 5) | H1 56 | as of 20:30:02 ET
 ## 2026-12-16 20:44:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 122.5 — UL Monroe at Louisiana (TRAILING FAVE) | pregame favorite Louisiana trails at half (UL Monroe leads); pace is slow (proj 110.0 vs live 122.5) — the comeback-fave rule bets Over anyway | H1 55 | as of 20:44:03 ET
+## 2026-12-16 20:45:03 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 158.5 — Oral Roberts at Oklahoma St (TRAILING FAVE) | pregame favorite Oklahoma St trails at half (Oral Roberts leads); pace is slow (proj 152.0 vs live 158.5) — the comeback-fave rule bets Over anyway | H1 76 | as of 20:45:02 ET
