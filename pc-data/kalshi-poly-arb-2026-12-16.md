@@ -35,3 +35,4 @@ NCAAB Longwood Elon Today 7:00 PM / Today 7:00 PM / table / Moneyline Longwood /
 ## 2026-12-16T19:52:25-05:00 — kalshi-poly-arb: 100 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-16T20:53:30-05:00 — kalshi-poly-arb: 99 complete pairs read, 0 NEW/CHANGED delivered
 ## 2026-12-16T21:55:22-05:00 — kalshi-poly-arb: 83 complete pairs read, 0 NEW/CHANGED delivered
+## 2026-12-16T22:55:59-05:00 — kalshi-poly-arb: 73 complete pairs read, 0 NEW/CHANGED delivered
