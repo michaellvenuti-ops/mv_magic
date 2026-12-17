@@ -4,3 +4,5 @@
 - 2026-12-16: College of Biblical Studies Ambassadors @ Rice Owls — first: College of Biblical Studies Ambassadors (2PT, 1:32 in); lead changes 1; final 64-74
 - 2026-12-16: Ecclesia Royals @ Arkansas-Pine Bluff Golden Lions — first: Arkansas-Pine Bluff Golden Lions (2PT, 0:21 in); lead changes 2; final 70-128
 - 2026-12-16: Reinhardt Eagles @ Jacksonville State Gamecocks — first: Reinhardt Eagles (2PT, 1:23 in); lead changes 1; final 50-93
+## 2026-12-16T19:45:51-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2160 games through 2026-12-16
+- 2026-12-16: Fisher Eagles @ UMass Lowell River Hawks — first: UMass Lowell River Hawks (3PT, 0:36 in); lead changes 0; final 56-133
