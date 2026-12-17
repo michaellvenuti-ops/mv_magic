@@ -28846,3 +28846,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-16 22:43:51 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 491382 snapshots / 3267 events, feeds ok 6 fail 0
 [2026-12-16 22:48:31 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 130s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-16 22:48:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-16 22:51:23 ET] sync_to_github.py: OK in 172s —   ok: team-total-middles-board-pc.html
+[2026-12-16 22:51:34 ET] notify.py: OK in 11s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-16 22:52:07 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 491519 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 22:55:10 ET] dh_arbitrage.py: OK in 34s — arbitrage: no new qualifying pairs (silent).
+[2026-12-16 22:56:03 ET] dh_kalshi_poly_arb.py: OK in 23s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-16 22:57:06 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 137 events (55 with odds), db total 491656 snapshots / 3267 events, feeds ok 6 fail 0
+[2026-12-16 22:59:44 ET] dh_basketball_key_middles.py: OK in 159s — basketball-key-middles: no new basketball middles.
+[2026-12-16 23:01:22 ET] dh_prop_middles.py: OK in 68s — prop-middles: no new/changed qualifying middles.
+[2026-12-16 23:01:55 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-16.md)
+[2026-12-16 23:02:16 ET] dh_low_holds.py: OK in 22s — LOW-HOLDS: NCAAF UConn Florida Atlantic Dec-18 11:00 AM / Dec-18 11:00 AM / table / Alt Spread UConn +11.5 / Alt Spread Florida Atlantic -11.5 / table | FanDuel
+[2026-12-16 23:02:17 ET] syncing to GitHub (regular 10-minute sync)
