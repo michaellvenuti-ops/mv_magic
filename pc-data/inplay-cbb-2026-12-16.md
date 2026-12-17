@@ -135,3 +135,5 @@ NEW IN-PLAY CBB: PLAY: Over 135.5 — Texas Southern at Minnesota (TRAILING FAVE
 NEW IN-PLAY CBB: PLAY: Under 118.5 -110 — Louisiana Tech at Troy (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 118.5 (gap -26.5, bar 5) | H1 46 | as of 21:48:02 ET
 ## 2026-12-16 21:50:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 149.5 -120 — Utah Valley at Boise St (PACE) | pace proj 122.0 (H1 61 x 2) vs live total 149.5 (gap -27.5, bar 5) | H1 61 | as of 21:50:02 ET
+## 2026-12-16 21:50:30 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 138.5 -107 — Portland at Utah (PACE) | pace proj 124.0 (H1 62 x 2) vs live total 138.5 (gap -14.5, bar 5) | H1 62 | as of 21:50:02 ET
