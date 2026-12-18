@@ -29521,11 +29521,11 @@
    "books": {
     "BetMGM": {
      "spread": -4.0,
-     "total": 41.0
+     "total": 40.0
     },
     "Caesars": {
      "spread": -3.5,
-     "total": 41.0
+     "total": 40.5
     },
     "DraftKings": {
      "spread": -3.5,
@@ -29536,23 +29536,32 @@
      "total": 40.5
     },
     "Fanatics": {
-     "spread": -3.5,
-     "total": 41.0
+     "spread": -4.0,
+     "total": 40.5
     },
     "Hard Rock": {
      "spread": -3.5,
-     "total": 41.5
+     "total": 41.0
     },
     "Kalshi": {
-     "spread": -3.5,
+     "spread": -4.5,
      "total": 41.5
     },
     "bet365": {
      "spread": -3.5,
-     "total": 41.5
+     "total": 40.5
     }
    },
-   "pending": []
+   "pending": [
+    {
+     "book": "Kalshi",
+     "direction": -1,
+     "market": "spread",
+     "new": -4.5,
+     "old": -3.5,
+     "ts": "2026-12-18T12:35:46-05:00"
+    }
+   ]
   },
   "Jaguars @ Titans | 2026-11-10": {
    "books": {
@@ -30203,7 +30212,7 @@
   "Jets @ Cardinals | 2026-12-18": {
    "books": {
     "BetMGM": {
-     "spread": 5.0,
+     "spread": 5.5,
      "total": 43.0
     },
     "Caesars": {
@@ -34363,7 +34372,7 @@
      "total": 45.0
     },
     "Caesars": {
-     "spread": -3.5,
+     "spread": -4.5,
      "total": 45.0
     },
     "DraftKings": {
