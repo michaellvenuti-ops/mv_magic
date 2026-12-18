@@ -1,3 +1,16 @@
 ## 2026-12-18T00:53:10-05:00 — 25 games, 0 leads credited, 2 started games skipped
 ## 2026-12-18T01:53:54-05:00 — 25 games, 0 leads credited, 2 started games skipped
 ## 2026-12-18T02:54:30-05:00 — 25 games, 0 leads credited, 2 started games skipped
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: UConn @ Florida Atlantic | 2026-12-18 total (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Cincinnati @ Alabama | 2026-12-18 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Indiana @ BYU | 2026-12-18 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Iowa @ Tennessee | 2026-12-18 spread (FanDuel, Kalshi)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Boise State @ Texas | 2026-12-18 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Texas Tech @ Miami (FL) | 2026-12-18 spread (BetMGM, DraftKings, FanDuel, Fanatics, Kalshi, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Texas Tech @ Miami (FL) | 2026-12-18 total (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: North Texas @ Buffalo | 2026-12-18 spread (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: North Texas @ Buffalo | 2026-12-18 total (Caesars, Kalshi)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Fresno State @ South Alabama | 2026-12-18 spread (BetMGM, DraftKings, FanDuel, Fanatics, bet365)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Fresno State @ South Alabama | 2026-12-18 spread (Caesars, Kalshi)
+## 2026-12-18T03:55:10-05:00 — pack move, never credited: Fresno State @ South Alabama | 2026-12-18 total (Caesars, Kalshi)
+## 2026-12-18T03:55:11-05:00 — 25 games, 0 leads credited, 2 started games skipped
