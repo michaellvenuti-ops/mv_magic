@@ -3,3 +3,8 @@
 ## 2026-12-18T01:32:32-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-18T02:04:11-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-18T02:37:53-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
+## 2026-12-18T03:42:30-05:00 — 9 games, 7 steam events, 4 NEW flags, 1 started games skipped
+NEW FLAG: FBS Texas Tech @ Miami (FL) | 2026-12-18 — Caesars still dealing spread 8.5 on Miami (FL) (pre-move median -7.0, now -8.5)
+NEW FLAG: FBS North Texas @ Buffalo | 2026-12-18 — Kalshi still dealing spread 2.5 on North Texas (pre-move median 11.5, now 13.5)
+NEW FLAG: FBS Fresno State @ South Alabama | 2026-12-18 — Caesars still dealing spread 30.5 on South Alabama (pre-move median 4.0, now 2.5)
+NEW FLAG: FBS Fresno State @ South Alabama | 2026-12-18 — Kalshi still dealing spread 20.5 on South Alabama (pre-move median 4.0, now 2.5)
