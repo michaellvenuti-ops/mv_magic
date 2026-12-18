@@ -17,3 +17,5 @@ NEW TODD PLAY: Total 142.5 -128 :: raw: "@everyone un142.5 -128 Green Bay" :: ms
 NEW TODD PLAY: Todd play (in-play CBB) -115 :: raw: "Bonus bet kings hockey are outshooting penguins 44 to 10 I played small bet on kings -115" :: msg 1583310589948727359 :: posted 2026-12-18T02:31:01.132Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-17 21:52:25 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 90.5 -115 :: raw: "@everyone ov90.5 team tot oreg state -115" :: msg 1583315849823916165 :: posted 2026-12-18T02:51:55.184Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-17 21:53:40 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) -114 :: raw: "@everyone q johnston lac 5+ recp -114 ..risk .70 for .61" :: msg 1583316228418707550 :: posted 2026-12-18T02:53:25.448Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
