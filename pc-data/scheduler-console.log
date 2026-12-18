@@ -31240,3 +31240,15 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 16:51:42 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
 [2026-12-18 16:51:45 ET] nba_overs_pregame.py: OK in 3s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-18 16:51:45 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 16:54:03 ET] sync_to_github.py: OK in 137s —   ok: team-total-middles-board-pc.html
+[2026-12-18 16:54:04 ET] notify.py: OK in 2s — notify: nothing new banked, no ping sent.
+[2026-12-18 16:54:37 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (100 with odds), db total 531706 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 16:55:32 ET] hung_number.py: FAILED (exit 2) in 55s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 16:55:35 ET] rlm.py: OK in 3s
+[2026-12-18 16:55:39 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 16:59:21 ET] dh_basketball_key_middles.py: OK in 192s — basketball-key-middles: no new basketball middles.
+[2026-12-18 17:00:51 ET] odds_recorder.py: OK in 60s — SUMMARY: recorded 128 events (100 with odds), db total 531834 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 17:02:26 ET] dh_game_middles.py: OK in 96s — GAME MIDDLE: NCAAF Indiana BYU Today 8:00 PM / Today 8:00 PM / table / Alt Spread BYU +1 / Moneyline Indiana / table | Bally Bet | Novig — window 105.2 :: -112 
+[2026-12-18 17:02:32 ET] steam_side.py: OK in 6s — steam-side: 9 games, no new flags (silent).
+[2026-12-18 17:04:28 ET] dh_prop_middles.py: OK in 85s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 17:04:28 ET] syncing to GitHub (regular 10-minute sync)
