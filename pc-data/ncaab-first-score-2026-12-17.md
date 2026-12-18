@@ -7,3 +7,7 @@
 ## 2026-12-17T20:52:14-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2213 games through 2026-12-17
 - 2026-12-17: Mount St. Mary's Mountaineers @ Nebraska Cornhuskers — first: Nebraska Cornhuskers (2PT, 0:19 in); lead changes 4; final 47-105
 - 2026-12-17: Coppin State Eagles @ Liberty Flames — first: Coppin State Eagles (2PT, 0:31 in); lead changes 5; final 62-81
+## 2026-12-17T21:24:20-05:00 -- NCAAB FIRST SCORE (PC): 3 new final(s) tallied; season 2216 games through 2026-12-17
+- 2026-12-17: Manhattan Jaspers @ Wagner Seahawks — first: Manhattan Jaspers (2PT, 0:22 in); lead changes 2; final 81-71
+- 2026-12-17: Middle Tennessee Blue Raiders @ UAB Blazers — first: UAB Blazers (FT, 0:23 in); lead changes 1; final 83-70
+- 2026-12-17: Holy Cross Crusaders @ Texas A&M Aggies — first: Holy Cross Crusaders (2PT, 1:15 in); lead changes 5; final 70-86
