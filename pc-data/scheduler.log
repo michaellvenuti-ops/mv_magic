@@ -30710,3 +30710,21 @@
 [2026-12-18 08:17:05 ET] total_projectors_scan.py: FAILED (exit 2) in 4s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
 [2026-12-18 08:17:09 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 12, 'NCAAB': 35}, new 0, moved 0, baselines 47.
 [2026-12-18 08:17:09 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 08:19:38 ET] sync_to_github.py: OK in 149s —   ok: team-total-middles-board-pc.html
+[2026-12-18 08:19:57 ET] notify.py: OK in 19s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 08:20:58 ET] odds_recorder.py: OK in 31s — SUMMARY: recorded 96 events (54 with odds), db total 523386 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 08:21:01 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-18 08:22:29 ET] dh_prop_middles.py: OK in 88s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 08:22:36 ET] dh_team_total_middles.py: OK in 7s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-18 08:22:39 ET] nfl_first_score.py: OK in 3s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 08:22:41 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 385 total tallied.
+[2026-12-18 08:22:42 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 550 total tallied.
+[2026-12-18 08:25:31 ET] dh_sog_middles.py: OK in 138s — - 0 deliverables this run
+[2026-12-18 08:25:33 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2227 total tallied.
+[2026-12-18 08:25:34 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 08:25:35 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 08:25:37 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-18 08:26:56 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 96 events (54 with odds), db total 523482 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 08:26:58 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-18.md)
+[2026-12-18 08:29:04 ET] dh_game_middles.py: OK in 95s — game-middles: no new qualifying middles.
+[2026-12-18 08:30:04 ET] syncing to GitHub (regular 10-minute sync)
