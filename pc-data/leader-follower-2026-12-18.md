@@ -14,3 +14,7 @@
 ## 2026-12-18T03:55:10-05:00 — pack move, never credited: Fresno State @ South Alabama | 2026-12-18 spread (Caesars, Kalshi)
 ## 2026-12-18T03:55:10-05:00 — pack move, never credited: Fresno State @ South Alabama | 2026-12-18 total (Caesars, Kalshi)
 ## 2026-12-18T03:55:11-05:00 — 25 games, 0 leads credited, 2 started games skipped
+## 2026-12-18T04:57:45-05:00 — no-follow: Caesars Lions @ Vikings | 2026-12-18 spread (only 0 followed)
+## 2026-12-18T04:57:45-05:00 — no-follow: Kalshi UConn @ Florida Atlantic | 2026-12-18 spread (only 0 followed)
+## 2026-12-18T04:57:45-05:00 — no-follow: Kalshi North Texas @ Buffalo | 2026-12-18 spread (only 0 followed)
+## 2026-12-18T04:57:46-05:00 — 25 games, 0 leads credited, 2 started games skipped
