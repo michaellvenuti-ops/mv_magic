@@ -30420,3 +30420,16 @@
 [2026-12-18 02:43:28 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 519066 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 02:44:37 ET] dh_prop_middles.py: OK in 70s — prop-middles: no new/changed qualifying middles.
 [2026-12-18 02:44:37 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 02:46:35 ET] sync_to_github.py: OK in 118s —   ok: team-total-middles-board-pc.html
+[2026-12-18 02:46:48 ET] notify.py: OK in 13s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 02:48:50 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 519162 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 02:51:17 ET] dh_sog_middles.py: OK in 116s — - 0 deliverables this run
+[2026-12-18 02:51:18 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2227 total tallied.
+[2026-12-18 02:51:19 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 02:51:20 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 02:51:52 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-18 02:53:54 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 519258 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 02:54:25 ET] hung_number.py: FAILED (exit 2) in 31s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 02:54:27 ET] rlm.py: OK in 2s
+[2026-12-18 02:54:30 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 02:57:00 ET] syncing to GitHub (regular 10-minute sync)
