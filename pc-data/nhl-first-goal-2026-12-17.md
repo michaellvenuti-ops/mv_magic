@@ -10,3 +10,5 @@
 - 2026-12-17: Toronto Maple Leafs @ New Jersey Devils — first goal: New Jersey Devils (EV, Nico Hischier, 16:38 in); lead changes 0; final 1-2
 ## 2026-12-17T23:17:00-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 549 games through 2026-12-17
 - 2026-12-17: Dallas Stars @ Edmonton Oilers — first goal: Edmonton Oilers (EV, Leon Draisaitl, 13:19 in); lead changes 0; final 1-5
+## 2026-12-17T23:50:47-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 550 games through 2026-12-17
+- 2026-12-17: Carolina Hurricanes @ Utah Mammoth — first goal: Utah Mammoth (PP, Logan Cooley, 34:35 in); lead changes 0; final 0-1
