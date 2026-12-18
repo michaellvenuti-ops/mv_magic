@@ -30301,3 +30301,9 @@
 [2026-12-18 00:43:03 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 96 events (54 with odds), db total 517338 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 00:49:15 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 132s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-18 00:49:15 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 00:52:04 ET] sync_to_github.py: FAILED (exit 1) in 168s —   FAILED: pc-data/scheduler-console.log (HTTP 409: {'error': '{"message":"is at fe9957ebccb2982a4deb085a04e3b19bc9f2cd6c but expected 66fa058ab1a3ef8c627ef59fa3
+[2026-12-18 00:52:35 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 517434 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 00:53:04 ET] hung_number.py: FAILED (exit 2) in 29s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 00:53:08 ET] rlm.py: OK in 3s
+[2026-12-18 00:53:10 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 00:53:10 ET] syncing to GitHub (regular 10-minute sync)
