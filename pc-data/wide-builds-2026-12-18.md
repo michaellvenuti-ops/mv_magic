@@ -89,3 +89,9 @@ NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet36
 (end of new builds — full list below)
 NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
 NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet365 +125 ($92) / Under 142.5 Caesars -110 ($108) — win+push at 142 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
+## 2026-12-18T18:52:08-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NFL MIA Dolphins GB Packers Dec-20 1:00 PM — Recv Yds C. Douglas — Over 39.5 Bet365 +105 ($96) / Under 44.5 theScore -110 ($104) — both win 40, 41, 42, 43, 44 — land +$195.35, miss -1.45 / -3.20 on ~$200 balanced
+(end of new builds — full list below)
+NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
+NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet365 +125 ($92) / Under 142.5 Caesars -110 ($108) — win+push at 142 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
+NFL MIA Dolphins GB Packers Dec-20 1:00 PM — Recv Yds C. Douglas — Over 39.5 Bet365 +105 ($96) / Under 44.5 theScore -110 ($104) — both win 40, 41, 42, 43, 44 — land +$195.35, miss -1.45 / -3.20 on ~$200 balanced
