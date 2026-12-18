@@ -30377,3 +30377,11 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 01:18:02 ET] odds_recorder.py: OK in 168s — SUMMARY: recorded 96 events (54 with odds), db total 517818 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 01:18:24 ET] dh_arbitrage.py: OK in 22s — arbitrage: no new qualifying pairs (silent).
 [2026-12-18 01:18:24 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 01:20:28 ET] sync_to_github.py: OK in 124s —   ok: team-total-middles-board-pc.html
+[2026-12-18 01:20:29 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-18 01:23:24 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 145s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 01:24:50 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 96 events (54 with odds), db total 517914 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 01:27:07 ET] dh_kalshi_poly_arb.py: OK in 18s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-18 01:27:56 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NBA CLE Cavaliers DET Pistons Today 7:45 PM / Today 7:45 PM / table / Alt Assists J. Duren 2+ / Assists J. Duren Under 1.5 / table | FanDuel | BetRiv
+[2026-12-18 01:30:35 ET] dh_key_number_middles.py: OK in 159s — key-number-middles: 77 basketball rows excluded (football-only rule).
+[2026-12-18 01:30:35 ET] syncing to GitHub (regular 10-minute sync)
