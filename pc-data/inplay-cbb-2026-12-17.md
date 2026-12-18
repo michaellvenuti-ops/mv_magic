@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Over 151.5 — Mount St Marys at Nebraska (2ND BITE) | 1H
 NEW IN-PLAY CBB: PLAY: Over 144.5 — Coppin St at Liberty (2ND BITE) | 1H total 73 cleared implied 1H line 67.75 by +5.2; pace proj 146.0 vs live total 144.5 -- take the Over again at the half | H1 73 | as of 19:46:04 ET
 ## 2026-12-17 20:17:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 155.5 — MTSU at UAB (TRAILING FAVE) | pregame favorite UAB trails at half (MTSU leads); pace is slow (proj 150.0 vs live 155.5) — the comeback-fave rule bets Over anyway | H1 75 | as of 20:17:03 ET
+## 2026-12-17 20:53:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 142.5 — Green Bay at North Dakota (TRAILING FAVE) | pregame favorite North Dakota trails at half (Green Bay leads); pace is slow (proj 130.0 vs live 142.5) — the comeback-fave rule bets Over anyway | H1 65 | as of 20:53:03 ET
