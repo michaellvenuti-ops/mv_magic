@@ -11,3 +11,10 @@
 - 2026-12-17: Manhattan Jaspers @ Wagner Seahawks — first: Manhattan Jaspers (2PT, 0:22 in); lead changes 2; final 81-71
 - 2026-12-17: Middle Tennessee Blue Raiders @ UAB Blazers — first: UAB Blazers (FT, 0:23 in); lead changes 1; final 83-70
 - 2026-12-17: Holy Cross Crusaders @ Texas A&M Aggies — first: Holy Cross Crusaders (2PT, 1:15 in); lead changes 5; final 70-86
+## 2026-12-17T22:29:31-05:00 -- NCAAB FIRST SCORE (PC): 6 new final(s) tallied; season 2222 games through 2026-12-17
+- 2026-12-17: Green Bay Phoenix @ North Dakota Fighting Hawks — first: Green Bay Phoenix (2PT, 1:32 in); lead changes 9; final 80-87
+- 2026-12-17: Nicholls Colonels @ Houston Christian Huskies — first: Houston Christian Huskies (2PT, 0:39 in); lead changes 0; final 61-85
+- 2026-12-17: Grambling Tigers @ Duke Blue Devils — first: Duke Blue Devils (FT, 1:02 in); lead changes 2; final 64-99
+- 2026-12-17: North Carolina A&T Aggies @ Howard Bison — first: North Carolina A&T Aggies (2PT, 0:33 in); lead changes 5; final 56-82
+- 2026-12-17: Southwest Mustangs @ New Mexico State Aggies — first: New Mexico State Aggies (2PT, 0:17 in); lead changes 0; final 55-115
+- 2026-12-17: Champion Christian Tigers @ Central Arkansas Bears — first: Central Arkansas Bears (3PT, 0:21 in); lead changes 0; final 54-123
