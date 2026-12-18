@@ -13,3 +13,5 @@ NEW TODD PLAY: 1st Half Total 75.5 -110 :: raw: "@everyone ov75.5 -110 hou Chris
 NEW TODD PLAY: Total 32.5 -120 :: raw: "@everyone ov32.5 -120 attempts Herbert ..risk .60 for .50 (edited) Thursday, December 17, 2026 at 9:14 PM" :: msg 1583306449516499036 :: posted 2026-12-18T02:14:33.976Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-17 21:29:20 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 142.5 -128 :: raw: "@everyone un142.5 -128 Green Bay" :: msg 1583310063127371848 :: posted 2026-12-18T02:28:55.528Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-17 21:31:07 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) -115 :: raw: "Bonus bet kings hockey are outshooting penguins 44 to 10 I played small bet on kings -115" :: msg 1583310589948727359 :: posted 2026-12-18T02:31:01.132Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
