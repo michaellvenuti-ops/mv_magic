@@ -30399,3 +30399,17 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 01:38:09 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 518106 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 01:39:52 ET] dh_prop_middles.py: OK in 73s — prop-middles: no new/changed qualifying middles.
 [2026-12-18 01:42:22 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 01:44:10 ET] sync_to_github.py: OK in 108s —   ok: team-total-middles-board-pc.html
+[2026-12-18 01:44:28 ET] notify.py: OK in 18s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 01:45:01 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 96 events (54 with odds), db total 518202 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 01:47:05 ET] dh_sog_middles.py: OK in 125s — - 0 deliverables this run
+[2026-12-18 01:47:07 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2227 total tallied.
+[2026-12-18 01:47:08 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 01:47:09 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 01:47:11 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-18 01:50:13 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 518298 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 01:53:49 ET] hung_number.py: FAILED (exit 2) in 36s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 01:53:51 ET] rlm.py: OK in 3s
+[2026-12-18 01:53:54 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 01:56:41 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 136s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 01:56:41 ET] syncing to GitHub (regular 10-minute sync)
