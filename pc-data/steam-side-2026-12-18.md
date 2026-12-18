@@ -26,3 +26,4 @@ NEW FLAG: FBS Fresno State @ South Alabama | 2026-12-18 — Kalshi still dealing
 ## 2026-12-18T13:04:52-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-18T13:39:35-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
 ## 2026-12-18T14:15:46-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
+## 2026-12-18T14:47:36-05:00 — 9 games, 0 steam events, 0 NEW flags, 2 started games skipped
