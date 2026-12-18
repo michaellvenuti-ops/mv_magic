@@ -7,3 +7,5 @@ NEW IN-PLAY CBB: PLAY: Under 132.5 — FAU at Loyola Chicago (PACE) | pace proj 
 NEW IN-PLAY CBB: PLAY: Over 171.5 — Colorado St at Nevada (2ND BITE) | 1H total 89 cleared implied 1H line 74.75 by +14.2; pace proj 178.0 vs live total 171.5 -- take the Over again at the half | H1 89 | as of 17:23:17 ET
 ## 2026-12-18 17:46:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -116 — S Indiana at Vanderbilt (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 17:46:04 ET
+## 2026-12-18 18:19:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 144.5 -111 — Missouri at Indiana (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 144.5 (gap -12.5, bar 5) | H1 66 | as of 18:19:04 ET
