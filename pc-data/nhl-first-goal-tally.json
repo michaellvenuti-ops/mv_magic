@@ -8674,68 +8674,84 @@
    "winner": "Anaheim Ducks"
   },
   {
-   "date": "2026-12-17",
    "away": "Calgary Flames",
-   "home": "Tampa Bay Lightning",
+   "date": "2026-12-17",
+   "final": "3-4",
    "first": "Tampa Bay Lightning",
+   "first_elapsed_sec": 128,
+   "first_scorer": "Jake Guentzel",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Jake Guentzel",
-   "first_elapsed_sec": 128,
-   "winner": "Tampa Bay Lightning",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>3-1>3-2>3-3>3-4",
+   "home": "Tampa Bay Lightning",
    "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>3-1>3-2>3-3>3-4",
+   "shootout": false,
    "ties": 2,
-   "final": "3-4"
+   "winner": "Tampa Bay Lightning"
   },
   {
    "date": "2026-12-17",
-   "away": "Detroit Red Wings",
-   "home": "Washington Capitals",
-   "first": "Detroit Red Wings",
-   "first_side": "away",
+   "away": "Dallas Stars",
+   "home": "Edmonton Oilers",
+   "first": "Edmonton Oilers",
+   "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Alex DeBrincat",
-   "first_elapsed_sec": 1122,
-   "winner": "Detroit Red Wings",
+   "first_scorer": "Leon Draisaitl",
+   "first_elapsed_sec": 799,
+   "winner": "Edmonton Oilers",
    "shootout": false,
-   "seq": "1-0>2-0>2-1>3-1>4-1",
+   "seq": "0-1>0-2>0-3>0-4>1-4>1-5",
    "lead_changes": 0,
    "ties": 0,
-   "final": "4-1"
+   "final": "1-5"
   },
   {
+   "away": "Detroit Red Wings",
    "date": "2026-12-17",
+   "final": "4-1",
+   "first": "Detroit Red Wings",
+   "first_elapsed_sec": 1122,
+   "first_scorer": "Alex DeBrincat",
+   "first_side": "away",
+   "first_strength": "EV",
+   "home": "Washington Capitals",
+   "lead_changes": 0,
+   "seq": "1-0>2-0>2-1>3-1>4-1",
+   "shootout": false,
+   "ties": 0,
+   "winner": "Detroit Red Wings"
+  },
+  {
    "away": "Los Angeles Kings",
-   "home": "Pittsburgh Penguins",
+   "date": "2026-12-17",
+   "final": "3-2",
    "first": "Pittsburgh Penguins",
+   "first_elapsed_sec": 896,
+   "first_scorer": "Atley Calvert",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Atley Calvert",
-   "first_elapsed_sec": 896,
-   "winner": "Los Angeles Kings",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "home": "Pittsburgh Penguins",
    "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>3-2",
+   "shootout": false,
    "ties": 2,
-   "final": "3-2"
+   "winner": "Los Angeles Kings"
   },
   {
-   "date": "2026-12-17",
    "away": "Seattle Kraken",
-   "home": "Columbus Blue Jackets",
+   "date": "2026-12-17",
+   "final": "3-4",
    "first": "Columbus Blue Jackets",
+   "first_elapsed_sec": 871,
+   "first_scorer": "Luca Del Bel Belluz",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Luca Del Bel Belluz",
-   "first_elapsed_sec": 871,
-   "winner": "Columbus Blue Jackets",
-   "shootout": false,
-   "seq": "0-1>1-1>2-1>2-2>2-3>3-3>3-4",
+   "home": "Columbus Blue Jackets",
    "lead_changes": 2,
+   "seq": "0-1>1-1>2-1>2-2>2-3>3-3>3-4",
+   "shootout": false,
    "ties": 3,
-   "final": "3-4"
+   "winner": "Columbus Blue Jackets"
   },
   {
    "away": "St. Louis Blues",
@@ -8754,20 +8770,20 @@
    "winner": "St. Louis Blues"
   },
   {
-   "date": "2026-12-17",
    "away": "Toronto Maple Leafs",
-   "home": "New Jersey Devils",
+   "date": "2026-12-17",
+   "final": "1-2",
    "first": "New Jersey Devils",
+   "first_elapsed_sec": 998,
+   "first_scorer": "Nico Hischier",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Nico Hischier",
-   "first_elapsed_sec": 998,
-   "winner": "New Jersey Devils",
-   "shootout": false,
-   "seq": "0-1>0-2>1-2",
+   "home": "New Jersey Devils",
    "lead_changes": 0,
+   "seq": "0-1>0-2>1-2",
+   "shootout": false,
    "ties": 0,
-   "final": "1-2"
+   "winner": "New Jersey Devils"
   }
  ],
  "tally": {
@@ -8836,20 +8852,20 @@
    "won_by_one_when_first_pct": 42.9
   },
   "Edmonton Oilers": {
-   "gp": 35,
-   "scored_first": 23,
+   "gp": 36,
+   "scored_first": 24,
    "strengths": {
-    "EV": 19,
+    "EV": 20,
     "PP": 3,
     "SH": 1
    },
-   "won_when_first": 19,
+   "won_when_first": 20,
    "won_when_not_first": 5,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 65.7,
-   "win_pct_when_first": 82.6,
+   "scored_first_pct": 66.7,
+   "win_pct_when_first": 83.3,
    "win_pct_when_not_first": 41.7,
-   "won_by_one_when_first_pct": 17.4
+   "won_by_one_when_first_pct": 16.7
   },
   "Vancouver Canucks": {
    "gp": 36,
@@ -9124,7 +9140,7 @@
    "won_by_one_when_first_pct": 11.1
   },
   "Dallas Stars": {
-   "gp": 32,
+   "gp": 33,
    "scored_first": 19,
    "strengths": {
     "EV": 15,
@@ -9134,9 +9150,9 @@
    "won_when_first": 15,
    "won_when_not_first": 5,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 59.4,
+   "scored_first_pct": 57.6,
    "win_pct_when_first": 78.9,
-   "win_pct_when_not_first": 38.5,
+   "win_pct_when_not_first": 35.7,
    "won_by_one_when_first_pct": 21.1
   },
   "Washington Capitals": {
@@ -9285,15 +9301,15 @@
   }
  },
  "league": {
-  "games": 548,
-  "games_with_goal": 546,
+  "games": 549,
+  "games_with_goal": 547,
   "shootouts": 44,
-  "home_scored_first": 270,
-  "first_team_won": 359,
+  "home_scored_first": 271,
+  "first_team_won": 360,
   "first_team_won_by_one": 116,
   "first_team_won_by_one_pct": 21.2,
   "strengths": {
-   "EV": 430,
+   "EV": 431,
    "PP": 108,
    "SH": 8
   },
@@ -9324,7 +9340,7 @@
    "avg_per_game": 0.58
   },
   "Edmonton Oilers": {
-   "games": 35,
+   "games": 36,
    "lead_changes": 11,
    "avg_per_game": 0.31
   },
@@ -9414,9 +9430,9 @@
    "avg_per_game": 0.53
   },
   "Dallas Stars": {
-   "games": 32,
+   "games": 33,
    "lead_changes": 15,
-   "avg_per_game": 0.47
+   "avg_per_game": 0.45
   },
   "Washington Capitals": {
    "games": 32,
