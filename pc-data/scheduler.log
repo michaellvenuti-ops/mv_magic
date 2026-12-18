@@ -30433,3 +30433,19 @@
 [2026-12-18 02:54:27 ET] rlm.py: OK in 2s
 [2026-12-18 02:54:30 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
 [2026-12-18 02:57:00 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 02:58:13 ET] sync_to_github.py: OK in 72s —   ok: team-total-middles-board-pc.html
+[2026-12-18 02:58:13 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-18 02:59:15 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 519354 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 03:14:29 ET] scheduler started — mirroring Chet's cadence. Ctrl+C to stop.
+[2026-12-18 03:30:25 ET] odds_recorder.py: OK in 955s — SUMMARY: recorded 96 events (54 with odds), db total 519450 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 03:30:31 ET] wide_builds.py: OK in 6s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-18.md)
+[2026-12-18 03:33:05 ET] dh_game_middles.py: OK in 154s — GAME MIDDLE: NBA GS Warriors TOR Raptors Today 7:15 PM / Today 7:15 PM / table / Alt Spread GS Warriors +1 / Moneyline TOR Raptors / table | Bet365 | Novig — wi
+[2026-12-18 03:36:10 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 185s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 03:39:20 ET] dh_key_number_middles.py: OK in 190s — key-number-middles: 87 basketball rows excluded (football-only rule).
+[2026-12-18 03:42:22 ET] dh_basketball_key_middles.py: OK in 182s — BASKETBALL MIDDLE (NCAAB spread, modeled 150.9%): NCAAB Binghamton Niagara Today 6:30 PM / Today 6:30 PM / table / Moneyline Niagara / Alt Spread Binghamton +1 
+[2026-12-18 03:42:30 ET] steam_side.py: OK in 9s — STEAM-SIDE FLAG: FBS Fresno State @ South Alabama | 2026-12-18 | Kalshi | South Alabama spread 20.5 (median 4.0 -> 2.5)
+[2026-12-18 03:42:32 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/26.5 sits at -2.7c vs +EV.
+[2026-12-18 03:42:34 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 03:42:38 ET] nba_first_score.py: OK in 4s — nba-first-score: 0 new, 0 unverified, 385 total tallied.
+[2026-12-18 03:42:40 ET] nhl_first_goal.py: OK in 3s — nhl-first-goal: 0 new, 0 unverified, 550 total tallied.
+[2026-12-18 03:42:40 ET] syncing to GitHub (regular 10-minute sync)
