@@ -31006,3 +31006,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 12:41:28 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 550 total tallied.
 [2026-12-18 12:41:31 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 0 unverified, 2228 total tallied.
 [2026-12-18 12:41:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 12:45:18 ET] sync_to_github.py: OK in 228s —   ok: team-total-middles-board-pc.html
+[2026-12-18 12:45:48 ET] notify.py: OK in 30s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 12:47:52 ET] odds_recorder.py: OK in 94s — SUMMARY: recorded 128 events (104 with odds), db total 527098 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 12:50:47 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 175s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 12:53:36 ET] dh_key_number_middles.py: OK in 170s — key-number-middles: 246 basketball rows excluded (football-only rule).
+[2026-12-18 12:53:38 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 12:53:39 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 12:53:41 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-18 12:54:14 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (104 with odds), db total 527226 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 12:54:17 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-18.md)
+[2026-12-18 12:55:47 ET] syncing to GitHub (regular 10-minute sync)
