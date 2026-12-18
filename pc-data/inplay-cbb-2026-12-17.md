@@ -5,3 +5,5 @@ NEW IN-PLAY CBB: PLAY: Under 152.5 -110 — Illinois St at Murray St (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 133.5 — Manhattan at Wagner (TRAILING FAVE) | pregame favorite Wagner trails at half (Manhattan leads); pace is slow (proj 120.0 vs live 133.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 19:45:02 ET
 ## 2026-12-17 19:46:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 151.5 — Mount St Marys at Nebraska (2ND BITE) | 1H total 77 cleared implied 1H line 71.75 by +5.2; pace proj 154.0 vs live total 151.5 -- take the Over again at the half | H1 77 | as of 19:46:04 ET
+## 2026-12-17 19:46:29 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 144.5 — Coppin St at Liberty (2ND BITE) | 1H total 73 cleared implied 1H line 67.75 by +5.2; pace proj 146.0 vs live total 144.5 -- take the Over again at the half | H1 73 | as of 19:46:04 ET
