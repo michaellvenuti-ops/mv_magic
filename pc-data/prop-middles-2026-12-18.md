@@ -52,3 +52,4 @@ CLEAN NFL NE Patriots KC Chiefs Dec-21 8:15 PM / Dec-21 8:15 PM / table / Pass Y
 ## 2026-12-18T12:34:23-05:00 — prop-middles: 21 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 469 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-18T13:06:44-05:00 — prop-middles: 6 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 487 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-18T13:40:56-05:00 — prop-middles: 16 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 476 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-18T14:17:04-05:00 — prop-middles: 5 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 479 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
