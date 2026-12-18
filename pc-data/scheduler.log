@@ -30633,3 +30633,18 @@
 [2026-12-18 06:57:13 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 153s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-18 06:57:46 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 522234 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 07:00:16 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 07:01:54 ET] sync_to_github.py: OK in 98s —   ok: team-total-middles-board-pc.html
+[2026-12-18 07:01:54 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-18 07:05:11 ET] dh_key_number_middles.py: OK in 167s — key-number-middles: 74 basketball rows excluded (football-only rule).
+[2026-12-18 07:06:27 ET] odds_recorder.py: OK in 46s — SUMMARY: recorded 96 events (54 with odds), db total 522330 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 07:07:05 ET] hung_number.py: FAILED (exit 2) in 38s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 07:07:12 ET] rlm.py: OK in 6s
+[2026-12-18 07:07:16 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 07:10:33 ET] dh_basketball_key_middles.py: OK in 167s — basketball-key-middles: no new basketball middles.
+[2026-12-18 07:11:06 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
+[2026-12-18 07:12:32 ET] dh_prop_middles.py: OK in 85s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 07:12:39 ET] dh_team_total_middles.py: OK in 7s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-18 07:12:41 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 07:12:42 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 385 total tallied.
+[2026-12-18 07:12:44 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 550 total tallied.
+[2026-12-18 07:12:44 ET] syncing to GitHub (regular 10-minute sync)
