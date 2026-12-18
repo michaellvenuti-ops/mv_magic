@@ -8691,19 +8691,35 @@
   },
   {
    "date": "2026-12-17",
-   "away": "Dallas Stars",
-   "home": "Edmonton Oilers",
-   "first": "Edmonton Oilers",
+   "away": "Carolina Hurricanes",
+   "home": "Utah Mammoth",
+   "first": "Utah Mammoth",
    "first_side": "home",
-   "first_strength": "EV",
-   "first_scorer": "Leon Draisaitl",
-   "first_elapsed_sec": 799,
-   "winner": "Edmonton Oilers",
+   "first_strength": "PP",
+   "first_scorer": "Logan Cooley",
+   "first_elapsed_sec": 2075,
+   "winner": "Utah Mammoth",
    "shootout": false,
-   "seq": "0-1>0-2>0-3>0-4>1-4>1-5",
+   "seq": "0-1",
    "lead_changes": 0,
    "ties": 0,
-   "final": "1-5"
+   "final": "0-1"
+  },
+  {
+   "away": "Dallas Stars",
+   "date": "2026-12-17",
+   "final": "1-5",
+   "first": "Edmonton Oilers",
+   "first_elapsed_sec": 799,
+   "first_scorer": "Leon Draisaitl",
+   "first_side": "home",
+   "first_strength": "EV",
+   "home": "Edmonton Oilers",
+   "lead_changes": 0,
+   "seq": "0-1>0-2>0-3>0-4>1-4>1-5",
+   "shootout": false,
+   "ties": 0,
+   "winner": "Edmonton Oilers"
   },
   {
    "away": "Detroit Red Wings",
@@ -8836,20 +8852,20 @@
    "won_by_one_when_first_pct": 18.8
   },
   "Utah Mammoth": {
-   "gp": 36,
-   "scored_first": 14,
+   "gp": 37,
+   "scored_first": 15,
    "strengths": {
     "EV": 9,
-    "PP": 5,
+    "PP": 6,
     "SH": 0
    },
-   "won_when_first": 11,
+   "won_when_first": 12,
    "won_when_not_first": 8,
-   "won_by_one_when_first": 6,
-   "scored_first_pct": 38.9,
-   "win_pct_when_first": 78.6,
+   "won_by_one_when_first": 7,
+   "scored_first_pct": 40.5,
+   "win_pct_when_first": 80.0,
    "win_pct_when_not_first": 36.4,
-   "won_by_one_when_first_pct": 42.9
+   "won_by_one_when_first_pct": 46.7
   },
   "Edmonton Oilers": {
    "gp": 36,
@@ -9172,7 +9188,7 @@
    "won_by_one_when_first_pct": 13.3
   },
   "Carolina Hurricanes": {
-   "gp": 32,
+   "gp": 33,
    "scored_first": 23,
    "strengths": {
     "EV": 18,
@@ -9182,9 +9198,9 @@
    "won_when_first": 20,
    "won_when_not_first": 6,
    "won_by_one_when_first": 4,
-   "scored_first_pct": 71.9,
+   "scored_first_pct": 69.7,
    "win_pct_when_first": 87.0,
-   "win_pct_when_not_first": 66.7,
+   "win_pct_when_not_first": 60.0,
    "won_by_one_when_first_pct": 17.4
   },
   "Los Angeles Kings": {
@@ -9301,22 +9317,22 @@
   }
  },
  "league": {
-  "games": 549,
-  "games_with_goal": 547,
+  "games": 550,
+  "games_with_goal": 548,
   "shootouts": 44,
-  "home_scored_first": 271,
-  "first_team_won": 360,
-  "first_team_won_by_one": 116,
-  "first_team_won_by_one_pct": 21.2,
+  "home_scored_first": 272,
+  "first_team_won": 361,
+  "first_team_won_by_one": 117,
+  "first_team_won_by_one_pct": 21.4,
   "strengths": {
    "EV": 431,
-   "PP": 108,
+   "PP": 109,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
   "median_first_goal_sec": 889,
-  "home_scored_first_pct": 49.5,
-  "first_team_win_pct": 65.8
+  "home_scored_first_pct": 49.6,
+  "first_team_win_pct": 65.9
  },
  "lead_change_team_avgs": {
   "Buffalo Sabres": {
@@ -9335,9 +9351,9 @@
    "avg_per_game": 0.45
   },
   "Utah Mammoth": {
-   "games": 36,
+   "games": 37,
    "lead_changes": 21,
-   "avg_per_game": 0.58
+   "avg_per_game": 0.57
   },
   "Edmonton Oilers": {
    "games": 36,
@@ -9440,9 +9456,9 @@
    "avg_per_game": 0.66
   },
   "Carolina Hurricanes": {
-   "games": 32,
+   "games": 33,
    "lead_changes": 18,
-   "avg_per_game": 0.56
+   "avg_per_game": 0.55
   },
   "Los Angeles Kings": {
    "games": 31,
