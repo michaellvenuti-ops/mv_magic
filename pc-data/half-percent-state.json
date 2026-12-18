@@ -614,7 +614,19 @@
    }
   },
   "2026-12-17": {
-   "grade": null,
+   "grade": {
+    "confirm_bar": "09:30 ET",
+    "confirm_close": 11.34000015258789,
+    "entry": 11.449999809265137,
+    "note": "open confirmation failed - a first-minutes bar closed below the rebased stop (v3 layer 2)",
+    "open": 11.449999809265137,
+    "outcome": "NO TRADE",
+    "pl": 0.0,
+    "plan_stop": 11.39,
+    "reason": "open_confirmation",
+    "stop": 11.39,
+    "target": 11.51
+   },
    "kind": "pick",
    "pick": {
     "catalyst": "Premarket momentum \u2014 +7.41% this morning on 3,060,903 premarket shares (no earnings listing found for today/yesterday; underlying news not independently verified)",
@@ -633,6 +645,21 @@
     "ticker": "BMNR",
     "vol": 3060903
    }
+  },
+  "2026-12-18": {
+   "grade": null,
+   "kind": "pick",
+   "pick": {
+    "catalyst": "Earnings on Nasdaq's calendar for yesterday (2026-12-17, time not supplied) \u2014 reported results / guidance are the catalyst to verify at the book",
+    "company": "CarMax Inc",
+    "entry": 58.69,
+    "mcap": 7932861440,
+    "pct": 4.26,
+    "stop": 58.4,
+    "target": 58.98,
+    "ticker": "KMX",
+    "vol": 59073
+   }
   }
  },
  "meta": {
@@ -640,7 +667,7 @@
    "losses": 3,
    "modeled_pl": -50.0,
    "no_data": 0,
-   "no_trades": 20,
+   "no_trades": 21,
    "time_exits": 0,
    "wins": 2
   }
