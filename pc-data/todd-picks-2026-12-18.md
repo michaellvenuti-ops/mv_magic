@@ -11,3 +11,5 @@ NEW TODD PLAY: 1st Half Total 70.5 :: raw: "@everyone un70.5 1h Nevada cbb (preg
 NEW TODD PLAY: Total 129.5 -114 :: raw: "@everyone Un129.5 -114 fau game" :: msg 1583581480045510697 :: posted 2026-12-18T20:27:26.364Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 16:51:09 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 13.5 118 :: raw: "@everyone un13.5 +118 3q bama cfb ..risk .60 for .71" :: msg 1583602407676452987 :: posted 2026-12-18T21:50:35.900Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 17:13:50 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 94 -115 :: raw: "@everyone ov94,5 -115 1h Nevada" :: msg 1583608168213254308 :: posted 2026-12-18T22:13:29.319Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
