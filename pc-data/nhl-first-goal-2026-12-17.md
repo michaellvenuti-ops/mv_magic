@@ -8,3 +8,5 @@
 - 2026-12-17: Detroit Red Wings @ Washington Capitals — first goal: Detroit Red Wings (EV, Alex DeBrincat, 18:42 in); lead changes 0; final 4-1
 - 2026-12-17: Seattle Kraken @ Columbus Blue Jackets — first goal: Columbus Blue Jackets (EV, Luca Del Bel Belluz, 14:31 in); lead changes 2; final 3-4
 - 2026-12-17: Toronto Maple Leafs @ New Jersey Devils — first goal: New Jersey Devils (EV, Nico Hischier, 16:38 in); lead changes 0; final 1-2
+## 2026-12-17T23:17:00-05:00 -- NHL FIRST GOAL (PC): 1 new final(s) tallied; season 549 games through 2026-12-17
+- 2026-12-17: Dallas Stars @ Edmonton Oilers — first goal: Edmonton Oilers (EV, Leon Draisaitl, 13:19 in); lead changes 0; final 1-5
