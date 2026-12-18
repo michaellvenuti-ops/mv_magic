@@ -9,3 +9,5 @@ NEW IN-PLAY CBB: PLAY: Over 171.5 — Colorado St at Nevada (2ND BITE) | 1H tota
 NEW IN-PLAY CBB: PLAY: Under 141.5 -116 — S Indiana at Vanderbilt (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 17:46:04 ET
 ## 2026-12-18 18:19:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 144.5 -111 — Missouri at Indiana (PACE) | pace proj 132.0 (H1 66 x 2) vs live total 144.5 (gap -12.5, bar 5) | H1 66 | as of 18:19:04 ET
+## 2026-12-18 18:57:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 152.5 — Grand Canyon at Florida (TRAILING FAVE) | pregame favorite Florida trails at half (Grand Canyon leads); pace agrees (proj 154.0 vs live 152.5) — comeback-fave Over | H1 77 | as of 18:57:04 ET
