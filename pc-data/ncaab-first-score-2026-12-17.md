@@ -18,3 +18,8 @@
 - 2026-12-17: North Carolina A&T Aggies @ Howard Bison — first: North Carolina A&T Aggies (2PT, 0:33 in); lead changes 5; final 56-82
 - 2026-12-17: Southwest Mustangs @ New Mexico State Aggies — first: New Mexico State Aggies (2PT, 0:17 in); lead changes 0; final 55-115
 - 2026-12-17: Champion Christian Tigers @ Central Arkansas Bears — first: Central Arkansas Bears (3PT, 0:21 in); lead changes 0; final 54-123
+## 2026-12-17T23:01:41-05:00 -- NCAAB FIRST SCORE (PC): 4 new final(s) tallied; season 2226 games through 2026-12-17
+- 2026-12-17: Bethune-Cookman Wildcats @ Iowa Hawkeyes — first: Iowa Hawkeyes (3PT, 1:32 in); lead changes 0; final 58-66
+- 2026-12-17: Seattle Pacific Falcons @ Eastern Washington Eagles — first: Eastern Washington Eagles (2PT, 0:18 in); lead changes 2; final 68-91
+- 2026-12-17: Idaho State Bengals @ UC Davis Aggies — first: Idaho State Bengals (2PT, 0:20 in); lead changes 3; final 58-83
+- 2026-12-17: Jackson State Tigers @ Oklahoma Sooners — first: Oklahoma Sooners (3PT, 0:25 in); lead changes 0; final 58-100
