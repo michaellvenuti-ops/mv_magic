@@ -1,5 +1,5 @@
 {
- "through": "2026-12-14",
+ "through": "2026-12-17",
  "games": [
   {
    "away": "New England Patriots",
@@ -2062,14 +2062,24 @@
    "ties": 0
   },
   {
-   "date": "2026-12-14",
    "away": "Pittsburgh Steelers",
-   "home": "Jacksonville Jaguars",
+   "date": "2026-12-14",
+   "final": "9-27",
    "first": "Pittsburgh Steelers",
-   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "home": "Jacksonville Jaguars",
    "lead_changes": 1,
+   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "ties": 1
+  },
+  {
+   "date": "2026-12-17",
+   "away": "San Francisco 49ers",
+   "home": "Los Angeles Chargers",
+   "first": "San Francisco 49ers",
+   "seq": "7-0>7-7>14-7>21-7>28-7>31-7>31-15>31-21",
+   "lead_changes": 0,
    "ties": 1,
-   "final": "9-27"
+   "final": "31-21"
   }
  ],
  "tally": {
@@ -2096,13 +2106,13 @@
    "won_by_one_when_first_pct": 0.0
   },
   "San Francisco 49ers": {
-   "gp": 13,
-   "scored_first": 9,
-   "won_when_first": 8,
+   "gp": 14,
+   "scored_first": 10,
+   "won_when_first": 9,
    "won_when_not_first": 4,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 69.2,
-   "win_pct_when_first": 88.9,
+   "scored_first_pct": 71.4,
+   "win_pct_when_first": 90.0,
    "win_pct_when_not_first": 100.0,
    "won_by_one_when_first_pct": 0.0
   },
@@ -2129,12 +2139,12 @@
    "won_by_one_when_first_pct": 16.7
   },
   "Los Angeles Chargers": {
-   "gp": 13,
+   "gp": 14,
    "scored_first": 5,
    "won_when_first": 2,
    "won_when_not_first": 0,
    "won_by_one_when_first": 0,
-   "scored_first_pct": 38.5,
+   "scored_first_pct": 35.7,
    "win_pct_when_first": 40.0,
    "win_pct_when_not_first": 0.0,
    "won_by_one_when_first_pct": 0.0
@@ -2427,15 +2437,15 @@
   }
  },
  "league": {
-  "games": 207,
-  "games_with_goal": 207,
+  "games": 208,
+  "games_with_goal": 208,
   "home_scored_first": 111,
-  "first_team_won": 131,
+  "first_team_won": 132,
   "first_team_won_by_one": 3,
   "first_team_won_by_one_pct": 1.4,
   "avg_lead_changes": 1.21,
-  "home_scored_first_pct": 53.6,
-  "first_team_win_pct": 63.3
+  "home_scored_first_pct": 53.4,
+  "first_team_win_pct": 63.5
  },
  "lead_changes": [
   {
@@ -4499,14 +4509,24 @@
    "ties": 0
   },
   {
-   "date": "2026-12-14",
    "away": "Pittsburgh Steelers",
-   "home": "Jacksonville Jaguars",
+   "date": "2026-12-14",
+   "final": "9-27",
    "first": "Pittsburgh Steelers",
-   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "home": "Jacksonville Jaguars",
    "lead_changes": 1,
+   "seq": "3-0>3-3>6-3>6-10>6-17>9-17>9-20>9-27",
+   "ties": 1
+  },
+  {
+   "date": "2026-12-17",
+   "away": "San Francisco 49ers",
+   "home": "Los Angeles Chargers",
+   "first": "San Francisco 49ers",
+   "seq": "7-0>7-7>14-7>21-7>28-7>31-7>31-15>31-21",
+   "lead_changes": 0,
    "ties": 1,
-   "final": "9-27"
+   "final": "31-21"
   }
  ],
  "lead_change_team_avgs": {
@@ -4521,9 +4541,9 @@
    "avg_per_game": 0.92
   },
   "San Francisco 49ers": {
-   "games": 13,
+   "games": 14,
    "lead_changes": 19,
-   "avg_per_game": 1.46
+   "avg_per_game": 1.36
   },
   "Los Angeles Rams": {
    "games": 13,
@@ -4536,9 +4556,9 @@
    "avg_per_game": 1.08
   },
   "Los Angeles Chargers": {
-   "games": 13,
+   "games": 14,
    "lead_changes": 9,
-   "avg_per_game": 0.69
+   "avg_per_game": 0.64
   },
   "Atlanta Falcons": {
    "games": 13,
