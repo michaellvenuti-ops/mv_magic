@@ -30020,3 +30020,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 19:03:57 ET] odds_recorder.py: OK in 66s — SUMMARY: recorded 96 events (76 with odds), db total 512442 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 19:06:23 ET] dh_sog_middles.py: OK in 116s — - 0 deliverables this run
 [2026-12-17 19:06:23 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 19:08:37 ET] sync_to_github.py: OK in 134s —   ok: team-total-middles-board-pc.html
+[2026-12-17 19:08:47 ET] notify.py: OK in 10s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 19:10:13 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 96 events (70 with odds), db total 512538 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 19:10:52 ET] dh_kalshi_poly_arb.py: OK in 38s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-17 19:10:54 ET] wide_builds.py: OK in 1s — wide_builds: 1 qualifying builds, 0 NEW (banked wide-builds-2026-12-17.md)
+[2026-12-17 19:11:16 ET] dh_low_holds.py: OK in 22s — LOW-HOLDS: NFL SEA Seahawks PHI Eagles Dec-19 5:00 PM / Dec-19 5:00 PM / table / Rush Yds E. Wilson Over 59.5 / Alt Rush Yds E. Wilson 60+ / table | Kalshi | Dr
+[2026-12-17 19:13:31 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 135s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-17 19:16:29 ET] odds_recorder.py: OK in 58s — SUMMARY: recorded 96 events (68 with odds), db total 512634 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 19:20:44 ET] dh_key_number_middles.py: OK in 165s — key-number-middles: 31 basketball rows excluded (football-only rule).
+[2026-12-17 19:20:52 ET] steam_side.py: OK in 8s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 19:20:53 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 32 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Los Angeles C 21.5/24.5 sits at -3.3c vs
+[2026-12-17 19:20:55 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 207 total tallied.
+[2026-12-17 19:20:56 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 382 total tallied.
+[2026-12-17 19:20:57 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 542 total tallied.
+[2026-12-17 19:20:57 ET] syncing to GitHub (regular 10-minute sync)
