@@ -5,3 +5,5 @@ NEW TODD PLAY: 1st Half Total 75.5 -130 :: raw: "@everyone ov75.5 -130 1h Murray
 NEW TODD PLAY: Spread -1.5 -130 :: raw: "@everyone 3 tm 10 pt nfl teaser Niners +.5 , Sea -1.5 , Chiefs -.5 , -130" :: msg 1583268976450998406 :: posted 2026-12-17T23:45:39.701Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-17 19:52:03 ET — 1 NEW Todd play
 NEW TODD PLAY: Spread -25.5 -114 :: raw: "@everyone Texas a and m -25.5 -114 (at the half" :: msg 1583285473009340618 :: posted 2026-12-18T00:51:12.787Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-17 20:24:12 ET — 1 NEW Todd play
+NEW TODD PLAY: Moneyline -190 :: raw: "@everyone niners ml 1q -190 ..risk 1 for .53" :: msg 1583293627311071354 :: posted 2026-12-18T01:23:36.924Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
