@@ -30238,3 +30238,18 @@
 [2026-12-17 23:41:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 516378 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 23:44:26 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 135s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-17 23:44:26 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 23:46:37 ET] sync_to_github.py: OK in 131s —   ok: team-total-middles-board-pc.html
+[2026-12-17 23:46:44 ET] notify.py: OK in 7s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 23:47:16 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 516474 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 23:49:54 ET] dh_key_number_middles.py: OK in 158s — key-number-middles: 62 basketball rows excluded (football-only rule).
+[2026-12-17 23:50:37 ET] hung_number.py: FAILED (exit 2) in 43s — write state. Re-run with --dump and send the dump file.
+[2026-12-17 23:50:39 ET] rlm.py: OK in 3s
+[2026-12-17 23:50:42 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-17 23:50:43 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-17 23:50:44 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/26.5 sits at -2.7c vs +EV.
+[2026-12-17 23:50:45 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 1 new, 0 unverified, 208 total tallied.
+[2026-12-17 23:50:46 ET] nba_first_score.py: OK in 1s — nba-first-score: 1 new, 0 unverified, 385 total tallied.
+[2026-12-17 23:50:47 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 550 total tallied.
+[2026-12-17 23:52:19 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 516570 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 23:56:54 ET] dh_basketball_key_middles.py: OK in 155s — basketball-key-middles: no new basketball middles.
+[2026-12-17 23:56:54 ET] syncing to GitHub (regular 10-minute sync)
