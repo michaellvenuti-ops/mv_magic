@@ -31041,3 +31041,7 @@
 [2026-12-18 14:05:28 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
 [2026-12-18 14:05:31 ET] nba_overs_pregame.py: OK in 3s — nba-overs-pregame: no games tipping within 90 min -- exit.
 [2026-12-18 14:05:31 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 14:07:27 ET] sync_to_github.py: FAILED (exit 1) in 116s —   FAILED: pc-data/key-number-middles-state.json (HTTP 500: {'error': ''})
+[2026-12-18 14:08:01 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 128 events (102 with odds), db total 528634 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 14:10:54 ET] dh_basketball_key_middles.py: OK in 173s — BASKETBALL MIDDLE (NCAAB spread, modeled 159.9%): NCAAB Appalachian St. Louisiana Tech Dec-19 4:00 PM / Dec-19 4:00 PM / table / Spread Louisiana Tech +1 / Mone
+[2026-12-18 14:10:54 ET] syncing to GitHub (regular 10-minute sync)
