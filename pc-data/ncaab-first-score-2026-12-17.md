@@ -23,3 +23,5 @@
 - 2026-12-17: Seattle Pacific Falcons @ Eastern Washington Eagles — first: Eastern Washington Eagles (2PT, 0:18 in); lead changes 2; final 68-91
 - 2026-12-17: Idaho State Bengals @ UC Davis Aggies — first: Idaho State Bengals (2PT, 0:20 in); lead changes 3; final 58-83
 - 2026-12-17: Jackson State Tigers @ Oklahoma Sooners — first: Oklahoma Sooners (3PT, 0:25 in); lead changes 0; final 58-100
+## 2026-12-17T23:35:27-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2227 games through 2026-12-17
+- 2026-12-17: Cleveland State Vikings @ Oregon State Beavers — first: Oregon State Beavers (3PT, 0:44 in); lead changes 2; final 76-107
