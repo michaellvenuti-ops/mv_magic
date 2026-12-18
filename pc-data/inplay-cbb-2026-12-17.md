@@ -19,3 +19,5 @@ NEW IN-PLAY CBB: PLAY: Over 159.5 — Grambling at Duke (2ND BITE) | 1H total 81
 NEW IN-PLAY CBB: PLAY: Over 154.5 — Jackson St at Oklahoma (2ND BITE) | 1H total 81 cleared implied 1H line 70.75 by +10.2; pace proj 162.0 vs live total 154.5 -- take the Over again at the half | H1 81 | as of 21:49:02 ET
 ## 2026-12-17 21:51:03 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 125.5 -110 — Bethune at Iowa (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 125.5 (gap -19.5, bar 5) | H1 53 | as of 21:51:02 ET
+## 2026-12-17 21:51:28 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 148.5 -110 — Idaho St at UC Davis (PACE) | pace proj 136.0 (H1 68 x 2) vs live total 148.5 (gap -12.5, bar 5) | H1 68 | as of 21:51:02 ET
