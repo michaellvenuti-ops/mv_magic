@@ -3,3 +3,5 @@
 NEW TODD PLAY: Total 133.5 -108 :: raw: "@everyone Ov133.5 -108 uic" :: msg 1583538286515855563 :: posted 2026-12-18T17:35:48.224Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 12:58:06 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 14.5 -156 :: raw: "@everyone un14.5 3q fau game -156 ..risk 1.2 for .77" :: msg 1583543775563616429 :: posted 2026-12-18T17:57:36.915Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 13:06:48 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 59.5 -165 :: raw: "@everyone un59.5 -165 fau game ..risk .50 for .30" :: msg 1583545965829423115 :: posted 2026-12-18T18:06:19.115Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
