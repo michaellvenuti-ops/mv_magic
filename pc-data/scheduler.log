@@ -30818,3 +30818,22 @@
 [2026-12-18 10:13:49 ET] dh_game_middles.py: OK in 90s — game-middles: no new qualifying middles.
 [2026-12-18 10:14:23 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
 [2026-12-18 10:14:53 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 10:17:04 ET] sync_to_github.py: OK in 130s —   ok: team-total-middles-board-pc.html
+[2026-12-18 10:17:18 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 10:17:50 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 524826 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 10:19:36 ET] dh_prop_middles.py: OK in 106s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 10:22:20 ET] dh_sog_middles.py: OK in 133s — - 0 deliverables this run
+[2026-12-18 10:22:23 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/24.5 sits at -2.3c vs +EV.
+[2026-12-18 10:22:24 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 10:22:25 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 385 total tallied.
+[2026-12-18 10:22:26 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 550 total tallied.
+[2026-12-18 10:22:28 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2227 total tallied.
+[2026-12-18 10:22:30 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 10:22:30 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 10:22:32 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-18 10:24:06 ET] odds_recorder.py: OK in 65s — SUMMARY: recorded 96 events (54 with odds), db total 524922 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 10:24:49 ET] hung_number.py: FAILED (exit 2) in 43s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 10:24:51 ET] rlm.py: OK in 2s
+[2026-12-18 10:24:55 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 10:28:10 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 166s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 10:28:11 ET] syncing to GitHub (regular 10-minute sync)
