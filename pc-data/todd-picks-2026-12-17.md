@@ -11,3 +11,5 @@ NEW TODD PLAY: Moneyline -190 :: raw: "@everyone niners ml 1q -190 ..risk 1 for 
 NEW TODD PLAY: 1st Half Total 75.5 -110 :: raw: "@everyone ov75.5 -110 hou Christian 1h" :: msg 1583302305741021347 :: posted 2026-12-18T01:58:06.023Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-17 21:15:03 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 32.5 -120 :: raw: "@everyone ov32.5 -120 attempts Herbert ..risk .60 for .50 (edited) Thursday, December 17, 2026 at 9:14 PM" :: msg 1583306449516499036 :: posted 2026-12-18T02:14:33.976Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-17 21:29:20 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 142.5 -128 :: raw: "@everyone un142.5 -128 Green Bay" :: msg 1583310063127371848 :: posted 2026-12-18T02:28:55.528Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
