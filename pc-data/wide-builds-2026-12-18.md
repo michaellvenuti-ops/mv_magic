@@ -38,3 +38,7 @@
 (end of new builds — full list below)
 ## 2026-12-18T11:17:55-05:00 — wide-builds: 0 NEW wide builds
 (end of new builds — full list below)
+## 2026-12-18T11:48:12-05:00 — wide-builds: 1 NEW wide builds
+NEW BUILD: NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
+(end of new builds — full list below)
+NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
