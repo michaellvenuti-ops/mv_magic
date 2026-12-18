@@ -1090,7 +1090,8 @@
    "pregame_total": 151.5,
    "alerted_at": "2026-12-17T18:53:05",
    "alert_rule": "PACE",
-   "alert_detail": "PLAY: Under 152.5 -110 \u2014 Illinois St at Murray St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 18:53:04 ET"
+   "alert_detail": "PLAY: Under 152.5 -110 \u2014 Illinois St at Murray St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 152.5 (gap -10.5, bar 5) | H1 71 | as of 18:53:04 ET",
+   "final": true
   },
   "401920927": {
    "matchup": "Mount St Marys at Nebraska",
@@ -1144,12 +1145,15 @@
   "401919026": {
    "matchup": "MTSU at UAB",
    "date": "2026-12-18",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 5.5,
    "fav_team": "UAB",
    "dog_team": "MTSU",
-   "pregame_total": 149.5
+   "pregame_total": 149.5,
+   "alerted_at": "2026-12-17T20:17:05",
+   "alert_rule": "TRAILING FAVE",
+   "alert_detail": "PLAY: Over 155.5 \u2014 MTSU at UAB (TRAILING FAVE) | pregame favorite UAB trails at half (MTSU leads); pace is slow (proj 150.0 vs live 155.5) \u2014 the comeback-fave rule bets Over anyway | H1 75 | as of 20:17:03 ET"
   },
   "401909691": {
    "matchup": "Grambling at Duke",
