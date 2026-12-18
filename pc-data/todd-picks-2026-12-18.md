@@ -19,3 +19,5 @@ NEW TODD PLAY: Total 95.5 -125 :: raw: "@everyone ov95.5 -125 vandy tt" :: msg 1
 NEW TODD PLAY: 1st Half Spread -115 :: raw: "@everyone Indiana -13 -115 1h" :: msg 1583617138399383786 :: posted 2026-12-18T22:49:07.978Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 18:20:55 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 37.5 100 :: raw: "@everyone ov37.5 even 1h Florida tt" :: msg 1583625055550578800 :: posted 2026-12-18T23:20:35.574Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 18:54:41 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 155.5 -114 :: raw: "@everyone ov155.5 -114 Indiana" :: msg 1583633583166324747 :: posted 2026-12-18T23:54:28.716Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
