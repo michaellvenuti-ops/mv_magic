@@ -8,3 +8,4 @@ NEW FLAG: FBS Texas Tech @ Miami (FL) | 2026-12-18 — Caesars still dealing spr
 NEW FLAG: FBS North Texas @ Buffalo | 2026-12-18 — Kalshi still dealing spread 2.5 on North Texas (pre-move median 11.5, now 13.5)
 NEW FLAG: FBS Fresno State @ South Alabama | 2026-12-18 — Caesars still dealing spread 30.5 on South Alabama (pre-move median 4.0, now 2.5)
 NEW FLAG: FBS Fresno State @ South Alabama | 2026-12-18 — Kalshi still dealing spread 20.5 on South Alabama (pre-move median 4.0, now 2.5)
+## 2026-12-18T04:18:26-05:00 — 9 games, 0 steam events, 0 NEW flags, 1 started games skipped
