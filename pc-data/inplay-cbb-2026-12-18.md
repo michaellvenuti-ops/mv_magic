@@ -1,3 +1,5 @@
 # In-play CBB (Todd mimic) — 2026-12-18 (PC watch, live NCAAB)
 ## 2026-12-18 12:51:36 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 129.5 -121 — Charlotte at UIC (PACE) | pace proj 108.0 (H1 54 x 2) vs live total 129.5 (gap -21.5, bar 5) | H1 54 | as of 12:51:34 ET
+## 2026-12-18 14:50:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 132.5 — FAU at Loyola Chicago (PACE) | pace proj 106.0 (H1 53 x 2) vs live total 132.5 (gap -26.5, bar 5) | H1 53 | as of 14:50:04 ET
