@@ -61,3 +61,7 @@ NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet36
 (end of new builds — full list below)
 NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
 NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet365 +125 ($92) / Under 142.5 Caesars -110 ($108) — win+push at 142 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
+## 2026-12-18T15:05:20-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NCAAB Charlotte UIC Today 12:00 PM — Total — Over 138.5 Novig +106 ($97) / Under 141.5 Bet365 -107 ($103) — both win 139, 140, 141 — land +$199.08, miss -0.74 / -0.18 on ~$200 balanced
+NCAAB Fairleigh Dickinson Loyola (MD) Today 7:00 PM — Total — Over 142 Bet365 +125 ($92) / Under 142.5 Caesars -110 ($108) — win+push at 142 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
