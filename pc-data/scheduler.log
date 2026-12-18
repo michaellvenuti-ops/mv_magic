@@ -30695,3 +30695,18 @@
 [2026-12-18 08:00:46 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 96 events (54 with odds), db total 523098 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-18 08:03:56 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 159s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-18 08:03:56 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 08:06:01 ET] sync_to_github.py: OK in 126s —   ok: team-total-middles-board-pc.html
+[2026-12-18 08:06:17 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 08:07:37 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 96 events (54 with odds), db total 523194 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 08:08:48 ET] hung_number.py: FAILED (exit 2) in 41s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 08:08:51 ET] rlm.py: OK in 3s
+[2026-12-18 08:08:55 ET] leader_follower.py: OK in 4s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 08:12:21 ET] dh_key_number_middles.py: OK in 176s — key-number-middles: 179 basketball rows excluded (football-only rule).
+[2026-12-18 08:13:36 ET] odds_recorder.py: OK in 45s — SUMMARY: recorded 96 events (54 with odds), db total 523290 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 08:13:37 ET] fetch_nba_snapshot.py: OK in 2s — snapshot: 30 teams, 12 games -> C:\Users\venut\pc-scans\data\nba-overs-snapshot-2026-12-18.json
+[2026-12-18 08:16:53 ET] dh_basketball_key_middles.py: OK in 166s — BASKETBALL MIDDLE (NBA spread, modeled 206.2%): NBA ORL Magic BKN Nets Today 7:45 PM / Today 7:45 PM / table / Alt Spread ORL Magic +1.5 / Moneyline BKN Nets / 
+[2026-12-18 08:16:55 ET] nba_overs_daily.py: OK in 1s — }
+[2026-12-18 08:17:01 ET] nhl_totals_scan.py: OK in 6s — NHL TOTALS FLAG UNDER: NSH @ NYR — predicted 5.44 vs book 6.5 (-122)
+[2026-12-18 08:17:05 ET] total_projectors_scan.py: FAILED (exit 2) in 4s — FETCH FAILED: NCAAB stats: BartTorvik table header not found
+[2026-12-18 08:17:09 ET] spread_cover_daily.py: OK in 4s — spread-cover: games {'NBA': 12, 'NCAAB': 35}, new 0, moved 0, baselines 47.
+[2026-12-18 08:17:09 ET] syncing to GitHub (regular 10-minute sync)
