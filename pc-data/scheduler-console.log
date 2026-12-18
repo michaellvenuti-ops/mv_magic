@@ -30133,3 +30133,18 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-17 21:09:36 ET] odds_recorder.py: OK in 39s — SUMMARY: recorded 96 events (56 with odds), db total 514074 snapshots / 3296 events, feeds ok 6 fail 0
 [2026-12-17 21:10:28 ET] dh_arbitrage.py: OK in 22s — ARBITRAGE: NBA ORL Magic BKN Nets Dec-18 7:45 PM / Dec-18 7:45 PM / table / Assists J. Suggs Under 5.5 / Assists J. Suggs Over 5.5 / table | DraftKings | BetPar
 [2026-12-17 21:12:58 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-17 21:14:42 ET] sync_to_github.py: OK in 104s —   ok: team-total-middles-board-pc.html
+[2026-12-17 21:15:09 ET] notify.py: OK in 27s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-17 21:15:41 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (55 with odds), db total 514170 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 21:17:21 ET] dh_game_middles.py: OK in 100s — game-middles: no new qualifying middles.
+[2026-12-17 21:19:12 ET] dh_prop_middles.py: OK in 82s — prop-middles: no new/changed qualifying middles.
+[2026-12-17 21:20:05 ET] dh_kalshi_poly_arb.py: OK in 23s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-17 21:20:24 ET] dh_low_holds.py: OK in 19s — LOW-HOLDS: NBA LA Lakers MIN Timberwolves Dec-18 8:15 PM / Dec-18 8:15 PM / table / Alt Spread LA Lakers +10.5 / Alt Spread MIN Timberwolves -10.5 / table | Cae
+[2026-12-17 21:21:45 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 96 events (55 with odds), db total 514266 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-17 21:21:47 ET] wide_builds.py: OK in 2s — wide_builds: 0 qualifying builds, 0 NEW (banked wide-builds-2026-12-17.md)
+[2026-12-17 21:24:16 ET] dh_sog_middles.py: OK in 119s — - 0 deliverables this run
+[2026-12-17 21:24:20 ET] ncaab_first_score.py: OK in 4s — ncaab-first-score: 3 new, 0 unverified, 2216 total tallied.
+[2026-12-17 21:24:21 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-17 21:24:23 ET] pace_board.py: OK in 2s — pace: already built for 2026-12-17; skipping.
+[2026-12-17 21:24:25 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-17 21:24:55 ET] syncing to GitHub (regular 10-minute sync)
