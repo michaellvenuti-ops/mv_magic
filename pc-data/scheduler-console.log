@@ -30332,3 +30332,20 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 00:32:30 ET] dh_game_middles.py: OK in 78s — GAME MIDDLE: NBA GS Warriors TOR Raptors Today 7:15 PM / Today 7:15 PM / table / Alt Spread GS Warriors +1.5 / Moneyline TOR Raptors / table | theScore | Kalshi
 [2026-12-18 00:34:11 ET] dh_prop_middles.py: OK in 70s — prop-middles: no new/changed qualifying middles.
 [2026-12-18 00:34:41 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 00:36:38 ET] sync_to_github.py: OK in 117s —   ok: team-total-middles-board-pc.html
+[2026-12-18 00:36:52 ET] notify.py: OK in 14s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 00:38:03 ET] odds_recorder.py: OK in 41s — SUMMARY: recorded 96 events (54 with odds), db total 517242 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 00:39:55 ET] dh_sog_middles.py: OK in 112s — - 0 deliverables this run
+[2026-12-18 00:39:57 ET] ncaab_first_score.py: OK in 1s — ncaab-first-score: 0 new, 0 unverified, 2227 total tallied.
+[2026-12-18 00:39:58 ET] ncaaf_first_score.py: OK in 1s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 00:39:58 ET] pace_board.py: OK in 0s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 00:40:30 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-18 00:43:03 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 96 events (54 with odds), db total 517338 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 00:49:15 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 132s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 00:49:15 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 00:52:04 ET] sync_to_github.py: FAILED (exit 1) in 168s —   FAILED: pc-data/scheduler-console.log (HTTP 409: {'error': '{"message":"is at fe9957ebccb2982a4deb085a04e3b19bc9f2cd6c but expected 66fa058ab1a3ef8c627ef59fa3
+[2026-12-18 00:52:35 ET] odds_recorder.py: OK in 2s — SUMMARY: recorded 96 events (54 with odds), db total 517434 snapshots / 3296 events, feeds ok 6 fail 0
+[2026-12-18 00:53:04 ET] hung_number.py: FAILED (exit 2) in 29s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 00:53:08 ET] rlm.py: OK in 3s
+[2026-12-18 00:53:10 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 00:53:10 ET] syncing to GitHub (regular 10-minute sync)
