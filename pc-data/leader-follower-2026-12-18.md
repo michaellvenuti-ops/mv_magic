@@ -25,3 +25,5 @@
 ## 2026-12-18T10:24:55-05:00 — 25 games, 0 leads credited, 2 started games skipped
 ## 2026-12-18T11:30:47-05:00 — 25 games, 0 leads credited, 2 started games skipped
 ## 2026-12-18T12:35:47-05:00 — 25 games, 0 leads credited, 2 started games skipped
+## 2026-12-18T13:39:31-05:00 — no-follow: Kalshi Jaguars @ Texans | 2026-12-18 spread (only 0 followed)
+## 2026-12-18T13:39:32-05:00 — 25 games, 0 leads credited, 2 started games skipped
