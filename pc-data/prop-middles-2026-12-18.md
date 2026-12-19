@@ -71,3 +71,4 @@ CLEAN NFL MIA Dolphins GB Packers Dec-20 1:00 PM / Dec-20 1:00 PM / table / Recv
 ## 2026-12-18T21:40:40-05:00 — prop-middles: 11 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 469 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-18T22:12:49-05:00 — prop-middles: 10 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 460 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
 ## 2026-12-18T22:45:09-05:00 — prop-middles: 4 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 91 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
+## 2026-12-18T23:19:19-05:00 — prop-middles: 10 full-size + 0 smaller-bets rows parsed (compact: qualifying only below) — 471 game-line rows dropped by prop filter — 0 NEW/CHANGED middles
