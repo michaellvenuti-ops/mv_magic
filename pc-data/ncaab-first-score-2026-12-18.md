@@ -29,3 +29,9 @@
 - 2026-12-18: Northern Colorado Bears @ Charleston Cougars — first: Charleston Cougars (3PT, 0:19 in); lead changes 0; final 80-87
 - 2026-12-18: Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds — first: Fairleigh Dickinson Knights (3PT, 1:38 in); lead changes 0; final 68-60
 - 2026-12-18: Georgia State Panthers @ Pittsburgh Panthers — first: Georgia State Panthers (3PT, 0:23 in); lead changes 1; final 70-77
+## 2026-12-18T21:47:44-05:00 -- NCAAB FIRST SCORE (PC): 5 new final(s) tallied; season 2254 games through 2026-12-18
+- 2026-12-18: Le Moyne Dolphins @ Saint Peter's Peacocks — first: Saint Peter's Peacocks (2PT, 0:40 in); lead changes 7; final 77-67
+- 2026-12-18: Campbell Fighting Camels @ East Carolina Pirates — first: East Carolina Pirates (2PT, 1:02 in); lead changes 5; final 89-80
+- 2026-12-18: William & Mary Tribe @ Richmond Spiders — first: William & Mary Tribe (3PT, 0:28 in); lead changes 6; final 96-87
+- 2026-12-18: South Carolina State Bulldogs @ Wichita State Shockers — first: Wichita State Shockers (FT, 0:21 in); lead changes 6; final 65-91
+- 2026-12-18: Mississippi Valley State Delta Devils @ Tulane Green Wave — first: Tulane Green Wave (2PT, 0:28 in); lead changes 8; final 60-69
