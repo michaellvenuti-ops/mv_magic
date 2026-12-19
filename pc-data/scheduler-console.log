@@ -31699,3 +31699,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 00:52:26 ET] odds_recorder.py: OK in 4s — SUMMARY: recorded 128 events (52 with odds), db total 540538 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 00:52:28 ET] wide_builds.py: OK in 2s — NEW BUILD: NCAAB Tarleton State Florida Gulf Coast Today 2:00 PM — Total — Over 148.5 Bet365 +160 ($75) / Under 151.5 DraftKings -180 ($125) — both win 149, 150
 [2026-12-19 00:52:28 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-19 00:54:13 ET] sync_to_github.py: OK in 104s —   ok: team-total-middles-board-pc.html
+[2026-12-19 00:54:28 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-19 00:54:54 ET] dh_low_holds.py: OK in 26s — low-holds: no new qualifying pairs (silent).
+[2026-12-19 00:56:57 ET] dh_game_middles.py: OK in 93s — GAME MIDDLE: NCAAB North Carolina Kentucky Today 2:30 PM / Today 2:30 PM / table / Spread Kentucky +1 / Moneyline North Carolina / table | Caesars | Novig — win
+[2026-12-19 00:57:03 ET] steam_side.py: OK in 6s — steam-side: 9 games, no new flags (silent).
+[2026-12-19 00:58:25 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 128 events (52 with odds), db total 540666 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 00:59:39 ET] dh_prop_middles.py: OK in 75s — prop-middles: no new/changed qualifying middles.
+[2026-12-19 01:02:11 ET] dh_sog_middles.py: OK in 122s — - 0 deliverables this run
+[2026-12-19 01:02:14 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/24.5 sits at -2.3c vs +EV.
+[2026-12-19 01:02:15 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-19 01:02:17 ET] nba_first_score.py: OK in 2s — nba-first-score: 0 new, 0 unverified, 397 total tallied.
+[2026-12-19 01:02:18 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 1 new, 0 unverified, 558 total tallied.
+[2026-12-19 01:02:21 ET] podcast_transcribe.py: OK in 3s — SUMMARY: discover days=2 added=8 queued_total=220
+[2026-12-19 01:02:54 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 1 new, 0 unverified, 2268 total tallied.
+[2026-12-19 01:03:27 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 540794 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 01:04:27 ET] syncing to GitHub (regular 10-minute sync)
