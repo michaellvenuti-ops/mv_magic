@@ -19,3 +19,13 @@
 - 2026-12-18: Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (3PT, 0:21 in); lead changes 0; final 68-100
 - 2026-12-18: New Haven Chargers @ Stony Brook Seawolves — first: New Haven Chargers (3PT, 0:27 in); lead changes 1; final 53-86
 - 2026-12-18: Binghamton Bearcats @ Niagara Purple Eagles — first: Binghamton Bearcats (2PT, 0:55 in); lead changes 14; final 91-82
+## 2026-12-18T21:12:31-05:00 -- NCAAB FIRST SCORE (PC): 9 new final(s) tallied; season 2249 games through 2026-12-18
+- 2026-12-18: SIU Edwardsville Cougars @ Valparaiso Beacons — first: Valparaiso Beacons (2PT, 0:17 in); lead changes 6; final 70-74
+- 2026-12-18: South Dakota State Jackrabbits @ Eastern Kentucky Colonels — first: Eastern Kentucky Colonels (2PT, 0:37 in); lead changes 1; final 69-62
+- 2026-12-18: Great Lakes Christian Crusaders @ Western Michigan Broncos — first: Western Michigan Broncos (2PT, 0:15 in); lead changes 0; final 50-94
+- 2026-12-18: Delaware Valley Aggies @ La Salle Explorers — first: La Salle Explorers (2PT, 0:18 in); lead changes 0; final 64-89
+- 2026-12-18: Drake Bulldogs @ Davidson Wildcats — first: Davidson Wildcats (3PT, 0:38 in); lead changes 2; final 45-56
+- 2026-12-18: Immaculata Mighty Macs @ Bucknell Bison — first: Bucknell Bison (3PT, 0:40 in); lead changes 0; final 45-101
+- 2026-12-18: Northern Colorado Bears @ Charleston Cougars — first: Charleston Cougars (3PT, 0:19 in); lead changes 0; final 80-87
+- 2026-12-18: Fairleigh Dickinson Knights @ Loyola Maryland Greyhounds — first: Fairleigh Dickinson Knights (3PT, 1:38 in); lead changes 0; final 68-60
+- 2026-12-18: Georgia State Panthers @ Pittsburgh Panthers — first: Georgia State Panthers (3PT, 0:23 in); lead changes 1; final 70-77
