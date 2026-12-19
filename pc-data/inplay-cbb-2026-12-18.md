@@ -15,3 +15,5 @@ NEW IN-PLAY CBB: PLAY: Over 152.5 — Grand Canyon at Florida (TRAILING FAVE) | 
 NEW IN-PLAY CBB: PLAY: Over 180.5 — Binghamton at Niagara (TRAILING FAVE) | pregame favorite Niagara trails at half (Binghamton leads); pace agrees (proj 206.0 vs live 180.5) — comeback-fave Over | H1 103 | as of 19:27:08 ET
 ## 2026-12-18 19:44:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 143.5 — FDU at Loyola MD (PACE) | pace proj 130.0 (H1 65 x 2) vs live total 143.5 (gap -13.5, bar 5) | H1 65 | as of 19:44:04 ET
+## 2026-12-18 19:46:14 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 150.5 — Georgia St at Pitt (PACE) | pace proj 144.0 (H1 72 x 2) vs live total 150.5 (gap -6.5, bar 5) | H1 72 | as of 19:46:11 ET
