@@ -33,3 +33,5 @@ NEW IN-PLAY CBB: PLAY: Over 151.5 — SIUE at Valparaiso (2ND BITE) | 1H total 7
 NEW IN-PLAY CBB: PLAY: Under 140.5 -114 — SC State at Wichita St (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:16:04 ET
 ## 2026-12-18 20:18:09 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 141.5 -109 — Miss Valley St at Tulane (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 141.5 (gap -13.5, bar 5) | H1 64 | as of 20:18:05 ET
+## 2026-12-18 20:48:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 146.5 — Belmont at Bradley (TRAILING FAVE) | pregame favorite Belmont trails at half (Bradley leads); pace agrees (proj 150.0 vs live 146.5) — comeback-fave Over | H1 75 | as of 20:48:04 ET
