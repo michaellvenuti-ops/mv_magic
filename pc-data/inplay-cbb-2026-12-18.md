@@ -37,3 +37,5 @@ NEW IN-PLAY CBB: PLAY: Under 141.5 -109 — Miss Valley St at Tulane (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 146.5 — Belmont at Bradley (TRAILING FAVE) | pregame favorite Belmont trails at half (Bradley leads); pace agrees (proj 150.0 vs live 146.5) — comeback-fave Over | H1 75 | as of 20:48:04 ET
 ## 2026-12-18 20:48:30 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 149.5 -115 — Little Rock at Kansas St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 20:48:04 ET
+## 2026-12-18 20:50:06 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 139.5 — Northern Iowa at S Illinois (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 139.5 (gap -23.5, bar 5) | H1 58 | as of 20:50:04 ET
