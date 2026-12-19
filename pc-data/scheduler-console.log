@@ -31586,3 +31586,13 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 22:52:59 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 538234 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-18 22:56:33 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 154s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-18 22:57:34 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 22:59:52 ET] sync_to_github.py: OK in 138s —   ok: team-total-middles-board-pc.html
+[2026-12-18 23:00:07 ET] notify.py: OK in 15s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 23:00:40 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 538362 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 23:05:39 ET] dh_key_number_middles.py: FAILED (exit 2) in 209s — key-number-middles: zero middles parsed — send a dump back. No state written.
+[2026-12-18 23:06:12 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (51 with odds), db total 538490 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 23:11:31 ET] dh_basketball_key_middles.py: OK in 168s — basketball-key-middles: no new basketball middles.
+[2026-12-18 23:11:33 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-18 23:11:34 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-18; skipping.
+[2026-12-18 23:11:38 ET] nba_overs_pregame.py: OK in 4s — nba-overs-pregame: no games tipping within 90 min -- exit.
+[2026-12-18 23:11:38 ET] syncing to GitHub (regular 10-minute sync)
