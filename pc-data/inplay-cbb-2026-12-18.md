@@ -39,3 +39,5 @@ NEW IN-PLAY CBB: PLAY: Over 146.5 — Belmont at Bradley (TRAILING FAVE) | prega
 NEW IN-PLAY CBB: PLAY: Under 149.5 -115 — Little Rock at Kansas St (PACE) | pace proj 142.0 (H1 71 x 2) vs live total 149.5 (gap -7.5, bar 5) | H1 71 | as of 20:48:04 ET
 ## 2026-12-18 20:50:06 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 139.5 — Northern Iowa at S Illinois (PACE) | pace proj 116.0 (H1 58 x 2) vs live total 139.5 (gap -23.5, bar 5) | H1 58 | as of 20:50:04 ET
+## 2026-12-18 20:51:15 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -117 — Utah Tech at UC Riverside (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 20:51:06 ET
