@@ -8,3 +8,6 @@
 ## 2026-12-18T16:02:52-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2232 games through 2026-12-18
 - 2026-12-18: Piedmont Lions @ Charleston Southern Buccaneers — first: Piedmont Lions (FT, 0:46 in); lead changes 9; final 65-102
 - 2026-12-18: Florida Atlantic Owls @ Loyola Chicago Ramblers — first: Florida Atlantic Owls (2PT, 0:46 in); lead changes 7; final 50-72
+## 2026-12-18T19:00:55-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2234 games through 2026-12-18
+- 2026-12-18: Southern Indiana Screaming Eagles @ Vanderbilt Commodores — first: Vanderbilt Commodores (2PT, 0:19 in); lead changes 6; final 66-93
+- 2026-12-18: Colorado State Rams @ Nevada Wolf Pack — first: Nevada Wolf Pack (2PT, 0:15 in); lead changes 8; final 83-96
