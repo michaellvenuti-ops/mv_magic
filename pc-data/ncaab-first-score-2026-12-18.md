@@ -11,3 +11,5 @@
 ## 2026-12-18T19:00:55-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2234 games through 2026-12-18
 - 2026-12-18: Southern Indiana Screaming Eagles @ Vanderbilt Commodores — first: Vanderbilt Commodores (2PT, 0:19 in); lead changes 6; final 66-93
 - 2026-12-18: Colorado State Rams @ Nevada Wolf Pack — first: Nevada Wolf Pack (2PT, 0:15 in); lead changes 8; final 83-96
+## 2026-12-18T19:33:50-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2235 games through 2026-12-18
+- 2026-12-18: Missouri Tigers @ Indiana Hoosiers — first: Indiana Hoosiers (2PT, 0:19 in); lead changes 0; final 57-92
