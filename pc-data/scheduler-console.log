@@ -32128,3 +32128,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 08:36:53 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-19; skipping.
 [2026-12-19 08:36:55 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-19 08:36:55 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 08:38:45 ET] sync_to_github.py: OK in 110s —   ok: team-total-middles-board-pc.html
+[2026-12-19 08:38:46 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-19 08:40:16 ET] odds_recorder.py: OK in 61s — SUMMARY: recorded 128 events (52 with odds), db total 548602 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 08:41:19 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 32s — nhl-totals-middles: preset AND filter switches failed (panel did not open) — no rows read. No state written.
+[2026-12-19 08:44:28 ET] futures_board.py: OK in 9s — futures-board: wrote C:\Users\venut\pc-scans\data\futures-board-2026-12-19.json (5 markets).
+[2026-12-19 08:45:31 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 548730 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 08:48:13 ET] dh_key_number_middles.py: OK in 162s — key-number-middles: 218 basketball rows excluded (football-only rule).
+[2026-12-19 09:00:07 ET] yahoo_brief.py: OK in 713s — SUMMARY: signed_in=True, rows=179, matched=41, lanes={'miles_earn_and_burn': 2, 'doctor_of_credit': 2, 'gift_cards': 26, 'sportsbook': 11}, errors=41
+[2026-12-19 09:00:07 ET] syncing to GitHub (regular 10-minute sync)
