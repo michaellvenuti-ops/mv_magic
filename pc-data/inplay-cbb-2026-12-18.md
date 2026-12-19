@@ -29,3 +29,5 @@ NEW IN-PLAY CBB: PLAY: Under 163.5 -113 — N Colorado at Charleston (PACE) | pa
 NEW IN-PLAY CBB: PLAY: Over 150.5 — William & Mary at Richmond (TRAILING FAVE) | pregame favorite Richmond trails at half (William & Mary leads); pace is slow (proj 134.0 vs live 150.5) — the comeback-fave rule bets Over anyway | H1 67 | as of 19:54:10 ET
 ## 2026-12-18 19:56:05 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 151.5 — SIUE at Valparaiso (2ND BITE) | 1H total 77 cleared implied 1H line 69.25 by +7.8; pace proj 154.0 vs live total 151.5 -- take the Over again at the half | H1 77 | as of 19:56:03 ET
+## 2026-12-18 20:16:07 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 140.5 -114 — SC State at Wichita St (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:16:04 ET
