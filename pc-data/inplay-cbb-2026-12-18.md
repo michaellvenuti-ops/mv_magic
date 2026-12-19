@@ -43,3 +43,5 @@ NEW IN-PLAY CBB: PLAY: Under 139.5 — Northern Iowa at S Illinois (PACE) | pace
 NEW IN-PLAY CBB: PLAY: Under 141.5 -117 — Utah Tech at UC Riverside (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 141.5 (gap -15.5, bar 5) | H1 63 | as of 20:51:06 ET
 ## 2026-12-18 20:53:04 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 178.5 — High Point at LSU (2ND BITE) | 1H total 93 cleared implied 1H line 77.25 by +15.8; pace proj 186.0 vs live total 178.5 -- take the Over again at the half | H1 93 | as of 20:53:03 ET
+## 2026-12-18 21:35:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 189.5 — Alabama St at Air Force (2ND BITE) | 1H total 104 cleared implied 1H line 78.75 by +25.2; pace proj 208.0 vs live total 189.5 -- take the Over again at the half | H1 104 | as of 21:35:03 ET
