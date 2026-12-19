@@ -31573,3 +31573,16 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 22:43:56 ET] steam_side.py: OK in 3s — steam-side: 9 games, no new flags (silent).
 [2026-12-18 22:45:12 ET] dh_prop_middles.py: OK in 45s — prop-middles: no new/changed qualifying middles.
 [2026-12-18 22:45:12 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-18 22:47:05 ET] sync_to_github.py: OK in 113s —   ok: team-total-middles-board-pc.html
+[2026-12-18 22:47:22 ET] notify.py: OK in 18s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 22:47:55 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 538106 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 22:49:18 ET] dh_low_holds.py: FAILED (exit 2) in 82s — A small positive hold is a near-zero-cost hedge for churning volume / clearing qualifying bets — NOT a guaranteed profit.
+[2026-12-18 22:51:16 ET] dh_sog_middles.py: FAILED (exit 2) in 89s — sog-middles: Filters panel did not open — relying on the in-code market check.
+[2026-12-18 22:51:19 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-18 22:51:20 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 22:51:22 ET] nba_first_score.py: OK in 2s — nba-first-score: 6 new, 0 unverified, 397 total tallied.
+[2026-12-18 22:51:24 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 1 new, 0 unverified, 556 total tallied.
+[2026-12-18 22:52:26 ET] ncaab_first_score.py: OK in 3s — ncaab-first-score: 2 new, 0 unverified, 2261 total tallied.
+[2026-12-18 22:52:59 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 538234 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 22:56:33 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 154s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-18 22:57:34 ET] syncing to GitHub (regular 10-minute sync)
