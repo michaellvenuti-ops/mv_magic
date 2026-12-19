@@ -13,3 +13,9 @@
 - 2026-12-18: Colorado State Rams @ Nevada Wolf Pack — first: Nevada Wolf Pack (2PT, 0:15 in); lead changes 8; final 83-96
 ## 2026-12-18T19:33:50-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2235 games through 2026-12-18
 - 2026-12-18: Missouri Tigers @ Indiana Hoosiers — first: Indiana Hoosiers (2PT, 0:19 in); lead changes 0; final 57-92
+## 2026-12-18T20:39:29-05:00 -- NCAAB FIRST SCORE (PC): 5 new final(s) tallied; season 2240 games through 2026-12-18
+- 2026-12-18: Virginia Lynchburg Dragons @ Norfolk State Spartans — first: Virginia Lynchburg Dragons (2PT, 0:39 in); lead changes 3; final 72-124
+- 2026-12-18: Grand Canyon Lopes @ Florida Gators — first: Grand Canyon Lopes (2PT, 0:26 in); lead changes 3; final 88-92
+- 2026-12-18: Toccoa Falls Eagles @ Gardner-Webb Runnin' Bulldogs — first: Gardner-Webb Runnin' Bulldogs (3PT, 0:21 in); lead changes 0; final 68-100
+- 2026-12-18: New Haven Chargers @ Stony Brook Seawolves — first: New Haven Chargers (3PT, 0:27 in); lead changes 1; final 53-86
+- 2026-12-18: Binghamton Bearcats @ Niagara Purple Eagles — first: Binghamton Bearcats (2PT, 0:55 in); lead changes 14; final 91-82
