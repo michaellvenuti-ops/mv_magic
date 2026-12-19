@@ -31659,3 +31659,8 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 00:18:54 ET] pace_board.py: OK in 1s — pace: NBA: kept previous data; NCAAB: kept previous data; NFL: kept previous data; NCAAF: kept previous data
 [2026-12-19 00:18:56 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-19 00:18:57 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 00:20:48 ET] sync_to_github.py: OK in 111s —   ok: team-total-middles-board-pc.html
+[2026-12-19 00:20:48 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-19 00:21:21 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 539898 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 00:21:23 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL SEA Seahawks PHI Eagles Dec-19 5:00 PM — Recv Yds J. Smith-Njigba — Over 104.5 theScore -105 ($101) / Under 109.5 BetRivers +100 ($99) — both win
+[2026-12-19 00:21:23 ET] syncing to GitHub (wide-builds banked new builds)
