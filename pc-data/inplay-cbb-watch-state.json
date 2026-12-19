@@ -899,7 +899,8 @@
   "401911399": {
    "matchup": "Toccoa Falls at Gardner-Webb",
    "date": "2026-12-18",
-   "alerted": false
+   "alerted": false,
+   "final": true
   },
   "401926837": {
    "matchup": "New Haven at Stony Brook",
@@ -909,7 +910,8 @@
    "spread": 15.5,
    "fav_team": "Stony Brook",
    "dog_team": "New Haven",
-   "pregame_total": 127.5
+   "pregame_total": 127.5,
+   "final": true
   },
   "401911284": {
    "matchup": "Binghamton at Niagara",
@@ -1061,12 +1063,15 @@
   "401919037": {
    "matchup": "SC State at Wichita St",
    "date": "2026-12-19",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 24.5,
    "fav_team": "Wichita St",
    "dog_team": "SC State",
-   "pregame_total": 146.5
+   "pregame_total": 146.5,
+   "alerted_at": "2026-12-18T20:16:07",
+   "alert_rule": "PACE",
+   "alert_detail": "PLAY: Under 140.5 -114 \u2014 SC State at Wichita St (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:16:04 ET"
   },
   "401919012": {
    "matchup": "Miss Valley St at Tulane",
