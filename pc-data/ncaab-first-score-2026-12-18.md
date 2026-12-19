@@ -35,3 +35,9 @@
 - 2026-12-18: William & Mary Tribe @ Richmond Spiders — first: William & Mary Tribe (3PT, 0:28 in); lead changes 6; final 96-87
 - 2026-12-18: South Carolina State Bulldogs @ Wichita State Shockers — first: Wichita State Shockers (FT, 0:21 in); lead changes 6; final 65-91
 - 2026-12-18: Mississippi Valley State Delta Devils @ Tulane Green Wave — first: Tulane Green Wave (2PT, 0:28 in); lead changes 8; final 60-69
+## 2026-12-18T22:22:22-05:00 -- NCAAB FIRST SCORE (PC): 5 new final(s) tallied; season 2259 games through 2026-12-18
+- 2026-12-18: High Point Panthers @ LSU Tigers — first: LSU Tigers (3PT, 0:42 in); lead changes 2; final 74-113
+- 2026-12-18: Utah Tech Trailblazers @ UC Riverside Highlanders — first: Utah Tech Trailblazers (2PT, 1:02 in); lead changes 6; final 97-93
+- 2026-12-18: Northern Iowa Panthers @ Southern Illinois Salukis — first: Southern Illinois Salukis (2PT, 1:33 in); lead changes 16; final 63-66
+- 2026-12-18: Belmont Bruins @ Bradley Braves — first: Bradley Braves (2PT, 0:30 in); lead changes 7; final 75-68
+- 2026-12-18: Little Rock Trojans @ Kansas State Wildcats — first: Little Rock Trojans (3PT, 0:18 in); lead changes 5; final 76-88
