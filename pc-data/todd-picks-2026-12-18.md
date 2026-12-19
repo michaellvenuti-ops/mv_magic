@@ -31,3 +31,5 @@ NEW TODD PLAY: Total 83.5 -127 :: raw: "@everyone ov83.5 tt Valparaiso-127 (at t
 NEW TODD PLAY: 1st Half Total 86.5 -115 :: raw: "@everyone ov86.5 -115 lsu 1h" :: msg 1583657335853949057 :: posted 2026-12-19T01:28:51.798Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 20:51:22 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 53 -120 :: raw: "@everyone ov53 -120 byu cfb" :: msg 1583662907470913768 :: posted 2026-12-19T01:51:00.175Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 20:55:17 ET — 1 NEW Todd play
+NEW TODD PLAY: Todd play (in-play CBB) -110 :: raw: "@everyone uc riverside -7 -110 (at the half" :: msg 1583663956600291399 :: posted 2026-12-19T01:55:10.307Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
