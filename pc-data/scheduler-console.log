@@ -31952,3 +31952,17 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 05:38:28 ET] dh_game_middles.py: OK in 88s — game-middles: no new qualifying middles.
 [2026-12-19 05:39:48 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 128 events (52 with odds), db total 545274 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 05:41:49 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 05:43:37 ET] sync_to_github.py: OK in 109s —   ok: team-total-middles-board-pc.html
+[2026-12-19 05:43:38 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-19 05:47:27 ET] dh_basketball_key_middles.py: OK in 169s — BASKETBALL MIDDLE (NCAAB total, SPANKY baseline): NCAAB Queens NC North Alabama Today 4:00 PM / Today 4:00 PM / table / Total Under 168.5 / Alt Total Over 166 /
+[2026-12-19 05:47:31 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
+[2026-12-19 05:48:48 ET] odds_recorder.py: OK in 48s — SUMMARY: recorded 128 events (52 with odds), db total 545402 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 05:50:05 ET] hung_number.py: FAILED (exit 2) in 46s — write state. Re-run with --dump and send the dump file.
+[2026-12-19 05:50:07 ET] rlm.py: OK in 2s
+[2026-12-19 05:50:11 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-19 05:51:25 ET] dh_prop_middles.py: OK in 74s — prop-middles: no new/changed qualifying middles.
+[2026-12-19 05:51:56 ET] ncaaf_first_score.py: OK in 2s — ncaaf-first-score: 0 new, 0 unverified, 900 total tallied.
+[2026-12-19 05:51:57 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-19; skipping.
+[2026-12-19 05:51:59 ET] nba_overs_pregame.py: OK in 2s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
+[2026-12-19 05:54:49 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 140s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-19 05:54:49 ET] syncing to GitHub (regular 10-minute sync)
