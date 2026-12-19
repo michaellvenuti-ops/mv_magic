@@ -41,3 +41,5 @@ NEW TODD PLAY: Total 131.5 -112 :: raw: "@everyone un131.5 -112 s Illinois" :: m
 NEW TODD PLAY: Total 150.5 -122 :: raw: "@everyone ov150.5 -122 Bradley" :: msg 1583676908930076723 :: posted 2026-12-19T02:46:38.383Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 22:16:54 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone ov139.5 -125 Iowa st ..risk 1 for .80" :: msg 1583684502390050970 :: posted 2026-12-19T03:16:48.805Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 22:26:41 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 68.5 -125 :: raw: "@everyone ov68.5 1h -125 cal Irvine" :: msg 1583686884868096133 :: posted 2026-12-19T03:26:16.832Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
