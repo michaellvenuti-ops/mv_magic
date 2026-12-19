@@ -47,3 +47,5 @@
 ## 2026-12-18T23:27:18-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2263 games through 2026-12-18
 - 2026-12-18: Weber State Wildcats @ UC Santa Barbara Gauchos — first: Weber State Wildcats (2PT, 1:32 in); lead changes 1; final 79-103
 - 2026-12-18: Pepperdine Waves @ Montana Grizzlies — first: Pepperdine Waves (3PT, 0:18 in); lead changes 0; final 71-64
+## 2026-12-18T23:57:36-05:00 -- NCAAB FIRST SCORE (PC): 1 new final(s) tallied; season 2264 games through 2026-12-18
+- 2026-12-18: Missouri State Bears @ Iowa State Cyclones — first: Iowa State Cyclones (2PT, 0:13 in); lead changes 6; final 55-69
