@@ -8818,20 +8818,20 @@
    "winner": "Minnesota Wild"
   },
   {
-   "date": "2026-12-18",
    "away": "Carolina Hurricanes",
-   "home": "Colorado Avalanche",
+   "date": "2026-12-18",
+   "final": "4-3",
    "first": "Colorado Avalanche",
+   "first_elapsed_sec": 2321,
+   "first_scorer": "Devon Toews",
    "first_side": "home",
    "first_strength": "EV",
-   "first_scorer": "Devon Toews",
-   "first_elapsed_sec": 2321,
-   "winner": "Carolina Hurricanes",
-   "shootout": false,
-   "seq": "0-1>1-1>1-2>2-2>3-2>3-3>4-3",
+   "home": "Colorado Avalanche",
    "lead_changes": 1,
+   "seq": "0-1>1-1>1-2>2-2>3-2>3-3>4-3",
+   "shootout": false,
    "ties": 3,
-   "final": "4-3"
+   "winner": "Carolina Hurricanes"
   },
   {
    "away": "Chicago Blackhawks",
@@ -8896,6 +8896,22 @@
    "shootout": false,
    "ties": 1,
    "winner": "Nashville Predators"
+  },
+  {
+   "date": "2026-12-18",
+   "away": "New York Islanders",
+   "home": "Vegas Golden Knights",
+   "first": "New York Islanders",
+   "first_side": "away",
+   "first_strength": "PP",
+   "first_scorer": "Emil Heineman",
+   "first_elapsed_sec": 537,
+   "winner": "New York Islanders",
+   "shootout": false,
+   "seq": "1-0>1-1>2-1>2-2>3-2",
+   "lead_changes": 0,
+   "ties": 2,
+   "final": "3-2"
   },
   {
    "away": "Seattle Kraken",
@@ -9188,7 +9204,7 @@
    "won_by_one_when_first_pct": 22.7
   },
   "Vegas Golden Knights": {
-   "gp": 34,
+   "gp": 35,
    "scored_first": 15,
    "strengths": {
     "EV": 7,
@@ -9198,9 +9214,9 @@
    "won_when_first": 11,
    "won_when_not_first": 7,
    "won_by_one_when_first": 2,
-   "scored_first_pct": 44.1,
+   "scored_first_pct": 42.9,
    "win_pct_when_first": 73.3,
-   "win_pct_when_not_first": 36.8,
+   "win_pct_when_not_first": 35.0,
    "won_by_one_when_first_pct": 13.3
   },
   "Boston Bruins": {
@@ -9364,20 +9380,20 @@
    "won_by_one_when_first_pct": 28.6
   },
   "New York Islanders": {
-   "gp": 33,
-   "scored_first": 20,
+   "gp": 34,
+   "scored_first": 21,
    "strengths": {
     "EV": 18,
-    "PP": 2,
+    "PP": 3,
     "SH": 0
    },
-   "won_when_first": 13,
+   "won_when_first": 14,
    "won_when_not_first": 2,
-   "won_by_one_when_first": 7,
-   "scored_first_pct": 60.6,
-   "win_pct_when_first": 65.0,
+   "won_by_one_when_first": 8,
+   "scored_first_pct": 61.8,
+   "win_pct_when_first": 66.7,
    "win_pct_when_not_first": 15.4,
-   "won_by_one_when_first_pct": 35.0
+   "won_by_one_when_first_pct": 38.1
   },
   "Ottawa Senators": {
    "gp": 37,
@@ -9429,21 +9445,21 @@
   }
  },
  "league": {
-  "games": 557,
-  "games_with_goal": 555,
+  "games": 558,
+  "games_with_goal": 556,
   "shootouts": 44,
   "home_scored_first": 274,
-  "first_team_won": 364,
-  "first_team_won_by_one": 118,
-  "first_team_won_by_one_pct": 21.3,
+  "first_team_won": 365,
+  "first_team_won_by_one": 119,
+  "first_team_won_by_one_pct": 21.4,
   "strengths": {
    "EV": 437,
-   "PP": 110,
+   "PP": 111,
    "SH": 8
   },
   "avg_lead_changes": 0.5,
-  "median_first_goal_sec": 892,
-  "home_scored_first_pct": 49.4,
+  "median_first_goal_sec": 891,
+  "home_scored_first_pct": 49.3,
   "first_team_win_pct": 65.6
  },
  "lead_change_team_avgs": {
@@ -9533,9 +9549,9 @@
    "avg_per_game": 0.62
   },
   "Vegas Golden Knights": {
-   "games": 34,
+   "games": 35,
    "lead_changes": 16,
-   "avg_per_game": 0.47
+   "avg_per_game": 0.46
   },
   "Boston Bruins": {
    "games": 33,
@@ -9588,9 +9604,9 @@
    "avg_per_game": 0.71
   },
   "New York Islanders": {
-   "games": 33,
+   "games": 34,
    "lead_changes": 12,
-   "avg_per_game": 0.36
+   "avg_per_game": 0.35
   },
   "Ottawa Senators": {
    "games": 37,
