@@ -47,3 +47,5 @@ NEW IN-PLAY CBB: PLAY: Over 178.5 — High Point at LSU (2ND BITE) | 1H total 93
 NEW IN-PLAY CBB: PLAY: Over 189.5 — Alabama St at Air Force (2ND BITE) | 1H total 104 cleared implied 1H line 78.75 by +25.2; pace proj 208.0 vs live total 189.5 -- take the Over again at the half | H1 104 | as of 21:35:03 ET
 ## 2026-12-18 21:46:09 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 133.5 -114 — Pepperdine at Montana (PACE) | pace proj 120.0 (H1 60 x 2) vs live total 133.5 (gap -13.5, bar 5) | H1 60 | as of 21:46:07 ET
+## 2026-12-18 21:56:05 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 171.5 -117 — Weber St at Santa Barbara (2ND BITE) | 1H total 95 cleared implied 1H line 74.75 by +20.2; pace proj 190.0 vs live total 171.5 -- take the Over again at the half | H1 95 | as of 21:56:04 ET
