@@ -19337,7 +19337,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "LSU",
-   "dog_team": "High Point"
+   "dog_team": "High Point",
+   "final": true
   },
   "401925946": {
    "sport": "NCAAB",
@@ -19357,7 +19358,8 @@
    "fav": "home",
    "spread": 8.5,
    "fav_team": "S Illinois",
-   "dog_team": "Northern Iowa"
+   "dog_team": "Northern Iowa",
+   "final": true
   },
   "401922514": {
    "sport": "NCAAB",
@@ -19379,7 +19381,8 @@
    "fav_team": "Kansas St",
    "dog_team": "Little Rock",
    "live_ml": -790,
-   "ml_bucket": "strong"
+   "ml_bucket": "strong",
+   "final": true
   },
   "401911342": {
    "sport": "NCAAB",
@@ -19426,7 +19429,7 @@
    "spread": 30.5,
    "fav_team": "Iowa State",
    "dog_team": "Missouri St",
-   "live_ml": -5900,
+   "live_ml": -10000,
    "ml_bucket": "strong"
   },
   "401929626": {
@@ -19447,7 +19450,9 @@
    "fav": "home",
    "spread": 21.5,
    "fav_team": "Saint Mary's",
-   "dog_team": "Iona"
+   "dog_team": "Iona",
+   "live_ml": -2800,
+   "ml_bucket": "strong"
   },
   "401911477": {
    "sport": "NCAAB",
@@ -19465,7 +19470,7 @@
    "date": "2026-12-19",
    "alerted": false,
    "fav": "home",
-   "spread": 14.5,
+   "spread": 13.5,
    "fav_team": "Pacific",
    "dog_team": "Southern"
   },
@@ -19499,7 +19504,8 @@
    "fav": "away",
    "spread": 2.5,
    "fav_team": "Warriors",
-   "dog_team": "Raptors"
+   "dog_team": "Raptors",
+   "final": true
   },
   "401910136": {
    "sport": "NBA",
@@ -19532,7 +19538,8 @@
    "fav": "away",
    "spread": 1.5,
    "fav_team": "Cavaliers",
-   "dog_team": "Pistons"
+   "dog_team": "Pistons",
+   "final": true
   },
   "401910134": {
    "sport": "NBA",
@@ -19588,13 +19595,21 @@
    "sport": "NBA",
    "matchup": "Bulls at Spurs",
    "date": "2026-12-19",
-   "alerted": false,
+   "alerted": true,
    "fav": "home",
    "spread": 12.5,
    "fav_team": "Spurs",
    "dog_team": "Bulls",
-   "live_ml": -318,
-   "ml_bucket": "strong"
+   "live_ml": -152,
+   "ml_bucket": "bettor",
+   "alerted_at": "2026-12-18T22:06:05",
+   "board_read_at": "2026-12-18T22:06:04",
+   "alert_expires_at": "2026-12-18T22:09:05",
+   "alert_detail": "6:27 - 4th Quarter",
+   "alert_fav_score": 92,
+   "alert_dog_score": 94,
+   "alert_ml": -152,
+   "ml_read_at": "2026-12-18T22:06:05"
   },
   "401891810": {
    "sport": "NHL",
