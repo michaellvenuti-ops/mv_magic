@@ -41,3 +41,6 @@
 - 2026-12-18: Northern Iowa Panthers @ Southern Illinois Salukis — first: Southern Illinois Salukis (2PT, 1:33 in); lead changes 16; final 63-66
 - 2026-12-18: Belmont Bruins @ Bradley Braves — first: Bradley Braves (2PT, 0:30 in); lead changes 7; final 75-68
 - 2026-12-18: Little Rock Trojans @ Kansas State Wildcats — first: Little Rock Trojans (3PT, 0:18 in); lead changes 5; final 76-88
+## 2026-12-18T22:52:26-05:00 -- NCAAB FIRST SCORE (PC): 2 new final(s) tallied; season 2261 games through 2026-12-18
+- 2026-12-18: Alabama State Hornets @ Air Force Falcons — first: Air Force Falcons (3PT, 0:38 in); lead changes 0; final 81-114
+- 2026-12-18: Northwest Indian RedHawks @ Idaho Vandals — first: Idaho Vandals (2PT, 0:39 in); lead changes 0; final 52-104
