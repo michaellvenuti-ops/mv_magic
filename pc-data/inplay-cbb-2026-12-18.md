@@ -31,3 +31,5 @@ NEW IN-PLAY CBB: PLAY: Over 150.5 — William & Mary at Richmond (TRAILING FAVE)
 NEW IN-PLAY CBB: PLAY: Over 151.5 — SIUE at Valparaiso (2ND BITE) | 1H total 77 cleared implied 1H line 69.25 by +7.8; pace proj 154.0 vs live total 151.5 -- take the Over again at the half | H1 77 | as of 19:56:03 ET
 ## 2026-12-18 20:16:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 140.5 -114 — SC State at Wichita St (PACE) | pace proj 126.0 (H1 63 x 2) vs live total 140.5 (gap -14.5, bar 5) | H1 63 | as of 20:16:04 ET
+## 2026-12-18 20:18:09 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 141.5 -109 — Miss Valley St at Tulane (PACE) | pace proj 128.0 (H1 64 x 2) vs live total 141.5 (gap -13.5, bar 5) | H1 64 | as of 20:18:05 ET
