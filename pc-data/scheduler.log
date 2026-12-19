@@ -32139,3 +32139,16 @@
 [2026-12-19 09:32:30 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 549498 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 09:33:31 ET] wide_builds.py: OK in 1s — NEW BUILD: NFL SEA Seahawks PHI Eagles Today 5:00 PM — Recv Yds J. Smith-Njigba — Over 109.5 FanDuel +110 ($94) / Under 113.5 BetRivers -115 ($106) — both win 1
 [2026-12-19 09:33:31 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-19 09:34:22 ET] sync_to_github.py: OK in 51s —   ok: team-total-middles-board-pc.html
+[2026-12-19 09:34:54 ET] notify.py: OK in 31s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-19 09:37:12 ET] dh_game_middles.py: OK in 108s — game-middles: no new qualifying middles.
+[2026-12-19 09:40:14 ET] odds_recorder.py: OK in 152s — SUMMARY: recorded 128 events (52 with odds), db total 549626 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 09:42:47 ET] dh_sog_middles.py: OK in 123s — - 0 deliverables this run
+[2026-12-19 09:42:49 ET] dh_team_total_middles.py: OK in 2s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/24.5 sits at -2.3c vs +EV.
+[2026-12-19 09:42:50 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-19 09:42:51 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 397 total tallied.
+[2026-12-19 09:42:52 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 558 total tallied.
+[2026-12-19 09:42:54 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2268 total tallied.
+[2026-12-19 09:46:09 ET] dh_basketball_key_middles.py: OK in 165s — basketball-key-middles: no new basketball middles.
+[2026-12-19 09:46:11 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-19 09:46:11 ET] syncing to GitHub (regular 10-minute sync)
