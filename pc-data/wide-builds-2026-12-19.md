@@ -54,3 +54,8 @@ NFL SEA Seahawks PHI Eagles Dec-19 5:00 PM — Recv Yds J. Smith-Njigba — Over
 NCAAB Queens NC North Alabama Today 4:00 PM — Total — Over 168 Bet365 +125 ($92) / Under 168.5 Caesars -110 ($108) — win+push at 168 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
 NCAAB Tarleton State Florida Gulf Coast Today 2:00 PM — Total — Over 148.5 Bet365 +160 ($75) / Under 151.5 DraftKings -180 ($125) — both win 149, 150, 151 — land +$189.44, miss -5.56 / -5.00 on ~$200 balanced
 NFL SEA Seahawks PHI Eagles Dec-19 5:00 PM — Recv Yds J. Smith-Njigba — Over 104.5 theScore -105 ($101) / Under 109.5 BetRivers +100 ($99) — both win 105, 106, 107, 108, 109 — land +$195.19, miss -2.00 / -2.81 on ~$200 balanced
+## 2026-12-19T07:10:41-05:00 — wide-builds: 0 NEW wide builds
+(end of new builds — full list below)
+NCAAB Queens NC North Alabama Today 4:00 PM — Total — Over 168 Bet365 +125 ($92) / Under 168.5 Caesars -110 ($108) — win+push at 168 (refund) — push +$98.18, miss +6.18 / +7.00 on ~$200 balanced
+NCAAB Tarleton State Florida Gulf Coast Today 2:00 PM — Total — Over 148.5 Bet365 +160 ($75) / Under 151.5 DraftKings -180 ($125) — both win 149, 150, 151 — land +$189.44, miss -5.56 / -5.00 on ~$200 balanced
+NFL SEA Seahawks PHI Eagles Dec-19 5:00 PM — Recv Yds J. Smith-Njigba — Over 104.5 theScore -105 ($101) / Under 109.5 BetRivers +100 ($99) — both win 105, 106, 107, 108, 109 — land +$195.19, miss -2.00 / -2.81 on ~$200 balanced
