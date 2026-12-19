@@ -31367,3 +31367,18 @@
 [2026-12-18 19:54:55 ET] steam_side.py: OK in 4s — steam-side: 9 games, no new flags (silent).
 [2026-12-18 19:56:28 ET] wide_builds.py: OK in 2s — NEW BUILD: NBA PHO Suns MIL Bucks Today 8:15 PM — Total — Over 222.5 ProphetX -109 ($100) / Under 226.5 Bet365 -107 ($100) — both win 223, 224, 225, 226 — land 
 [2026-12-18 19:56:28 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-18 19:58:26 ET] sync_to_github.py: OK in 118s —   ok: team-total-middles-board-pc.html
+[2026-12-18 19:58:38 ET] notify.py: OK in 11s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 19:59:48 ET] odds_recorder.py: OK in 40s — SUMMARY: recorded 128 events (74 with odds), db total 534906 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 20:00:56 ET] hung_number.py: FAILED (exit 2) in 68s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 20:00:59 ET] rlm.py: OK in 3s
+[2026-12-18 20:01:05 ET] leader_follower.py: OK in 6s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 20:02:28 ET] dh_prop_middles.py: OK in 83s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 20:06:14 ET] dh_sog_middles.py: OK in 136s — - 0 deliverables this run
+[2026-12-18 20:06:17 ET] dh_team_total_middles.py: OK in 3s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Dallas 17.5/21.5 sits at -3.2c vs +EV.
+[2026-12-18 20:06:18 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 20:06:20 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 385 total tallied.
+[2026-12-18 20:06:21 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 0 new, 0 unverified, 551 total tallied.
+[2026-12-18 20:06:23 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2235 total tallied.
+[2026-12-18 20:07:46 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 128 events (69 with odds), db total 535034 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 20:08:46 ET] syncing to GitHub (regular 10-minute sync)
