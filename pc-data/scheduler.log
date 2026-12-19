@@ -31770,3 +31770,8 @@
 [2026-12-19 02:47:19 ET] odds_recorder.py: OK in 55s — SUMMARY: recorded 128 events (52 with odds), db total 542586 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 02:49:51 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 152s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-19 02:49:51 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 02:52:54 ET] sync_to_github.py: FAILED (exit 1) in 183s —   FAILED: pc-data/odds-recorder-summary.json (HTTP 409: {'error': '{"message":"is at 29342c339fa09a6d6eca0b020653d6c88566214c but expected 6621f9f8a4934f38ef33b
+[2026-12-19 02:53:27 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 542714 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 02:53:51 ET] dh_arbitrage.py: OK in 23s — ARBITRAGE: NBA ORL Magic ATL Hawks Today 7:15 PM / Today 7:15 PM / table / Ast+Rbs A. Black Under 9.5 / Ast+Rbs A. Black 10+ / table | FanDuel | Bet365
+[2026-12-19 02:54:21 ET] dh_kalshi_poly_arb.py: OK in 30s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-19 02:54:21 ET] syncing to GitHub (regular 10-minute sync)
