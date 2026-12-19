@@ -31826,3 +31826,15 @@
 [2026-12-19 04:08:18 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-19 04:09:38 ET] odds_recorder.py: OK in 50s — SUMMARY: recorded 128 events (52 with odds), db total 543610 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 04:09:38 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 04:11:25 ET] sync_to_github.py: OK in 107s —   ok: team-total-middles-board-pc.html
+[2026-12-19 04:11:26 ET] notify.py: OK in 0s — notify: nothing new banked, no ping sent.
+[2026-12-19 04:15:22 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 146s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-19 04:16:41 ET] odds_recorder.py: OK in 49s — SUMMARY: recorded 128 events (52 with odds), db total 543738 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 04:19:27 ET] dh_key_number_middles.py: OK in 166s — key-number-middles: 110 basketball rows excluded (football-only rule).
+[2026-12-19 04:21:59 ET] dh_sog_middles.py: OK in 122s — - 0 deliverables this run
+[2026-12-19 04:22:03 ET] dh_team_total_middles.py: OK in 4s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/24.5 sits at -1.3c vs +EV.
+[2026-12-19 04:22:05 ET] nfl_first_score.py: OK in 2s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-19 04:22:06 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 397 total tallied.
+[2026-12-19 04:22:08 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 558 total tallied.
+[2026-12-19 04:22:09 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2268 total tallied.
+[2026-12-19 04:22:09 ET] syncing to GitHub (regular 10-minute sync)
