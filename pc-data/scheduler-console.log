@@ -32163,3 +32163,14 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 09:13:35 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-19; skipping.
 [2026-12-19 09:13:36 ET] nba_overs_pregame.py: OK in 1s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-19 09:13:36 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 09:15:20 ET] sync_to_github.py: OK in 104s —   ok: team-total-middles-board-pc.html
+[2026-12-19 09:15:48 ET] notify.py: OK in 28s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-19 09:16:20 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 549114 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 09:18:39 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 139s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-19 09:18:41 ET] nba_overs_grade_run.py: OK in 2s — }
+[2026-12-19 09:18:43 ET] nhl_totals_grade_run.py: OK in 1s —   Inverse: 12-18-0, $-523.43 (inverse money only where an opposite price was recorded)
+[2026-12-19 09:18:44 ET] total_projectors_grade_run.py: OK in 1s — }
+[2026-12-19 09:21:55 ET] dh_key_number_middles.py: OK in 161s — key-number-middles: 210 basketball rows excluded (football-only rule).
+[2026-12-19 09:22:27 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 549242 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 09:24:30 ET] futures_pairs.py: OK in 3s — Footer: futures prices move slowly but stale cells exist — verify both legs live before placing; exchange No legs can partially fill.
+[2026-12-19 09:25:30 ET] syncing to GitHub (regular 10-minute sync)
