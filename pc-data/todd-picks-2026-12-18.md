@@ -35,3 +35,5 @@ NEW TODD PLAY: Total 53 -120 :: raw: "@everyone ov53 -120 byu cfb" :: msg 158366
 NEW TODD PLAY: Todd play (in-play CBB) -110 :: raw: "@everyone uc riverside -7 -110 (at the half" :: msg 1583663956600291399 :: posted 2026-12-19T01:55:10.307Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 21:08:33 ET — 1 NEW Todd play
 NEW TODD PLAY: 1st Half Total 45.5 -125 :: raw: "@everyone ov45.5 -125 tt 1h Air Force" :: msg 1583667282863980666 :: posted 2026-12-19T02:08:23.350Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 21:28:32 ET — 1 NEW Todd play
+NEW TODD PLAY: Total 131.5 -112 :: raw: "@everyone un131.5 -112 s Illinois" :: msg 1583672182490267750 :: posted 2026-12-19T02:27:51.512Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
