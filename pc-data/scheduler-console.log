@@ -31750,3 +31750,12 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 01:43:06 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 157s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
 [2026-12-19 01:43:39 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 541434 snapshots / 3357 events, feeds ok 6 fail 0
 [2026-12-19 01:43:39 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 01:44:58 ET] sync_to_github.py: OK in 79s —   ok: team-total-middles-board-pc.html
+[2026-12-19 01:44:59 ET] notify.py: OK in 1s — notify: nothing new banked, no ping sent.
+[2026-12-19 01:47:54 ET] dh_arbitrage.py: OK in 25s — ARBITRAGE: NFL CHI Bears BUF Bills Today 8:20 PM / Today 8:20 PM / table / Long. Recpt. D. Knox Under 9.5 / Long. Recpt. D. Knox Over 9.5 / table | BetRivers | 
+[2026-12-19 01:48:47 ET] dh_kalshi_poly_arb.py: OK in 24s — kalshi-poly-arb: no new qualifying pairs (silent).
+[2026-12-19 01:49:20 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 541562 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 01:52:10 ET] dh_key_number_middles.py: OK in 169s — key-number-middles: 51 basketball rows excluded (football-only rule).
+[2026-12-19 01:54:43 ET] odds_recorder.py: OK in 3s — SUMMARY: recorded 128 events (52 with odds), db total 541690 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 01:55:42 ET] dh_low_holds.py: OK in 28s — LOW-HOLDS: NCAAF Memphis Louisiana Tech Jan-02 3:30 PM / Jan-02 3:30 PM / table / Alt Total Over 39 / Alt Total Under 39.5 / table | Bet365 | DraftKings Predict
+[2026-12-19 01:55:42 ET] syncing to GitHub (regular 10-minute sync)
