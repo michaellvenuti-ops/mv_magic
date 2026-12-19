@@ -45,3 +45,5 @@ NEW TODD PLAY: Total 139.5 -125 :: raw: "@everyone ov139.5 -125 Iowa st ..risk 1
 NEW TODD PLAY: 1st Half Total 68.5 -125 :: raw: "@everyone ov68.5 1h -125 cal Irvine" :: msg 1583686884868096133 :: posted 2026-12-19T03:26:16.832Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 23:01:24 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 88.5 -125 :: raw: "@everyone ov88.5 -125 tt st Mary’s risk .6 for .48 and 89.5 risk .52 for .40" :: msg 1583695626489700443 :: posted 2026-12-19T04:01:00.997Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 23:05:21 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 53 :: raw: "And now I’m gonna lose ov53 in this football game after 42 1h points u can’t make it up" :: msg 1583696652806651969 :: posted 2026-12-19T04:05:05.690Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
