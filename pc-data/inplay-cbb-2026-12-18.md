@@ -23,3 +23,5 @@ NEW IN-PLAY CBB: PLAY: Under 142.5 -107 — Campbell at East Carolina (PACE) | p
 NEW IN-PLAY CBB: PLAY: Under 118.5 — Drake at Davidson (PACE) | pace proj 92.0 (H1 46 x 2) vs live total 118.5 (gap -26.5, bar 5) | H1 46 | as of 19:49:02 ET
 ## 2026-12-18 19:50:08 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Under 114.5 -107 — Le Moyne at Saint Peter's (PACE) | pace proj 90.0 (H1 45 x 2) vs live total 114.5 (gap -24.5, bar 5) | H1 45 | as of 19:50:05 ET
+## 2026-12-18 19:52:09 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Under 163.5 -113 — N Colorado at Charleston (PACE) | pace proj 154.0 (H1 77 x 2) vs live total 163.5 (gap -9.5, bar 5) | H1 77 | as of 19:52:04 ET
