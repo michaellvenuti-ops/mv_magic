@@ -53,3 +53,5 @@ NEW IN-PLAY CBB: PLAY: Over 171.5 -117 — Weber St at Santa Barbara (2ND BITE) 
 NEW IN-PLAY CBB: PLAY: Over 163.5 — Iona at Saint Mary's (2ND BITE) | 1H total 87 cleared implied 1H line 72.25 by +14.8; pace proj 174.0 vs live total 163.5 -- take the Over again at the half | H1 87 | as of 22:52:04 ET
 ## 2026-12-18 22:56:07 ET — 1 NEW in-play flag
 NEW IN-PLAY CBB: PLAY: Over 137.5 — San José St at Stanford (TRAILING FAVE) | pregame favorite Stanford trails at half (San José St leads); pace is slow (proj 120.0 vs live 137.5) — the comeback-fave rule bets Over anyway | H1 60 | as of 22:56:05 ET
+## 2026-12-18 22:59:04 ET — 1 NEW in-play flag
+NEW IN-PLAY CBB: PLAY: Over 147.5 — New Mexico at UC Irvine (TRAILING FAVE) | pregame favorite New Mexico trails at half (UC Irvine leads); pace is slow (proj 132.0 vs live 147.5) — the comeback-fave rule bets Over anyway | H1 66 | as of 22:59:03 ET
