@@ -522,3 +522,4 @@ NEW MIDDLE: NFL NE Patriots KC Chiefs Dec-21 8:15 PM / Dec-21 8:15 PM / table / 
 NFL NE Patriots KC Chiefs Dec-21 8:15 PM / Dec-21 8:15 PM / table / Pass Yds T. DeVito Under 165.5 / Pass Yds T. DeVito Over 162.5 / table | BetMGM | Caesars w3.0 :: {'side': '-115 $1,000 BetMGM Pass Yds T. DeVito Under 165.5', 'line': 165.5, 'price': '-115', 'book': 'BetMGM', 'stake': 1000.0} / {'side': '+108 $899 Caesars Pass Yds T. DeVito Over 162.5', 'line': 162.5, 'price': '108', 'book': 'Caesars', 'stake': 899.0}
 ## 2026-12-18T22:41:01-05:00 — game-middles: 482 + 0 rows parsed (qualifying only) — 0 NEW middles
 ## 2026-12-18T23:16:16-05:00 — game-middles: 483 + 0 rows parsed (qualifying only) — 0 NEW middles
+## 2026-12-18T23:49:00-05:00 — game-middles: 485 + 0 rows parsed (qualifying only) — 0 NEW middles
