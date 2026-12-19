@@ -19,3 +19,4 @@ KEY 3: NFL CLE Browns NY Giants Dec-20 1:00 PM / Dec-20 1:00 PM / table / Moneyl
 ## 2026-12-19T06:35:27-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 587 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-19T07:09:16-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 585 + 0 rows parsed, qualifying only below — 0 NEW middles
 ## 2026-12-19T07:42:18-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 581 + 0 rows parsed, qualifying only below — 0 NEW middles
+## 2026-12-19T08:15:27-05:00 — key-number-middles (data-based key set 3/7/6/4/10/14/17; NFL/NCAAF only; win+push labeled honestly): 584 + 0 rows parsed, qualifying only below — 0 NEW middles
