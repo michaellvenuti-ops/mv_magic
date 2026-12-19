@@ -31534,3 +31534,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-18 22:04:59 ET] dh_basketball_key_middles.py: OK in 153s — basketball-key-middles: no new basketball middles.
 [2026-12-18 22:05:32 ET] wide_builds.py: OK in 2s — NEW BUILD: NFL NE Patriots KC Chiefs Dec-21 8:15 PM — Pass Yds T. DeVito — Over 162.5 Caesars +108 ($95) / Under 165.5 BetMGM -115 ($105) — both win 163, 164, 1
 [2026-12-18 22:05:32 ET] syncing to GitHub (wide-builds banked new builds)
+[2026-12-18 22:07:41 ET] sync_to_github.py: OK in 129s —   ok: team-total-middles-board-pc.html
+[2026-12-18 22:07:53 ET] notify.py: OK in 12s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-18 22:09:20 ET] dh_game_middles.py: FAILED (exit 2) in 87s — game-middles: zero middles parsed — send a dump back for a parser patch. No state written.
+[2026-12-18 22:09:57 ET] hung_number.py: FAILED (exit 2) in 37s — write state. Re-run with --dump and send the dump file.
+[2026-12-18 22:10:02 ET] rlm.py: OK in 5s
+[2026-12-18 22:10:09 ET] leader_follower.py: OK in 7s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-18 22:10:11 ET] steam_side.py: OK in 2s — steam-side: 9 games, no new flags (silent).
+[2026-12-18 22:11:33 ET] odds_recorder.py: OK in 52s — SUMMARY: recorded 128 events (52 with odds), db total 537338 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 22:12:52 ET] dh_prop_middles.py: OK in 79s — prop-middles: no new/changed qualifying middles.
+[2026-12-18 22:17:09 ET] odds_recorder.py: OK in 17s — SUMMARY: recorded 128 events (52 with odds), db total 537466 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-18 22:19:25 ET] dh_sog_middles.py: FAILED (exit 2) in 106s — sog-middles: Market Type switch did not flip — relying on the in-code market check.
+[2026-12-18 22:19:26 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 20.5/24.5 sits at -2.6c vs +EV.
+[2026-12-18 22:19:28 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-18 22:19:30 ET] nba_first_score.py: OK in 2s — nba-first-score: 4 new, 0 unverified, 391 total tallied.
+[2026-12-18 22:19:31 ET] nhl_first_goal.py: OK in 2s — nhl-first-goal: 1 new, 0 unverified, 555 total tallied.
+[2026-12-18 22:19:31 ET] syncing to GitHub (regular 10-minute sync)
