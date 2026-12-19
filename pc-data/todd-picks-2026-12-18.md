@@ -27,3 +27,5 @@ NEW TODD PLAY: 1st Half Total 92.5 -135 :: raw: "@everyone ov92.5 -135 1h Niagar
 NEW TODD PLAY: Total 134.5 -125 :: raw: "@everyone ov134.5 -125 stonybrook" :: msg 1583643063425966184 :: posted 2026-12-19T00:32:08.986Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
 ## 2026-12-18 19:59:38 ET — 1 NEW Todd play
 NEW TODD PLAY: Total 83.5 -127 :: raw: "@everyone ov83.5 tt Valparaiso-127 (at the half" :: msg 1583649926607540298 :: posted 2026-12-19T00:59:25.296Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
+## 2026-12-18 20:29:05 ET — 1 NEW Todd play
+NEW TODD PLAY: 1st Half Total 86.5 -115 :: raw: "@everyone ov86.5 -115 lsu 1h" :: msg 1583657335853949057 :: posted 2026-12-19T01:28:51.798Z :: Kalshi: https://kalshi.com/markets :: Novig: https://novig.onelink.me/JHQQ
