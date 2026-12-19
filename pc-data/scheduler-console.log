@@ -31832,3 +31832,19 @@ zoneinfo._common.ZoneInfoNotFoundError: 'No time zone found with key America/New
 [2026-12-19 03:35:26 ET] pace_board.py: OK in 1s — pace: already built for 2026-12-19; skipping.
 [2026-12-19 03:35:30 ET] nba_overs_pregame.py: OK in 4s — nba-overs-pregame: outside 12:00-23:30 ET gate -- exit.
 [2026-12-19 03:35:30 ET] syncing to GitHub (regular 10-minute sync)
+[2026-12-19 03:39:00 ET] sync_to_github.py: OK in 210s —   ok: team-total-middles-board-pc.html
+[2026-12-19 03:39:10 ET] notify.py: OK in 10s — notify: voice clip sent via ntfy (notify-voice.mp3).
+[2026-12-19 03:40:36 ET] odds_recorder.py: OK in 56s — SUMMARY: recorded 128 events (52 with odds), db total 543098 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 03:42:59 ET] dh_nhl_totals_middles.py: FAILED (exit 2) in 143s — nhl-totals-middles: filter set via switches (League NHL only, Market Type Total only).
+[2026-12-19 03:45:45 ET] dh_key_number_middles.py: OK in 166s — key-number-middles: 92 basketball rows excluded (football-only rule).
+[2026-12-19 03:46:29 ET] hung_number.py: FAILED (exit 2) in 44s — write state. Re-run with --dump and send the dump file.
+[2026-12-19 03:46:32 ET] rlm.py: OK in 3s
+[2026-12-19 03:46:36 ET] leader_follower.py: OK in 3s — leader-follower: logging phase (25 games, 0 new leads, no book at 3 yet).
+[2026-12-19 03:48:31 ET] dh_sog_middles.py: OK in 116s — - 0 deliverables this run
+[2026-12-19 03:48:32 ET] dh_team_total_middles.py: OK in 1s — team-total-middles: 30 team-games with two-sided ladders, 0 qualifying straddles, 0 new, 0 changed. Best keyed straddle Chicago 21.5/24.5 sits at -2.3c vs +EV.
+[2026-12-19 03:48:33 ET] nfl_first_score.py: OK in 1s — nfl-first-score: 0 new, 0 unverified, 208 total tallied.
+[2026-12-19 03:48:34 ET] nba_first_score.py: OK in 1s — nba-first-score: 0 new, 0 unverified, 397 total tallied.
+[2026-12-19 03:48:36 ET] nhl_first_goal.py: OK in 1s — nhl-first-goal: 0 new, 0 unverified, 558 total tallied.
+[2026-12-19 03:48:37 ET] ncaab_first_score.py: OK in 2s — ncaab-first-score: 0 new, 0 unverified, 2268 total tallied.
+[2026-12-19 03:49:55 ET] odds_recorder.py: OK in 48s — SUMMARY: recorded 128 events (52 with odds), db total 543226 snapshots / 3357 events, feeds ok 6 fail 0
+[2026-12-19 03:49:55 ET] syncing to GitHub (regular 10-minute sync)
