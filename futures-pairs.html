@@ -27,42 +27,38 @@ details summary{cursor:pointer;font-weight:700;font-size:16px}
 </style></head><body>
 <h1>Futures Pairs (Arb Watch) (Chet)</h1>
 <p class="hq-updated" style="font-size:.85rem;color:#6b716b;margin:2px 0 12px">Updated December 19, 2026 by Chet</p>
-<div class="sub">Latest scan list: futures-pairs-2026-12-18.md · page built 2026-12-19 08:50 ET</div>
+<div class="sub">Latest scan list: futures-pairs-2026-12-19.md · page built 2026-12-19 09:50 ET</div>
 
-<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Friday, December 18, 2026</h2>
-<p>Read time: board pull ~08:55 ET; pairs scan 09:24 ET; live Yes/No reads 09:26–09:28 ET (Kalshi and Polymarket US, displayed prices only, no sign-in).</p>
+<div class='note'>Performance: not graded yet — first grades land the morning after the first delivered items finish.</div><h2>Results</h2><div class='wrap'><table><tr><th>Play</th><th>Result</th><th>$ ($100 unit)</th></tr><tr><td colspan='3'>No results yet — first grades land the morning after the first delivered items finish.</td></tr></table></div><details><summary>Full scan log</summary><h2>Futures pairs scan — Saturday, December 19, 2026</h2>
+<p>Read time: board pull ~08:55 ET; pairs scan 09:24 ET; live Yes/No reads 09:25–09:26 ET (Kalshi and Polymarket US, displayed prices only, no sign-in).</p>
 <h3>Input</h3>
 <ul>
-<li>Today&#x27;s board JSON (<code>futures-board-2026-12-18.json</code>) exists, written by this morning&#x27;s board run (pulled ~08:55 ET). 4 live markets, 77 rows, no fallback needed. Heisman Trophy 2026 has concluded and is off the board.</li>
+<li>Today&#x27;s board JSON (<code>futures-board-2026-12-19.json</code>) exists, written by this morning&#x27;s board run (pulled ~08:55 ET). 4 live markets, 77 rows, no fallback needed. Heisman Trophy 2026 has concluded and is off the board.</li>
 <li>Markets: Super Bowl LXI Winner (21 rows), NFL MVP 2026 (19), NBA Championship 2026-27 (21), Stanley Cup 2026-27 (16).</li>
-<li>Stale cells excluded per the board&#x27;s stale flags: Stanley Cup Senators Caesars +3,000, Mammoth Caesars +3,000, Canadiens Caesars +3,000. No stale flags in Super Bowl, MVP, or NBA.</li>
+<li>Stale cells excluded per the board&#x27;s stale flags: Stanley Cup Golden Knights Caesars +1,600, Senators Caesars +2,500, Canadiens Caesars +4,000, Bruins Caesars +8,000, Sabres Caesars +3,000. No stale flags in Super Bowl, MVP, or NBA.</li>
 <li>Best book = lowest implied % (longest odds), stale cells excluded. Exchange Yes % from the board <code>pct</code> field, cross-checked live for candidates (all matched live reads today).</li>
-<li>Dedupe check: no futures entries for Purdy / Smith-Njigba / Hurricanes / Oilers / Wild in <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code>; the only &quot;49ers&quot; entry in arbitrage-state is a Nov 8 game prop, not this futures market — nothing to skip.</li>
+<li>Dedupe check: no futures entries for Purdy / Smith-Njigba / 49ers / Wild / Oilers in <code>arbitrage-state.json</code> or <code>kalshi-poly-arb-state.json</code>; the only &quot;49ers&quot; entry in arbitrage-state is a Nov 8 game prop, not this futures market — nothing to skip.</li>
 </ul>
-<h3>Deliverables (2 price-gap flags — no arb pairs)</h3>
+<h3>Deliverables (1 price-gap flag — no arb pairs)</h3>
 <p>No arb pair cleared the &gt;3% bar today (combined cost under 97%).</p>
 <h3>Price gaps — not locks</h3>
 <ol>
-<li><b>NFL MVP 2026 — Brock Purdy — DraftKings −700 (87.50% implied, tied best with Bet365/BetMGM/FanDuel −700; Caesars −750) vs Polymarket US Yes 82% — gap +5.50 pts.</b> Live Yes read 82% at 09:27 ET. Was DraftKings −400 vs Yes 73% (+7.00) yesterday; book leg moved 300¢ and Yes leg moved 9 implied points — re-delivered as a material change. Price gap — not a lock.</li>
-<li><b>NFL MVP 2026 — Brock Purdy — DraftKings −700 (87.50% implied, tied best as above) vs Kalshi Yes 82¢ — gap +5.50 pts.</b> Live Yes read 82¢ at 09:27 ET. Re-qualified: was +5.00 on Dec 15 (Yes 75¢), dead Dec 16–17 at +4.00 (Yes 76¢). Price gap — not a lock.</li>
-<li>No other team cleared the ≥5-point bar. Nearest below: Joe Burrow +4.53 both exchanges (FanDuel +850, 10.53% vs Yes 6%); Knicks +3.09 both exchanges.</li>
+<li><b>NFL MVP 2026 — Brock Purdy — FanDuel −600 (85.71% implied, best book; Bet365/BetMGM/DraftKings −700, Caesars −750) vs Kalshi Yes 79¢ — gap +6.71 pts.</b> Live Yes read 79¢ at 09:25 ET. Yesterday&#x27;s operative pair was DraftKings −700 vs Yes 82 (+5.50 on both exchanges); best book changed to FanDuel and both legs moved materially — re-delivered as a material change. Price gap — not a lock.</li>
+<li>Polymarket US side is below the bar today: FanDuel −600 (85.71%) vs Polymarket US Yes 81% (live 09:25 ET) = +4.71 pts. Yesterday&#x27;s DraftKings/Polymarket US +5.50 flag is superseded/dead under best-book framing.</li>
+<li>No other team cleared the ≥5-point bar. Nearest below: Purdy/Polymarket US +4.71; Smith-Njigba −3.77 Polymarket US; 49ers −3.43 both exchanges; Knicks +3.09 both exchanges.</li>
 </ol>
-<h3>Dead flag from yesterday — do not place</h3>
-<ul>
-<li><b>Jaxon Smith-Njigba arb DEAD:</b> best book now BetMGM/DraftKings +2,800 (3.45% implied; FanDuel +2,700 — yesterday&#x27;s +3,300 is gone) + Polymarket US No 95% (Yes 7%, live 09:27 ET) = 98.45% combined. Kalshi No 95¢ (Yes 6¢) is dead too at 98.45%. Yesterday&#x27;s FanDuel +3,300 / Poly No 93% pair ($1,380 / 4.23%) is gone at these prices.</li>
-</ul>
 <h3>Arb screen — rest of board</h3>
 <ul>
-<li>Screen candidates (exchange Yes − best book implied &gt; 3, board figures): Hurricanes (−3.62 both exchanges), Smith-Njigba Poly (−3.55), 49ers (−3.43 both). Live No reads taken for those plus Oilers (−2.91 Poly) and Wild (−2.31 Kalshi) for safety, both exchanges, 09:26–09:28 ET, plus Purdy for the gap check.</li>
-<li>Hurricanes do NOT qualify: Caesars +550 (15.38% implied) + No 82% Poly / 82¢ Kalshi (Yes 19% both) = 97.38% combined both exchanges — above the 97% bar (profit would be $170 / 2.69% of total staked).</li>
-<li>49ers do NOT qualify: BetMGM/Caesars/FanDuel +250 (28.57% implied) + No 69% Poly / 69¢ Kalshi (Yes 32% both) = 97.57% combined both exchanges (profit would be $85 / 2.49%).</li>
-<li>Oilers do NOT qualify: Caesars/FanDuel +1,000 (9.09%) + Poly No 89% = 98.09%, Kalshi No 90¢ = 99.09%.</li>
-<li>Wild do NOT qualify: Caesars +1,200 (7.69%) + Poly No 92% = 99.69%, Kalshi No 91¢ = 98.69%.</li>
+<li>Screen candidates (exchange Yes − best book implied &gt; 3, board figures): Smith-Njigba Polymarket US (+3.77), 49ers both exchanges (+3.43). Live No reads taken for those plus Smith-Njigba/Kalshi (+2.77), Wild/Kalshi (+2.31) and Oilers both (+1.91) for safety, both exchanges, 09:25–09:26 ET, plus Purdy for the gap check.</li>
+<li>Smith-Njigba does NOT qualify: FanDuel +3,000 (3.23% implied) + Polymarket US No 94% (Yes 7%, live 09:25 ET) = 97.23% combined — above the 97% bar (profit would be $860 / 2.85% of total staked). Kalshi No 95¢ (Yes 6¢) = 98.23%. The Dec 17 FanDuel +3,300 / Poly No 93% arb stays dead.</li>
+<li>49ers do NOT qualify: BetMGM/Caesars +250 (28.57% implied) + No 69% Poly / 69¢ Kalshi (Yes 32% both) = 97.57% combined both exchanges (profit would be $85 / 2.49%).</li>
+<li>Wild do NOT qualify: Caesars +1,200 (7.69%) + Kalshi No 91¢ = 98.69%, Polymarket US No 92% = 99.69%.</li>
+<li>Oilers do NOT qualify: Caesars/FanDuel +1,000 (9.09%) + No 90% Poly / 90¢ Kalshi = 99.09% both.</li>
 <li>Nearest below the screen: Thunder −1.67 Kalshi (Caesars +1,100, 8.33% vs Yes 10%); Mavericks −1.53 both exchanges.</li>
 </ul>
 <h3>State</h3>
 <ul>
-<li><code>futures-pairs-state.json</code>: Purdy DraftKings/Polymarket US and DraftKings/Kalshi gaps updated (−700 vs Yes 82, +5.50, last_seen 2026-12-18T09:27:00-05:00); Smith-Njigba FanDuel/Polymarket US arb marked DEAD (figures and last_seen kept). Backup saved as <code>futures-pairs-state.json.bak-1218</code>. All other pairs kept, last_seen unchanged. Still 66 pairs in state.</li>
+<li><code>futures-pairs-state.json</code>: Purdy FanDuel/Kalshi gap re-operative (−600 vs Yes 79, +6.71, last_seen 2026-12-19T09:25:00-05:00); Purdy DraftKings/Kalshi and DraftKings/Polymarket US gaps superseded, FanDuel/Polymarket US noted below bar, Smith-Njigba FanDuel/Polymarket US arb noted still dead (figures and last_seen kept for those). Backup saved as <code>futures-pairs-state.json.bak-1219</code>. All other pairs kept, last_seen unchanged. Still 66 pairs in state.</li>
 </ul></details>
 <div class="foot">You place every bet yourself; nothing here places a bet. Lines and prices are snapshots from the scan's last run — verify in the book app before placing, since lines move. Never bet a leg whose book or price is missing.</div>
 </body></html>
